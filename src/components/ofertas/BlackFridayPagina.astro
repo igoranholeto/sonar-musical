@@ -54,6 +54,9 @@ const quedas = baixaram
 // Fora da campanha: balanço da última Black Friday (o que baixou de verdade).
 const balanco = emBlackFriday ? undefined : balancoBlackFriday(ofertas);
 const mostraBalanco = !!balanco && balanco.n >= 5;
+// Logo depois da Black Friday, as quedas dos últimos 7 dias repetem o balanço: a lista volta
+// quando a janela de 7 dias já não pega a semana da Black Friday.
+const mostraQuedas = quedas.length >= 3 && (!mostraBalanco || conferidoEm.valueOf() - ultimaBlackFriday.fim.valueOf() >= JANELA);
 const oQue = categoria ? NOMES_CATEGORIA[categoria].plural.toLowerCase() : 'produtos';
 
 const path = categoria ? `/black-friday/${categoria}/` : '/black-friday/';
@@ -195,7 +198,7 @@ const schema = [
       </section>
     )}
 
-    {quedas.length >= 3 && (
+    {mostraQuedas && (
       <section class="bf__quedas" aria-labelledby="quedas">
         <h2 id="quedas">Maiores quedas de preço que registramos</h2>
         <ol>
