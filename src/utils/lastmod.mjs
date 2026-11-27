@@ -77,10 +77,44 @@ function maisRecente(dates, categorias, categoria) {
   return melhor;
 }
 
+/**
+ * Arquivos que mudam o conteúdo de /presentes/: a página, o mapa dos grupos, os guias
+ * de presente (mesma regra do slug de src/data/presentes.ts) e os produtos citados neles.
+ */
+const RE_PRESENTE = /^(presente|presentes|melhores-presentes|amigo-secreto)(-|$)/;
+function arquivosPresentes() {
+  const arquivos = ['src/pages/presentes/index.astro', 'src/data/presentes.ts'];
+  try {
+    for (const f of readdirSync('src/data/blog')) {
+      if (!f.endsWith('.mdx') || !RE_PRESENTE.test(f.slice(0, -4))) continue;
+      arquivos.push(`src/data/blog/${f}`);
+      const corpo = readFileSync(`src/data/blog/${f}`, 'utf8');
+      for (const bloco of corpo.match(/<AfiliadoCTA[\s\S]*?\/>/g) ?? []) {
+        const id = bloco.match(/\bid=["']([^"']+)["']/)?.[1];
+        if (id) arquivos.push(`src/data/produtos/${id}.json`);
+      }
+    }
+  } catch {
+    // Sem os posts: fica só com a página e o mapa.
+  }
+  return arquivos;
+}
+
+/** Data mais recente entre vários arquivos. */
+function maisRecenteDe(dates, arquivos) {
+  let melhor = null;
+  for (const a of arquivos) {
+    const d = dates.get(a);
+    if (d && (!melhor || Date.parse(d) > Date.parse(melhor))) melhor = d;
+  }
+  return melhor;
+}
+
 /** `serialize` do @astrojs/sitemap que preenche lastmod a partir do histórico. */
 export function lastmodSerializer() {
   const dates = gitDatesByFile();
   const categorias = categoriaPorProduto();
+  const presentes = arquivosPresentes();
 
   return (item) => {
     const pathname = new URL(item.url).pathname;
@@ -88,6 +122,7 @@ export function lastmodSerializer() {
     let date;
     if (secao === 'produto' && slug) date = dates.get(`src/data/produtos/${slug}.json`);
     else if (secao === 'black-friday') date = maisRecente(dates, categorias, slug);
+    else if (secao === 'presentes') date = maisRecenteDe(dates, presentes);
     else date = dates.get(sourceFor(pathname));
     if (date) item.lastmod = date;
     return item;

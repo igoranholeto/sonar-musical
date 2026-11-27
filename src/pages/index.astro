@@ -11,6 +11,7 @@ import EquipmentFinder from '../components/EquipmentFinder.astro';
 import ComparadorRapido from '../components/ComparadorRapido.astro';
 import Newsletter from '../components/Newsletter.astro';
 import BlackFridayLinks from '../components/ofertas/BlackFridayLinks.astro';
+import PresentesLinks from '../components/ofertas/PresentesLinks.astro';
 
 const allPosts = await getCollection('blog', isPublished);
 const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
@@ -28,6 +29,9 @@ const latestPosts = posts.slice(0, 6);
 
   <!-- Black Friday: link para a página geral e as páginas por categoria -->
   <BlackFridayLinks variante="home" />
+
+  <!-- Presentes: só nas datas comemorativas (Natal, Namorados, Pais, Crianças) -->
+  <PresentesLinks variante="home" />
 
   <!-- Posts em destaque -->
   {featuredPosts.length > 0 && (

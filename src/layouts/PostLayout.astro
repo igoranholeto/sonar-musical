@@ -9,6 +9,7 @@ import TableOfContents from '../components/TableOfContents.astro';
 import ReadingProgress from '../components/ReadingProgress.astro';
 import ShareButtons from '../components/ShareButtons.astro';
 import BlackFridayLinks from '../components/ofertas/BlackFridayLinks.astro';
+import PresentesLinks from '../components/ofertas/PresentesLinks.astro';
 import { slugifyCategory } from '../utils/slug';
 import { cardImg, unsplashSrc } from '../utils/image';
 import { getAuthorByName } from '../data/authors';
@@ -327,6 +328,9 @@ const badgeClass = categoryColors[category] ?? 'bg-elevated text-muted';
     <div class="prose-post">
       <slot />
     </div>
+
+    <!-- Guias de presente: outros guias da temporada e a página /presentes/ -->
+    <PresentesLinks slug={Astro.url.pathname.split('/').filter(Boolean).at(-1)} />
 
     <!-- Links para a Black Friday (categorias dos produtos citados no artigo) -->
     <BlackFridayLinks slug={Astro.url.pathname.split('/').filter(Boolean).at(-1)} />

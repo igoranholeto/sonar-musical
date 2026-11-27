@@ -106,6 +106,7 @@ function secoesFixas(d: DadosLlms): string[] {
     ...d.categoriasOferta.map(
       (c) => `- ${link(`${NOMES_CATEGORIA[c]?.plural ?? c} em oferta`, `/black-friday/${c}/`)}: ${porCat.get(c) ?? 0} com anúncio ativo, preço de hoje e menor preço registrado.`,
     ),
+    `- ${link('Presentes para músicos', '/presentes/')}: os guias de presente por instrumento, pessoa e orçamento, com o preço de hoje dos produtos citados.`,
     `- ${link('Preços de hoje (CSV)', '/black-friday/precos.csv')}: dados abertos com o preço atual de cada produto.`,
     `- ${link('Histórico de preços (CSV)', '/black-friday/historico-precos.csv')}: todas as mudanças de preço registradas.`,
     '',

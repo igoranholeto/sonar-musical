@@ -13,9 +13,17 @@ interface Props {
   categoriaFixa?: string;
   /** Categorias com página própria em /black-friday/<categoria>/. */
   comPagina: string[];
+  /** Opções do filtro de preço ("min-max", em reais). Sem elas, as faixas de instrumento. */
+  faixas?: { valor: string; rotulo: string }[];
 }
 
-const { ofertas, todas, categoriaFixa, comPagina } = Astro.props;
+const FAIXAS_PADRAO = [
+  { valor: '0-300', rotulo: 'Até R$ 300' },
+  { valor: '300-1000', rotulo: 'R$ 300 a R$ 1.000' },
+  { valor: '1000-3000', rotulo: 'R$ 1.000 a R$ 3.000' },
+  { valor: '3000-', rotulo: 'Acima de R$ 3.000' },
+];
+const { ofertas, todas, categoriaFixa, comPagina, faixas = FAIXAS_PADRAO } = Astro.props;
 const contagem = new Map<string, number>();
 for (const o of ofertas) if (o.categoria) contagem.set(o.categoria, (contagem.get(o.categoria) ?? 0) + 1);
 const categorias = ORDEM_CATEGORIAS.filter((c) => contagem.has(c));
@@ -88,10 +96,7 @@ const totalTodos = categoriaFixa ? todas.size : ofertas.length;
         <span>Preço</span>
         <select data-faixa>
           <option value="">Qualquer</option>
-          <option value="0-300">Até R$ 300</option>
-          <option value="300-1000">R$ 300 a R$ 1.000</option>
-          <option value="1000-3000">R$ 1.000 a R$ 3.000</option>
-          <option value="3000-">Acima de R$ 3.000</option>
+          {faixas.map((f) => <option value={f.valor}>{f.rotulo}</option>)}
         </select>
       </label>
       <label class="vit__campo">

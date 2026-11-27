@@ -1,0 +1,135 @@
+---
+// Links internos para /presentes/. Duas variantes:
+// "post" (caixa no fim de cada guia de presente, com outros guias da temporada) e
+// "home" (seção da página inicial nas datas comemorativas: Natal, Dia dos Namorados,
+// Dia dos Pais e Dia das Crianças). Fora delas a home não mostra a seção.
+import { getCollection } from 'astro:content';
+import { isPublished } from '../../utils/posts';
+import { GRUPOS_PRESENTE, RE_PRESENTE } from '../../data/presentes';
+import { temporadaPresentes as t } from '../../utils/temporada';
+
+interface Props {
+  variante?: 'post' | 'home';
+  /** Slug do artigo (variante "post"). */
+  slug?: string;
+}
+
+const { variante = 'post', slug } = Astro.props;
+const ehPresente = !!slug && RE_PRESENTE.test(slug);
+const mostrar = variante === 'post' ? ehPresente : t.id !== 'ano';
+
+const posts = mostrar ? await getCollection('blog', isPublished) : [];
+const publicados = new Set(posts.map((p) => p.id));
+const titulo = new Map(posts.map((p) => [p.id, p.data.title]));
+const rotulo = new Map(GRUPOS_PRESENTE.flatMap((g) => g.itens.map((i) => [i.slug, i.rotulo] as const)));
+const nGuias = posts.filter((p) => RE_PRESENTE.test(p.id)).length;
+
+// Caixa do post: os destaques da temporada e, depois, os guias do mesmo grupo.
+const grupoDoPost = GRUPOS_PRESENTE.find((g) => g.itens.some((i) => i.slug === slug));
+const irmaos = [...new Set([...t.destaque, ...(grupoDoPost?.itens.map((i) => i.slug) ?? [])])]
+  .filter((s) => s !== slug && publicados.has(s))
+  .slice(0, 3);
+
+// Seção da home: todos os guias do mapa, pelo rótulo curto.
+const chips = GRUPOS_PRESENTE.flatMap((g) => g.itens).filter((i) => publicados.has(i.slug));
+const tituloHome = t.h1.split(':')[0];
+---
+
+{mostrar && variante === 'post' && (
+  <aside class="prl" aria-label="Mais ideias de presente">
+    <p class="prl__tag">{t.nome}</p>
+    <p class="prl__txt">
+      Este é um dos {nGuias} guias de presente do Sonar Musical. Na página de presentes eles estão separados por
+      instrumento, por pessoa e por orçamento, junto com o preço de hoje de cada produto citado.
+    </p>
+    <ul class="prl__links">
+      {irmaos.map((s) => (
+        <li><a href={`/blog/${s}/`}>{titulo.get(s)}</a></li>
+      ))}
+      <li><a href="/presentes/">Todas as ideias de presente para músicos</a></li>
+    </ul>
+  </aside>
+)}
+
+{mostrar && variante === 'home' && (
+  <section class="prh max-w-6xl mx-auto px-4" aria-labelledby="prh-titulo">
+    <div class="prh__box">
+      <div class="prh__topo">
+        <div>
+          <p class="prl__tag">{t.nome}</p>
+          <h2 id="prh-titulo" class="prh__titulo">{tituloHome}</h2>
+          <p class="prh__txt">{nGuias} guias de presente por instrumento, pessoa e orçamento, com o preço de hoje dos produtos citados.</p>
+        </div>
+        <a href="/presentes/" class="prh__cta">Ver os presentes</a>
+      </div>
+      <ul class="prh__chips">
+        {chips.map((i) => (
+          <li><a href={`/blog/${i.slug}/`}>{rotulo.get(i.slug)}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+<style>
+  .prl {
+    margin-top: 2.5rem;
+    padding: 1.1rem 1.25rem;
+    border: 1px solid var(--color-border, #2a2a2e);
+    border-left: 4px solid #16a34a;
+    border-radius: 0.75rem;
+    background: linear-gradient(100deg, rgba(22, 163, 74, 0.09), rgba(230, 57, 70, 0.05) 60%, transparent);
+  }
+  .prl__tag {
+    margin: 0 0 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #16a34a;
+  }
+  .prl__txt { margin: 0 0 0.6rem; font-size: 0.95rem; line-height: 1.55; }
+  .prl__links { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.3rem; }
+  .prl__links a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(22, 163, 74, 0.5); }
+  .prl__links a:hover { text-decoration-color: #16a34a; }
+
+  .prh { padding-top: 2.5rem; }
+  .prh__box {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    color: #f4f4f5;
+    background:
+      radial-gradient(circle at 10% 0%, rgba(22, 163, 74, 0.42), transparent 55%),
+      radial-gradient(circle at 95% 100%, rgba(230, 57, 70, 0.32), transparent 50%),
+      #0b0b0d;
+  }
+  .prh__topo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+  .prh .prl__tag { color: #86efac; }
+  .prh__titulo { margin: 0 0 0.35rem; font-size: clamp(1.35rem, 3vw, 1.9rem); font-weight: 900; line-height: 1.15; }
+  .prh__txt { margin: 0; color: #d4d4d8; font-size: 0.95rem; max-width: 46rem; }
+  .prh__cta {
+    flex-shrink: 0;
+    padding: 0.65rem 1.2rem;
+    border-radius: 999px;
+    background: #15803d;
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.92rem;
+  }
+  .prh__cta:hover { background: #166534; }
+  .prh__chips { margin: 1.1rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .prh__chips a {
+    display: inline-block;
+    padding: 0.3rem 0.7rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    color: #f4f4f5;
+    font-size: 0.8rem;
+    text-decoration: none;
+  }
+  .prh__chips a:hover { border-color: #86efac; color: #86efac; }
+  @media (max-width: 520px) {
+    .prh__box { padding: 1.1rem; }
+    .prh__cta { width: 100%; text-align: center; }
+  }
+</style>
