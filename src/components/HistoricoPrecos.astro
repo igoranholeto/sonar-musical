@@ -1,0 +1,85 @@
+---
+// Histórico de preço de alguns produtos do catálogo, montado no build a partir de
+// src/data/produtos (o mesmo dado das fichas /produto/). Nada de preço fixo no MDX:
+// a rotina diária de preços não precisa (nem consegue) reescrever esta tabela.
+//
+// Uso em MDX:
+//   <HistoricoPrecos itens={[{ id: "michael-go-play-vm15ny", nome: "Go Play VM15NY" }]} />
+import ComparativoProdutos from './ComparativoProdutos.astro';
+import { carregarOfertas, fmtData, fmtDataAno, reais } from '../utils/ofertas';
+
+interface Item {
+  id: string;
+  /** Nome curto para a tabela; sem ele, usa o nome do catálogo. */
+  nome?: string;
+}
+
+interface Props {
+  itens: Item[];
+}
+
+const todas = await carregarOfertas();
+const lista = Astro.props.itens.flatMap((item) => {
+  const o = todas.get(item.id);
+  if (!o) throw new Error(`HistoricoPrecos: produto "${item.id}" não existe no catálogo`);
+  return o.status === 'ativo' ? [{ id: item.id, nome: item.nome ?? o.nome, o }] : [];
+});
+
+const hoje = lista.length ? new Date(Math.max(...lista.map(({ o }) => o.precoEm.valueOf()))) : undefined;
+const desde = lista.length ? new Date(Math.min(...lista.map(({ o }) => o.acompanhadoDesde.valueOf()))) : undefined;
+
+const linhas = lista.map(({ nome, o }) => ({
+  celulas: [
+    nome,
+    o.antes ? `${reais(o.antes)}${o.off ? ` (${o.off}% off)` : ''}` : 'Sem preço riscado',
+    `${reais(o.menor.preco)} (${fmtData(o.menor.em)})`,
+    `${reais(o.maior.preco)} (${fmtData(o.maior.em)})`,
+    reais(o.preco),
+  ],
+}));
+
+// Uma leitura por produto, escrita a partir dos números (muda sozinha com o histórico).
+const leituras = lista.map(({ id, nome, o }) => {
+  const variou = o.maior.preco > o.menor.preco;
+  if (o.antes && o.antes > o.maior.preco)
+    return {
+      id,
+      nome,
+      texto: `o preço riscado de ${reais(o.antes)} nunca apareceu no nosso histórico. O mais alto que registramos foi ${reais(o.maior.preco)}, em ${fmtData(o.maior.em)}.`,
+    };
+  if (o.menorRegistrado)
+    return { id, nome, texto: `hoje está no menor preço que já registramos. O mais alto foi ${reais(o.maior.preco)}, em ${fmtData(o.maior.em)}.` };
+  if (variou && o.preco >= o.maior.preco)
+    return {
+      id,
+      nome,
+      texto: `está no preço mais alto do período. Em ${fmtData(o.menor.em)} saiu por ${reais(o.menor.preco)}, ${reais(o.preco - o.menor.preco)} a menos que hoje. Sem pressa, vale ativar o alerta de preço na ficha.`,
+    };
+  if (variou)
+    return {
+      id,
+      nome,
+      texto: `hoje está ${reais(o.preco - o.menor.preco)} acima do menor preço registrado (${reais(o.menor.preco)}, em ${fmtData(o.menor.em)}).`,
+    };
+  return { id, nome, texto: `o preço não mudou desde ${fmtData(o.acompanhadoDesde)}.` };
+});
+---
+
+{lista.length > 0 && (
+  <div class="historico-precos">
+    <ComparativoProdutos
+      colunas={['Modelo', 'Preço riscado', 'Menor preço', 'Maior preço', `Em ${fmtData(hoje!)}`]}
+      linhas={linhas}
+      legenda={`Histórico de preços consultados no Mercado Livre entre ${fmtData(desde!)} e ${fmtDataAno(hoje!)} pelo Sonar Musical.`}
+    />
+    <ul>
+      {leituras.map((l) => (
+        <li>
+          <strong>{l.nome}:</strong> {l.texto}{' '}
+          <a href={`/produto/${l.id}/`}>Ver histórico completo</a>.
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
+
