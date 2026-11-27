@@ -1,10 +1,11 @@
 ---
 import { slugifyCategory } from '../utils/slug';
+import { emBlackFriday, proximaBlackFriday } from '../utils/temporada';
 
 const categories = ['Guitarras', 'Amplificadores', 'Pedais', 'Acessórios', 'Guias de Compra', 'Dicas para Iniciantes'];
 
 const links = [
-  { href: '/black-friday/', label: 'Black Friday 2026' },
+  { href: '/black-friday/', label: emBlackFriday ? `Black Friday ${proximaBlackFriday.ano}` : 'Black Friday e ofertas' },
   { href: '/blog/', label: 'Todas as Análises' },
   { href: '/ferramentas/', label: 'Ferramentas Grátis' },
   { href: '/afinador/', label: 'Afinador Online' },

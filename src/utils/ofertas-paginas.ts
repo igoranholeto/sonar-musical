@@ -1,6 +1,7 @@
 // Textos e listas das páginas /black-friday/ (geral e por categoria), calculados no
 // build a partir das ofertas do dia.
-import { NOMES_CATEGORIA, ORDEM_CATEGORIAS, reais, type Oferta } from './ofertas';
+import { NOMES_CATEGORIA, ORDEM_CATEGORIAS, fmtData, reais, type Oferta } from './ofertas';
+import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday, type EdicaoBlackFriday } from './temporada';
 
 /** Categoria só ganha página própria com produtos suficientes para uma vitrine. */
 export const MIN_PRODUTOS_CATEGORIA = 5;
@@ -24,38 +25,154 @@ export function guiasDoGrupo(ofertas: Oferta[], limite = 6) {
   return [...cont.values()].sort((a, b) => b.n - a.n).slice(0, limite);
 }
 
+// ---------------------------------------------------------------------------------------
+// Balanço da última Black Friday, calculado do histórico de preço (um ponto por mudança).
+// Compara o menor preço entre a sexta e a Cyber Monday com o preço de uma semana antes.
+
+const DIA = 86400000;
+const isoDia = (d: Date) => d.toISOString().slice(0, 10);
+const somaDias = (iso: string, n: number) => isoDia(new Date(new Date(`${iso}T12:00:00Z`).valueOf() + n * DIA));
+const precoNoDia = (o: Oferta, dia: string) => {
+  let p: number | undefined;
+  for (const h of o.historico) if (isoDia(h.data) <= dia) p = h.preco;
+  return p;
+};
+
+export interface QuedaBlackFriday {
+  o: Oferta;
+  antes: number;
+  menor: number;
+  em: Date;
+  pct: number;
+}
+
+export interface BalancoBlackFriday {
+  ed: EdicaoBlackFriday;
+  /** Dia de referência ("uma semana antes"), AAAA-MM-DD. */
+  referencia: string;
+  /** Produtos que já acompanhávamos no dia de referência. */
+  n: number;
+  /** Ficaram pelo menos 3% mais baratos entre a sexta e a Cyber Monday. */
+  baixaram: number;
+  /** Subiram 3% ou mais nas três semanas antes e, na Black Friday, não ficaram abaixo do preço do começo. */
+  maquiados: number;
+  /** Base dos "maquiados": produtos que já acompanhávamos três semanas antes. */
+  nBase: number;
+  base: string;
+  maiores: QuedaBlackFriday[];
+}
+
+export function balancoBlackFriday(ofertas: Oferta[], ed: EdicaoBlackFriday = ultimaBlackFriday): BalancoBlackFriday {
+  const referencia = somaDias(ed.sextaIso, -7);
+  const base = somaDias(ed.sextaIso, -21);
+  const fim = somaDias(ed.cyberMondayIso, 1);
+  const quedas: QuedaBlackFriday[] = [];
+  let n = 0;
+  let baixaram = 0;
+  let maquiados = 0;
+  let nBase = 0;
+  for (const o of ofertas) {
+    const antes = precoNoDia(o, referencia);
+    if (antes === undefined) continue;
+    n++;
+    // Menor preço em vigor entre a sexta e a Cyber Monday.
+    let menor = precoNoDia(o, ed.sextaIso)!;
+    let em = new Date(`${ed.sextaIso}T12:00:00Z`);
+    for (const h of o.historico) {
+      const d = isoDia(h.data);
+      if (d > ed.sextaIso && d < fim && h.preco < menor) {
+        menor = h.preco;
+        em = h.data;
+      }
+    }
+    const pct = Math.round(((antes - menor) / antes) * 100);
+    if (pct >= 3) {
+      baixaram++;
+      quedas.push({ o, antes, menor, em, pct });
+    }
+    const inicio = precoNoDia(o, base);
+    if (inicio !== undefined) {
+      nBase++;
+      let pico = inicio;
+      for (const h of o.historico) {
+        const d = isoDia(h.data);
+        if (d > base && d < ed.sextaIso) pico = Math.max(pico, h.preco);
+      }
+      if (pico >= inicio * 1.03 && menor >= inicio * 0.98) maquiados++;
+    }
+  }
+  quedas.sort((a, b) => b.pct - a.pct || b.antes - b.menor - (a.antes - a.menor));
+  return { ed, referencia, n, baixaram, maquiados, nBase, base, maiores: quedas.slice(0, 8) };
+}
+
+const pctDe = (parte: number, total: number) => Math.round((parte / total) * 100);
+const diaCurto = (isoAAAAMMDD: string) => fmtData(new Date(`${isoAAAAMMDD}T12:00:00Z`));
+
+/** Uma frase com o resultado do balanço (para o FAQ e o texto da página). */
+export function fraseBalanco(b: BalancoBlackFriday, oQue = 'produtos') {
+  let t = `Dos ${b.n} ${oQue} que já acompanhávamos em ${diaCurto(b.referencia)}, ${b.baixaram} (${pctDe(b.baixaram, b.n)}%) ficaram pelo menos 3% mais baratos entre a sexta da Black Friday e a Cyber Monday; os outros ficaram no mesmo preço, baixaram menos ou subiram.`;
+  if (b.maquiados > 0 && b.nBase >= 5)
+    t += ` ${b.maquiados} de ${b.nBase} subiram de preço nas três semanas anteriores e, na Black Friday, não ficaram abaixo do preço de ${diaCurto(b.base)}.`;
+  return t;
+}
+
 const lista = (itens: string[]) => (itens.length <= 1 ? itens.join('') : `${itens.slice(0, -1).join(', ')} e ${itens.at(-1)}`);
 
 export function faqGeral(todas: Map<string, Oferta>) {
   const ativos = [...todas.values()].filter((o) => o.status === 'ativo');
   const comDesc = ativos.filter((o) => o.desconto).sort((a, b) => b.desconto!.pct - a.desconto!.pct);
   const top = comDesc.slice(0, 3).map((o) => `${o.nome} (-${o.desconto!.pct}%)`);
+  const bf = proximaBlackFriday;
+  const bal = emBlackFriday ? undefined : balancoBlackFriday([...todas.values()]);
+  const sazonais = emBlackFriday
+    ? [
+        {
+          question: `Quando é a Black Friday ${bf.ano}?`,
+          answer: `A Black Friday ${bf.ano} cai na ${bf.sextaExtenso}. No Mercado Livre as ofertas costumam começar alguns dias antes e seguir pelo fim de semana até a Cyber Monday, na segunda seguinte. Esta página é atualizada durante todo o período.`,
+        },
+        {
+          question: 'Os descontos da Black Friday são reais?',
+          answer:
+            'Nem sempre. O preço riscado que o anúncio mostra é definido pelo vendedor, e há casos de preço que sobe antes da Black Friday para o desconto parecer maior. Por isso registramos o preço de cada produto a cada checagem: o aviso “Baixou R$ X” e o selo “Menor preço que registramos” vêm do nosso histórico, não do anúncio.',
+        },
+      ]
+    : [
+        {
+          question: `Quando é a Black Friday ${bf.ano}?`,
+          answer: `A Black Friday ${bf.ano} cai na ${bf.sextaExtenso} de ${bf.ano}, e a Cyber Monday na segunda seguinte. Até lá, esta página continua com o preço de hoje e o histórico de cada produto. Para não perder uma queda, ative o alerta de preço na ficha do produto que você quer.`,
+        },
+        ...(bal && bal.n >= 5
+          ? [
+              {
+                question: `Os descontos da Black Friday ${bal.ed.ano} foram reais?`,
+                answer: `Em parte. ${fraseBalanco(bal, 'instrumentos e equipamentos')} O preço riscado dos anúncios não serve de referência: o que vale é o histórico.`,
+              },
+            ]
+          : []),
+      ];
   return [
-    {
-      question: 'Quando é a Black Friday 2026?',
-      answer:
-        'A Black Friday 2026 cai na sexta-feira, 27 de novembro. No Mercado Livre as ofertas costumam começar alguns dias antes e seguir pelo fim de semana até a Cyber Monday, em 30 de novembro. Esta página é atualizada durante todo o período.',
-    },
-    {
-      question: 'Os descontos da Black Friday são reais?',
-      answer:
-        'Nem sempre. O preço riscado que o anúncio mostra é definido pelo vendedor, e há casos de preço que sobe antes da Black Friday para o desconto parecer maior. Por isso registramos o preço de cada produto a cada checagem: o aviso “Baixou R$ X” e o selo “Menor preço que registramos” vêm do nosso histórico, não do anúncio.',
-    },
+    ...sazonais,
     {
       question: 'Quais instrumentos estão com o maior desconto hoje?',
       answer: top.length
         ? `Na última checagem, os maiores descontos exibidos nos anúncios eram ${lista(top)}. Use a ordenação “Maior desconto” para ver a lista completa e confira o histórico na ficha de cada produto.`
         : 'Na última checagem nenhum anúncio exibia desconto. Use a ordenação “Menor preço” e acompanhe o histórico na ficha de cada produto.',
     },
-    {
-      question: 'Vale a pena esperar a Black Friday para comprar instrumento?',
-      answer:
-        'Vale para quem não tem pressa e já sabe o modelo que quer: guitarras, violões, teclados e pedaleiras de marcas grandes costumam ter as melhores quedas nessa época. Se o preço de hoje já é o menor que registramos, esperar pode não compensar, porque o estoque das ofertas acaba rápido.',
-    },
+    emBlackFriday
+      ? {
+          question: 'Vale a pena esperar a Black Friday para comprar instrumento?',
+          answer:
+            'Vale para quem não tem pressa e já sabe o modelo que quer: guitarras, violões, teclados e pedaleiras de marcas grandes costumam ter as melhores quedas nessa época. Se o preço de hoje já é o menor que registramos, esperar pode não compensar, porque o estoque das ofertas acaba rápido.',
+        }
+      : {
+          question: 'Vale a pena esperar a próxima Black Friday para comprar instrumento?',
+          answer:
+            'Depende do produto. Se o preço de hoje já é o menor que registramos, não há motivo para esperar. Para o resto, ative o alerta de preço na ficha: você recebe um e-mail quando o preço baixar, em qualquer época do ano, sem esperar novembro.',
+        },
     {
       question: 'Com que frequência os preços desta página são atualizados?',
       answer:
-        'Os anúncios são conferidos todos os dias, e com mais frequência na semana da Black Friday. A data da última checagem aparece no topo da página e na ficha de cada produto. Mesmo assim, o preço pode mudar entre uma checagem e outra: o que vale é o que aparece no anúncio na hora da compra.',
+        `Os anúncios são conferidos todos os dias${emBlackFriday ? ', e com mais frequência na semana da Black Friday' : ''}. A data da última checagem aparece no topo da página e na ficha de cada produto. Mesmo assim, o preço pode mudar entre uma checagem e outra: o que vale é o que aparece no anúncio na hora da compra.`,
     },
     {
       question: 'O que acontece quando um anúncio acaba?',
@@ -67,8 +184,10 @@ export function faqGeral(todas: Map<string, Oferta>) {
 
 export function textosCategoria(cat: string, ofertas: Oferta[]) {
   const nome = NOMES_CATEGORIA[cat];
-  const plural = nome.plural.toLowerCase();
-  const singular = nome.singular.toLowerCase();
+  // Só a primeira letra em minúscula: "controladores MIDI e de DJ", não "midi e de dj".
+  const minuscula = (t: string) => t.charAt(0).toLowerCase() + t.slice(1);
+  const plural = minuscula(nome.plural);
+  const singular = minuscula(nome.singular);
   const ativos = ofertas.filter((o) => o.status === 'ativo');
   const precos = ativos.map((o) => o.preco).sort((a, b) => a - b);
   const maisBarato = ativos.reduce<Oferta | undefined>((m, o) => (!m || o.preco < m.preco ? o : m), undefined);
@@ -76,9 +195,19 @@ export function textosCategoria(cat: string, ofertas: Oferta[]) {
   const maisAvaliado = ativos.filter((o) => o.avaliacoes).sort((a, b) => b.avaliacoes! - a.avaliacoes!)[0];
   const faixa = precos.length > 1 ? `de ${reais(precos[0])} a ${reais(precos.at(-1)!)}` : '';
 
-  const titulo = `Black Friday de ${nome.plural} 2026: Ofertas de Hoje`;
-  const descricao = `${ofertas.length} ${plural} com preço de hoje no Mercado Livre${faixa ? `, ${faixa}` : ''}, preço riscado, % de desconto e histórico de preço. Atualizado na Black Friday 2026.`;
-  const h1 = `Black Friday de ${plural}: ofertas de hoje`;
+  const bf = proximaBlackFriday;
+  const bal = emBlackFriday ? undefined : balancoBlackFriday(ofertas);
+  const ano = ultimaBlackFriday.ano;
+  const opcoes = [
+    `Black Friday de ${nome.plural}: o que Baixou em ${ano} e Preço de Hoje`,
+    `Black Friday de ${nome.plural}: Balanço ${ano} e Preço de Hoje`,
+    `Black Friday de ${nome.plural}: Balanço ${ano}`,
+  ];
+  const titulo = emBlackFriday ? `Black Friday de ${nome.plural} ${bf.ano}: Ofertas de Hoje` : opcoes.find((t) => t.length <= 70) ?? opcoes.at(-1)!;
+  const descricao = emBlackFriday
+    ? `${ofertas.length} ${plural} com preço de hoje no Mercado Livre${faixa ? `, ${faixa}` : ''}, preço riscado, % de desconto e histórico de preço. Atualizado na Black Friday ${bf.ano}.`
+    : [faixa, ''].map((f) => `O que baixou de verdade na Black Friday ${ano} em ${ofertas.length} ${plural}, com o preço de hoje no Mercado Livre${f ? ` (${f})` : ''} e o histórico de cada um.`).find((t) => t.length <= 160) ?? '';
+  const h1 = emBlackFriday ? `Black Friday de ${plural}: ofertas de hoje` : `Black Friday de ${plural}: o que baixou em ${ano} e o preço de hoje`;
   const intro = `${ofertas.length} ${plural}, dos que indicamos nos nossos guias aos mais vendidos e bem avaliados do Mercado Livre, com o preço de hoje no Mercado Livre${faixa ? ` (${faixa})` : ''}, quanto custavam, a porcentagem de desconto e cada mudança de preço que registramos.`;
 
   const faq = [
@@ -94,10 +223,15 @@ export function textosCategoria(cat: string, ofertas: Oferta[]) {
       question: `Qual o modelo de ${singular} mais bem avaliado da lista?`,
       answer: `O mais avaliado pelos compradores do Mercado Livre é ${maisAvaliado.nome}, com ${maisAvaliado.avaliacoes!.toLocaleString('pt-BR')} avaliações${maisAvaliado.nota ? ` e nota ${maisAvaliado.nota.toLocaleString('pt-BR')}` : ''}. Use “Melhor nota” ou “Mais avaliados” para comparar.`,
     },
-    {
-      question: `Vale a pena comprar ${singular} na Black Friday?`,
-      answer: `Vale quando o desconto é real. Olhe o aviso de mudança de preço e o selo “Menor preço que registramos” em cada card: eles vêm do histórico que guardamos, não do preço riscado do anúncio. Se ainda está em dúvida sobre o modelo, leia antes os guias listados nesta página.`,
-    },
+    emBlackFriday
+      ? {
+          question: `Vale a pena comprar ${singular} na Black Friday?`,
+          answer: `Vale quando o desconto é real. Olhe o aviso de mudança de preço e o selo “Menor preço que registramos” em cada card: eles vêm do histórico que guardamos, não do preço riscado do anúncio. Se ainda está em dúvida sobre o modelo, leia antes os guias listados nesta página.`,
+        }
+      : {
+          question: `Vale a pena esperar a Black Friday para comprar ${singular}?`,
+          answer: `${bal && bal.n >= 5 ? `Nem sempre. ${fraseBalanco(bal, plural)} ` : ''}A próxima Black Friday é na ${bf.sextaExtenso} de ${bf.ano}. Se o preço de hoje já é o menor que registramos, não vale esperar; para o resto, ative o alerta de preço na ficha e receba um e-mail quando baixar.`,
+        },
   ].filter(Boolean) as { question: string; answer: string }[];
 
   return { titulo, descricao, h1, intro, faq };

@@ -8,6 +8,7 @@ import { isPublished } from './posts';
 import { slugifyCategory } from './slug';
 import { carregarOfertas, fichaIndexavel, NOMES_CATEGORIA, ORDEM_CATEGORIAS, reais, type Oferta } from './ofertas';
 import { categoriasComPagina } from './ofertas-paginas';
+import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday } from './temporada';
 import { AFINADORES } from '../data/afinadores';
 import { authors } from '../data/authors';
 
@@ -101,7 +102,7 @@ function secoesFixas(d: DadosLlms): string[] {
   return [
     '## Ofertas e histórico de preço',
     '',
-    `- ${link('Ofertas de instrumentos musicais (Black Friday 2026)', '/black-friday/')}: todos os produtos acompanhados, com desconto real calculado pelo histórico de preço, filtros por categoria e faixa de preço.`,
+    `- ${link(emBlackFriday ? `Ofertas de instrumentos musicais (Black Friday ${proximaBlackFriday.ano})` : `Ofertas de instrumentos musicais e balanço da Black Friday ${ultimaBlackFriday.ano}`, '/black-friday/')}: todos os produtos acompanhados, com desconto real calculado pelo histórico de preço, filtros por categoria e faixa de preço.`,
     ...d.categoriasOferta.map(
       (c) => `- ${link(`${NOMES_CATEGORIA[c]?.plural ?? c} em oferta`, `/black-friday/${c}/`)}: ${porCat.get(c) ?? 0} com anúncio ativo, preço de hoje e menor preço registrado.`,
     ),

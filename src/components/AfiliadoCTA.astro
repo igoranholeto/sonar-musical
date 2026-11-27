@@ -4,6 +4,7 @@ import { ORG_ID, absUrl, detectMarca, organizationRef, personRef, productId } fr
 import { formatPreco } from '../utils/preco';
 import { precoDeTexto, valorComissao } from '../utils/comissao';
 import { carregarOfertas, fmtData, reais } from '../utils/ofertas';
+import { emBlackFriday } from '../utils/temporada';
 
 interface Props {
   /** id do produto em src/data/produtos (nome, link, preço e foto saem de lá). */
@@ -44,11 +45,10 @@ const valor = valorComissao(
 
 // Selo de oferta: quando o anúncio do catálogo está com desconto (preço riscado ou queda
 // que registramos), o card ganha uma linha que leva à ficha com o histórico de preço.
-// Em novembro o rótulo é "Black Friday". Fica de fora quando o post sobrescreve o preço.
+// Na campanha da Black Friday (src/utils/temporada.ts) o rótulo é "Black Friday". Fica de fora quando o post sobrescreve o preço.
 const oferta = catalogoId && !Astro.props.preco ? (await carregarOfertas()).get(catalogoId) : undefined;
 const desconto = oferta?.status === 'ativo' ? oferta.desconto : undefined;
-const agora = new Date();
-const rotuloOferta = agora >= new Date('2026-11-01T00:00:00-03:00') && agora < new Date('2026-12-02T00:00:00-03:00') ? 'Black Friday' : 'Em oferta';
+const rotuloOferta = emBlackFriday ? 'Black Friday' : 'Em oferta';
 
 // Detecta a marca a partir do nome do produto
 const marca = detectMarca(produto);

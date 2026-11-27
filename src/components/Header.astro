@@ -1,5 +1,6 @@
 ---
 import { slugifyCategory } from '../utils/slug';
+import { NOME_VITRINE, emBlackFriday } from '../utils/temporada';
 
 const navLinks = [
   { href: '/', label: 'Início' },
@@ -125,9 +126,9 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
 
       <!-- Black Friday: botão com borda de luz girando para chamar a atenção -->
       <li class="mx-1">
-        <a href="/black-friday/" class:list={['bf-btn', { 'is-on': currentPath.startsWith('/black-friday') || currentPath.startsWith('/produto/') }]} aria-current={currentPath.startsWith('/black-friday') ? 'page' : undefined}>
+        <a href="/black-friday/" class:list={['bf-btn', { 'bf-btn--calmo': !emBlackFriday, 'is-on': currentPath.startsWith('/black-friday') || currentPath.startsWith('/produto/') }]} aria-current={currentPath.startsWith('/black-friday') ? 'page' : undefined}>
           <svg class="bf-btn__ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 3.2-1 5.1-2.6 6.9C7.8 10.7 6 12.6 6 15.5A6 6 0 0 0 18 15.5c0-2.3-1-4.1-2.2-5.4-.3 1.6-1.1 2.7-2.3 3.2.4-3.6-.4-7.6-1.5-11.3z"/></svg>
-          <span>Black Friday</span>
+          <span>{NOME_VITRINE}</span>
         </a>
       </li>
 
@@ -188,9 +189,9 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
 
     <div class="flex items-center gap-2">
       <!-- Black Friday no celular/tablet (o menu desktop some abaixo de lg) -->
-      <a href="/black-friday/" class="bf-btn bf-btn--compacto lg:hidden" aria-label="Ofertas da Black Friday">
+      <a href="/black-friday/" class:list={['bf-btn bf-btn--compacto lg:hidden', { 'bf-btn--calmo': !emBlackFriday }]} aria-label={emBlackFriday ? 'Ofertas da Black Friday' : 'Ofertas de instrumentos musicais'}>
         <svg class="bf-btn__ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 3.2-1 5.1-2.6 6.9C7.8 10.7 6 12.6 6 15.5A6 6 0 0 0 18 15.5c0-2.3-1-4.1-2.2-5.4-.3 1.6-1.1 2.7-2.3 3.2.4-3.6-.4-7.6-1.5-11.3z"/></svg>
-        <span>BF</span>
+        <span>{emBlackFriday ? 'BF' : 'Ofertas'}</span>
       </a>
       <!-- Busca -->
       <a
@@ -318,9 +319,9 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
       </li>
 
       <li>
-        <a href="/black-friday/" class="bf-btn bf-btn--linha">
+        <a href="/black-friday/" class:list={['bf-btn bf-btn--linha', { 'bf-btn--calmo': !emBlackFriday }]}>
           <svg class="bf-btn__ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 3.2-1 5.1-2.6 6.9C7.8 10.7 6 12.6 6 15.5A6 6 0 0 0 18 15.5c0-2.3-1-4.1-2.2-5.4-.3 1.6-1.1 2.7-2.3 3.2.4-3.6-.4-7.6-1.5-11.3z"/></svg>
-          <span>Black Friday: ofertas de hoje</span>
+          <span>{emBlackFriday ? 'Black Friday: ofertas de hoje' : 'Ofertas de hoje e histórico de preço'}</span>
         </a>
       </li>
 
@@ -472,6 +473,10 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
     nav > div:has(> .bf-btn--compacto) { gap: 2px; }
   }
   .bf-btn--linha { display: flex; justify-content: center; margin: 4px 0; padding: 10px 14px; font-size: 14px; }
+  /* Fora da Black Friday: mesmo botão, sem a luz girando nem a chama tremendo. */
+  .bf-btn--calmo { box-shadow: none; }
+  .bf-btn--calmo::before,
+  .bf-btn--calmo .bf-btn__ico { animation: none; }
   @keyframes bf-gira { to { --bf-ang: 360deg; } }
   @keyframes bf-chama { from { transform: scale(0.9) rotate(-6deg); } to { transform: scale(1.12) rotate(5deg); } }
   @media (prefers-reduced-motion: reduce) {

@@ -4,6 +4,7 @@
 // funciona como POST comum e cai em /alerta/confirme/. Com anúncio fora do ar, o alerta
 // vira "me avise quando voltar".
 import { reais } from '../utils/ofertas';
+import { emBlackFriday } from '../utils/temporada';
 
 interface Props {
   id: string;
@@ -62,7 +63,7 @@ const uid = `alerta-${id}`;
     </div>
     <label class="al__news">
       <input type="checkbox" name="newsletter" value="on" />
-      <span>Também quero o resumo das ofertas da Black Friday e do Natal</span>
+      <span>{emBlackFriday ? 'Também quero o resumo das ofertas da Black Friday e do Natal' : 'Também quero o resumo das ofertas do Natal e da próxima Black Friday'}</span>
     </label>
     <p class="al__msg" role="status" aria-live="polite"></p>
     <p class="al__letras">

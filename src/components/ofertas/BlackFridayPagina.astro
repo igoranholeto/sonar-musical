@@ -8,6 +8,8 @@ import OfertasVitrine from './OfertasVitrine.astro';
 import BfPlacar from './BfPlacar.astro';
 import { ORG_ID, WEBSITE_ID, absUrl, breadcrumb, collectionPage } from '../../utils/schema';
 import { CSV_HISTORICO, CSV_RESUMO } from '../../utils/ofertas-csv';
+import { balancoBlackFriday, fraseBalanco } from '../../utils/ofertas-paginas';
+import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday } from '../../utils/temporada';
 import {
   NOMES_CATEGORIA,
   ORDEM_CATEGORIAS,
@@ -49,6 +51,11 @@ const quedas = baixaram
   .sort((a, b) => b.variacao!.pct - a.variacao!.pct)
   .slice(0, 6);
 
+// Fora da campanha: balanço da última Black Friday (o que baixou de verdade).
+const balanco = emBlackFriday ? undefined : balancoBlackFriday(ofertas);
+const mostraBalanco = !!balanco && balanco.n >= 5;
+const oQue = categoria ? NOMES_CATEGORIA[categoria].plural.toLowerCase() : 'produtos';
+
 const path = categoria ? `/black-friday/${categoria}/` : '/black-friday/';
 const migalhas = [
   { name: 'Início', path: '/' },
@@ -67,7 +74,7 @@ const dataset = !categoria && {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
   '@id': datasetId,
-  name: 'Histórico de preços de instrumentos musicais no Mercado Livre (Black Friday 2026)',
+  name: 'Histórico de preços de instrumentos musicais no Mercado Livre',
   description: `Preço à vista, preço riscado do anúncio, porcentagem de desconto, menor e maior preço registrados e histórico diário de preço de ${ofertas.length} instrumentos musicais e equipamentos de áudio vendidos no Mercado Livre Brasil, coletados automaticamente pelo Sonar Musical desde ${fmtDataAno(inicio)}. Cada mudança de preço vira um ponto no histórico.`,
   url: pageUrl,
   keywords: ['Black Friday', 'preços', 'histórico de preços', 'instrumentos musicais', 'Mercado Livre', 'guitarra', 'violão', 'teclado'],
@@ -122,16 +129,29 @@ const schema = [
     </nav>
 
     <header class="bf__topo">
-      <p class="bf__sobre">Black Friday 2026 · sexta, 27 de novembro</p>
+      <p class="bf__sobre">
+        {emBlackFriday
+          ? `Black Friday ${proximaBlackFriday.ano} · ${proximaBlackFriday.sextaExtenso}`
+          : `Black Friday ${ultimaBlackFriday.ano} encerrada · a próxima é na ${proximaBlackFriday.sextaExtenso} de ${proximaBlackFriday.ano}`}
+      </p>
       <h1>{h1}</h1>
       <p class="bf__intro" set:html={intro} />
       <BfPlacar
-        itens={[
-          { valor: ofertas.length, rotulo: 'produtos no radar' },
-          { valor: comDesconto.length, rotulo: 'com desconto hoje', destaque: true },
-          ...(baixaram.length > 0 ? [{ valor: baixaram.length, rotulo: 'baixaram nos últimos 7 dias' }] : []),
-          ...(maiorQueda > 0 ? [{ valor: maiorQueda, prefixo: '-', sufixo: '%', rotulo: 'maior queda que registramos', destaque: true }] : []),
-        ]}
+        relogio={emBlackFriday ? { inicio: proximaBlackFriday.sexta.toISOString(), fim: proximaBlackFriday.fim.toISOString() } : undefined}
+        faixa={emBlackFriday ? `BLACK FRIDAY ${proximaBlackFriday.ano}` : `BALANÇO BLACK FRIDAY ${ultimaBlackFriday.ano}`}
+        itens={mostraBalanco
+          ? [
+              { valor: ofertas.length, rotulo: 'produtos no radar' },
+              { valor: balanco!.baixaram, rotulo: `baixaram de verdade na Black Friday ${ultimaBlackFriday.ano}`, destaque: true },
+              ...(balanco!.maiores[0] ? [{ valor: balanco!.maiores[0].pct, prefixo: '-', sufixo: '%', rotulo: 'maior queda na Black Friday' }] : []),
+              { valor: comDesconto.length, rotulo: 'com desconto hoje', destaque: true },
+            ]
+          : [
+              { valor: ofertas.length, rotulo: 'produtos no radar' },
+              { valor: comDesconto.length, rotulo: 'com desconto hoje', destaque: true },
+              ...(baixaram.length > 0 ? [{ valor: baixaram.length, rotulo: 'baixaram nos últimos 7 dias' }] : []),
+              ...(maiorQueda > 0 ? [{ valor: maiorQueda, prefixo: '-', sufixo: '%', rotulo: 'maior queda que registramos', destaque: true }] : []),
+            ]}
       />
       <p class="bf__data">
         Preços conferidos no Mercado Livre em {fmtDataAno(conferidoEm)}. A página é atualizada quando os anúncios mudam.
@@ -146,6 +166,34 @@ const schema = [
       (“Baixou R$ 120 em 10/11”) e o selo <em>Menor preço que registramos</em> quando é o caso. Anúncio que
       saiu do ar aparece no fim, marcado, com um produto parecido que está disponível.
     </aside>
+
+    {mostraBalanco && (
+      <section class="bf__quedas bf__balanco" aria-labelledby="balanco">
+        <h2 id="balanco">Balanço da Black Friday {ultimaBlackFriday.ano}: o que baixou de verdade</h2>
+        <p>
+          Comparamos o menor preço de cada produto entre a sexta da Black Friday e a Cyber Monday com o preço de uma
+          semana antes, usando o histórico que registramos (não o preço riscado do anúncio). {fraseBalanco(balanco!, oQue)}
+        </p>
+        {balanco!.maiores.length > 0 && (
+          <>
+            <h3>Maiores quedas na Black Friday {ultimaBlackFriday.ano}</h3>
+            <ol>
+              {balanco!.maiores.map((q) => (
+                <li>
+                  <a href={`/produto/${q.o.id}/`}>{q.o.nome}</a>
+                  <span>
+                    <s>{reais(q.antes)}</s> {reais(q.menor)} <b>-{q.pct}%</b> em {fmtData(q.em)}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
+        <p class="bf__balanco-nota">
+          Quer pegar a próxima queda? Abra a ficha do produto e ative o alerta de preço: você recebe um e-mail quando baixar.
+        </p>
+      </section>
+    )}
 
     {quedas.length >= 3 && (
       <section class="bf__quedas" aria-labelledby="quedas">
@@ -248,6 +296,10 @@ const schema = [
   .bf__aviso strong { color: var(--color-foreground); }
 
   .bf__quedas { margin: 0 0 18px; }
+  .bf__balanco { margin-bottom: 28px; }
+  .bf__balanco p { margin: 0 0 12px; max-width: 72ch; line-height: 1.6; }
+  .bf__balanco h3 { font-size: 16px; font-weight: 700; margin: 16px 0 8px; }
+  .bf__balanco .bf__balanco-nota { margin-top: 12px; font-size: 14px; color: var(--color-muted); }
   .bf__quedas h2, .bf__secao h2 { font-size: 20px; font-weight: 800; margin-bottom: 10px; }
   .bf__quedas ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; padding: 0; list-style: none; counter-reset: q; }
   .bf__quedas li {

@@ -4,6 +4,7 @@
 // e "home" (seção da página inicial com todas as categorias).
 import { carregarOfertas, NOMES_CATEGORIA } from '../../utils/ofertas';
 import { categoriasComPagina } from '../../utils/ofertas-paginas';
+import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday } from '../../utils/temporada';
 
 interface Props {
   variante?: 'post' | 'home';
@@ -60,14 +61,14 @@ if (variante === 'post') {
 ---
 
 {variante === 'post' ? (
-  <aside class="bfl" aria-label="Black Friday 2026">
-    <p class="bfl__tag">Black Friday 2026</p>
+  <aside class="bfl" aria-label={emBlackFriday ? `Black Friday ${proximaBlackFriday.ano}` : 'Ofertas e histórico de preço'}>
+    <p class="bfl__tag">{emBlackFriday ? `Black Friday ${proximaBlackFriday.ano}` : 'Ofertas e histórico de preço'}</p>
     <p class="bfl__txt">{texto}</p>
     <ul class="bfl__links">
       {cats.map((c) => (
-        <li><a href={`/black-friday/${c}/`}>Ofertas de {plural(c).toLowerCase()} na Black Friday</a></li>
+        <li><a href={`/black-friday/${c}/`}>Ofertas de {plural(c).toLowerCase()}{emBlackFriday ? ' na Black Friday' : ' e histórico de preço'}</a></li>
       ))}
-      <li><a href="/black-friday/">Todas as ofertas de instrumentos musicais na Black Friday</a></li>
+      <li><a href="/black-friday/">{emBlackFriday ? 'Todas as ofertas de instrumentos musicais na Black Friday' : `Todas as ofertas e o balanço da Black Friday ${ultimaBlackFriday.ano}`}</a></li>
     </ul>
   </aside>
 ) : (
@@ -75,8 +76,8 @@ if (variante === 'post') {
     <div class="bfh__box">
       <div class="bfh__topo">
         <div>
-          <p class="bfl__tag">Sexta, 27 de novembro</p>
-          <h2 id="bfh-titulo" class="bfh__titulo">Black Friday de instrumentos musicais</h2>
+          <p class="bfl__tag">{emBlackFriday ? proximaBlackFriday.sextaExtenso.replace(/^s/, 'S') : `Balanço da Black Friday ${ultimaBlackFriday.ano}`}</p>
+          <h2 id="bfh-titulo" class="bfh__titulo">{emBlackFriday ? 'Black Friday de instrumentos musicais' : 'Ofertas de instrumentos musicais'}</h2>
           <p class="bfh__txt">{total} produtos acompanhados, {comDesconto} com desconto hoje. Preço riscado, % de desconto e histórico de preço de cada um.</p>
         </div>
         <a href="/black-friday/" class="bfh__cta">Ver as ofertas</a>

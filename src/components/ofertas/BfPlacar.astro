@@ -11,10 +11,14 @@ interface Item {
 }
 interface Props {
   itens: Item[];
+  /** Contagem regressiva (ISO): até `inicio` conta para a Black Friday, depois até `fim`. Sem ela, não há relógio. */
+  relogio?: { inicio: string; fim: string };
+  /** Texto da faixa que corre embaixo. */
+  faixa: string;
 }
-const { itens } = Astro.props;
+const { itens, relogio } = Astro.props;
 const fmt = (n: number) => n.toLocaleString('pt-BR');
-const faixa = Array.from({ length: 8 }, () => 'BLACK FRIDAY 2026');
+const faixa = Array.from({ length: 8 }, () => Astro.props.faixa);
 ---
 
 <div class="placar" data-placar>
@@ -24,7 +28,8 @@ const faixa = Array.from({ length: 8 }, () => 'BLACK FRIDAY 2026');
     <span class="placar__bolha placar__bolha--c"></span>
   </div>
 
-  <div class="placar__relogio" data-relogio>
+  {relogio && (
+  <div class="placar__relogio" data-relogio data-inicio={relogio.inicio} data-fim={relogio.fim}>
     <p class="placar__rel-tit" data-rel-tit>Faltam para a Black Friday</p>
     <div class="placar__rel-num" role="timer" aria-live="off">
       <span><b data-u="d">--</b><small>dias</small></span>
@@ -33,6 +38,7 @@ const faixa = Array.from({ length: 8 }, () => 'BLACK FRIDAY 2026');
       <span><b data-u="s">--</b><small>seg</small></span>
     </div>
   </div>
+  )}
 
   <ul class="placar__grade">
     {itens.map((it, i) => (
@@ -53,9 +59,6 @@ const faixa = Array.from({ length: 8 }, () => 'BLACK FRIDAY 2026');
 </div>
 
 <script>
-  // Black Friday: sexta, 27/11/2026, 00h de Brasília. Vai até o fim da Cyber Monday (30/11).
-  const INICIO = new Date('2026-11-27T00:00:00-03:00').valueOf();
-  const FIM = new Date('2026-12-01T00:00:00-03:00').valueOf();
   const parado = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   for (const raiz of document.querySelectorAll<HTMLElement>('[data-placar]')) {
@@ -73,9 +76,12 @@ const faixa = Array.from({ length: 8 }, () => 'BLACK FRIDAY 2026');
       requestAnimationFrame(passo);
     }
 
-    // Relógio da contagem regressiva.
+    // Relógio da contagem regressiva (datas vêm do build, em src/utils/temporada.ts).
+    const caixa = raiz.querySelector<HTMLElement>('[data-relogio]');
+    if (!caixa) continue;
+    const INICIO = new Date(caixa.dataset.inicio!).valueOf();
+    const FIM = new Date(caixa.dataset.fim!).valueOf();
     const tit = raiz.querySelector<HTMLElement>('[data-rel-tit]')!;
-    const caixa = raiz.querySelector<HTMLElement>('[data-relogio]')!;
     const u = (k: string) => raiz.querySelector<HTMLElement>(`[data-u="${k}"]`)!;
     const dois = (n: number) => String(n).padStart(2, '0');
     const tic = () => {
