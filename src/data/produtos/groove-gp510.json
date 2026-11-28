@@ -1,8 +1,8 @@
 {
   "nome": "Pedal duplo Groove GP510",
   "meli": "https://meli.la/1VtZD2Q",
-  "preco": 445,
-  "precoEm": "2026-11-27",
+  "preco": 387,
+  "precoEm": "2026-11-28",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-27",
       "preco": 445
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 387
     }
   ],
   "nota": 4.9,
@@ -42,8 +46,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 1133,
-    "off": 60,
-    "parcelas": "12x R$ 43,03",
+    "off": 65,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-duplo-groove-gp510-de-corrente-dupla-para-bateria/p/MLB41822768"
   },

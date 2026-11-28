@@ -1,8 +1,8 @@
 {
   "nome": "Fender Frontman 20G",
   "meli": "https://meli.la/15TNP55",
-  "preco": 1169,
-  "precoEm": "2026-11-27",
+  "preco": 1200,
+  "precoEm": "2026-11-28",
   "categoria": "amplificador",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-11-27",
       "preco": 1169
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 1200
     }
   ],
   "imagem": "/images/produtos/fender-frontman-20g.webp",
@@ -27,9 +31,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 1271,
-    "off": 8,
-    "pix": true,
+    "parcelas": "12x R$ 116,54",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/combo-fender-frontman-20-g-231-1515-000/up/MLBU3757660202"
   },

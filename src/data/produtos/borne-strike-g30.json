@@ -1,8 +1,8 @@
 {
   "nome": "Borne Strike G30",
   "meli": "https://meli.la/27cRqGN",
-  "preco": 405,
-  "precoEm": "2026-11-27",
+  "preco": 440,
+  "precoEm": "2026-11-28",
   "categoria": "amplificador",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-11-27",
       "preco": 405
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 440
     }
   ],
   "nota": 5,
@@ -41,9 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 440,
-    "off": 8,
-    "pix": true,
+    "parcelas": "12x R$ 42,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-cubo-strike-g30-borne-para-guitarra-15w-preto/up/MLBU3478326317"
   },

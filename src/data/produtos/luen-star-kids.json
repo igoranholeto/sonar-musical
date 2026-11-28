@@ -1,13 +1,17 @@
 {
   "nome": "Bateria infantil Luen Star Kids (com chimbal)",
   "meli": "https://meli.la/2ByHH7t",
-  "preco": 965,
-  "precoEm": "2026-11-27",
+  "preco": 987,
+  "precoEm": "2026-11-28",
   "categoria": "bateria",
   "historico": [
     {
       "data": "2026-11-27",
       "preco": 965
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 987
     }
   ],
   "nota": 4.8,
@@ -34,7 +38,7 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 1072,
-    "off": 10,
+    "off": 7,
     "pix": true,
     "cartao": 1072,
     "parcelas": "10x R$ 107,26 sem juros",

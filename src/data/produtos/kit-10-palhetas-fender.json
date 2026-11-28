@@ -1,8 +1,8 @@
 {
   "nome": "Kit 10 palhetas Fender",
   "meli": "https://meli.la/2zTJEGm",
-  "preco": 18,
-  "precoEm": "2026-11-27",
+  "preco": 19,
+  "precoEm": "2026-11-28",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,15 +12,16 @@
     {
       "data": "2026-11-27",
       "preco": 18
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 19
     }
   ],
   "imagemAlt": "Kit 10 palhetas Fender",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 19,
-    "off": 5,
-    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-com-10-palhetas-fender-071mm-para-violao-e-guitarra/p/MLB25191505"
   },

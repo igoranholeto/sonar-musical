@@ -1,8 +1,8 @@
 {
   "nome": "Fender Standard Telecaster",
   "meli": "https://meli.la/2Tpd1Nf",
-  "preco": 6060,
-  "precoEm": "2026-11-27",
+  "preco": 6188,
+  "precoEm": "2026-11-28",
   "categoria": "guitarra",
   "historico": [
     {
@@ -52,13 +52,17 @@
     {
       "data": "2026-11-27",
       "preco": 6060
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 6188
     }
   ],
   "imagemAlt": "Fender Standard Telecaster",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 606,06 sem juros",
+    "parcelas": "10x R$ 618,82 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-standard-telecaster-e-mn-bpg-btb-amarela/p/MLB47298027"
   },

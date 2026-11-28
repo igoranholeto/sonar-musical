@@ -1,8 +1,8 @@
 {
   "nome": "Fender CD-60SCE",
   "meli": "https://meli.la/2cuTSoz",
-  "preco": 1844,
-  "precoEm": "2026-11-27",
+  "preco": 2285,
+  "precoEm": "2026-11-28",
   "categoria": "violao",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-11-27",
       "preco": 1844
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 2285
     }
   ],
   "nota": 4.8,
@@ -61,9 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2285,
-    "off": 19,
-    "pix": true,
+    "parcelas": "12x R$ 219,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletroacustica-fender-cd-60sce-black-fishman/p/MLB52126833"
   },

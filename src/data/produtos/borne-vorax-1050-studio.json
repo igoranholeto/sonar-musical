@@ -1,8 +1,8 @@
 {
   "nome": "Borne Vorax 1050 Studio",
   "meli": "https://meli.la/1A8zXGY",
-  "preco": 1214,
-  "precoEm": "2026-11-27",
+  "preco": 1274,
+  "precoEm": "2026-11-28",
   "categoria": "amplificador",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-27",
       "preco": 1214
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 1274
     }
   ],
   "imagem": "/images/produtos/borne-vorax-1050-studio.webp",
@@ -35,9 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1516,
-    "off": 19,
-    "pix": true,
+    "parcelas": "10x R$ 127,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-guitarra-vorax-1050-studio-borne-preto-50w/p/MLB36602227"
   },

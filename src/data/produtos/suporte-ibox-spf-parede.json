@@ -1,8 +1,8 @@
 {
   "nome": "Suporte de Parede Ibox SPF",
   "meli": "https://meli.la/22E57Kf",
-  "preco": 23,
-  "precoEm": "2026-11-27",
+  "preco": 20,
+  "precoEm": "2026-11-28",
   "categoria": "acessorio",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-11-27",
       "preco": 23
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 20
     }
   ],
   "nota": 4.8,
@@ -34,7 +38,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 25,
-    "off": 10,
+    "off": 21,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ibox-spf-suporte-de-parede-para-violao-guitarra-baixo-ukulele-gancho-cor-preto/p/MLB27048507"
   },

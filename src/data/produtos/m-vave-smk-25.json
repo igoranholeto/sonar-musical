@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave SMK-25",
   "meli": "https://meli.la/1kxebkh",
-  "preco": 263,
-  "precoEm": "2026-11-27",
+  "preco": 314,
+  "precoEm": "2026-11-28",
   "categoria": "controlador",
   "historico": [
     {
@@ -40,15 +40,19 @@
     {
       "data": "2026-11-27",
       "preco": 263
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 314
     }
   ],
   "imagemAlt": "M-Vave SMK-25",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 370,
-    "off": 28,
-    "parcelas": "12x R$ 25,73",
+    "antes": 430,
+    "off": 27,
+    "parcelas": "12x R$ 30,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-controlador-midi-m-vave-smk-25-25-teclas-8-pads-bluetooth/p/MLB37833065"
   },

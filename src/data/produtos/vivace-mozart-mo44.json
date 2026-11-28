@@ -1,8 +1,8 @@
 {
   "nome": "Vivace Mozart MO44",
   "meli": "https://meli.la/1HbMNJA",
-  "preco": 359,
-  "precoEm": "2026-11-27",
+  "preco": 410,
+  "precoEm": "2026-11-28",
   "categoria": "violino",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-11-27",
       "preco": 359
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 410
     }
   ],
   "nota": 4.8,
@@ -45,9 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 399,
-    "off": 10,
-    "pix": true,
+    "parcelas": "8x R$ 51,29 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-vivace-mozart-mo44-44-com-case-luxo/p/MLB24633525"
   },

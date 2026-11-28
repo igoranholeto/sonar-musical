@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som Yamaha MG10XU",
   "meli": "https://meli.la/1SgZLSH",
-  "preco": 1592,
-  "precoEm": "2026-11-27",
+  "preco": 1621,
+  "precoEm": "2026-11-28",
   "categoria": "estudio",
   "historico": [
     {
@@ -44,13 +44,17 @@
     {
       "data": "2026-11-27",
       "preco": 1592
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 1621
     }
   ],
   "imagemAlt": "Mesa de som Yamaha MG10XU",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 2117,
+    "antes": 2149,
     "off": 24,
     "pix": true,
     "freteGratis": true,

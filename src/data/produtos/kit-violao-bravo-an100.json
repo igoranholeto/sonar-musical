@@ -1,8 +1,8 @@
 {
   "nome": "Kit Violão Bravo AN100",
   "meli": "https://meli.la/1aLA2pT",
-  "preco": 282.39,
-  "precoEm": "2026-11-27",
+  "preco": 332,
+  "precoEm": "2026-11-28",
   "categoria": "violao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-27",
       "preco": 282.39
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 332
     }
   ],
   "imagemAlt": "Kit Violão Bravo AN100",
@@ -23,9 +27,7 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 799,
-    "off": 64,
-    "pix": true,
-    "cartao": 332,
+    "off": 58,
     "parcelas": "6x R$ 55,37 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-acustico-iniciante-estudante-bravo-an100-completo-cor-bb-blue-burst-orientacao-da-mao-destro/p/MLB42470311"

@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de Sustain Roland DP-10",
   "meli": "https://meli.la/1RzwbDd",
-  "preco": 413,
-  "precoEm": "2026-11-27",
+  "preco": 450,
+  "precoEm": "2026-11-28",
   "categoria": "acessorio",
   "historico": [
     {
@@ -32,15 +32,17 @@
     {
       "data": "2026-11-27",
       "preco": 413
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 450
     }
   ],
   "imagemAlt": "Pedal de Sustain Roland DP-10",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 435,
-    "off": 5,
-    "pix": true,
+    "parcelas": "8x R$ 56,23 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-sustain-roland-dp10-1-ano-de/p/MLB27040494"
   },

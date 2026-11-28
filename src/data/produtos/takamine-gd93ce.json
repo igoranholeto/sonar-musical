@@ -1,8 +1,8 @@
 {
   "nome": "Takamine GD93CE",
   "meli": "https://meli.la/1tMPDdj",
-  "preco": 4185,
-  "precoEm": "2026-11-27",
+  "preco": 4650,
+  "precoEm": "2026-11-28",
   "categoria": "violao",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-11-27",
       "preco": 4185
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 4650
     }
   ],
   "nota": 4.8,
@@ -77,9 +81,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 4650,
-    "off": 10,
-    "pix": true,
+    "parcelas": "12x R$ 446,94",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-takamine-gd93ce-n-tk-40d-g-series-folk-eletroacustico-natural-gloss-com-cutaway/p/MLB15304557"
   },

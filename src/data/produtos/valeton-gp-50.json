@@ -1,8 +1,8 @@
 {
   "nome": "Valeton GP-50",
   "meli": "https://meli.la/2r1fxwv",
-  "preco": 738,
-  "precoEm": "2026-11-27",
+  "preco": 777,
+  "precoEm": "2026-11-28",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-11-27",
       "preco": 738
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 777
     }
   ],
   "imagem": "/images/produtos/valeton-gp-50.webp",
@@ -64,8 +68,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 899,
-    "off": 17,
-    "pix": true,
+    "off": 13,
+    "parcelas": "12x R$ 75,13",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-valeton-gp50-ir-loader-nam-multiefeitos-preto/p/MLB65366468"
   },

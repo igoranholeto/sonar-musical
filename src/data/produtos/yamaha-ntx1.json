@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha NTX1 Nylon",
   "meli": "https://meli.la/1FQ5xyY",
-  "preco": 3467,
-  "precoEm": "2026-11-27",
+  "preco": 3650,
+  "precoEm": "2026-11-28",
   "categoria": "violao",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-11-27",
       "preco": 3467
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 3650
     }
   ],
   "nota": 4.8,
@@ -53,10 +57,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3650,
-    "off": 5,
-    "pix": true,
-    "cartao": 3650,
     "parcelas": "10x R$ 365 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-yamaha-nx-ntx1-para-destros-natural/p/MLB16050548"

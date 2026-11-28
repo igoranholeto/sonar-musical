@@ -1,8 +1,8 @@
 {
   "nome": "Bateria Nagano Garage Fusion (bumbo 20\")",
   "meli": "https://meli.la/2PQ3MMS",
-  "preco": 4240,
-  "precoEm": "2026-11-27",
+  "preco": 4197,
+  "precoEm": "2026-11-28",
   "categoria": "bateria",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-26",
       "preco": 4240
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 4197
     }
   ],
   "nota": 3.7,
@@ -55,7 +59,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "12x R$ 407,53",
+    "antes": 5586,
+    "off": 24,
+    "parcelas": "12x R$ 403,40",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-nagano-garage-fusion-bumbo-20-cor-modern-white/p/MLB53986074"
   }

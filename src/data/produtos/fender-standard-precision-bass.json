@@ -1,8 +1,8 @@
 {
   "nome": "Fender Standard Precision Bass",
   "meli": "https://meli.la/1tQYsn8",
-  "preco": 6100,
-  "precoEm": "2026-11-27",
+  "preco": 6258,
+  "precoEm": "2026-11-28",
   "categoria": "baixo",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-11-27",
       "preco": 6100
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 6258
     }
   ],
   "nota": 5,
@@ -81,9 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 8000,
-    "off": 23,
-    "parcelas": "10x R$ 610,10 sem juros",
+    "parcelas": "10x R$ 625,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-fender-standard-precision-bass-mn-candy-cola-destro-vermelho-envernizado-4/p/MLB47464631"
   },

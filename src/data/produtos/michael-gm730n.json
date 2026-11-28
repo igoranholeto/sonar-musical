@@ -1,8 +1,8 @@
 {
   "nome": "Michael GM730N Les Paul",
   "meli": "https://meli.la/1R94wch",
-  "preco": 1359,
-  "precoEm": "2026-11-27",
+  "preco": 1430,
+  "precoEm": "2026-11-28",
   "categoria": "guitarra",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-11-27",
       "preco": 1359
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 1430
     }
   ],
   "nota": 4.8,
@@ -58,8 +62,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1882,
-    "off": 27,
-    "pix": true,
+    "off": 24,
+    "parcelas": "12x R$ 138,88",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-michael-gm730n-les-paul-dourada-humbucker-tilia/p/MLB17967588"
   },

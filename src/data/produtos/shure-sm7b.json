@@ -1,8 +1,8 @@
 {
   "nome": "Shure SM7B",
   "meli": "https://meli.la/1v2xxHb",
-  "preco": 2799,
-  "precoEm": "2026-11-27",
+  "preco": 2879,
+  "precoEm": "2026-11-28",
   "categoria": "microfone",
   "historico": [
     {
@@ -44,13 +44,17 @@
     {
       "data": "2026-11-27",
       "preco": 2799
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 2879
     }
   ],
   "imagemAlt": "Shure SM7B",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 279,90 sem juros",
+    "parcelas": "12x R$ 276,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-dinamico-shure-sm7b-estudio-podcast-preto-som-profissional-isolamento-ruido-versatil/p/MLB15157110"
   },

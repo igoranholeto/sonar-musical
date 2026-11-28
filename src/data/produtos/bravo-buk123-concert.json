@@ -1,8 +1,8 @@
 {
   "nome": "Bravo BUK123 Concert",
   "meli": "https://meli.la/1fCB86s",
-  "preco": 165.91,
-  "precoEm": "2026-11-27",
+  "preco": 167,
+  "precoEm": "2026-11-28",
   "categoria": "ukulele",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-11-26",
       "preco": 165.91
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 167
     }
   ],
   "imagemAlt": "Bravo BUK123 Concert",
@@ -40,6 +44,7 @@
     "desde": "2026-11-26",
     "antes": 310,
     "off": 46,
+    "parcelas": "12x R$ 16,50",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-4298272439-ukulele-concert-bravo-music-buk123-23-polegadas-nylon-_JM"
   },

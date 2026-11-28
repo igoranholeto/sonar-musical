@@ -1,13 +1,17 @@
 {
   "nome": "Capa acolchoada Voik BV-4130",
   "meli": "https://meli.la/1H8tzDJ",
-  "preco": 213,
-  "precoEm": "2026-11-27",
+  "preco": 202,
+  "precoEm": "2026-11-28",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-06",
       "preco": 213
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 202
     }
   ],
   "nota": 4.8,
@@ -18,8 +22,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 313,
-    "off": 31,
-    "parcelas": "12x R$ 21,12",
+    "off": 35,
+    "parcelas": "12x R$ 20",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/capa-bag-p-violao-case-folk-classico-alca-dupla-acolchoada-cor-preto/p/MLB45673874"
   },

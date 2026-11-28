@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg PBS40",
   "meli": "https://meli.la/1P5NQFk",
-  "preco": 1044,
-  "precoEm": "2026-11-27",
+  "preco": 1061,
+  "precoEm": "2026-11-28",
   "categoria": "baixo",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-11-27",
       "preco": 1044
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 1061
     }
   ],
   "imagem": "/images/produtos/strinberg-pbs40.webp",
@@ -89,7 +93,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 104,49 sem juros",
+    "parcelas": "10x R$ 106,11 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-eletrico-strinberg-pbs40-preto-4-cordas-captadores-1pb-1jb-passivo/p/MLB24815481"
   },

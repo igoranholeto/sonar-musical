@@ -1,13 +1,17 @@
 {
   "nome": "Baqueta C. Ibañez X-Pro 7A (para bateria eletrônica)",
   "meli": "https://meli.la/31EReGT",
-  "preco": 33,
-  "precoEm": "2026-11-27",
+  "preco": 34,
+  "precoEm": "2026-11-28",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-27",
       "preco": 33
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 34
     }
   ],
   "nota": 4.8,
@@ -37,8 +41,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 35,
-    "off": 6,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baqueta-7a-eletronica-c-ibanez-x-pro-para-bateria/p/MLB39189255"
   },

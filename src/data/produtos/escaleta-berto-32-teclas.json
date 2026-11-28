@@ -1,8 +1,8 @@
 {
   "nome": "Escaleta Bertô 32 teclas",
   "meli": "https://meli.la/33t1NFK",
-  "preco": 79,
-  "precoEm": "2026-11-27",
+  "preco": 70,
+  "precoEm": "2026-11-28",
   "categoria": "sopro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-15",
       "preco": 79
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 70
     }
   ],
   "imagemAlt": "Escaleta Bertô 32 teclas",
@@ -23,7 +27,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 188,
-    "off": 58,
+    "off": 62,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/escaleta-melodica-berto-preto-32-teclas-capa-bocal-mangueira/p/MLB28451533"
   },

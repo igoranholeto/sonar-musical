@@ -1,8 +1,8 @@
 {
   "nome": "Epiphone 1959 Les Paul Standard",
   "meli": "https://meli.la/1BMjEvC",
-  "preco": 12180,
-  "precoEm": "2026-11-27",
+  "preco": 11508,
+  "precoEm": "2026-11-28",
   "categoria": "guitarra",
   "historico": [
     {
@@ -32,13 +32,17 @@
     {
       "data": "2026-11-26",
       "preco": 12180
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 11508
     }
   ],
   "imagemAlt": "Epiphone 1959 Les Paul Standard",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 1.170",
+    "parcelas": "12x R$ 1.106",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-1959-les-paul-standard-reissue-sunburst/p/MLB64203509"
   },

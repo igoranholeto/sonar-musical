@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez GRG140",
   "meli": "https://meli.la/2rYVWnK",
-  "preco": 2440,
-  "precoEm": "2026-11-27",
+  "preco": 2231,
+  "precoEm": "2026-11-28",
   "categoria": "guitarra",
   "historico": [
     {
@@ -16,15 +16,19 @@
     {
       "data": "2026-11-27",
       "preco": 2440
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 2231
     }
   ],
   "imagemAlt": "Ibanez GRG140",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3050,
+    "antes": 2789,
     "off": 20,
-    "parcelas": "10x R$ 244 sem juros",
+    "parcelas": "12x R$ 214,46",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-ibanez-rg-gio-grg140-soloist-de-okoume-sunburst-com-diapasao-de-amaranto/p/MLB17804269"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Violino Antoni Marsale 4/4",
   "meli": "https://meli.la/2rzEHWn",
-  "preco": 1232,
-  "precoEm": "2026-11-27",
+  "preco": 1234,
+  "precoEm": "2026-11-28",
   "categoria": "violino",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-27",
       "preco": 1232
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 1234
     }
   ],
   "imagemAlt": "Violino Antoni Marsale 4/4",
@@ -37,8 +41,8 @@
     "antes": 1999,
     "off": 38,
     "pix": true,
-    "cartao": 1339,
-    "parcelas": "10x R$ 134 sem juros",
+    "cartao": 1299,
+    "parcelas": "10x R$ 129,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-44-antoni-marsale-profissional-ajustado-luthier/p/MLB44011589"
   },

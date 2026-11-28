@@ -1,8 +1,8 @@
 {
   "nome": "Fender Player II Jaguar",
   "meli": "https://meli.la/2Q1UC7A",
-  "preco": 8536,
-  "precoEm": "2026-11-27",
+  "preco": 8211,
+  "precoEm": "2026-11-28",
   "categoria": "guitarra",
   "historico": [
     {
@@ -40,13 +40,17 @@
     {
       "data": "2026-11-26",
       "preco": 8536
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 8211
     }
   ],
   "imagemAlt": "Fender Player II Jaguar",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 820,47",
+    "parcelas": "12x R$ 789,27",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-player-ii-jaguar-polar-white/p/MLB68586129"
   },

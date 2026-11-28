@@ -43,10 +43,10 @@ integrantes:
           similar: "Torelli TA138 (Harmon de cobre)"
           urlAfiliado: https://meli.la/2aNNFzN
         low:
-          nome: Harmon Mute genérica
-          preco: ~R$ 203
+          nome: Torelli TA115 (Harmon de alumínio)
+          preco: ~R$ 264
           obs: Mesmo efeito abafado e nasal.
-          urlAfiliado: https://meli.la/24vBVw7
+          urlAfiliado: https://meli.la/25QhiCT
   - foto: /images/john-coltrane-sonar.webp
     fotoAlt: john coltrane sonar
     pontos:

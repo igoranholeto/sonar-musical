@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha THR10II",
   "meli": "https://meli.la/1NW1q4C",
-  "preco": 3128,
-  "precoEm": "2026-11-27",
+  "preco": 3865,
+  "precoEm": "2026-11-28",
   "categoria": "amplificador",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-11-27",
       "preco": 3128
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 3865
     }
   ],
   "imagem": "/images/produtos/yamaha-thr10ii.webp",
@@ -59,11 +63,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3476,
-    "off": 10,
-    "pix": true,
-    "cartao": 3476,
-    "parcelas": "10x R$ 347,60 sem juros",
+    "parcelas": "10x R$ 386,54 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-yamaha-guitarra-violao-baixo-bluetooth-thr10-ii/p/MLB46425466"
   },

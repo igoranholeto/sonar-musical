@@ -1,8 +1,8 @@
 {
   "nome": "Monitor Edifier MR4",
   "meli": "https://meli.la/17ujjMD",
-  "preco": 1019,
-  "precoEm": "2026-11-27",
+  "preco": 1199,
+  "precoEm": "2026-11-28",
   "categoria": "estudio",
   "historico": [
     {
@@ -24,13 +24,17 @@
     {
       "data": "2026-11-17",
       "preco": 1019
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 1199
     }
   ],
   "imagemAlt": "Monitor Edifier MR4",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 98,92",
+    "parcelas": "10x R$ 119,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/edifier-caixa-monitor-referencia-ativo-mr4-42-watts-estudio-cor-branco/p/MLB24457722"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Looper Pro",
   "meli": "https://meli.la/2Zvpsf9",
-  "preco": 175,
-  "precoEm": "2026-11-27",
+  "preco": 185,
+  "precoEm": "2026-11-28",
   "categoria": "pedal",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-11-27",
       "preco": 175
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 185
     }
   ],
   "imagem": "/images/produtos/m-vave-looper-pro.webp",
@@ -60,7 +64,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 260,
-    "off": 32,
+    "off": 28,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-m-vave-looper-pro-para-guitarra-com-9-loops-e-afinador-integrado/p/MLB40868406"

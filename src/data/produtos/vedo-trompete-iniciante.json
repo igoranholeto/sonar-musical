@@ -1,13 +1,17 @@
 {
   "nome": "Trompete Vedo Si bemol para iniciantes",
   "meli": "https://meli.la/11LupEU",
-  "preco": 617,
-  "precoEm": "2026-11-27",
+  "preco": 585,
+  "precoEm": "2026-11-28",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-11-27",
       "preco": 617
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 585
     }
   ],
   "nota": 4.9,
@@ -38,7 +42,7 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 1099,
-    "off": 43,
+    "off": 46,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/vedo-trompete-iniciantes-instrumentos-em-si-bemol-com-bocal-cor-dourado/p/MLB75739130"

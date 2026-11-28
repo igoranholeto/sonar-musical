@@ -1,8 +1,8 @@
 {
   "nome": "Kit violão Giannini GDC1 CEQ (folk elétrico)",
   "meli": "https://meli.la/19Rq9f6",
-  "preco": 752,
-  "precoEm": "2026-11-27",
+  "preco": 836,
+  "precoEm": "2026-11-28",
   "categoria": "violao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-27",
       "preco": 752
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 836
     }
   ],
   "nota": 4.9,
@@ -62,8 +66,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 1634,
-    "off": 53,
-    "pix": true,
+    "off": 48,
+    "parcelas": "12x R$ 80,84",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletrico-giannini-aco-folk-afinador-acessorios-cor-gdc1-ceq-ns/p/MLB35094598"
   },

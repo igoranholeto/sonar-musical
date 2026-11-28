@@ -1,8 +1,8 @@
 {
   "nome": "Giannini G-100 Standard",
   "meli": "https://meli.la/1aHCHpi",
-  "preco": 592,
-  "precoEm": "2026-11-27",
+  "preco": 659,
+  "precoEm": "2026-11-28",
   "categoria": "guitarra",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-11-27",
       "preco": 592
+    },
+    {
+      "data": "2026-11-28",
+      "preco": 659
     }
   ],
   "imagem": "/images/produtos/giannini-g-100-standard.webp",
@@ -47,9 +51,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1151,
-    "off": 48,
-    "parcelas": "10x R$ 59,20 sem juros",
+    "antes": 999,
+    "off": 34,
+    "parcelas": "10x R$ 65,91 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-giannini-g-100-bktt-stratocaster-preta/p/MLB17460879"
   },
