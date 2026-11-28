@@ -1,0 +1,48 @@
+{
+  "nome": "Violão Irmãos Carvalho GC (7 cordas, cedro maciço)",
+  "meli": "https://meli.la/312ucXA",
+  "preco": 5750,
+  "precoEm": "2026-11-28",
+  "categoria": "violao",
+  "historico": [
+    {
+      "data": "2026-11-28",
+      "preco": 5750
+    }
+  ],
+  "ficha": [
+    [
+      "Marca",
+      "Irmãos Carvalho"
+    ],
+    [
+      "Modelo",
+      "GC"
+    ],
+    [
+      "Cordas",
+      "7"
+    ],
+    [
+      "Tampo",
+      "Cedro maciço"
+    ],
+    [
+      "Corpo",
+      "Com corte (cutaway)"
+    ],
+    [
+      "Acabamento",
+      "Envernizado"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-11-28",
+    "parcelas": "12x R$ 552,67",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violao-7-cordas-irmaos-carvalho-modelo-gc-cedro/up/MLBU4447616309"
+  },
+  "imagemAlt": "Violão Irmãos Carvalho GC (7 cordas, cedro maciço)",
+  "imagem": "/images/produtos/irmaos-carvalho-gc-7-cordas.webp"
+}

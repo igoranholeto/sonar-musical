@@ -282,6 +282,17 @@ const MAP = {
   'melhor-banco-para-bateria': { kicker: 'BATERIA · ACESSÓRIO', l1: 'BANCO', l2: 'PARA BATERIA', q: 'drum stool', prefer: /drum stool|drum throne|drum seat|stool/i, avoid: /logo|person|people|man|woman|girl|boy|king|queen|royal|palace|church|pope|bishop|knossos|throne room|museum|ancient|bar stool|kitchen/i },
   'melhor-pedal-de-volume': { kicker: 'PEDAL · GUIA 2026', l1: 'PEDAL', l2: 'DE VOLUME', q: 'Zoom G3 expression pedal setting general view', prefer: /general view/i, avoid: /logo|person|people|woman|car|bicycle|piano|organ|hammond|sewing|inside|circuit|hand|finger|desk/i },
   'melhor-suporte-para-teclado': { kicker: 'TECLADO · ACESSÓRIO', l1: 'SUPORTE', l2: 'PARA TECLADO', q: 'keyboard stand synthesizer', prefer: /stand|keyboard|synth/i, avoid: /logo|person|people|man|woman|girl|boy|concert|computer|typing|laptop/i },
+  // Lote 2026-11-28
+  'melhor-acordeon-para-iniciante': { kicker: 'ACORDEON · GUIA 2026', l1: 'ACORDEON', l2: 'PARA INICIANTE', q: 'piano accordion', prefer: /accordion/i, avoid: /logo|person|people|man|woman|girl|boy|player|band|concert|festival|statue|painting|stamp|museum|bandoneon|concertina/i },
+  'melhor-kalimba': { kicker: 'PERCUSSÃO · GUIA 2026', l1: 'MELHOR', l2: 'KALIMBA', q: 'kalimba', prefer: /kalimba/i, avoid: /logo|person|people|man|woman|girl|boy|player|museum|mbira|ancient|gourd/i },
+  'melhor-violao-7-cordas': { kicker: 'VIOLÃO · CHORO E SAMBA', l1: 'VIOLÃO', l2: '7 CORDAS', q: 'classical guitar nylon strings', prefer: /classical|nylon|spanish|violão/i, avoid: /logo|person|people|man|woman|girl|boy|player|concert|electric|ibanez|bass|russian|painting/i },
+  'melhor-clarinete-para-iniciante': { kicker: 'SOPRO · GUIA 2026', l1: 'CLARINETE', l2: 'PARA INICIANTE', q: 'Bb clarinet', prefer: /clarinet/i, avoid: /logo|person|people|man|woman|girl|boy|player|band|orchestra|concert|statue|painting|stamp|bass clarinet|museum/i },
+  'melhor-sintetizador-para-iniciante': { kicker: 'TECLADO · GUIA 2026', l1: 'SINTETIZADOR', l2: 'PARA INICIANTE', q: 'Korg minilogue synthesizer', prefer: /minilogue|korg|synthesizer/i, avoid: /logo|person|people|man|woman|girl|boy|concert|modular|eurorack|museum|namm|booth/i },
+  'melhor-pedaleira-para-baixo': { kicker: 'BAIXO · GUIA 2026', l1: 'PEDALEIRA', l2: 'PARA BAIXO', q: 'bass guitar effects pedalboard', prefer: /bass|pedal|effects/i, avoid: /logo|person|people|man|woman|girl|boy|concert|drum|piano|organ|bicycle|car/i },
+  'melhor-pedal-fuzz': { kicker: 'PEDAL · GUIA 2026', l1: 'PEDAL', l2: 'FUZZ', q: 'Big Muff fuzz pedal', prefer: /muff|fuzz/i, avoid: /logo|person|people|man|woman|girl|boy|concert|circuit|schematic|inside|pcb/i },
+  'melhor-pedal-de-sustain': { kicker: 'TECLADO · ACESSÓRIO', l1: 'PEDAL DE', l2: 'SUSTAIN', q: 'sustain pedal keyboard', prefer: /sustain|pedal/i, avoid: /logo|person|people|man|woman|girl|boy|concert|bicycle|car|guitar|organ pedalboard|harp/i },
+  'melhor-estante-de-partitura': { kicker: 'ACESSÓRIO · GUIA 2026', l1: 'ESTANTE DE', l2: 'PARTITURA', q: 'music stand', prefer: /music stand|notenständer|stand/i, avoid: /folded|logo|person|people|man|woman|girl|boy|orchestra|concert|choir|painting|church|lectern|pulpit/i },
+  'melhor-microfone-para-cantar': { kicker: 'MICROFONE · VOZ', l1: 'MICROFONE', l2: 'PARA CANTAR', q: 'Shure SM58 microphone', prefer: /sm58|shure|microphone/i, avoid: /logo|person|people|man|woman|girl|boy|singer|concert|crowd|podcast|radio|studio condenser/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

@@ -1,0 +1,52 @@
+{
+  "nome": "AKG P5S",
+  "meli": "https://meli.la/2eb1yVD",
+  "preco": 270,
+  "precoEm": "2026-11-28",
+  "categoria": "microfone",
+  "historico": [
+    {
+      "data": "2026-11-28",
+      "preco": 270
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 565,
+  "ficha": [
+    [
+      "Marca",
+      "AKG"
+    ],
+    [
+      "Modelo",
+      "P5 S"
+    ],
+    [
+      "Tipo",
+      "Dinâmico, de mão"
+    ],
+    [
+      "Captação",
+      "Supercardioide"
+    ],
+    [
+      "Conector",
+      "XLR"
+    ],
+    [
+      "Resposta",
+      "40 Hz a 20 kHz"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-11-28",
+    "antes": 413,
+    "off": 34,
+    "pix": true,
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/microfone-akg-p5s-supercardioide-profissional-para-voz/p/MLB22231418"
+  },
+  "imagemAlt": "AKG P5S",
+  "imagem": "/images/produtos/akg-p5s.webp"
+}
