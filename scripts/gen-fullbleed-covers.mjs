@@ -293,6 +293,9 @@ const MAP = {
   'melhor-pedal-de-sustain': { kicker: 'TECLADO · ACESSÓRIO', l1: 'PEDAL DE', l2: 'SUSTAIN', q: 'sustain pedal keyboard', prefer: /sustain|pedal/i, avoid: /logo|person|people|man|woman|girl|boy|concert|bicycle|car|guitar|organ pedalboard|harp/i },
   'melhor-estante-de-partitura': { kicker: 'ACESSÓRIO · GUIA 2026', l1: 'ESTANTE DE', l2: 'PARTITURA', q: 'music stand', prefer: /music stand|notenständer|stand/i, avoid: /folded|logo|person|people|man|woman|girl|boy|orchestra|concert|choir|painting|church|lectern|pulpit/i },
   'melhor-microfone-para-cantar': { kicker: 'MICROFONE · VOZ', l1: 'MICROFONE', l2: 'PARA CANTAR', q: 'Shure SM58 microphone', prefer: /sm58|shure|microphone/i, avoid: /logo|person|people|man|woman|girl|boy|singer|concert|crowd|podcast|radio|studio condenser/i },
+  // Lote 2026-11-29
+  'melhor-banjo-para-iniciante': { kicker: 'SAMBA · PAGODE', l1: 'BANJO', l2: 'PARA INICIANTE', q: 'banjo cavaquinho', prefer: /banjo/i, avoid: /logo|person|people|man|woman|girl|boy|player|band|concert|painting|stamp|museum|5.?string|bluegrass/i },
+  'melhor-violoncelo-para-iniciante': { kicker: 'CORDAS · GUIA 2026', l1: 'VIOLONCELO', l2: 'PARA INICIANTE', q: 'cello instrument', prefer: /cello|violoncello/i, avoid: /logo|person|people|man|woman|girl|boy|player|orchestra|concert|quartet|painting|statue|stamp|museum|electric/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

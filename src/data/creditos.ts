@@ -2621,4 +2621,18 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/3731074",
   },
+  {
+    descricao: "Musikalia Banjo bottom (post: melhor-banjo-para-iniciante)",
+    autor: "Lardyfatboy",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/76424890",
+  },
+  {
+    descricao: "Cello bridge (post: melhor-violoncelo-para-iniciante)",
+    autor: "Turidoth",
+    licenca: "CC BY-SA 2.5",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/2.5",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/248564",
+  },
 ];
