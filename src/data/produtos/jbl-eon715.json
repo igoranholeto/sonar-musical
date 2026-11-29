@@ -1,8 +1,8 @@
 {
   "nome": "Caixa ativa JBL EON715 (15\", 650 W)",
   "meli": "https://meli.la/2dadUet",
-  "preco": 4398,
-  "precoEm": "2026-11-28",
+  "preco": 4123,
+  "precoEm": "2026-11-29",
   "categoria": "estudio",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-28",
       "preco": 4398
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 4123
     }
   ],
   "nota": 4.7,
@@ -65,9 +69,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "antes": 5499,
-    "off": 20,
-    "parcelas": "12x R$ 422,72",
+    "antes": 4636,
+    "off": 11,
+    "parcelas": "10x R$ 412,32 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-jbl-eon-715-650-wrms-com-bluetooth-e-cor-preto/p/MLB44464123"
   },

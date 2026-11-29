@@ -1,8 +1,8 @@
 {
   "nome": "Ernie Ball Regular Slinky 10-46",
   "meli": "https://meli.la/19yw1RA",
-  "preco": 61,
-  "precoEm": "2026-11-28",
+  "preco": 79,
+  "precoEm": "2026-11-29",
   "categoria": "cordas",
   "imagem": "/images/produtos/ernie-ball-regular-slinky-10-46.webp",
   "imagemAlt": "Ernie Ball Regular Slinky 10–46",
@@ -30,6 +30,10 @@
     {
       "data": "2026-11-02",
       "preco": 61
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 79
     }
   ],
   "nota": 4.9,
@@ -37,8 +41,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 79,
-    "off": 22,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-ernie-ball-guitarra-regular-slink-010/up/MLBU1404990252"
   },

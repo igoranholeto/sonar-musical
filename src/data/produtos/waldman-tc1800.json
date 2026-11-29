@@ -1,8 +1,8 @@
 {
   "nome": "Caixa ativa Waldman TC-1800 DSP (15\", 450 W)",
   "meli": "https://meli.la/2MsWLJS",
-  "preco": 2043,
-  "precoEm": "2026-11-28",
+  "preco": 2299,
+  "precoEm": "2026-11-29",
   "categoria": "estudio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-28",
       "preco": 2043
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 2299
     }
   ],
   "nota": 4.9,
@@ -58,8 +62,8 @@
     "status": "ativo",
     "desde": "2026-11-26",
     "antes": 3208,
-    "off": 36,
-    "parcelas": "12x R$ 196,38",
+    "off": 28,
+    "parcelas": "12x R$ 221,06",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-waldman-tc1800-dsp-ativo-15-pol-450w-preto/p/MLB39971180"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Canário nylon (5 jogos)",
   "meli": "https://meli.la/2eEXKEB",
-  "preco": 91,
-  "precoEm": "2026-11-28",
+  "preco": 96,
+  "precoEm": "2026-11-29",
   "categoria": "cordas",
   "historico": [
     {
@@ -40,14 +40,17 @@
     {
       "data": "2026-11-25",
       "preco": 91
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 96
     }
   ],
   "imagemAlt": "Giannini Canário nylon (5 jogos)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 104,
-    "off": 12,
+    "parcelas": "3x R$ 31,83 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-violao-nylon-medio-giannini-canario-5-jogos/p/MLB29382305"
   },

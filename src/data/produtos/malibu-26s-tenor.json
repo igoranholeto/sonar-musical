@@ -1,8 +1,8 @@
 {
   "nome": "Malibu 26S Tenor",
   "meli": "https://meli.la/2Gn38QD",
-  "preco": 242,
-  "precoEm": "2026-11-28",
+  "preco": 230,
+  "precoEm": "2026-11-29",
   "categoria": "ukulele",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-11-28",
       "preco": 242
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 230
     }
   ],
   "imagemAlt": "Malibu 26S Tenor",
@@ -27,7 +31,9 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 281,
-    "off": 13,
+    "off": 18,
+    "pix": true,
+    "cartao": 242,
     "parcelas": "6x R$ 40,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-malibu-tenor-26s-sapele-natural-com-capa/p/MLB61385751"

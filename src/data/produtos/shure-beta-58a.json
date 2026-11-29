@@ -1,8 +1,8 @@
 {
   "nome": "Shure Beta 58A",
   "meli": "https://meli.la/2xbTDKZ",
-  "preco": 1002,
-  "precoEm": "2026-11-28",
+  "preco": 978,
+  "precoEm": "2026-11-29",
   "categoria": "microfone",
   "historico": [
     {
@@ -32,13 +32,19 @@
     {
       "data": "2026-11-28",
       "preco": 1002
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 978
     }
   ],
   "imagemAlt": "Shure Beta 58A",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "10x R$ 100,20 sem juros",
+    "antes": 2462,
+    "off": 60,
+    "parcelas": "10x R$ 97,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-vocal-dinamico-super-cardioide-beta-58a-shure-cor-cinza/p/MLB38728418"
   },

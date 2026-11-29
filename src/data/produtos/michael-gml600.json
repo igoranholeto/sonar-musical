@@ -1,8 +1,8 @@
 {
   "nome": "Michael GML600 Les Paul",
   "meli": "https://meli.la/32bS9es",
-  "preco": 1827,
-  "precoEm": "2026-11-28",
+  "preco": 1788,
+  "precoEm": "2026-11-29",
   "categoria": "guitarra",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-11-28",
       "preco": 1827
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 1788
     }
   ],
   "imagemAlt": "Michael GML600 Les Paul",
@@ -44,7 +48,7 @@
     "status": "ativo",
     "desde": "2026-11-26",
     "antes": 2090,
-    "off": 12,
+    "off": 14,
     "pix": true,
     "cartao": 1943,
     "parcelas": "10x R$ 194,37 sem juros",

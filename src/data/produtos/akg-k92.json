@@ -1,8 +1,8 @@
 {
   "nome": "AKG K92",
   "meli": "https://meli.la/2AvjgTR",
-  "preco": 340,
-  "precoEm": "2026-11-28",
+  "preco": 370,
+  "precoEm": "2026-11-29",
   "categoria": "fone",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-11-28",
       "preco": 340
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 370
     }
   ],
   "imagemAlt": "AKG K92",
@@ -55,8 +59,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 500,
-    "off": 31,
-    "pix": true,
+    "off": 26,
+    "parcelas": "12x R$ 36,19",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-over-ear-akg-k92-matte-black/p/MLB9716495"
   },

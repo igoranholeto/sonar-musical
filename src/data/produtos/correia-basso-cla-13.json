@@ -1,13 +1,17 @@
 {
   "nome": "Correia Basso CLA 13 (acolchoada)",
   "meli": "https://meli.la/13u5LSK",
-  "preco": 73,
-  "precoEm": "2026-11-28",
+  "preco": 79,
+  "precoEm": "2026-11-29",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-27",
       "preco": 73
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 79
     }
   ],
   "nota": 4.9,
@@ -37,8 +41,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 81,
-    "off": 10,
+    "parcelas": "3x R$ 26,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/correia-basso-cla-13-para-guitarra-violao-e-baixo-sintetico-liso-preta-ajustavel-e-confortavel/p/MLB25877163"
   },

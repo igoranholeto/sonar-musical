@@ -1,8 +1,8 @@
 {
   "nome": "Revas KB-330 (by Roland)",
   "meli": "https://meli.la/13im2eS",
-  "preco": 1099,
-  "precoEm": "2026-11-28",
+  "preco": 945,
+  "precoEm": "2026-11-29",
   "categoria": "teclado",
   "historico": [
     {
@@ -36,13 +36,21 @@
     {
       "data": "2026-11-28",
       "preco": 1099
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 945
     }
   ],
   "imagemAlt": "Revas KB-330 (by Roland)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "10x R$ 109,90 sem juros",
+    "antes": 1112,
+    "off": 15,
+    "pix": true,
+    "cartao": 1112,
+    "parcelas": "10x R$ 111,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-roland-revas-kb-330-capa-preto/p/MLB65324416"
   },

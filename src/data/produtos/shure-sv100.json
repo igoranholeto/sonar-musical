@@ -1,8 +1,8 @@
 {
   "nome": "Shure SV100",
   "meli": "https://meli.la/1tydZZj",
-  "preco": 160,
-  "precoEm": "2026-11-28",
+  "preco": 136,
+  "precoEm": "2026-11-29",
   "categoria": "microfone",
   "historico": [
     {
@@ -52,12 +52,19 @@
     {
       "data": "2026-11-28",
       "preco": 160
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 136
     }
   ],
   "imagemAlt": "Shure SV100",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 160,
+    "off": 15,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-shure-sv100/p/MLB22441900"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Behringer U-Phoria UMC204HD",
   "meli": "https://meli.la/1NM4Rto",
-  "preco": 966,
-  "precoEm": "2026-11-28",
+  "preco": 861,
+  "precoEm": "2026-11-29",
   "categoria": "interface",
   "historico": [
     {
@@ -56,15 +56,19 @@
     {
       "data": "2026-11-28",
       "preco": 966
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 861
     }
   ],
   "imagemAlt": "Behringer U-Phoria UMC204HD",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 1365,
-    "off": 29,
-    "parcelas": "12x R$ 93,77",
+    "antes": 1655,
+    "off": 48,
+    "parcelas": "10x R$ 86,06 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-u-phoria-umc204hd-cor-preta-behringer/p/MLB24474693"
   },

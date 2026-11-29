@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Start N-14",
   "meli": "https://meli.la/2qJ4A17",
-  "preco": 386,
-  "precoEm": "2026-11-28",
+  "preco": 408,
+  "precoEm": "2026-11-29",
   "categoria": "violao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-28",
       "preco": 386
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 408
     }
   ],
   "imagemAlt": "Giannini Start N-14",
@@ -36,7 +40,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 444,
-    "off": 13,
+    "off": 8,
     "pix": true,
     "cartao": 444,
     "parcelas": "8x R$ 55,50 sem juros",

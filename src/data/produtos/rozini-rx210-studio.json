@@ -1,8 +1,8 @@
 {
   "nome": "Rozini Studio RX210 (nylon)",
   "meli": "https://meli.la/2r3bDt9",
-  "preco": 1330,
-  "precoEm": "2026-11-28",
+  "preco": 1276,
+  "precoEm": "2026-11-29",
   "categoria": "violao",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-11-27",
       "preco": 1330
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 1276
     }
   ],
   "nota": 4.7,
@@ -81,7 +85,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 129,11",
+    "antes": 1344,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-rozini-rx210acflp-para-destros-natural-pau-ferro-fosco/p/MLB16044339"
   },

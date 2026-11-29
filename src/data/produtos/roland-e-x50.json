@@ -1,8 +1,8 @@
 {
   "nome": "Roland E-X50",
   "meli": "https://meli.la/11GU7RF",
-  "preco": 2770,
-  "precoEm": "2026-11-28",
+  "preco": 2755,
+  "precoEm": "2026-11-29",
   "categoria": "teclado",
   "historico": [
     {
@@ -36,13 +36,19 @@
     {
       "data": "2026-11-28",
       "preco": 2770
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 2755
     }
   ],
   "imagemAlt": "Roland E-X50",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "10x R$ 277 sem juros",
+    "antes": 3529,
+    "off": 21,
+    "parcelas": "12x R$ 264,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-roland-arranjador-e-x50-61-teclas-usb-com-fonte-ex50-cor-preto/p/MLB21017160"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg STS100",
   "meli": "https://meli.la/2iXzRWa",
-  "preco": 749,
-  "precoEm": "2026-11-28",
+  "preco": 725,
+  "precoEm": "2026-11-29",
   "categoria": "guitarra",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-11-28",
       "preco": 749
+    },
+    {
+      "data": "2026-11-29",
+      "preco": 725
     }
   ],
   "imagem": "/images/produtos/strinberg-sts100.webp",
@@ -73,7 +77,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 74,90 sem juros",
+    "parcelas": "12x R$ 70,11",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-strinberg-sts100-stratocaster-tilia-cherry-burst/p/MLB17453032"
   },
