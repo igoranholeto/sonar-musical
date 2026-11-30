@@ -296,6 +296,17 @@ const MAP = {
   // Lote 2026-11-29
   'melhor-banjo-para-iniciante': { kicker: 'SAMBA · PAGODE', l1: 'BANJO', l2: 'PARA INICIANTE', q: 'banjo cavaquinho', prefer: /banjo/i, avoid: /logo|person|people|man|woman|girl|boy|player|band|concert|painting|stamp|museum|5.?string|bluegrass/i },
   'melhor-violoncelo-para-iniciante': { kicker: 'CORDAS · GUIA 2026', l1: 'VIOLONCELO', l2: 'PARA INICIANTE', q: 'cello instrument', prefer: /cello|violoncello/i, avoid: /logo|person|people|man|woman|girl|boy|player|orchestra|concert|quartet|painting|statue|stamp|museum|electric/i },
+  // Lote 2026-11-30
+  'melhor-escaleta': { kicker: 'SOPRO · GUIA 2026', l1: 'ESCALETA', l2: '32 E 37 TECLAS', q: 'melodica', prefer: /melodica|pianica|melodion/i, avoid: /logo|person|people|man|woman|girl|boy|player|band|concert|painting|stamp|museum|festival/i },
+  'melhor-pedestal-de-microfone': { kicker: 'ÁUDIO · GUIA 2026', l1: 'PEDESTAL', l2: 'DE MICROFONE', q: 'microphone on stand', prefer: /micro/i, avoid: /logo|person|people|man|woman|girl|boy|singer|band|concert|politic|speech|press|conference|painting|musician|perform|tent|player|question|room|office|podcast|desk|wikimania/i },
+  'melhor-metronomo': { kicker: 'ESTUDO · GUIA 2026', l1: 'METRÔNOMO', l2: 'DIGITAL OU PÊNDULO', q: 'metronome', prefer: /metronom/i, avoid: /logo|person|people|man|woman|girl|boy|painting|stamp|museum|diagram|svg|animation/i },
+  'melhor-bag-para-guitarra': { kicker: 'GUITARRA · ACESSÓRIOS', l1: 'BAG', l2: 'PARA GUITARRA', q: 'guitar gig bag', prefer: /gig.?bag/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum/i },
+  'melhor-atabaque': { kicker: 'PERCUSSÃO · GUIA 2026', l1: 'ATABAQUE', l2: 'COURO E MADEIRA', q: 'atabaque', prefer: /atabaque|conga|drum/i, avoid: /logo|person|people|man|woman|girl|boy|painting|stamp|statue|festival|ritual|ceremony|religio/i },
+  'melhor-surdo': { kicker: 'SAMBA · PAGODE', l1: 'SURDO', l2: 'PARA PAGODE', q: 'surdo', prefer: /surdo/i, avoid: /logo|person|people|man|woman|girl|boy|painting|stamp|parade|carnival|desfile|dancer|mailloche|mallet|stick|baqueta/i },
+  'melhor-repique-de-mao': { kicker: 'SAMBA · PAGODE', l1: 'REPIQUE', l2: 'DE MÃO', q: 'repinique drum', prefer: /repique|repinique|samba/i, avoid: /logo|person|people|man|woman|girl|boy|painting|stamp|parade|carnival|dancer/i },
+  'melhor-prato-de-bateria': { kicker: 'BATERIA · GUIA 2026', l1: 'PRATOS', l2: 'DE BATERIA', q: 'crash cymbal', prefer: /cymbal/i, avoid: /logo|person|people|man|woman|girl|boy|drummer|band|concert|painting|stamp|museum|ancient|antique|stand|mechanism|tilt|clutch|pedal/i },
+  'melhor-baixolao': { kicker: 'BAIXO · GUIA 2026', l1: 'BAIXOLÃO', l2: '4 E 5 CORDAS', q: 'acoustic bass guitar', prefer: /acoustic.?bass|bass/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|electric|double.?bass|upright|contrabass/i },
+  'melhor-microfone-para-violao': { kicker: 'GRAVAÇÃO · GUIA 2026', l1: 'MICROFONE', l2: 'PARA VIOLÃO', q: 'microphone acoustic guitar recording', prefer: /micro|guitar/i, avoid: /logo|person|people|man|woman|girl|boy|singer|band|concert|painting|stamp|politic|speech/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).
