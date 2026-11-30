@@ -1,8 +1,8 @@
 {
   "nome": "Squier Classic Vibe '60s Stratocaster",
   "meli": "https://meli.la/2Zao8tQ",
-  "preco": 4499,
-  "precoEm": "2026-11-29",
+  "preco": 4599,
+  "precoEm": "2026-11-30",
   "categoria": "guitarra",
   "imagem": "/images/produtos/squier-classic-vibe-60s-stratocaster.webp",
   "imagemAlt": "Squier Classic Vibe '60s Stratocaster",
@@ -82,12 +82,16 @@
     {
       "data": "2026-11-29",
       "preco": 4499
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 4599
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 432,43",
+    "parcelas": "12x R$ 442,04",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-classic-vibe-stratocaster-60s-de-nato-candy-apple-red-brilhante-com-diapasao-de-figueira-benjamim/p/MLB18509125"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Clarinete Yamaha YCL-255",
   "meli": "https://meli.la/2CQHrMU",
-  "preco": 5331,
-  "precoEm": "2026-11-29",
+  "preco": 4798,
+  "precoEm": "2026-11-30",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 5331
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 4798
     }
   ],
   "nota": 4.7,
@@ -41,7 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "12x R$ 512,46",
+    "parcelas": "10x R$ 479,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-yamaha-ycl-255-id/p/MLB29696376"
   },

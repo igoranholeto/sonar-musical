@@ -1,8 +1,8 @@
 {
   "nome": "Monitor Kolt MK1200R (par)",
   "meli": "https://meli.la/2iMiCU1",
-  "preco": 733,
-  "precoEm": "2026-11-29",
+  "preco": 715,
+  "precoEm": "2026-11-30",
   "categoria": "estudio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-11-29",
       "preco": 733
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 715
     }
   ],
   "nota": 4.8,
@@ -61,7 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "12x R$ 70,88",
+    "parcelas": "12x R$ 69,13",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/monitor-de-referencia-mk1200r-kolt-2x18w/p/MLB22575880"
   },

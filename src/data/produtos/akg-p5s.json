@@ -1,8 +1,8 @@
 {
   "nome": "AKG P5S",
   "meli": "https://meli.la/2eb1yVD",
-  "preco": 306,
-  "precoEm": "2026-11-29",
+  "preco": 272,
+  "precoEm": "2026-11-30",
   "categoria": "microfone",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-29",
       "preco": 306
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 272
     }
   ],
   "nota": 4.9,
@@ -46,8 +50,8 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 413,
-    "off": 26,
-    "parcelas": "12x R$ 29,89",
+    "off": 34,
+    "parcelas": "12x R$ 26,61",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-akg-p5s-supercardioide-profissional-para-voz/p/MLB22231418"
   },

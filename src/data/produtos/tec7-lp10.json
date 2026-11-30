@@ -1,8 +1,8 @@
 {
   "nome": "TEC7 LP 10 (microfone para pandeiro)",
   "meli": "https://meli.la/2U71UK3",
-  "preco": 170,
-  "precoEm": "2026-11-29",
+  "preco": 200,
+  "precoEm": "2026-11-30",
   "categoria": "microfone",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-27",
       "preco": 170
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 200
     }
   ],
   "nota": 5,
@@ -55,9 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "antes": 200,
-    "off": 15,
-    "parcelas": "5x R$ 33,98 sem juros",
+    "parcelas": "6x R$ 33,32 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-para-pandeiro-reco-nao-usa-phantom/up/MLBU1089602689"
   }

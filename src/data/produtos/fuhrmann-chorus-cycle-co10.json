@@ -1,8 +1,8 @@
 {
   "nome": "Fuhrmann Chorus Cycle CO10",
   "meli": "https://meli.la/2Ei8mLk",
-  "preco": 380,
-  "precoEm": "2026-11-29",
+  "preco": 352,
+  "precoEm": "2026-11-30",
   "categoria": "pedal",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-11-29",
       "preco": 380
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 352
     }
   ],
   "imagem": "/images/produtos/fuhrmann-chorus-cycle-co10.webp",
@@ -39,8 +43,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 477,
-    "off": 20,
+    "antes": 499,
+    "off": 29,
+    "pix": true,
+    "cartao": 380,
     "parcelas": "7x R$ 54,29 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeitos-fuhrmann-chorus-cycle-co10-cor-azul/p/MLB24562858"

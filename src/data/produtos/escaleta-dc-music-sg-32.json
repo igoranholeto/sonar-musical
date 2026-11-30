@@ -1,8 +1,8 @@
 {
   "nome": "Escaleta DC Music SG-32",
   "meli": "https://meli.la/2JU9rcB",
-  "preco": 69,
-  "precoEm": "2026-11-29",
+  "preco": 57,
+  "precoEm": "2026-11-30",
   "categoria": "sopro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-15",
       "preco": 69
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 57
     }
   ],
   "imagemAlt": "Escaleta DC Music SG-32",
@@ -23,7 +27,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 179,
-    "off": 61,
+    "off": 67,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/escaleta-melodica-32-teclas-sg-32-preta-com-capa-e-acessorios-preto-dc-music/p/MLB66759522"
   },

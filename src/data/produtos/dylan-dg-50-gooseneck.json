@@ -1,8 +1,8 @@
 {
   "nome": "Microfone Dylan DG-50 Gooseneck (púlpito)",
   "meli": "https://meli.la/1sq1ZJZ",
-  "preco": 258,
-  "precoEm": "2026-11-29",
+  "preco": 272,
+  "precoEm": "2026-11-30",
   "categoria": "microfone",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-28",
       "preco": 258
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 272
     }
   ],
   "imagem": "/images/produtos/dylan-dg-50-gooseneck.webp",
@@ -23,7 +27,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "parcelas": "6x R$ 42,98 sem juros",
+    "parcelas": "12x R$ 26,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-dylan-dg-50-gooseneck-haste-60cm-igreja-pulpito-cor-preto/p/MLB37155211"
   },

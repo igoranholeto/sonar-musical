@@ -1,8 +1,8 @@
 {
   "nome": "Waldman ST-211",
   "meli": "https://meli.la/2QpgbFx",
-  "preco": 894,
-  "precoEm": "2026-11-29",
+  "preco": 899,
+  "precoEm": "2026-11-30",
   "categoria": "guitarra",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-11-28",
       "preco": 894
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 899
     }
   ],
   "imagem": "/images/produtos/waldman-st-211.webp",
@@ -27,7 +31,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 89,40 sem juros",
+    "parcelas": "10x R$ 89,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-waldman-st-211-retro-british-basswood-2023/p/MLB35271942"
   },

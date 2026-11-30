@@ -1,8 +1,8 @@
 {
   "nome": "Correia de couro Basso VT SL 82",
   "meli": "https://meli.la/1TXbpb9",
-  "preco": 69,
-  "precoEm": "2026-11-29",
+  "preco": 107,
+  "precoEm": "2026-11-30",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-25",
       "preco": 69
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 107
     }
   ],
   "imagemAlt": "Correia de couro Basso VT SL 82",
@@ -69,8 +73,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "antes": 79,
-    "off": 12,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/correia-alca-violao-guitarra-baixo-basso-vt-sl-82-couro/p/MLB82639487"
   }

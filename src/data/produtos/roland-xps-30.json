@@ -1,13 +1,17 @@
 {
   "nome": "Roland XPS-30",
   "meli": "https://meli.la/2vrDuke",
-  "preco": 4784,
-  "precoEm": "2026-11-29",
+  "preco": 4923,
+  "precoEm": "2026-11-30",
   "categoria": "teclado",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 4784
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 4923
     }
   ],
   "nota": 4.9,
@@ -45,9 +49,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 5216,
-    "off": 8,
-    "parcelas": "12x R$ 459,82",
+    "antes": 6838,
+    "off": 28,
+    "parcelas": "12x R$ 473,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-sintetizador-roland-61-teclas-xps30-rd-vermelho/p/MLB37742080"
   },

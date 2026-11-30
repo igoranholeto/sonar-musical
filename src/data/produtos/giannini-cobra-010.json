@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Cobra .010",
   "meli": "https://meli.la/2yLHcWG",
-  "preco": 28,
-  "precoEm": "2026-11-29",
+  "preco": 31,
+  "precoEm": "2026-11-30",
   "categoria": "cordas",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-11-28",
       "preco": 28
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 31
     }
   ],
   "imagem": "/images/produtos/giannini-cobra-010.webp",
@@ -39,6 +43,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
+    "antes": 38,
+    "off": 19,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-para-violao-aco-giannini-cobra-bronze-8515-geefle-010-050/p/MLB21419345"
   },

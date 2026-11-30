@@ -1,8 +1,8 @@
 {
   "nome": "Captadores Fender Tex-Mex Strat (set com 3)",
   "meli": "https://meli.la/29mz4f9",
-  "preco": 932,
-  "precoEm": "2026-11-29",
+  "preco": 981,
+  "precoEm": "2026-11-30",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -30,9 +30,7 @@
     "status": "ativo",
     "desde": "2026-11-26",
     "antes": 1054,
-    "off": 11,
-    "pix": true,
-    "cartao": 981,
+    "off": 7,
     "parcelas": "10x R$ 98,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-de-captadores-fender-tex-mex-strat-pickup-set/p/MLB28608902"
@@ -41,6 +39,10 @@
     {
       "data": "2026-11-26",
       "preco": 932
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 981
     }
   ],
   "imagem": "/images/produtos/captadores-fender-tex-mex-strat.webp",

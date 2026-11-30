@@ -1,13 +1,17 @@
 {
   "nome": "Banjo Marquês BAJ-93CTEL (elétrico passivo, aro envelhecido)",
   "meli": "https://meli.la/2Xwoa2S",
-  "preco": 1929,
-  "precoEm": "2026-11-29",
+  "preco": 2040,
+  "precoEm": "2026-11-30",
   "categoria": "cavaquinho",
   "historico": [
     {
       "data": "2026-11-29",
       "preco": 1929
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 2040
     }
   ],
   "nota": 4.9,
@@ -57,9 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "antes": 2199,
-    "off": 12,
-    "parcelas": "10x R$ 192,90 sem juros",
+    "parcelas": "10x R$ 204 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banjo-eletrico-passivo-4-cordas-marques-baj-93ctel-aro-envelhecido-rosewood/p/MLB28001991"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Sonic Deluxe Les Paul Gold Top",
   "meli": "https://meli.la/1Uy73GY",
-  "preco": 1357,
-  "precoEm": "2026-11-29",
+  "preco": 1497,
+  "precoEm": "2026-11-30",
   "categoria": "guitarra",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-11-29",
       "preco": 1357
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 1497
     }
   ],
   "imagemAlt": "Giannini Sonic Deluxe Les Paul Gold Top",
@@ -63,8 +67,8 @@
     "status": "ativo",
     "desde": "2026-11-13",
     "antes": 1732,
-    "off": 21,
-    "pix": true,
+    "off": 13,
+    "parcelas": "12x R$ 145,41",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-giannini-sonic-deluxe-les-paul-gold-top-6-cordas/p/MLB62550254"
   },

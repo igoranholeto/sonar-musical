@@ -1,8 +1,8 @@
 {
   "nome": "Joyo Vintage Overdrive JF-01",
   "meli": "https://meli.la/1Y3kQzW",
-  "preco": 198,
-  "precoEm": "2026-11-29",
+  "preco": 168,
+  "precoEm": "2026-11-30",
   "categoria": "pedal",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-11-29",
       "preco": 198
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 168
     }
   ],
   "nota": 4.7,
@@ -58,8 +62,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 290,
-    "off": 31,
-    "parcelas": "12x R$ 19,59",
+    "off": 41,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-overdrive-joyo-vintage-jf-01-para-guitarra-eletrica-verde/p/MLB17456392"
   },

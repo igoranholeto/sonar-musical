@@ -1,13 +1,17 @@
 {
   "nome": "Clarinete Michael WCLM51 (18 chaves)",
   "meli": "https://meli.la/2dbdWTa",
-  "preco": 874,
-  "precoEm": "2026-11-29",
+  "preco": 951,
+  "precoEm": "2026-11-30",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 874
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 951
     }
   ],
   "nota": 4.5,
@@ -42,8 +46,8 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 1099,
-    "off": 20,
-    "pix": true,
+    "off": 13,
+    "parcelas": "12x R$ 92,27",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-sib-michael-wclm51-18-chaves-bakelite-acessorios/p/MLB51048182"
   },

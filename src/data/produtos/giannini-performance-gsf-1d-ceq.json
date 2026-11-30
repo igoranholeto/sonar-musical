@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Performance GSF-1D CEQ",
   "meli": "https://meli.la/1uXeLXQ",
-  "preco": 684,
-  "precoEm": "2026-11-29",
+  "preco": 657,
+  "precoEm": "2026-11-30",
   "categoria": "violao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-11-28",
       "preco": 684
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 657
     }
   ],
   "imagem": "/images/produtos/giannini-performance-gsf-1d-ceq.webp",
@@ -58,8 +62,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1000,
-    "off": 31,
-    "parcelas": "10x R$ 68,43 sem juros",
+    "off": 34,
+    "parcelas": "12x R$ 63,50",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-giannini-performance-gsf-1d-ceq-natural/p/MLB16023220"
   },

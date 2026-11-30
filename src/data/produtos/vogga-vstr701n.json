@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Vogga VSTR701N (laqueado)",
   "meli": "https://meli.la/1tST1TW",
-  "preco": 880,
-  "precoEm": "2026-11-29",
+  "preco": 1029,
+  "precoEm": "2026-11-30",
   "categoria": "sopro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-29",
       "preco": 880
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 1029
     }
   ],
   "nota": 4.9,
@@ -45,9 +49,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 1396,
-    "off": 36,
-    "parcelas": "12x R$ 85,10",
+    "antes": 1470,
+    "off": 30,
+    "parcelas": "10x R$ 102,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-vogga-vstr701n-laqueado/p/MLB35445020"
   },

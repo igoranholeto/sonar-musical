@@ -1,8 +1,8 @@
 {
   "nome": "Tagima TG-520",
   "meli": "https://meli.la/1ZNumdY",
-  "preco": 869,
-  "precoEm": "2026-11-29",
+  "preco": 876,
+  "precoEm": "2026-11-30",
   "categoria": "guitarra",
   "historico": [
     {
@@ -32,13 +32,17 @@
     {
       "data": "2026-11-28",
       "preco": 869
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 876
     }
   ],
   "imagemAlt": "Tagima TG-520",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 84,03",
+    "parcelas": "12x R$ 84,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-stratocaster-tw-series-tg-520-vermelha-22-trastes/p/MLB17473264"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Behringer U-Phoria UMC202HD",
   "meli": "https://meli.la/2bHyo9d",
-  "preco": 893,
-  "precoEm": "2026-11-29",
+  "preco": 812,
+  "precoEm": "2026-11-30",
   "categoria": "interface",
   "historico": [
     {
@@ -52,15 +52,17 @@
     {
       "data": "2026-11-29",
       "preco": 893
+    },
+    {
+      "data": "2026-11-30",
+      "preco": 812
     }
   ],
   "imagemAlt": "Behringer U-Phoria UMC202HD",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 959,
-    "off": 6,
-    "parcelas": "10x R$ 89,30 sem juros",
+    "parcelas": "10x R$ 81,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-usb-behringer-u-phoria-umc202hd-cor-preta/p/MLB24547439"
   },
