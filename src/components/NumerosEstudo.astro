@@ -1,0 +1,23 @@
+---
+// Faixa de números-chave de um estudo (valor grande + explicação curta).
+interface Props {
+  itens: { valor: string; rotulo: string }[];
+}
+const { itens } = Astro.props;
+---
+
+<div class="ne not-prose">
+  {itens.map((i) => (
+    <div class="ne__item">
+      <div class="ne__valor">{i.valor}</div>
+      <div class="ne__rotulo">{i.rotulo}</div>
+    </div>
+  ))}
+</div>
+
+<style>
+  .ne { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; margin: 1.75rem 0; }
+  .ne__item { border: 1px solid var(--color-border); border-radius: 12px; padding: 1rem; background: var(--color-card); }
+  .ne__valor { font-size: 1.9rem; font-weight: 800; line-height: 1.1; color: var(--color-brand); }
+  .ne__rotulo { margin-top: 0.35rem; font-size: 0.85rem; line-height: 1.35; color: var(--color-muted); }
+</style>

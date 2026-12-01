@@ -1,0 +1,42 @@
+---
+// Gráfico de estudo (SVG gerado por src/utils/graficos-bf.mjs) com legenda, fonte e link
+// para o PNG pronto para a imprensa. As classes g-* ganham as cores do tema aqui.
+interface Props {
+  svg: string;
+  titulo: string;
+  legenda?: string;
+  png?: string;
+}
+const { svg, titulo, legenda, png } = Astro.props;
+---
+
+<figure class="ge not-prose">
+  <figcaption class="ge__titulo">{titulo}</figcaption>
+  <div class="ge__svg" set:html={svg} />
+  <p class="ge__rodape">
+    {legenda && <span>{legenda} </span>}
+    <span>Fonte: Sonar Musical.</span>
+    {png && <a href={png} download>Baixar em PNG</a>}
+  </p>
+</figure>
+
+<style>
+  .ge { margin: 2rem 0; padding: 1.25rem 1.25rem 1rem; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-card); }
+  .ge__titulo { font-weight: 700; font-size: 1.05rem; color: var(--color-foreground); margin-bottom: 0.75rem; }
+  .ge__svg :global(svg) { display: block; width: 100%; height: auto; overflow: visible; }
+  .ge p.ge__rodape { margin: 0.75rem 0 0 !important; font-size: 0.8rem !important; line-height: 1.45 !important; color: var(--color-subtle) !important; display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; }
+  .ge__rodape a { color: var(--color-brand); font-weight: 600; text-decoration: underline; }
+  .ge__svg :global(.g-texto) { fill: var(--color-foreground); }
+  .ge__svg :global(.g-sub) { fill: var(--color-subtle); }
+  .ge__svg :global(.g-grade) { stroke: var(--color-border); }
+  .ge__svg :global(.g-marca) { fill: var(--color-brand); }
+  .ge__svg :global(.g-neutro) { fill: #b4b4bb; }
+  .ge__svg :global(.g-cinza) { fill: #5b5b63; }
+  .ge__svg :global(.g-verde) { fill: #15803d; }
+  .ge__svg :global(.g-linha) { fill: none; stroke: var(--color-brand); }
+  :global(.dark) .ge__svg :global(.g-neutro) { fill: #4a4a52; }
+  :global(.dark) .ge__svg :global(.g-cinza) { fill: #6b6b75; }
+  @media (max-width: 640px) {
+    .ge { padding: 1rem 0.75rem 0.75rem; margin-left: -0.25rem; margin-right: -0.25rem; }
+  }
+</style>

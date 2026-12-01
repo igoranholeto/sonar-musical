@@ -156,6 +156,12 @@ const schema = [
               ...(maiorQueda > 0 ? [{ valor: maiorQueda, prefixo: '-', sufixo: '%', rotulo: 'maior queda que registramos', destaque: true }] : []),
             ]}
       />
+      {!emBlackFriday && ultimaBlackFriday.ano === 2026 && (
+        <a class="bf__estudo" href="/blog/black-friday-2026-instrumentos-desconto-real/">
+          <strong>Levantamento:</strong> na Black Friday 2026, o desconto exibido nos anúncios tinha mediana de 23%; o real foi de 3,2%.
+          <span>Ver o estudo e os dados →</span>
+        </a>
+      )}
       <p class="bf__data">
         Preços conferidos no Mercado Livre em {fmtDataAno(conferidoEm)}. A página é atualizada quando os anúncios mudam.
         {indisponiveis > 0 && ` ${indisponiveis} ${indisponiveis === 1 ? 'produto está esgotado ou fora do ar' : 'produtos estão esgotados ou fora do ar'} e aparece${indisponiveis === 1 ? '' : 'm'} no fim da lista.`}
@@ -284,6 +290,9 @@ const schema = [
   .bf__topo h1 { margin: 8px 0 10px; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.08; font-weight: 900; letter-spacing: -0.02em; max-width: 22ch; }
   .bf__intro { max-width: 70ch; color: var(--color-muted); font-size: 16px; line-height: 1.6; }
   .bf__intro :global(a) { color: var(--color-brand); }
+  .bf__estudo { display: block; margin: 1rem 0 0.5rem; padding: 0.85rem 1rem; border: 1px solid var(--color-brand); border-radius: 12px; color: var(--color-foreground); text-decoration: none; font-size: 15px; line-height: 1.5; }
+  .bf__estudo span { display: block; margin-top: 0.2rem; color: var(--color-brand); font-weight: 700; }
+  .bf__estudo:hover span { text-decoration: underline; }
   .bf__data { font-size: 12px; color: var(--color-subtle); }
 
   .bf__aviso {

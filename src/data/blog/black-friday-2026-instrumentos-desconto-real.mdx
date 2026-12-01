@@ -1,0 +1,216 @@
+---
+title: "Black Friday 2026 de Instrumentos: Desconto Real Foi 3%, Não 23%"
+description: "Acompanhamos o preço de 511 instrumentos no Mercado Livre todo dia em novembro. O anúncio dizia 23% OFF; contra o preço do começo do mês, a queda foi de 3,2%."
+pubDate: 2026-12-01
+category: "Guias de Compra"
+image: "/images/blog/black-friday-2026-instrumentos-desconto-real.png"
+imageAlt: "Capa do levantamento: 23% de desconto exibido no anúncio riscado, ao lado de 3,2% de desconto real"
+tags: ["black friday 2026", "black friday instrumentos", "desconto real black friday", "black friday mercado livre", "preço de instrumento musical", "black friday vale a pena"]
+featured: true
+author: "Igor Silva Anholeto"
+---
+
+import QuickAnswer from '../../components/QuickAnswer.astro';
+import FAQ from '../../components/FAQ.astro';
+import GraficoEstudo from '../../components/GraficoEstudo.astro';
+import NumerosEstudo from '../../components/NumerosEstudo.astro';
+import estudo from '../estudos/black-friday-2026.json';
+import { anunciadoVsReal, indiceDiario, barrasH, colunasDia, empilhada, casoProduto } from '../../utils/graficos-bf.mjs';
+
+export const PNG = '/dados/black-friday-2026';
+
+A Black Friday de 2026 foi a primeira em que o Sonar Musical tinha o preço de centenas de instrumentos anotado dia após dia, desde antes da data. Então dava para responder a pergunta que todo mundo faz na sexta-feira e ninguém consegue checar: **o desconto do anúncio é de verdade?**
+
+Para **511 instrumentos e equipamentos** de áudio à venda no Mercado Livre, conferimos o preço uma vez por dia de 5 a 30 de novembro. Comparamos três coisas: o preço do começo do mês, o preço da semana da Black Friday e o desconto que o próprio anúncio exibia. A resposta curta é que **o anúncio exagerava, em média, sete vezes**. Abaixo estão os números, categoria por categoria, os mitos que os dados derrubam e o que isso muda para quem ainda vai comprar no Natal.
+
+<QuickAnswer pergunta="A Black Friday 2026 teve desconto de verdade em instrumentos musicais?">
+**Pouco, e menos do que os anúncios diziam.** Dos 349 produtos que exibiam "% OFF" no dia da Black Friday (27/11), o desconto anunciado tinha mediana de **23%**; contra o preço que o mesmo anúncio cobrava de 5 a 16 de novembro, a queda real foi de **3,2%**. Em **36%** deles o preço da sexta era igual ou maior que o do começo do mês. Na semana inteira, **28%** dos produtos chegaram a cair 10% ou mais. Cavaquinhos, controladores MIDI e pedaleiras foram as categorias que caíram de verdade; amplificadores e violões quase não mudaram.
+</QuickAnswer>
+
+## A Black Friday dos instrumentos em 5 números
+
+<NumerosEstudo itens={[
+  { valor: `${estudo.anunciado.medianaAnunciado}%`, rotulo: 'desconto mediano exibido no anúncio na sexta (27/11)' },
+  { valor: '3,2%', rotulo: 'desconto real desses mesmos produtos, contra o preço de 05 a 16/11' },
+  { valor: '1 em 4', rotulo: 'produtos estava mais caro na Black Friday do que no começo do mês' },
+  { valor: '54%', rotulo: 'dos menores preços da semana saíram antes da sexta' },
+  { valor: '37%', rotulo: 'dos produtos ficaram mais caros na Cyber Monday do que na sexta' },
+]} />
+
+## Como medimos
+
+Este levantamento usa a coleta automática que alimenta o [histórico de preços da Black Friday](/black-friday/) do site. Os pontos que importam para ler os números:
+
+- **Quais produtos:** 511 itens do nosso catálogo (guitarras, violões, teclados, pedais, baterias, sopros, acessórios e mais), em 23 categorias. São produtos que indicamos nos guias, então a amostra puxa para os modelos populares e bem avaliados, não para o site inteiro do Mercado Livre.
+- **Que preço:** o preço principal que o anúncio mostra, conferido uma vez por dia. Desde meados de novembro, em parte dos anúncios esse preço é o do Pix, que costuma ser menor que o do cartão. Promoções relâmpago que duram poucas horas podem ter escapado.
+- **Preço de antes:** a mediana do preço de cada produto de **5 a 16 de novembro**, antes das pré-vendas da Black November, que começaram no dia 17.
+- **Desconto real:** quanto o preço caiu em relação a esse preço de antes. Calculamos para o dia da Black Friday (27/11) e para o menor preço da semana (23 a 30/11).
+- **Desconto exibido:** o preço riscado e o "% OFF" que o próprio anúncio mostrava na sexta.
+- **Quem ficou de fora:** produtos sem pelo menos dois dias de preço antes do dia 16, produtos cujo link trocou de anúncio no meio do caminho e anúncios que ficaram pausados ou encerrados. Sobraram 511 dos 979 do catálogo.
+
+Os dados completos, com o preço de cada produto em cada dia, estão na página [Black Friday 2026 em dados](/dados/black-friday-2026/), para baixar e conferir.
+
+## Desconto exibido contra desconto real
+
+Este é o resultado principal. Na sexta, **69% dos anúncios** que acompanhamos exibiam algum "% OFF". O desconto mediano anunciado era de **23%**, mas o preço desses produtos estava só **3,2% abaixo** do que o mesmo anúncio cobrava duas semanas antes.
+
+A conta parece estranha até você lembrar de onde vem o preço riscado: ele é um preço "de" que o vendedor informa, não o preço que o produto tinha na semana anterior. Um violão com "de R$ 1.500 por R$ 1.150" pode estar custando R$ 1.150 desde outubro.
+
+<GraficoEstudo
+  titulo="Desconto exibido no anúncio x desconto real, por categoria"
+  svg={anunciadoVsReal(estudo.anuncVsReal).svg}
+  legenda={`Mediana por categoria, entre os ${estudo.anunciado.n} produtos com "% OFF" no anúncio em 27/11. Categorias com pelo menos 8 desses produtos.`}
+  png={`${PNG}/grafico-1-desconto-exibido-x-real.png`}
+/>
+
+Alguns números que saem desse gráfico:
+
+- Em **126 produtos** (36% dos que exibiam desconto), o preço da sexta era **igual ou maior** que o do começo de novembro.
+- Em **111 produtos**, o anúncio prometia 20% ou mais e a queda real ficou **abaixo de 5%**.
+- **Violões** são o caso mais extremo: 22,5% anunciados, 0,8% de queda real. **Acessórios** vêm logo depois, com 32,5% anunciados e 1,5% de queda.
+- Na outra ponta, **cavaquinhos** (12,6% de queda real), **controladores MIDI** (10,1%) e **pedaleiras** (8%) tiveram desconto de verdade, ainda que bem menor que o anunciado.
+
+## O preço médio caiu 2,3% no dia da Black Friday
+
+Se você somar tudo e olhar o preço médio do catálogo, a Black Friday aparece como um vale estreito: o preço sobe um pouco na metade do mês, cai na sexta e volta ao normal no sábado.
+
+<GraficoEstudo
+  titulo="Preço médio dos produtos acompanhados em novembro de 2026"
+  svg={indiceDiario(estudo.indice).svg}
+  legenda="Índice: 100 é o preço de cada produto de 05 a 16/11. Média dos produtos com preço conferido no dia."
+  png={`${PNG}/grafico-2-indice-diario.png`}
+/>
+
+No dia 27, o índice chegou a **97,7**, ou seja, os produtos estavam, em média, 2,3% mais baratos do que no começo do mês. Um dia depois, ele já estava em 99,8, e na Cyber Monday (30/11) fechou em **100,6**, acima do ponto de partida. Repare também na semana do "esquenta", de 17 a 24 de novembro: o índice ficou entre 100 e 100,6. Ou seja, as campanhas de pré-Black Friday não baixaram o preço médio em nada.
+
+## Categoria por categoria: onde caiu de verdade
+
+Olhando a semana inteira (23 a 30/11) e pegando o menor preço de cada produto, **47%** tiveram alguma queda real de 5% ou mais. Só **6,5%** caíram 20% ou mais, que é o desconto que muita gente espera de uma Black Friday.
+
+<GraficoEstudo
+  titulo="Produtos com queda real de 5% ou mais na semana da Black Friday"
+  svg={barrasH(estudo.categorias.map((c) => ({ rotulo: c.rotulo, v: c.caiu5, destaque: c.caiu5 >= 60 })), { titulo: '% dos produtos de cada categoria' }).svg}
+  legenda="Menor preço de 23 a 30/11 contra o preço de 05 a 16/11. Categorias com pelo menos 7 produtos acompanhados."
+  png={`${PNG}/grafico-3-queda-por-categoria.png`}
+/>
+
+<div class="overflow-x-auto">
+<table>
+  <thead>
+    <tr><th>Categoria</th><th>Produtos</th><th>Queda real mediana na semana</th><th>Caíram 5% ou mais</th><th>Mais caros na sexta</th></tr>
+  </thead>
+  <tbody>
+    {estudo.categorias.map((c) => (
+      <tr><td>{c.rotulo}</td><td>{c.n}</td><td>{c.realSemana.toLocaleString('pt-BR')}%</td><td>{c.caiu5.toLocaleString('pt-BR')}%</td><td>{c.maisCaroBF.toLocaleString('pt-BR')}%</td></tr>
+    ))}
+  </tbody>
+</table>
+</div>
+
+O padrão é claro: **instrumento de entrada e equipamento eletrônico de nicho** (cavaquinho, controlador MIDI, pedaleira, piano digital) caíram mais. **Os itens que mais vendem** (guitarra e violão, que são 181 dos 511 produtos) e os **amplificadores** quase não se mexeram. Em amplificadores, só 1 em cada 5 caiu 5% ou mais, e 28% estavam mais caros na sexta do que no começo do mês.
+
+Por faixa de preço, a lógica é parecida. Produtos de **R$ 300 a R$ 1.000** tiveram a maior queda mediana na semana (5,3%), e os **acima de R$ 3.000**, a menor (2,3%). Desconto grande em instrumento caro foi exceção, não regra.
+
+## O "sobe e desce": quando o desconto é o preço de antes
+
+Este é o padrão que mais irrita o consumidor, e os dados mostram que ele existe. Em **60 produtos** (1 em cada 6 dos que exibiam "% OFF" na sexta), o preço **subiu 5% ou mais entre 17 e 22 de novembro** e chegou à Black Friday **no mesmo nível do começo do mês, ou acima**, com etiqueta de desconto.
+
+<GraficoEstudo
+  titulo="Subiu antes, &quot;caiu&quot; na Black Friday: 4 exemplos"
+  svg={`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" role="img" aria-label="Preço diário de quatro produtos em novembro de 2026">${estudo.casos.map((c, i) => casoProduto(c).svg.replace('<svg ', `<svg x="${(i % 2) * 370}" y="${Math.floor(i / 2) * 255}" width="340" height="230" `)).join('')}</svg>`}
+  legenda="Preço diário conferido no anúncio do link de cada produto. O tracejado é o preço de 05 a 16/11; o ponto vermelho é a sexta, 27/11."
+  png={`${PNG}/grafico-6-sobe-e-desce.png`}
+/>
+
+Dois cuidados para ler esses casos:
+
+- **Não dá para afirmar que alguém subiu o preço de propósito.** Nas páginas de catálogo do Mercado Livre, vários vendedores disputam o mesmo produto, e a oferta em destaque pode mudar de um dia para o outro. O que os dados mostram é o preço que o comprador via naquele link, em cada dia.
+- **O efeito para quem compra é o mesmo:** quem viu a Fender Standard Stratocaster por R$ 6.492 no dia 18 e por R$ 5.190 na sexta, com "de R$ 8.000, 35% OFF", achou que estava levando um desconto de R$ 2.810. Contra o começo do mês, a diferença foi de R$ 25 a mais.
+
+O histórico de cada um está na ficha do produto: [Fender Standard Stratocaster](/produto/fender-standard-stratocaster/), [Donner DED-70](/produto/donner-ded-70/), [Casio SA-50](/produto/casio-sa-50/) e [Joyo D-Seed II](/produto/joyo-d-seed-ii/).
+
+## Quando saiu o menor preço
+
+Entre os **310 produtos** que de fato baixaram na semana da Black Friday, a sexta foi o dia mais comum para o menor preço, mas não a maioria: **26%**. Somando segunda, terça, quarta e quinta, **54,5%** dos menores preços saíram **antes** da sexta. A segunda-feira, 23/11, sozinha, teve 23%.
+
+<GraficoEstudo
+  titulo="Em que dia saiu o menor preço da semana"
+  svg={colunasDia(estudo.diaMin.dias, { titulo: 'Dia do menor preço' }).svg}
+  legenda={`Entre os ${estudo.diaMin.n} produtos com queda real de 2% ou mais de 23 a 30/11.`}
+  png={`${PNG}/grafico-4-dia-do-menor-preco.png`}
+/>
+
+E a **Cyber Monday** não foi uma segunda chance. Comparando o preço de 30/11 com o da sexta, **37%** dos produtos estavam **mais caros** na segunda, **47%** custavam o mesmo e só **16%** estavam mais baratos.
+
+<GraficoEstudo
+  titulo="Cyber Monday x Black Friday"
+  svg={empilhada([
+    { rotulo: 'Mais barato na Cyber', v: estudo.cyber.maisBarata, classe: 'g-verde' },
+    { rotulo: 'Mesmo preço', v: estudo.cyber.igual, classe: 'g-cinza' },
+    { rotulo: 'Mais caro na Cyber', v: estudo.cyber.maisCara, classe: 'g-marca' },
+  ], { titulo: 'Preço em 30/11 comparado com o de 27/11' }).svg}
+  legenda={`${estudo.cyber.n} produtos com preço conferido nos dois dias.`}
+  png={`${PNG}/grafico-5-cyber-monday.png`}
+/>
+
+## Mitos e verdades da Black Friday de instrumentos
+
+### "Na Black Friday, tudo fica mais barato"
+**Falso.** No dia 27, só **33,5%** dos produtos estavam 5% ou mais abaixo do preço do começo do mês, e **25%** estavam mais caros. O preço mediano caiu 0,6%.
+
+### "O desconto do anúncio é o que você economiza"
+**Falso.** O "% OFF" é calculado sobre o preço riscado que o vendedor informa. Na mediana, o anúncio dizia 23% e a economia real foi de 3,2%. Para saber o desconto de verdade, compare com o preço que o produto tinha antes da campanha, não com o preço riscado.
+
+### "O melhor preço é na sexta-feira"
+**Em parte.** A sexta foi o dia mais comum para o menor preço (26%), mas a maioria dos menores preços (54,5%) saiu antes, de segunda a quinta. Quem esperou a sexta para tudo perdeu boa parte das melhores ofertas.
+
+### "Se perdeu a sexta, compra na Cyber Monday"
+**Falso para instrumentos.** Na segunda, 30/11, mais de um terço dos produtos (37%) estava mais caro que na sexta. O índice de preço da Cyber Monday ficou acima do começo de novembro.
+
+### "Os preços sobem antes da Black Friday para depois 'cair'"
+**Verdade em parte.** Em 60 produtos (1 em cada 6 com etiqueta de desconto), o preço subiu entre 17 e 22/11 e voltou ao nível do começo do mês na sexta, com "% OFF". Não é a regra, mas é frequente o bastante para valer a checagem.
+
+### "Instrumento caro tem desconto maior"
+**Falso.** Produtos acima de R$ 3.000 tiveram a menor queda mediana na semana (2,3%). A faixa de R$ 300 a R$ 1.000 foi a que mais caiu (5,3%).
+
+### "Vale esperar a Black Friday para comprar qualquer instrumento"
+**Depende da categoria.** Para cavaquinho, controlador MIDI e pedaleira, valeu: 7 em cada 10 caíram 5% ou mais na semana. Para amplificador, violão e guitarra, a Black Friday mudou pouco ou nada, e esperar não teria feito diferença.
+
+## O que isso muda para quem vai comprar no Natal
+
+A lição prática é simples: **o desconto que importa é o que você mede, não o que o anúncio diz.** Três jeitos de fazer isso:
+
+1. **Olhe o histórico antes de comprar.** Toda ficha de produto do Sonar Musical mostra o preço registrado dia a dia; se o "de" do anúncio nunca apareceu no histórico, o desconto é de mentira. Comece pela [Black Friday por categoria](/black-friday/), que continua no ar com o preço de hoje.
+2. **Peça um alerta em vez de esperar uma data.** Na ficha de cada produto, você deixa o e-mail e avisamos quando o preço cair. Funciona no Natal, em janeiro e em qualquer mês.
+3. **Para presente, compare com o preço de novembro.** Separamos os guias de presente com o preço do dia em [presentes para músicos](/presentes/).
+
+## Para jornalistas, pesquisadores e criadores de conteúdo
+
+Os dados deste levantamento são livres para uso com crédito (licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR)): cite o **Sonar Musical** com link para esta página ou para a página dos dados. Na página [Black Friday 2026 em dados](/dados/black-friday-2026/) estão a planilha com o preço diário de cada produto, o resumo por categoria, os gráficos em PNG prontos para publicar e um resumo em PDF.
+
+> **Estamos abertos a contato.** Se você precisa de um recorte específico (uma categoria, uma faixa de preço, um produto), de uma explicação da metodologia ou de uma entrevista, escreva para [oi@sonarmusical.com.br](mailto:oi@sonarmusical.com.br). Respondemos dúvidas e mandamos material adicional.
+
+*Levantamento feito pelo Sonar Musical com preços consultados no Mercado Livre entre 05/11/2026 e 30/11/2026. O Sonar Musical recebe comissão de afiliado quando alguém compra pelos links do site; isso não muda o preço para quem compra nem os números deste estudo.*
+
+<FAQ items={[
+  {
+    question: "Qual foi o desconto real da Black Friday 2026 em instrumentos musicais?",
+    answer: "No levantamento do Sonar Musical com 511 produtos do Mercado Livre, o preço mediano no dia da Black Friday (27/11) caiu 0,6% em relação ao de 5 a 16 de novembro, e o preço médio caiu 2,3%. Entre os 349 produtos que exibiam '% OFF', o desconto anunciado tinha mediana de 23% e a queda real foi de 3,2%."
+  },
+  {
+    question: "Como saber se um desconto de Black Friday é verdadeiro?",
+    answer: "Compare o preço da oferta com o que o produto custava antes da campanha, não com o preço riscado do anúncio. O preço riscado é informado pelo vendedor e nem sempre foi praticado. Um histórico de preço, como o das fichas de produto do Sonar Musical, mostra se o valor 'de' existiu de fato nas semanas anteriores."
+  },
+  {
+    question: "Quais instrumentos tiveram mais desconto na Black Friday 2026?",
+    answer: "Cavaquinhos, controladores MIDI e pedaleiras. Nessas categorias, de 68% a 80% dos produtos acompanhados caíram 5% ou mais na semana da Black Friday, com queda real mediana entre 9,5% e 11,5%. Amplificadores, violões e guitarras foram os que menos mudaram."
+  },
+  {
+    question: "A Cyber Monday 2026 foi mais barata que a Black Friday?",
+    answer: "Não, para instrumentos musicais. Comparando o preço de 30/11 com o de 27/11 em 496 produtos, 37% estavam mais caros na Cyber Monday, 47% custavam o mesmo e só 16% estavam mais baratos."
+  },
+  {
+    question: "Posso usar os dados deste levantamento em uma matéria?",
+    answer: "Pode. Os dados estão sob licença CC BY 4.0: é só citar o Sonar Musical com link para o levantamento. Planilhas, gráficos em PNG e um resumo em PDF estão em sonarmusical.com.br/dados/black-friday-2026/. Para recortes específicos ou entrevista, o contato é oi@sonarmusical.com.br."
+  }
+]} />

@@ -1,0 +1,199 @@
+---
+// /dados/black-friday-2026/: sala de imprensa do levantamento da Black Friday 2026.
+// Resumo, metodologia, downloads (CSV, PNG, PDF), licença CC BY 4.0, citação sugerida e
+// contato. Os números saem de src/data/estudos/black-friday-2026.json, gerado por
+// scripts/estudo-bf-2026.mjs (que também grava os arquivos de public/dados/black-friday-2026/).
+import fs from 'node:fs';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NumerosEstudo from '../../components/NumerosEstudo.astro';
+import GraficoEstudo from '../../components/GraficoEstudo.astro';
+import estudo from '../../data/estudos/black-friday-2026.json';
+import { anunciadoVsReal } from '../../utils/graficos-bf.mjs';
+import { absUrl, breadcrumb, ORG_ID } from '../../utils/schema';
+
+const BASE = '/dados/black-friday-2026';
+const POST = '/blog/black-friday-2026-instrumentos-desconto-real/';
+const kb = (f: string) => {
+  try {
+    const b = fs.statSync(`public${BASE}/${f}`).size;
+    return b > 1024 * 1024 ? `${(b / 1024 / 1024).toLocaleString('pt-BR', { maximumFractionDigits: 1 })} MB` : `${Math.round(b / 1024)} KB`;
+  } catch {
+    return '';
+  }
+};
+
+const planilhas = [
+  { arquivo: 'resumo-por-produto.csv', nome: 'Resumo por produto', desc: `${estudo.produtos} produtos: preço de antes, preço na Black Friday, menor preço da semana, preço na Cyber Monday, preço riscado e % OFF do anúncio, desconto real e link da ficha.` },
+  { arquivo: 'resumo-por-categoria.csv', nome: 'Resumo por categoria', desc: 'Queda real mediana, % de produtos que caíram 5% ou mais, % mais caros na sexta e desconto exibido x real, por categoria.' },
+  { arquivo: 'precos-diarios.csv', nome: 'Preço diário', desc: 'Um registro por produto por dia conferido, de 05 a 30/11/2026.' },
+];
+const graficos = [
+  ['grafico-1-desconto-exibido-x-real.png', 'Desconto exibido no anúncio x desconto real, por categoria'],
+  ['grafico-2-indice-diario.png', 'Preço médio em novembro (índice)'],
+  ['grafico-3-queda-por-categoria.png', 'Onde o preço caiu de verdade'],
+  ['grafico-4-dia-do-menor-preco.png', 'Em que dia saiu o menor preço'],
+  ['grafico-5-cyber-monday.png', 'Cyber Monday x Black Friday'],
+  ['grafico-6-sobe-e-desce.png', 'Subiu antes, "caiu" na Black Friday'],
+];
+const PDF = 'resumo-black-friday-2026.pdf';
+
+const titulo = 'Black Friday 2026 em Dados: Preços de 511 Instrumentos';
+const descricao = 'Dados abertos do levantamento do Sonar Musical: preço diário de 511 instrumentos no Mercado Livre em novembro de 2026, desconto exibido x real. CSV, gráficos e PDF.';
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': absUrl(`${BASE}/#dataset`),
+    name: 'Black Friday 2026: preço diário de instrumentos musicais no Mercado Livre',
+    description: `Preço conferido uma vez por dia de ${estudo.produtos} instrumentos musicais e equipamentos de áudio no Mercado Livre Brasil, de 5 a 30 de novembro de 2026, com o preço riscado e o desconto exibido no anúncio no dia da Black Friday (27/11) e o desconto real em relação ao preço de 5 a 16 de novembro.`,
+    url: absUrl(`${BASE}/`),
+    keywords: ['Black Friday 2026', 'desconto real', 'preços', 'instrumentos musicais', 'Mercado Livre', 'Cyber Monday'],
+    inLanguage: 'pt-BR',
+    isAccessibleForFree: true,
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    creator: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    datePublished: '2026-12-01',
+    temporalCoverage: '2026-11-05/2026-11-30',
+    spatialCoverage: { '@type': 'Place', name: 'Brasil' },
+    measurementTechnique: 'Coleta automática diária do preço principal exibido no anúncio de cada produto no Mercado Livre (em parte dos anúncios, o preço do Pix).',
+    isBasedOn: absUrl('/black-friday/'),
+    citation: absUrl(POST),
+    distribution: planilhas.map((p) => ({ '@type': 'DataDownload', name: p.nome, encodingFormat: 'text/csv', contentUrl: absUrl(`${BASE}/${p.arquivo}`) })),
+  },
+  breadcrumb([
+    { name: 'Início', path: '/' },
+    { name: 'Black Friday 2026 em dados', path: `${BASE}/` },
+  ]),
+];
+const citacao = `Sonar Musical. Black Friday 2026: desconto exibido x desconto real em ${estudo.produtos} instrumentos musicais. Disponível em: https://sonarmusical.com.br${POST}. Acesso em: [data].`;
+---
+
+<BaseLayout title={titulo} description={descricao} schema={schema} image="/images/blog/black-friday-2026-instrumentos-desconto-real.png">
+  <div class="dd">
+    <nav class="dd__migalhas" aria-label="Você está em">
+      <a href="/">Início</a><span aria-hidden="true">/</span><span>Black Friday 2026 em dados</span>
+    </nav>
+
+    <header>
+      <p class="dd__sobre">Sala de imprensa · Levantamento</p>
+      <h1>Black Friday 2026 em dados: o desconto real dos instrumentos musicais</h1>
+      <p class="dd__intro">
+        O Sonar Musical conferiu todo dia, de 5 a 30 de novembro de 2026, o preço de {estudo.produtos} instrumentos e equipamentos
+        de áudio no Mercado Livre. Aqui estão os números principais, a metodologia e os arquivos para baixar. A análise completa,
+        com os gráficos comentados, está no artigo <a href={POST}>Black Friday 2026 de instrumentos: o desconto real foi 3%, não 23%</a>.
+      </p>
+    </header>
+
+    <NumerosEstudo itens={[
+      { valor: `${estudo.anunciado.medianaAnunciado}%`, rotulo: 'desconto mediano exibido no anúncio na Black Friday' },
+      { valor: '3,2%', rotulo: 'desconto real dos mesmos produtos, contra 05 a 16/11' },
+      { valor: '36%', rotulo: 'dos produtos com "% OFF" estavam no mesmo preço do começo do mês, ou mais caros' },
+      { valor: '54,5%', rotulo: 'dos menores preços da semana saíram antes da sexta' },
+      { valor: '37%', rotulo: 'ficaram mais caros na Cyber Monday do que na sexta' },
+    ]} />
+
+    <section>
+      <h2>Principais achados</h2>
+      <ul>
+        <li>Entre os {estudo.anunciado.n} produtos que exibiam "% OFF" em 27/11, o desconto anunciado tinha mediana de 23%; a queda real, contra o preço de 5 a 16/11, foi de 3,2%.</li>
+        <li>No dia da Black Friday, o preço médio dos {estudo.bf.n} produtos ficou 2,3% abaixo do começo do mês (índice 97,7). Na Cyber Monday, voltou a 100,6.</li>
+        <li>1 em cada 4 produtos (25,4%) estava mais caro na Black Friday do que no começo de novembro.</li>
+        <li>Na semana inteira (23 a 30/11), 47% caíram 5% ou mais, 28% caíram 10% ou mais e 6,5% caíram 20% ou mais.</li>
+        <li>Cavaquinhos (queda real mediana de 11,5%), controladores MIDI (11,1%) e pedaleiras (9,5%) caíram mais. Amplificadores (0,2%) e acessórios (0%) quase não mudaram.</li>
+        <li>Em {estudo.sobeDesce.n} produtos, o preço subiu 5% ou mais entre 17 e 22/11 e chegou à sexta no nível do começo do mês, ou acima, com etiqueta de desconto.</li>
+        <li>Produtos acima de R$ 3.000 tiveram a menor queda mediana (2,3%); a faixa de R$ 300 a R$ 1.000, a maior (5,3%).</li>
+      </ul>
+    </section>
+
+    <GraficoEstudo
+      titulo="Desconto exibido no anúncio x desconto real, por categoria"
+      svg={anunciadoVsReal(estudo.anuncVsReal).svg}
+      png={`${BASE}/grafico-1-desconto-exibido-x-real.png`}
+    />
+
+    <section>
+      <h2>Arquivos para baixar</h2>
+      <div class="dd__arquivos">
+        <a class="dd__arquivo dd__arquivo--pdf" href={`${BASE}/${PDF}`} download>
+          <strong>Resumo em PDF</strong>
+          <span>Achados, metodologia e declaração do fundador, em 2 páginas. {kb(PDF)}</span>
+        </a>
+        {planilhas.map((p) => (
+          <a class="dd__arquivo" href={`${BASE}/${p.arquivo}`} download>
+            <strong>{p.nome} (CSV)</strong>
+            <span>{p.desc} {kb(p.arquivo)}</span>
+          </a>
+        ))}
+      </div>
+      <p class="dd__nota">As planilhas usam ponto e vírgula como separador e vírgula decimal, e abrem direto no Excel ou no Google Planilhas.</p>
+
+      <h3>Gráficos prontos para publicar (PNG)</h3>
+      <ul class="dd__graficos">
+        {graficos.map(([arq, nome]) => (
+          <li>
+            <a href={`${BASE}/${arq}`} download>
+              <img src={`${BASE}/${arq}`} alt={nome} loading="lazy" width="520" />
+              <span>{nome}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Metodologia</h2>
+      <ul>
+        <li><strong>Amostra:</strong> {estudo.produtos} produtos do catálogo do Sonar Musical, em {estudo.nCategorias} categorias, com preço conferido em pelo menos dois dias de 5 a 16/11 e na semana da Black Friday. Ficaram de fora produtos cujo link trocou de anúncio no período e anúncios pausados ou encerrados.</li>
+        <li><strong>Coleta:</strong> {estudo.checagens} checagens diárias, de 5 a 30/11/2026, do preço principal exibido no anúncio do Mercado Livre. Em parte dos anúncios, esse preço é o do Pix.</li>
+        <li><strong>Preço de antes:</strong> mediana dos preços de cada produto de 5 a 16/11, antes das pré-vendas da Black November (a partir de 17/11).</li>
+        <li><strong>Desconto real:</strong> variação do preço contra o preço de antes, no dia da Black Friday (27/11) e no menor preço da semana (23 a 30/11).</li>
+        <li><strong>Desconto exibido:</strong> preço riscado e "% OFF" mostrados no anúncio em 27/11.</li>
+        <li><strong>Limites:</strong> só Mercado Livre; a amostra puxa para modelos populares e bem avaliados; promoções que duraram poucas horas podem não ter sido captadas; em páginas de catálogo, a oferta em destaque pode mudar de vendedor de um dia para o outro.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Como citar</h2>
+      <p>Os dados e gráficos estão sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt_BR" rel="license">Creative Commons Atribuição 4.0 (CC BY 4.0)</a>: pode usar, recortar e republicar, desde que cite o Sonar Musical com link para o levantamento.</p>
+      <blockquote class="dd__citacao">{citacao}</blockquote>
+      <p>Na web, basta: <em>"segundo levantamento do <a href={POST}>Sonar Musical</a>"</em>.</p>
+    </section>
+
+    <section class="dd__contato">
+      <h2>Contato para imprensa</h2>
+      <p>
+        Precisa de um recorte específico (uma categoria, uma faixa de preço, um produto), de uma explicação da metodologia ou de uma
+        entrevista? Escreva para <a href="mailto:oi@sonarmusical.com.br?subject=Levantamento%20Black%20Friday%202026">oi@sonarmusical.com.br</a>.
+        Quem responde é <a href="/autor/igor-anholeto/">Igor Silva Anholeto</a>, fundador do Sonar Musical.
+      </p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .dd { max-width: 860px; margin: 0 auto; padding: 1.5rem 1rem 4rem; color: var(--color-foreground); }
+  .dd__migalhas { display: flex; gap: 0.5rem; font-size: 0.85rem; color: var(--color-subtle); margin-bottom: 1.5rem; }
+  .dd__migalhas a { color: inherit; }
+  .dd__sobre { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; font-weight: 700; color: var(--color-brand); margin: 0 0 0.5rem; }
+  .dd h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; font-weight: 800; margin: 0 0 1rem; }
+  .dd h2 { font-size: 1.4rem; font-weight: 800; margin: 2.5rem 0 1rem; }
+  .dd h3 { font-size: 1.1rem; font-weight: 700; margin: 2rem 0 0.75rem; }
+  .dd p, .dd li { line-height: 1.65; color: var(--color-foreground); }
+  .dd ul { padding-left: 1.2rem; list-style: disc; display: grid; gap: 0.5rem; }
+  .dd a { color: var(--color-brand); text-decoration: underline; }
+  .dd__intro { font-size: 1.05rem; color: var(--color-muted) !important; }
+  .dd__arquivos { display: grid; gap: 0.75rem; }
+  .dd__arquivo { display: grid; gap: 0.25rem; padding: 1rem 1.1rem; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-card); text-decoration: none !important; }
+  .dd__arquivo strong { color: var(--color-foreground); }
+  .dd__arquivo span { color: var(--color-muted); font-size: 0.9rem; }
+  .dd__arquivo--pdf { border-color: var(--color-brand); }
+  .dd__nota { font-size: 0.85rem; color: var(--color-subtle) !important; }
+  .dd__graficos { list-style: none !important; padding: 0 !important; display: grid !important; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem !important; }
+  .dd__graficos a { display: grid; gap: 0.4rem; text-decoration: none !important; color: var(--color-foreground) !important; font-size: 0.9rem; }
+  .dd__graficos img { width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: 8px; background: #fff; }
+  .dd__citacao { margin: 1rem 0; padding: 1rem 1.1rem; border-left: 4px solid var(--color-brand); background: var(--color-elevated); border-radius: 0 10px 10px 0; font-size: 0.92rem; }
+  .dd__contato { margin-top: 2.5rem; padding: 1.25rem 1.4rem; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-elevated); }
+  .dd__contato h2 { margin-top: 0; }
+</style>

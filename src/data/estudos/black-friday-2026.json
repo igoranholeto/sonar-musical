@@ -1,0 +1,695 @@
+{
+ "geradoEm": "2026-11-30",
+ "janelas": {
+  "antes": [
+   "2026-11-05",
+   "2026-11-16"
+  ],
+  "semana": [
+   "2026-11-23",
+   "2026-11-30"
+  ],
+  "diaBF": "2026-11-27",
+  "cyber": "2026-11-30"
+ },
+ "checagens": 23,
+ "produtos": 511,
+ "nCategorias": 23,
+ "semana": {
+  "medianaReal": 3.6,
+  "caiu5": 46.6,
+  "caiu10": 28.2,
+  "caiu20": 6.5,
+  "igual": 28.6,
+  "subiu": 10.8
+ },
+ "bf": {
+  "n": 507,
+  "indice": 97.7,
+  "medianaReal": 0.6,
+  "caiu5": 33.5,
+  "maisCaro": 25.4,
+  "maisCaro2": 19.9
+ },
+ "anunciado": {
+  "n": 349,
+  "pctComOff": 68.8,
+  "medianaAnunciado": 23,
+  "medianaReal": 3.2,
+  "semQueda": 126,
+  "pctSemQueda": 36.1,
+  "off20real5": 111
+ },
+ "sobeDesce": {
+  "n": 60,
+  "pct": 17.2
+ },
+ "diaMin": {
+  "n": 310,
+  "antesDaSexta": 54.5,
+  "dias": [
+   {
+    "d": "2026-11-23",
+    "dia": "seg",
+    "v": 71,
+    "pct": 22.9
+   },
+   {
+    "d": "2026-11-24",
+    "dia": "ter",
+    "v": 21,
+    "pct": 6.8
+   },
+   {
+    "d": "2026-11-25",
+    "dia": "qua",
+    "v": 59,
+    "pct": 19
+   },
+   {
+    "d": "2026-11-26",
+    "dia": "qui",
+    "v": 18,
+    "pct": 5.8
+   },
+   {
+    "d": "2026-11-27",
+    "dia": "sex (BF)",
+    "v": 81,
+    "pct": 26.1
+   },
+   {
+    "d": "2026-11-28",
+    "dia": "sáb",
+    "v": 29,
+    "pct": 9.4
+   },
+   {
+    "d": "2026-11-29",
+    "dia": "dom",
+    "v": 12,
+    "pct": 3.9
+   },
+   {
+    "d": "2026-11-30",
+    "dia": "seg (Cyber)",
+    "v": 19,
+    "pct": 6.1
+   }
+  ]
+ },
+ "cyber": {
+  "n": 496,
+  "maisBarata": 81,
+  "igual": 232,
+  "maisCara": 183
+ },
+ "indice": [
+  {
+   "d": "2026-11-10",
+   "v": 99.2,
+   "n": 305
+  },
+  {
+   "d": "2026-11-11",
+   "v": 98.7,
+   "n": 455
+  },
+  {
+   "d": "2026-11-12",
+   "v": 99.8,
+   "n": 473
+  },
+  {
+   "d": "2026-11-13",
+   "v": 100.6,
+   "n": 511
+  },
+  {
+   "d": "2026-11-14",
+   "v": 101,
+   "n": 511
+  },
+  {
+   "d": "2026-11-15",
+   "v": 100.9,
+   "n": 511
+  },
+  {
+   "d": "2026-11-16",
+   "v": 100.7,
+   "n": 511
+  },
+  {
+   "d": "2026-11-17",
+   "v": 100.1,
+   "n": 511
+  },
+  {
+   "d": "2026-11-18",
+   "v": 100.6,
+   "n": 510
+  },
+  {
+   "d": "2026-11-19",
+   "v": 100.6,
+   "n": 511
+  },
+  {
+   "d": "2026-11-21",
+   "v": 100.2,
+   "n": 511
+  },
+  {
+   "d": "2026-11-22",
+   "v": 100.1,
+   "n": 509
+  },
+  {
+   "d": "2026-11-23",
+   "v": 100.3,
+   "n": 508
+  },
+  {
+   "d": "2026-11-24",
+   "v": 100,
+   "n": 509
+  },
+  {
+   "d": "2026-11-25",
+   "v": 99.2,
+   "n": 507
+  },
+  {
+   "d": "2026-11-26",
+   "v": 99.8,
+   "n": 503
+  },
+  {
+   "d": "2026-11-27",
+   "v": 97.7,
+   "n": 507
+  },
+  {
+   "d": "2026-11-28",
+   "v": 99.8,
+   "n": 505
+  },
+  {
+   "d": "2026-11-29",
+   "v": 100,
+   "n": 505
+  },
+  {
+   "d": "2026-11-30",
+   "v": 100.6,
+   "n": 497
+  }
+ ],
+ "categorias": [
+  {
+   "categoria": "cavaquinho",
+   "rotulo": "Cavaquinhos",
+   "n": 10,
+   "realSemana": 11.5,
+   "realBF": 11.5,
+   "caiu5": 80,
+   "maisCaroBF": 10,
+   "nAnunciado": 9,
+   "anunciado": 33,
+   "realAnunciado": 12.6
+  },
+  {
+   "categoria": "controlador",
+   "rotulo": "Controladores MIDI",
+   "n": 10,
+   "realSemana": 11.1,
+   "realBF": 6.4,
+   "caiu5": 70,
+   "maisCaroBF": 0,
+   "nAnunciado": 9,
+   "anunciado": 32,
+   "realAnunciado": 10.1
+  },
+  {
+   "categoria": "pedaleira",
+   "rotulo": "Pedaleiras",
+   "n": 22,
+   "realSemana": 9.5,
+   "realBF": 4.6,
+   "caiu5": 68.2,
+   "maisCaroBF": 9.1,
+   "nAnunciado": 17,
+   "anunciado": 31,
+   "realAnunciado": 8
+  },
+  {
+   "categoria": "percussao",
+   "rotulo": "Percussão",
+   "n": 9,
+   "realSemana": 9.1,
+   "realBF": 0,
+   "caiu5": 55.6,
+   "maisCaroBF": 22.2,
+   "nAnunciado": 8,
+   "anunciado": 26,
+   "realAnunciado": 2.1
+  },
+  {
+   "categoria": "ukulele",
+   "rotulo": "Ukuleles",
+   "n": 13,
+   "realSemana": 8.1,
+   "realBF": 0,
+   "caiu5": 53.8,
+   "maisCaroBF": 15.4,
+   "nAnunciado": 8,
+   "anunciado": 19,
+   "realAnunciado": 3.9
+  },
+  {
+   "categoria": "piano",
+   "rotulo": "Pianos digitais",
+   "n": 7,
+   "realSemana": 8.1,
+   "realBF": 4.4,
+   "caiu5": 71.4,
+   "maisCaroBF": 0,
+   "nAnunciado": 7,
+   "anunciado": 26,
+   "realAnunciado": 4.4
+  },
+  {
+   "categoria": "microfone",
+   "rotulo": "Microfones",
+   "n": 7,
+   "realSemana": 8,
+   "realBF": 6.4,
+   "caiu5": 57.1,
+   "maisCaroBF": 33.3,
+   "nAnunciado": 3,
+   "anunciado": 8,
+   "realAnunciado": 8
+  },
+  {
+   "categoria": "sopro",
+   "rotulo": "Sopro",
+   "n": 17,
+   "realSemana": 7.9,
+   "realBF": 3.4,
+   "caiu5": 58.8,
+   "maisCaroBF": 5.9,
+   "nAnunciado": 14,
+   "anunciado": 40.5,
+   "realAnunciado": 5.1
+  },
+  {
+   "categoria": "cordas",
+   "rotulo": "Cordas",
+   "n": 19,
+   "realSemana": 6.7,
+   "realBF": 1.3,
+   "caiu5": 52.6,
+   "maisCaroBF": 26.3,
+   "nAnunciado": 12,
+   "anunciado": 21,
+   "realAnunciado": 3.3
+  },
+  {
+   "categoria": "bateria",
+   "rotulo": "Baterias",
+   "n": 13,
+   "realSemana": 6,
+   "realBF": 3.3,
+   "caiu5": 53.8,
+   "maisCaroBF": 7.7,
+   "nAnunciado": 11,
+   "anunciado": 36,
+   "realAnunciado": 6
+  },
+  {
+   "categoria": "baixo",
+   "rotulo": "Baixos",
+   "n": 31,
+   "realSemana": 5.6,
+   "realBF": 0.6,
+   "caiu5": 51.6,
+   "maisCaroBF": 19.4,
+   "nAnunciado": 20,
+   "anunciado": 20,
+   "realAnunciado": 6.3
+  },
+  {
+   "categoria": "teclado",
+   "rotulo": "Teclados",
+   "n": 21,
+   "realSemana": 5,
+   "realBF": 1.4,
+   "caiu5": 52.4,
+   "maisCaroBF": 33.3,
+   "nAnunciado": 17,
+   "anunciado": 30,
+   "realAnunciado": 5
+  },
+  {
+   "categoria": "interface",
+   "rotulo": "Interfaces de áudio",
+   "n": 13,
+   "realSemana": 4.4,
+   "realBF": 0,
+   "caiu5": 46.2,
+   "maisCaroBF": 23.1,
+   "nAnunciado": 7,
+   "anunciado": 21,
+   "realAnunciado": 0
+  },
+  {
+   "categoria": "pedal",
+   "rotulo": "Pedais",
+   "n": 26,
+   "realSemana": 4.1,
+   "realBF": 0,
+   "caiu5": 50,
+   "maisCaroBF": 19.2,
+   "nAnunciado": 19,
+   "anunciado": 23,
+   "realAnunciado": 2.9
+  },
+  {
+   "categoria": "fone",
+   "rotulo": "Fones",
+   "n": 8,
+   "realSemana": 3.6,
+   "realBF": 0,
+   "caiu5": 50,
+   "maisCaroBF": 12.5,
+   "nAnunciado": 4,
+   "anunciado": 33.5,
+   "realAnunciado": -0.4
+  },
+  {
+   "categoria": "violao",
+   "rotulo": "Violões",
+   "n": 85,
+   "realSemana": 3.2,
+   "realBF": 0,
+   "caiu5": 43.5,
+   "maisCaroBF": 28.6,
+   "nAnunciado": 56,
+   "anunciado": 22.5,
+   "realAnunciado": 0.8
+  },
+  {
+   "categoria": "guitarra",
+   "rotulo": "Guitarras",
+   "n": 96,
+   "realSemana": 3,
+   "realBF": 0,
+   "caiu5": 40.6,
+   "maisCaroBF": 16.8,
+   "nAnunciado": 60,
+   "anunciado": 17,
+   "realAnunciado": 2.7
+  },
+  {
+   "categoria": "violino",
+   "rotulo": "Violinos",
+   "n": 11,
+   "realSemana": 2.8,
+   "realBF": 0,
+   "caiu5": 45.5,
+   "maisCaroBF": 9.1,
+   "nAnunciado": 5,
+   "anunciado": 38,
+   "realAnunciado": 2.8
+  },
+  {
+   "categoria": "estudio",
+   "rotulo": "Estúdio",
+   "n": 17,
+   "realSemana": 2.6,
+   "realBF": 2.2,
+   "caiu5": 35.3,
+   "maisCaroBF": 17.6,
+   "nAnunciado": 13,
+   "anunciado": 26,
+   "realAnunciado": 2.2
+  },
+  {
+   "categoria": "amplificador",
+   "rotulo": "Amplificadores",
+   "n": 30,
+   "realSemana": 0.2,
+   "realBF": 0,
+   "caiu5": 20,
+   "maisCaroBF": 27.6,
+   "nAnunciado": 21,
+   "anunciado": 15,
+   "realAnunciado": 2.2
+  },
+  {
+   "categoria": "acessorio",
+   "rotulo": "Acessórios",
+   "n": 39,
+   "realSemana": 0,
+   "realBF": 0,
+   "caiu5": 38.5,
+   "maisCaroBF": 20.5,
+   "nAnunciado": 28,
+   "anunciado": 32.5,
+   "realAnunciado": 1.5
+  }
+ ],
+ "anuncVsReal": [
+  {
+   "rotulo": "Cavaquinhos",
+   "anunciado": 33,
+   "real": 12.6
+  },
+  {
+   "rotulo": "Controladores MIDI",
+   "anunciado": 32,
+   "real": 10.1
+  },
+  {
+   "rotulo": "Pedaleiras",
+   "anunciado": 31,
+   "real": 8
+  },
+  {
+   "rotulo": "Baixos",
+   "anunciado": 20,
+   "real": 6.3
+  },
+  {
+   "rotulo": "Baterias",
+   "anunciado": 36,
+   "real": 6
+  },
+  {
+   "rotulo": "Sopro",
+   "anunciado": 40.5,
+   "real": 5.1
+  },
+  {
+   "rotulo": "Teclados",
+   "anunciado": 30,
+   "real": 5
+  },
+  {
+   "rotulo": "Ukuleles",
+   "anunciado": 19,
+   "real": 3.9
+  },
+  {
+   "rotulo": "Cordas",
+   "anunciado": 21,
+   "real": 3.3
+  },
+  {
+   "rotulo": "Pedais",
+   "anunciado": 23,
+   "real": 2.9
+  },
+  {
+   "rotulo": "Guitarras",
+   "anunciado": 17,
+   "real": 2.7
+  },
+  {
+   "rotulo": "Estúdio",
+   "anunciado": 26,
+   "real": 2.2
+  },
+  {
+   "rotulo": "Amplificadores",
+   "anunciado": 15,
+   "real": 2.2
+  },
+  {
+   "rotulo": "Percussão",
+   "anunciado": 26,
+   "real": 2.1
+  },
+  {
+   "rotulo": "Acessórios",
+   "anunciado": 32.5,
+   "real": 1.5
+  },
+  {
+   "rotulo": "Violões",
+   "anunciado": 22.5,
+   "real": 0.8
+  }
+ ],
+ "faixas": [
+  {
+   "rotulo": "Até R$ 300",
+   "n": 94,
+   "realSemana": 3.4,
+   "caiu5": 46.8
+  },
+  {
+   "rotulo": "R$ 300 a 1.000",
+   "n": 150,
+   "realSemana": 5.3,
+   "caiu5": 52
+  },
+  {
+   "rotulo": "R$ 1.000 a 3.000",
+   "n": 179,
+   "realSemana": 3.8,
+   "caiu5": 46.4
+  },
+  {
+   "rotulo": "Acima de R$ 3.000",
+   "n": 88,
+   "realSemana": 2.3,
+   "caiu5": 37.5
+  }
+ ],
+ "casos": [
+  {
+   "id": "fender-standard-stratocaster",
+   "nome": "Fender Standard Stratocaster",
+   "serie": {
+    "2026-11-11": 5462,
+    "2026-11-12": 5626,
+    "2026-11-13": 4851,
+    "2026-11-14": 4942,
+    "2026-11-15": 5037,
+    "2026-11-16": 5293,
+    "2026-11-17": 5293,
+    "2026-11-18": 5626,
+    "2026-11-19": 5626,
+    "2026-11-21": 6492,
+    "2026-11-22": 6295,
+    "2026-11-23": 5445,
+    "2026-11-24": 5626,
+    "2026-11-25": 5445,
+    "2026-11-26": 5190,
+    "2026-11-27": 5190,
+    "2026-11-28": 6101,
+    "2026-11-29": 6250,
+    "2026-11-30": 6069
+   },
+   "base": 5165,
+   "antesAnunciado": 8000,
+   "offAnunciado": 35,
+   "precoBF": 5190,
+   "picoMeio": 6492
+  },
+  {
+   "id": "donner-ded-70",
+   "nome": "Donner DED-70 (completa, com banco e fone)",
+   "serie": {
+    "2026-11-10": 1791,
+    "2026-11-11": 1791,
+    "2026-11-12": 1791,
+    "2026-11-13": 1791,
+    "2026-11-14": 1791,
+    "2026-11-15": 1791,
+    "2026-11-16": 1791,
+    "2026-11-17": 1791,
+    "2026-11-18": 1791,
+    "2026-11-19": 1791,
+    "2026-11-21": 2459,
+    "2026-11-22": 2459,
+    "2026-11-23": 2459,
+    "2026-11-24": 1749,
+    "2026-11-25": 1749,
+    "2026-11-26": 1749,
+    "2026-11-27": 1749,
+    "2026-11-28": 1749,
+    "2026-11-29": 1749,
+    "2026-11-30": 1749
+   },
+   "base": 1791,
+   "antesAnunciado": 3279,
+   "offAnunciado": 46,
+   "precoBF": 1749,
+   "picoMeio": 2459
+  },
+  {
+   "id": "casio-sa-50",
+   "nome": "Casio Casiotone SA-50 (32 mini teclas)",
+   "serie": {
+    "2026-11-11": 399.51,
+    "2026-11-12": 405,
+    "2026-11-13": 398,
+    "2026-11-14": 394,
+    "2026-11-15": 399,
+    "2026-11-16": 405,
+    "2026-11-17": 436,
+    "2026-11-18": 427,
+    "2026-11-19": 405,
+    "2026-11-21": 486,
+    "2026-11-22": 486,
+    "2026-11-23": 440,
+    "2026-11-24": 444,
+    "2026-11-25": 430,
+    "2026-11-26": 430,
+    "2026-11-27": 413,
+    "2026-11-28": 449,
+    "2026-11-29": 449,
+    "2026-11-30": 426
+   },
+   "base": 399.3,
+   "antesAnunciado": 607,
+   "offAnunciado": 32,
+   "precoBF": 413,
+   "picoMeio": 486
+  },
+  {
+   "id": "joyo-d-seed-ii",
+   "nome": "Joyo D-Seed II",
+   "serie": {
+    "2026-11-10": 439,
+    "2026-11-11": 439,
+    "2026-11-12": 439,
+    "2026-11-13": 439,
+    "2026-11-14": 439,
+    "2026-11-15": 439,
+    "2026-11-16": 439,
+    "2026-11-17": 537,
+    "2026-11-18": 439,
+    "2026-11-19": 439,
+    "2026-11-21": 439,
+    "2026-11-22": 439,
+    "2026-11-23": 439,
+    "2026-11-24": 439,
+    "2026-11-25": 438,
+    "2026-11-26": 439,
+    "2026-11-27": 439,
+    "2026-11-28": 439,
+    "2026-11-29": 439,
+    "2026-11-30": 439
+   },
+   "base": 439,
+   "antesAnunciado": 516,
+   "offAnunciado": 15,
+   "precoBF": 439,
+   "picoMeio": 537
+  }
+ ]
+}
