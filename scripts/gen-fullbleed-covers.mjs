@@ -307,6 +307,9 @@ const MAP = {
   'melhor-prato-de-bateria': { kicker: 'BATERIA · GUIA 2026', l1: 'PRATOS', l2: 'DE BATERIA', q: 'crash cymbal', prefer: /cymbal/i, avoid: /logo|person|people|man|woman|girl|boy|drummer|band|concert|painting|stamp|museum|ancient|antique|stand|mechanism|tilt|clutch|pedal/i },
   'melhor-baixolao': { kicker: 'BAIXO · GUIA 2026', l1: 'BAIXOLÃO', l2: '4 E 5 CORDAS', q: 'acoustic bass guitar', prefer: /acoustic.?bass|bass/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|electric|double.?bass|upright|contrabass/i },
   'melhor-microfone-para-violao': { kicker: 'GRAVAÇÃO · GUIA 2026', l1: 'MICROFONE', l2: 'PARA VIOLÃO', q: 'microphone acoustic guitar recording', prefer: /micro|guitar/i, avoid: /logo|person|people|man|woman|girl|boy|singer|band|concert|painting|stamp|politic|speech/i },
+  // Lote 2026-11-30 (press: Odd Duck Audio e Tensorial)
+  'humble-duck-amplifier': { kicker: 'PLUGIN · HOME STUDIO', l1: 'HUMBLE DUCK', l2: 'AMP VALVULADO POR US$ 9', q: 'guitar amplifier vacuum tubes glowing', prefer: /tube|valve|röhre/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|radio|television|diagram|svg|fender|marshall|vox|mesa/i },
+  'boss-gt-1-app-vibe-station': { kicker: 'PEDALEIRA · APP', l1: 'BOSS GT-1', l2: 'EDITADA PELO CELULAR', q: 'guitar effects pedalboard floor', prefer: /pedalboard|pedal.?board|effects/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|boss|GT-|zoom|line.?6|helix|digitech|electro.?harmonix|ehx|mxr|dunlop|vox|korg|fender|diagram|svg|synth|massygo/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

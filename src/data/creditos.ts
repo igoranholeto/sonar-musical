@@ -2705,4 +2705,18 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by/2.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/27423993",
   },
+  {
+    descricao: "Valve Glowing Blue (post: humble-duck-amplifier)",
+    autor: "Nick carson at en.wikipedia",
+    licenca: "CC BY 3.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/3.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/17960643",
+  },
+  {
+    descricao: "Guitar effects pedals arranged on a pedalboard in a music studio (post: boss-gt-1-app-vibe-station)",
+    autor: "Shixart1985",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/202006104",
+  },
 ];
