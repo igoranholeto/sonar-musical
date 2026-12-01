@@ -6,6 +6,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FAQ from '../../components/FAQ.astro';
 import OfertasVitrine from '../../components/ofertas/OfertasVitrine.astro';
+import OfertaCard from '../../components/ofertas/OfertaCard.astro';
 import { isPublished } from '../../utils/posts';
 import { carregarOfertas, fmtDataAno, ordemPadrao, reais, type Oferta } from '../../utils/ofertas';
 import { categoriasComPagina } from '../../utils/ofertas-paginas';
@@ -120,6 +121,33 @@ const FAIXAS = [
   { valor: '500-', rotulo: 'Acima de R$ 500' },
 ];
 const tile = (p: Post) => cardImg(p.data.image);
+
+// Campeões no topo: quem chega para comprar vê produto já na primeira tela, e os guias (que
+// fazem a página ranquear e passam força para os posts) vêm logo depois. Os mais avaliados
+// em três faixas de preço, um por tipo de produto para a faixa não virar só afinador.
+const BANDAS_CAMPEOES = [
+  { max: 100, n: 3 },
+  { max: 300, n: 3 },
+  { max: Infinity, n: 2 },
+];
+const campeoes: Oferta[] = [];
+const tiposUsados = new Set<string>();
+let piso = 0;
+for (const banda of BANDAS_CAMPEOES) {
+  const candidatos = ativos
+    .filter((o) => o.preco > piso && o.preco <= banda.max && o.imagem && (o.nota ?? 0) >= 4.7 && (o.avaliacoes ?? 0) >= 50)
+    .sort((a, b) => (b.avaliacoes ?? 0) - (a.avaliacoes ?? 0));
+  let n = 0;
+  for (const o of candidatos) {
+    if (n >= banda.n) break;
+    const tipo = o.categoria ?? o.id;
+    if (tiposUsados.has(tipo)) continue;
+    tiposUsados.add(tipo);
+    campeoes.push(o);
+    n++;
+  }
+  piso = banda.max;
+}
 ---
 
 <BaseLayout title={t.titulo} description={descricao} schema={schema} image={imagemPagina}>
@@ -136,6 +164,22 @@ const tile = (p: Post) => cardImg(p.data.image);
         {presentes.length} guias de presente e {ofertas.length} produtos. Preços conferidos no Mercado Livre em {fmtDataAno(conferidoEm)}.
       </p>
     </header>
+
+    {campeoes.length >= 4 && (
+      <section class="pr__secao pr__campeoes" aria-labelledby="campeoes">
+        <div class="pr__campeoes-topo">
+          <h2 id="campeoes">Os presentes mais bem avaliados, com o preço de hoje</h2>
+          <a href="#produtos" class="pr__atalho">Ver os {ofertas.length} presentes <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="vit__grade pr__grade">
+          {campeoes.map((o, i) => <OfertaCard oferta={o} prioridade={i < 4} />)}
+        </div>
+        <p class="pr__faixas">
+          <span>Ver por preço:</span>
+          {FAIXAS.map((f) => <a href={`?preco=${f.valor}#produtos`}>{f.rotulo}</a>)}
+        </p>
+      </section>
+    )}
 
     {destaques.length > 0 && (
       <section class="pr__secao" aria-labelledby="destaques">
@@ -203,7 +247,27 @@ const tile = (p: Post) => cardImg(p.data.image);
   .pr__data { margin-top: 8px; font-size: 12px; color: var(--color-subtle); }
 
   .pr__secao { margin: 32px 0; }
-  .pr__secao h2 { font-size: 20px; font-weight: 800; margin-bottom: 12px; }
+  .pr__secao h2 { font-size: 20px; font-weight: 800; margin-bottom: 12px; scroll-margin-top: 84px; }
+
+  .pr__campeoes { margin-top: 8px; }
+  .pr__campeoes-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+  .pr__campeoes-topo h2 { margin-bottom: 0; }
+  .pr__atalho {
+    display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 999px;
+    background: var(--color-brand-fill); color: #fff; font-size: 14px; font-weight: 800; text-decoration: none;
+    transition: transform 0.15s ease, filter 0.15s ease;
+  }
+  .pr__atalho:hover { transform: translateY(-1px); filter: brightness(1.08); }
+  .pr__grade { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 900px) { .pr__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* No celular, 4 campeões bastam: os guias logo abaixo seguem a uma rolada. */
+  @media (max-width: 520px) { .pr__grade > :global(:nth-child(n + 5)) { display: none; } }
+  .pr__faixas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; font-size: 13px; color: var(--color-muted); }
+  .pr__faixas a {
+    padding: 5px 12px; border: 1px solid var(--color-border); border-radius: 999px;
+    color: var(--color-foreground); text-decoration: none; transition: border-color 0.15s ease;
+  }
+  .pr__faixas a:hover { border-color: var(--color-brand); }
   .pr__nota { max-width: 72ch; margin: 0 0 12px; font-size: 14px; line-height: 1.6; color: var(--color-muted); }
 
   .pr__destaques { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; padding: 0; list-style: none; }

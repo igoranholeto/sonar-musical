@@ -128,8 +128,10 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
            De 01/12 a 24/12 o mesmo botão leva aos presentes de Natal. -->
       <li class="mx-1">
         {menuPresentes ? (
-          <a href="/presentes/" class:list={['bf-btn bf-btn--calmo', { 'is-on': currentPath.startsWith('/presentes') }]} aria-current={currentPath.startsWith('/presentes') ? 'page' : undefined}>
-            <svg class="bf-btn__ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 7h-2.2A3 3 0 0 0 12 4.2 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h7V7h2v5h7a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zM9 7a1 1 0 1 1 1-1v1H9zm5 0V6a1 1 0 1 1 1 1h-1zM4 14v6a1 1 0 0 0 1 1h6v-7H4zm9 7h6a1 1 0 0 0 1-1v-6h-7v7z"/></svg>
+          <a href="/presentes/" class:list={['bf-btn bf-btn--natal', { 'is-on': currentPath.startsWith('/presentes') }]} aria-current={currentPath.startsWith('/presentes') ? 'page' : undefined}>
+            <span class="natal-fundo" aria-hidden="true"></span>
+            <img class="natal-noel" src="/images/natal/noel.webp" width="28" height="28" alt="" aria-hidden="true" decoding="async" />
+            <img class="bf-btn__ico natal-arvore" src="/images/natal/arvore.webp" width="18" height="18" alt="" aria-hidden="true" decoding="async" />
             <span>Presentes</span>
           </a>
         ) : (
@@ -198,8 +200,10 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
     <div class="flex items-center gap-2">
       <!-- Black Friday no celular/tablet (o menu desktop some abaixo de lg) -->
       {menuPresentes ? (
-        <a href="/presentes/" class="bf-btn bf-btn--compacto bf-btn--calmo lg:hidden" aria-label="Presentes de Natal para músicos">
-          <svg class="bf-btn__ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 7h-2.2A3 3 0 0 0 12 4.2 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h7V7h2v5h7a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zM9 7a1 1 0 1 1 1-1v1H9zm5 0V6a1 1 0 1 1 1 1h-1zM4 14v6a1 1 0 0 0 1 1h6v-7H4zm9 7h6a1 1 0 0 0 1-1v-6h-7v7z"/></svg>
+        <a href="/presentes/" class="bf-btn bf-btn--compacto bf-btn--natal lg:hidden" aria-label="Presentes de Natal para músicos">
+          <span class="natal-fundo" aria-hidden="true"></span>
+          <img class="natal-noel" src="/images/natal/noel.webp" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+          <img class="bf-btn__ico natal-arvore" src="/images/natal/arvore.webp" width="18" height="18" alt="" aria-hidden="true" loading="lazy" decoding="async" />
           <span>Presentes</span>
         </a>
       ) : (
@@ -335,8 +339,10 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
 
       {menuPresentes && (
         <li>
-          <a href="/presentes/" class="bf-btn bf-btn--linha bf-btn--calmo">
-            <svg class="bf-btn__ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 7h-2.2A3 3 0 0 0 12 4.2 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h7V7h2v5h7a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zM9 7a1 1 0 1 1 1-1v1H9zm5 0V6a1 1 0 1 1 1 1h-1zM4 14v6a1 1 0 0 0 1 1h6v-7H4zm9 7h6a1 1 0 0 0 1-1v-6h-7v7z"/></svg>
+          <a href="/presentes/" class="bf-btn bf-btn--linha bf-btn--natal">
+            <span class="natal-fundo" aria-hidden="true"></span>
+            <img class="natal-noel" src="/images/natal/noel.webp" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+            <img class="bf-btn__ico natal-arvore" src="/images/natal/arvore.webp" width="18" height="18" alt="" aria-hidden="true" loading="lazy" decoding="async" />
             <span>Presentes de Natal para músicos</span>
           </a>
         </li>
@@ -503,9 +509,43 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
   .bf-btn--calmo .bf-btn__ico { animation: none; }
   @keyframes bf-gira { to { --bf-ang: 360deg; } }
   @keyframes bf-chama { from { transform: scale(0.9) rotate(-6deg); } to { transform: scale(1.12) rotate(5deg); } }
+
+  /* Natal (01/12 a 24/12): borda de luz com as cores de Natal, árvore balançando e um Papai
+     Noel que espia por trás do botão de vez em quando. O fundo escuro sai do próprio botão
+     para um span, para o Papai Noel poder ficar atrás dele. Emojis 3D: Fluent Emoji
+     (Microsoft, licença MIT). */
+  .bf-btn--natal { background: transparent; box-shadow: 0 0 18px rgba(22, 163, 74, 0.35); }
+  .bf-btn--natal::before { background: conic-gradient(from var(--bf-ang), #e63946, #fde047, #16a34a, #f8fafc, #e63946); }
+  .bf-btn--natal:hover,
+  .bf-btn--natal.is-on { box-shadow: 0 0 26px rgba(230, 57, 70, 0.45); }
+  .natal-fundo { position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: #141416; }
+  .natal-noel {
+    position: absolute;
+    z-index: -3;
+    top: 50%;
+    right: 12px;
+    width: 28px;
+    height: 28px;
+    pointer-events: none;
+    transform: translateY(-50%);
+    animation: natal-espia 9s ease-in-out 1.5s infinite;
+  }
+  .bf-btn--compacto .natal-noel { right: auto; left: 50%; margin-left: -14px; }
+  .bf-btn .natal-arvore { width: 18px; height: 18px; margin: -2px 0; transform-origin: 50% 100%; animation: natal-balanca 2.4s ease-in-out infinite alternate; }
+  @keyframes natal-espia {
+    0%, 62% { transform: translateY(-50%) rotate(0deg); }
+    70% { transform: translateY(-118%) rotate(-8deg); }
+    76% { transform: translateY(-112%) rotate(6deg); }
+    82% { transform: translateY(-118%) rotate(-4deg); }
+    90%, 100% { transform: translateY(-50%) rotate(0deg); }
+  }
+  @keyframes natal-balanca { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+
   @media (prefers-reduced-motion: reduce) {
     .bf-btn::before,
-    .bf-btn__ico { animation: none; }
+    .bf-btn__ico,
+    .bf-btn .natal-arvore,
+    .natal-noel { animation: none; }
   }
 </style>
 
