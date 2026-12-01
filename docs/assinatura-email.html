@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assinatura de e-mail</title>
+<style>
+  :root { --bg: #f4f4f5; --card: #ffffff; --ink: #141416; --muted: #5b5b63; --line: #e4e4e7; --brand: #e63946; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  section { margin-bottom: 36px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--brand); margin: 0 0 12px; }
+  .cartao { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; overflow-x: auto; }
+  .cartao.escuro { background: #1f1f23; border-color: #2e2e34; margin-top: 10px; }
+  .cartao .corpo { color: #3f3f46; font: 14px/1.6 Arial, sans-serif; margin-bottom: 22px; }
+  .cartao.escuro .corpo { color: #c9c9cf; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  button { font: inherit; font-weight: 600; border: 0; border-radius: 999px; padding: 10px 18px; cursor: pointer; background: var(--brand); color: #fff; }
+  button.sec { background: #e4e4e7; color: var(--ink); }
+  .ok { color: #15803d; font-weight: 600; align-self: center; }
+  ol { padding-left: 20px; color: var(--muted); }
+  code { background: #e4e4e7; padding: 1px 6px; border-radius: 6px; }
+  .rotulo { font-size: 12px; color: var(--muted); margin: 10px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Assinatura de e-mail do fundador</h1>
+  <p class="sub">Duas versões: português (Tensorial e contatos do Brasil) e inglês (Odd Duck e gringos). As imagens ficam hospedadas no próprio site, em sonarmusical.com.br/images/email/.</p>
+
+  <section>
+    <h2>Português</h2>
+    <div class="cartao"><div class="corpo">Oi, Jonathan, tudo bem?<br>...</div><div data-alvo="pt"></div></div>
+    <div class="cartao escuro"><div class="corpo">No modo escuro o cartão continua legível (alguns apps, como o Gmail, ainda invertem as cores sozinhos):</div><div data-alvo="pt"></div></div>
+    <div class="acoes"><button data-copiar="pt">Copiar assinatura</button><button class="sec" data-html="pt">Copiar HTML</button><span class="ok" hidden>Copiado</span></div>
+  </section>
+
+  <section>
+    <h2>English</h2>
+    <div class="cartao"><div class="corpo">Hi Paul,<br>...</div><div data-alvo="en"></div></div>
+    <div class="cartao escuro"><div class="corpo">Dark mode:</div><div data-alvo="en"></div></div>
+    <div class="acoes"><button data-copiar="en">Copy signature</button><button class="sec" data-html="en">Copy HTML</button><span class="ok" hidden>Copied</span></div>
+  </section>
+
+  <section>
+    <h2>Como colocar no Zoho</h2>
+    <ol>
+      <li>No Zoho Mail, clique na engrenagem (Configurações) e abra <strong>Assinatura</strong>.</li>
+      <li>Clique em <strong>Adicionar nova assinatura</strong> e dê um nome (ex.: "Fundador PT").</li>
+      <li>Clique em <strong>Copiar assinatura</strong> aqui e cole no editor do Zoho com <code>Ctrl+V</code>. Se o editor bagunçar o layout, use <strong>Copiar HTML</strong> e cole pelo botão de inserir HTML (ícone <code>&lt;/&gt;</code>) do editor.</li>
+      <li>Associe a assinatura ao endereço <code>oi@sonarmusical.com.br</code> e salve. Repita com a versão em inglês ("Founder EN") e escolha qual usar na hora de responder.</li>
+    </ol>
+    <p class="rotulo">As fotos só aparecem no e-mail depois que o site for publicado com os arquivos assinatura-igor.png e assinatura-marca.png.</p>
+  </section>
+</main>
+
+<template id="pt"><table cellpadding="0" cellspacing="0" border="0" role="presentation" bgcolor="#ffffff" style="border-collapse:separate;background:#ffffff;border:1px solid #e7e7ea;border-radius:14px;font-family:Arial,Helvetica,sans-serif;color:#141416;"><tr><td style="padding:18px 22px 16px 18px;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#141416;">
+<tr>
+<td style="padding:0 18px 0 0;vertical-align:top;"><a href="https://sonarmusical.com.br/autor/igor-anholeto/" style="text-decoration:none;"><img src="https://sonarmusical.com.br/images/email/assinatura-igor.png" width="96" height="96" alt="Igor Silva Anholeto" style="display:block;border:0;width:96px;height:96px;"></a></td>
+<td style="padding:2px 0 2px 18px;vertical-align:top;border-left:3px solid #e63946;">
+<div style="font-size:19px;line-height:24px;font-weight:700;color:#141416;">Igor Silva Anholeto</div>
+<div style="font-size:11px;line-height:18px;font-weight:700;letter-spacing:1.6px;color:#e63946;padding-top:2px;">FUNDADOR · SONAR MUSICAL</div>
+<div style="font-size:13px;line-height:19px;color:#5b5b63;padding-top:8px;">Guias de compra de instrumentos musicais,<br>com o preço do dia no Mercado Livre.</div>
+<div style="font-size:13px;line-height:20px;padding-top:8px;"><a href="https://sonarmusical.com.br/" style="color:#141416;font-weight:700;text-decoration:none;">sonarmusical.com.br</a><span style="color:#b4b4bb;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="https://www.linkedin.com/in/igor-s-anholeto/" style="color:#0a66c2;font-weight:700;text-decoration:none;">LinkedIn</a><span style="color:#b4b4bb;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="mailto:oi@sonarmusical.com.br" style="color:#5b5b63;text-decoration:none;">oi@sonarmusical.com.br</a></div>
+<div style="padding:12px 0 14px;"><a href="https://sonarmusical.com.br/" style="text-decoration:none;"><img src="https://sonarmusical.com.br/images/email/assinatura-marca.png" width="200" height="40" alt="Sonar Musical" style="display:block;border:0;width:200px;height:40px;"></a></div>
+</td>
+</tr>
+<tr><td colspan="2" style="padding-top:12px;border-top:1px solid #efeff1;font-size:11px;line-height:16px;color:#85858d;">Mais de 380 guias publicados · mais de 900 produtos com preço acompanhado · <a href="https://sonarmusical.com.br/ferramentas/" style="color:#85858d;">ferramentas grátis</a></td></tr>
+</table></td></tr></table></template>
+
+<template id="en"><table cellpadding="0" cellspacing="0" border="0" role="presentation" bgcolor="#ffffff" style="border-collapse:separate;background:#ffffff;border:1px solid #e7e7ea;border-radius:14px;font-family:Arial,Helvetica,sans-serif;color:#141416;"><tr><td style="padding:18px 22px 16px 18px;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#141416;">
+<tr>
+<td style="padding:0 18px 0 0;vertical-align:top;"><a href="https://sonarmusical.com.br/autor/igor-anholeto/" style="text-decoration:none;"><img src="https://sonarmusical.com.br/images/email/assinatura-igor.png" width="96" height="96" alt="Igor Silva Anholeto" style="display:block;border:0;width:96px;height:96px;"></a></td>
+<td style="padding:2px 0 2px 18px;vertical-align:top;border-left:3px solid #e63946;">
+<div style="font-size:19px;line-height:24px;font-weight:700;color:#141416;">Igor Silva Anholeto</div>
+<div style="font-size:11px;line-height:18px;font-weight:700;letter-spacing:1.6px;color:#e63946;padding-top:2px;">FOUNDER · SONAR MUSICAL</div>
+<div style="font-size:13px;line-height:19px;color:#5b5b63;padding-top:8px;">Buying guides for musical instruments in Brazil,<br>with daily prices from Mercado Livre.</div>
+<div style="font-size:13px;line-height:20px;padding-top:8px;"><a href="https://sonarmusical.com.br/" style="color:#141416;font-weight:700;text-decoration:none;">sonarmusical.com.br</a><span style="color:#b4b4bb;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="https://www.linkedin.com/in/igor-s-anholeto/" style="color:#0a66c2;font-weight:700;text-decoration:none;">LinkedIn</a><span style="color:#b4b4bb;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="mailto:oi@sonarmusical.com.br" style="color:#5b5b63;text-decoration:none;">oi@sonarmusical.com.br</a></div>
+<div style="padding:12px 0 14px;"><a href="https://sonarmusical.com.br/" style="text-decoration:none;"><img src="https://sonarmusical.com.br/images/email/assinatura-marca.png" width="200" height="40" alt="Sonar Musical" style="display:block;border:0;width:200px;height:40px;"></a></div>
+</td>
+</tr>
+<tr><td colspan="2" style="padding-top:12px;border-top:1px solid #efeff1;font-size:11px;line-height:16px;color:#85858d;">380+ guides published · 900+ products with tracked prices · <a href="https://sonarmusical.com.br/ferramentas/" style="color:#85858d;">free music tools</a></td></tr>
+</table></td></tr></table></template>
+
+<script>
+  // Na prévia local as imagens vêm de ../public (o site ainda não tem os arquivos).
+  // O que é copiado continua com as URLs do site.
+  const local = (html) => html.replace(/https:\/\/sonarmusical\.com\.br\/images\/email\//g, '../public/images/email/');
+  document.querySelectorAll('[data-alvo]').forEach((el) => {
+    el.innerHTML = local(document.getElementById(el.dataset.alvo).innerHTML);
+  });
+  const avisar = (btn) => {
+    const ok = btn.parentElement.querySelector('.ok');
+    ok.hidden = false;
+    setTimeout(() => { ok.hidden = true; }, 2000);
+  };
+  document.querySelectorAll('[data-copiar]').forEach((btn) => btn.addEventListener('click', async () => {
+    const html = document.getElementById(btn.dataset.copiar).innerHTML.trim();
+    const texto = new DOMParser().parseFromString(html, 'text/html').body.innerText;
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([texto], { type: 'text/plain' }),
+      })]);
+      avisar(btn);
+    } catch (e) { alert('Não deu para copiar automaticamente. Use "Copiar HTML".'); }
+  }));
+  document.querySelectorAll('[data-html]').forEach((btn) => btn.addEventListener('click', async () => {
+    const html = document.getElementById(btn.dataset.html).innerHTML.trim();
+    try { await navigator.clipboard.writeText(html); avisar(btn); }
+    catch (e) { prompt('Copie o HTML:', html); }
+  }));
+</script>
+</body>
+</html>
