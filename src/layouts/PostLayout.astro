@@ -249,6 +249,7 @@ const badgeClass = categoryColors[category] ?? 'bg-elevated text-muted';
           Atualizado em: <time datetime={updatedDate.toISOString()}>{formattedUpdated}</time>
         </span>
       )}
+      <ShareButtons url={canonicalPostUrl} title={title} variante="topo" />
     </div>
 
     <!-- Imagem de capa. No guia de decisão, ela sai do topo no celular: a primeira tela fica para as
