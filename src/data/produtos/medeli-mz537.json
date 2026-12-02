@@ -1,8 +1,8 @@
 {
   "nome": "Medeli MZ537 (kit com banco)",
   "meli": "https://meli.la/1nqs3yo",
-  "preco": 4877,
-  "precoEm": "2026-11-30",
+  "preco": 5205,
+  "precoEm": "2026-12-02",
   "categoria": "bateria",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-25",
       "preco": 4877
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 5205
     }
   ],
   "imagemAlt": "Medeli MZ537 (kit com banco e fone)",
@@ -74,8 +78,8 @@
     "status": "ativo",
     "desde": "2026-11-22",
     "antes": 6980,
-    "off": 30,
-    "parcelas": "10x R$ 490 sem juros",
+    "off": 25,
+    "parcelas": "10x R$ 523,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-medeli-mz537-mesh-bluetooth-com-usb-midi-e-459-sons/p/MLB75548686"
   },

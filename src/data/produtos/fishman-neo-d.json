@@ -1,8 +1,8 @@
 {
   "nome": "Fishman Neo-D",
   "meli": "https://meli.la/2ppQR4n",
-  "preco": 556,
-  "precoEm": "2026-11-30",
+  "preco": 654,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "imagem": "/images/produtos/fishman-neo-d.webp",
   "imagemAlt": "Fishman Neo-D",
@@ -22,14 +22,16 @@
     {
       "data": "2026-11-27",
       "preco": 556
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 654
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 654,
-    "off": 15,
-    "parcelas": "12x R$ 53,74",
+    "parcelas": "12x R$ 63,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/captador-violao-fishman-pro-neo-d-01-passive-single-coil/up/MLBU1486467698"
   },

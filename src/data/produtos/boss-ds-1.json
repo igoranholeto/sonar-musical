@@ -1,8 +1,8 @@
 {
   "nome": "Boss DS-1",
   "meli": "https://meli.la/1b1fgdS",
-  "preco": 517,
-  "precoEm": "2026-11-30",
+  "preco": 574,
+  "precoEm": "2026-12-02",
   "categoria": "pedal",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-11-25",
       "preco": 517
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 574
     }
   ],
   "imagem": "/images/produtos/boss-ds-1.webp",
@@ -71,9 +75,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 788,
-    "off": 34,
-    "pix": true,
+    "parcelas": "12x R$ 55,50",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-distortion-ds-1/p/MLB17436041"
   },

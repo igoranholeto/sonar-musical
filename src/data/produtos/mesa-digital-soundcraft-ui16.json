@@ -1,8 +1,8 @@
 {
   "nome": "Mesa digital Soundcraft Ui16",
   "meli": "https://meli.la/29bs7sx",
-  "preco": 2527,
-  "precoEm": "2026-11-30",
+  "preco": 2248,
+  "precoEm": "2026-12-02",
   "categoria": "estudio",
   "historico": [
     {
@@ -60,13 +60,19 @@
     {
       "data": "2026-11-30",
       "preco": 2527
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 2248
     }
   ],
   "imagemAlt": "Mesa digital Soundcraft Ui16",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 252,76 sem juros",
+    "antes": 4599,
+    "off": 51,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-digital-soundcraft-ui16/p/MLB15938381"
   },

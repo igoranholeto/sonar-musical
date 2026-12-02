@@ -1,13 +1,17 @@
 {
   "nome": "Afinador de clip Bertô",
   "meli": "https://meli.la/2r2jMNA",
-  "preco": 26,
-  "precoEm": "2026-11-30",
+  "preco": 27,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-10",
       "preco": 26
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 27
     }
   ],
   "nota": 4.6,
@@ -18,7 +22,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 40,
-    "off": 34,
+    "off": 33,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/afinador-digital-cromatico-berto-pinca-clip-giratorio-360-display-lcd-para-violao-guitarra-ukulele-violino-cavaco-viola-caipira/p/MLB41927042"
   },

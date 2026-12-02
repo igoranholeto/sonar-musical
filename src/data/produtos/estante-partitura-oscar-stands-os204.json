@@ -1,8 +1,8 @@
 {
   "nome": "Estante de partitura Oscar Stands OS204",
   "meli": "https://meli.la/1fPimhZ",
-  "preco": 123,
-  "precoEm": "2026-11-30",
+  "preco": 117,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-29",
       "preco": 123
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 117
     }
   ],
   "nota": 4.9,
@@ -50,7 +54,7 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 189,
-    "off": 35,
+    "off": 37,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/estante-partitura-oscar-stands-os204-preto-antiderrapante-regulavel/p/MLB41850930"
   },

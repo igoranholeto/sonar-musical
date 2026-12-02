@@ -1,8 +1,8 @@
 {
   "nome": "Kalimba Produ B17 (17 teclas, mogno)",
   "meli": "https://meli.la/1TWe62W",
-  "preco": 84,
-  "precoEm": "2026-11-30",
+  "preco": 96,
+  "precoEm": "2026-12-02",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-29",
       "preco": 84
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 96
     }
   ],
   "nota": 4.8,
@@ -46,8 +50,7 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 111,
-    "off": 24,
-    "pix": true,
+    "off": 13,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kalimba-produ-17-chaves-de-mogno-com-acessorios-e-afinada-para-iniciantes/p/MLB57363371"
   },

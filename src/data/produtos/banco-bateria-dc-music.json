@@ -1,13 +1,17 @@
 {
   "nome": "Banco para bateria DC Music",
   "meli": "https://meli.la/11961Cz",
-  "preco": 319,
-  "precoEm": "2026-11-30",
+  "preco": 339,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-25",
       "preco": 319
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 339
     }
   ],
   "nota": 4.8,
@@ -42,8 +46,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 599,
-    "off": 46,
-    "parcelas": "6x R$ 55,91 sem juros",
+    "off": 43,
+    "parcelas": "6x R$ 56,58 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banco-selim-dc-music-p-bateria-preto-com-ajuste-de-altura-e-base-tripe-reforcada/p/MLB68588962"
   },

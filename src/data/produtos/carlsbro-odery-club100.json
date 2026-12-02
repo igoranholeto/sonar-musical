@@ -1,8 +1,8 @@
 {
   "nome": "Carlsbro Odery CLUB100",
   "meli": "https://meli.la/1HYWuYe",
-  "preco": 2265,
-  "precoEm": "2026-11-30",
+  "preco": 2665,
+  "precoEm": "2026-12-02",
   "categoria": "bateria",
   "historico": [
     {
@@ -12,15 +12,17 @@
     {
       "data": "2026-11-30",
       "preco": 2265
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 2665
     }
   ],
   "imagemAlt": "Carlsbro Odery CLUB100",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2665,
-    "off": 15,
-    "parcelas": "10x R$ 226,53 sem juros",
+    "parcelas": "10x R$ 266,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-carlsbro-odery-club100-modulo-som-preto-5-corpos/p/MLB25601915"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Kokko FCP2 Compressor",
   "meli": "https://meli.la/1aCaNwz",
-  "preco": 216,
-  "precoEm": "2026-11-30",
+  "preco": 226,
+  "precoEm": "2026-12-02",
   "categoria": "pedal",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-10",
       "preco": 216
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 226
     }
   ],
   "imagem": "/images/produtos/kokko-fcp2-compressor.webp",
@@ -20,8 +24,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 240,
-    "off": 9,
-    "parcelas": "12x R$ 21,38",
+    "off": 6,
+    "parcelas": "12x R$ 22,32",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-kokko-compressor-fcp2-guitarra-baixo-mini/up/MLBU1089997919"
   },

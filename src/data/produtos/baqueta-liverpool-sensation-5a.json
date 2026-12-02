@@ -1,8 +1,8 @@
 {
   "nome": "Baqueta Liverpool Sensation Grip 5A",
   "meli": "https://meli.la/2iesghr",
-  "preco": 36,
-  "precoEm": "2026-11-30",
+  "preco": 40,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-28",
       "preco": 36
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 40
     }
   ],
   "nota": 4.9,
@@ -37,8 +41,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 40,
-    "off": 10,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baqueta-de-madeira-liverpool-eva5am-sensation-grip-series-5a-cor-marfim/p/MLB27041826"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Pedal Caline CP-46 Fuzzy Bear (fuzz de germânio)",
   "meli": "https://meli.la/1bN9bg1",
-  "preco": 261,
-  "precoEm": "2026-11-30",
+  "preco": 290,
+  "precoEm": "2026-12-02",
   "categoria": "pedal",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 261
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 290
     }
   ],
   "nota": 4.7,
@@ -41,9 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 290,
-    "off": 10,
-    "parcelas": "12x R$ 25,52",
+    "parcelas": "12x R$ 28,36",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-fuzz-guitarra-caline-fuzzy-bear-cp-46-vintage-germanio-9v/p/MLB27002242"
   },

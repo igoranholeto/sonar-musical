@@ -1,8 +1,8 @@
 {
   "nome": "Kit de Pratos Zeus Custom Set C (14, 16, 20)",
   "meli": "https://meli.la/1fRWMKz",
-  "preco": 2399,
-  "precoEm": "2026-11-30",
+  "preco": 2799,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -36,13 +36,19 @@
     {
       "data": "2026-11-30",
       "preco": 2399
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 2799
     }
   ],
   "imagemAlt": "Kit de Pratos Zeus Custom Set C (14, 16, 20)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 230,58",
+    "antes": 3520,
+    "off": 20,
+    "parcelas": "10x R$ 279,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-pratos-zeus-custom-set-c-141620-hihat-crash-ride-cbag/p/MLB26397174"
   },

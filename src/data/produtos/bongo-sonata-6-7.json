@@ -1,13 +1,17 @@
 {
   "nome": "Bongô Sonata Pro 6\" e 7\"",
   "meli": "https://meli.la/2igbb27",
-  "preco": 335.2,
-  "precoEm": "2026-11-30",
+  "preco": 377,
+  "precoEm": "2026-12-02",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-11-25",
       "preco": 335.2
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 377
     }
   ],
   "nota": 4.9,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 419,
-    "off": 20,
-    "parcelas": "12x R$ 32,79",
+    "off": 10,
+    "parcelas": "12x R$ 36,89",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bongo-percussao-profissional-6-e-7-pele-animal-e-bag-sonata-cor-vermelho/p/MLB69058874"
   },

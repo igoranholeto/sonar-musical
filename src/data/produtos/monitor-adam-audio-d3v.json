@@ -1,8 +1,8 @@
 {
   "nome": "Monitor Adam Audio D3V",
   "meli": "https://meli.la/2xRrYeH",
-  "preco": 3153,
-  "precoEm": "2026-11-30",
+  "preco": 3059,
+  "precoEm": "2026-12-02",
   "categoria": "estudio",
   "historico": [
     {
@@ -68,13 +68,17 @@
     {
       "data": "2026-11-30",
       "preco": 3153
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 3059
     }
   ],
   "imagemAlt": "Monitor Adam Audio D3V",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 315,30 sem juros",
+    "parcelas": "12x R$ 294,03",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/monitor-de-referencia-adam-audio-d3v-black/p/MLB45840293"
   },

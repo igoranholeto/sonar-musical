@@ -1,8 +1,8 @@
 {
   "nome": "Michael Go Play VM15NY",
   "meli": "https://meli.la/2gu2NW5",
-  "preco": 409,
-  "precoEm": "2026-11-30",
+  "preco": 419,
+  "precoEm": "2026-12-02",
   "categoria": "violao",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-11-30",
       "preco": 409
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 419
     }
   ],
   "nota": 4.7,
@@ -62,8 +66,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 449,
-    "off": 8,
-    "parcelas": "8x R$ 51,12 sem juros",
+    "off": 6,
+    "parcelas": "8x R$ 52,38 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-michael-go-play-vm15ny-preto-cordas-nailon-44/p/MLB16060674"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Violoncelo Vogga VOC144N 4/4",
   "meli": "https://meli.la/1EdZEdY",
-  "preco": 1891,
-  "precoEm": "2026-11-30",
+  "preco": 1990,
+  "precoEm": "2026-12-02",
   "categoria": "violino",
   "historico": [
     {
       "data": "2026-11-29",
       "preco": 1891
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1990
     }
   ],
   "nota": 4.8,
@@ -41,9 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "antes": 1990,
-    "off": 5,
-    "parcelas": "10x R$ 189,14 sem juros",
+    "parcelas": "10x R$ 199,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-vogga-voc144n-profissional-completo-44/p/MLB24650853"
   },

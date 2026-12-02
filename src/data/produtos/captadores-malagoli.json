@@ -1,8 +1,8 @@
 {
   "nome": "Captadores Malagoli",
   "meli": "https://meli.la/2WaHDsk",
-  "preco": 661,
-  "precoEm": "2026-11-30",
+  "preco": 703,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-26",
       "preco": 661
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 703
     }
   ],
   "imagem": "/images/produtos/captadores-malagoli.webp",
@@ -37,9 +41,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "antes": 799,
-    "off": 17,
-    "parcelas": "12x R$ 63,92",
+    "antes": 819,
+    "off": 14,
+    "parcelas": "12x R$ 67,99",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-humbucker-malagoli-custom-59-e-custom-84-preto-para-guitarra/p/MLB27413575"
   },

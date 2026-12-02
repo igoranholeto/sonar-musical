@@ -1,8 +1,8 @@
 {
   "nome": "Cort X100",
   "meli": "https://meli.la/1KxRnsB",
-  "preco": 1787,
-  "precoEm": "2026-11-30",
+  "preco": 1803,
+  "precoEm": "2026-12-02",
   "categoria": "guitarra",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-10",
       "preco": 1787
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1803
     }
   ],
   "nota": 4.9,
@@ -21,9 +25,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1999,
-    "off": 10,
-    "parcelas": "12x R$ 171,76",
+    "antes": 2299,
+    "off": 21,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-cort-x-series-x100-meranti-poro-aberto-diapasao-jatoba/p/MLB17473492"
   },

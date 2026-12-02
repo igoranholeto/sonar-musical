@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez SR300E",
   "meli": "https://meli.la/11CZ3tD",
-  "preco": 3824,
-  "precoEm": "2026-11-30",
+  "preco": 3909,
+  "precoEm": "2026-12-02",
   "categoria": "baixo",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-13",
       "preco": 3824
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 3909
     }
   ],
   "imagemAlt": "Ibanez SR300E",
@@ -20,8 +24,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 5212,
-    "off": 26,
-    "parcelas": "10x R$ 382,47 sem juros",
+    "off": 25,
+    "parcelas": "10x R$ 390,97 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-4-cordas-ibanez-sr300e-mgb-midnight-gray-burst/up/MLBU1138540056"
   },

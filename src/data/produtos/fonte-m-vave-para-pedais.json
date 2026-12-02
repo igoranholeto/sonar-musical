@@ -1,8 +1,8 @@
 {
   "nome": "Fonte isolada M-Vave VD-SK1 (8 saídas)",
   "meli": "https://meli.la/2Vddziu",
-  "preco": 82,
-  "precoEm": "2026-11-30",
+  "preco": 85,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-11-28",
       "preco": 82
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 85
     }
   ],
   "imagemAlt": "Fonte isolada M-Vave VD-SK1 (8 saídas)",
@@ -43,7 +47,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 120,
-    "off": 32,
+    "off": 29,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/m-vave-fonte-de-alimentacao-para-pedal-de-efeito-de-guitar/p/MLB37142407"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Roland XPS-10",
   "meli": "https://meli.la/1m6vtkr",
-  "preco": 4220,
-  "precoEm": "2026-11-30",
+  "preco": 4689,
+  "precoEm": "2026-12-02",
   "categoria": "teclado",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 4220
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 4689
     }
   ],
   "nota": 4.9,
@@ -45,9 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 4689,
-    "off": 10,
-    "parcelas": "12x R$ 405,62",
+    "parcelas": "12x R$ 450,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-roland-sintetizador-xps-10x-vermelho/up/MLBU3412325780"
   },

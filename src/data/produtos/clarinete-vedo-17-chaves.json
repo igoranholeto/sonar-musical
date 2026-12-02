@@ -1,13 +1,17 @@
 {
   "nome": "Clarinete Vedo em Si bemol (17 chaves)",
   "meli": "https://meli.la/1TjUHuv",
-  "preco": 403,
-  "precoEm": "2026-11-30",
+  "preco": 426,
+  "precoEm": "2026-12-02",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 403
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 426
     }
   ],
   "nota": 4.9,
@@ -42,8 +46,8 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 888,
-    "off": 54,
-    "parcelas": "12x R$ 38,97",
+    "off": 52,
+    "parcelas": "12x R$ 41,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-si-bemol-17-chaves-vedo-com-estojo-case-luxo-preto/up/MLBU4279682358"
   },

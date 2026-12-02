@@ -1,8 +1,8 @@
 {
   "nome": "Flauta Transversal Eagle FL03S",
   "meli": "https://meli.la/1yHs1qg",
-  "preco": 949,
-  "precoEm": "2026-11-30",
+  "preco": 1120,
+  "precoEm": "2026-12-02",
   "categoria": "sopro",
   "historico": [
     {
@@ -32,13 +32,17 @@
     {
       "data": "2026-11-30",
       "preco": 949
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1120
     }
   ],
   "imagemAlt": "Flauta Transversal Eagle FL03S",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 92,12",
+    "parcelas": "12x R$ 108,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-transversal-eagle-prata-fl03s-c-estojo-luxo/p/MLB36598081"
   },

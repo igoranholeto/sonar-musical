@@ -1,8 +1,8 @@
 {
   "nome": "Casio Casiotone CT-S100",
   "meli": "https://meli.la/2rdoX1N",
-  "preco": 741,
-  "precoEm": "2026-11-30",
+  "preco": 710,
+  "precoEm": "2026-12-02",
   "categoria": "teclado",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-11-30",
       "preco": 741
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 710
     }
   ],
   "nota": 4.9,
@@ -82,8 +86,10 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 950,
-    "off": 22,
-    "parcelas": "10x R$ 74,09 sem juros",
+    "off": 25,
+    "pix": true,
+    "cartao": 789,
+    "parcelas": "10x R$ 78,89 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-casio-casiotone-ct-s100-61-teclas-preto/p/MLB16109682"
   },

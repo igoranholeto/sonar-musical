@@ -1,8 +1,8 @@
 {
   "nome": "Rozini Studio RX210 Eletroacústico (nylon)",
   "meli": "https://meli.la/2YvY8px",
-  "preco": 1890,
-  "precoEm": "2026-11-30",
+  "preco": 1681,
+  "precoEm": "2026-12-02",
   "categoria": "violao",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-11-27",
       "preco": 1890
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1681
     }
   ],
   "nota": 4.7,
@@ -61,7 +65,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 181,66",
+    "antes": 2184,
+    "off": 23,
+    "parcelas": "10x R$ 168,19 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-rozini-studio-classico-ativo-natural-louro-preto-com-eq-rozini-re-02/p/MLB37313778"
   },

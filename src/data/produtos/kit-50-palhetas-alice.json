@@ -1,8 +1,8 @@
 {
   "nome": "Kit 50 palhetas Alice",
   "meli": "https://meli.la/2sYGuyQ",
-  "preco": 27,
-  "precoEm": "2026-11-30",
+  "preco": 25,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,12 +20,18 @@
     {
       "data": "2026-11-29",
       "preco": 27
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 25
     }
   ],
   "imagemAlt": "Kit 50 palhetas Alice",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 28,
+    "off": 9,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-50-palhetas-alice-guitarra-violao-baixo-espessuras-diversas-na-caixa/p/MLB28643692"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Baixo SX SJB75 Ash (4 cordas)",
   "meli": "https://meli.la/1sReN4x",
-  "preco": 1999,
-  "precoEm": "2026-11-30",
+  "preco": 2199,
+  "precoEm": "2026-12-02",
   "categoria": "baixo",
   "historico": [
     {
       "data": "2026-11-25",
       "preco": 1999
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 2199
     }
   ],
   "nota": 4.3,
@@ -54,8 +58,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 2499,
-    "off": 19,
-    "parcelas": "10x R$ 200 sem juros",
+    "off": 12,
+    "parcelas": "10x R$ 219,91 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-sx-4-cordas-em-ash-sjb75-sunburst/p/MLB70635435"
   },

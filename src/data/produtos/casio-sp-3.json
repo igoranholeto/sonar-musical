@@ -1,13 +1,17 @@
 {
   "nome": "Pedal de sustain Casio SP-3",
   "meli": "https://meli.la/1vP5d2g",
-  "preco": 107,
-  "precoEm": "2026-11-30",
+  "preco": 114,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 107
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 114
     }
   ],
   "nota": 4.9,
@@ -38,7 +42,7 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 161,
-    "off": 33,
+    "off": 28,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-sustain-casio-p-teclado-modelo-sp-3/p/MLB27040484"
   },

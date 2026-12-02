@@ -1,8 +1,8 @@
 {
   "nome": "Suporte para teclado Ibox X10 (em X)",
   "meli": "https://meli.la/1yLQFqd",
-  "preco": 54,
-  "precoEm": "2026-11-30",
+  "preco": 58,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-29",
       "preco": 54
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 58
     }
   ],
   "nota": 4.7,
@@ -50,7 +54,7 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 70,
-    "off": 23,
+    "off": 17,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/suporte-para-teclado-musical-x-ibox-x10-ajustavel-e-dobravel-de-aco-preto/p/MLB29661640"

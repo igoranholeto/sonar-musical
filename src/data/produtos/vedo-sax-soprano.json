@@ -1,13 +1,17 @@
 {
   "nome": "Saxofone Soprano Vedo (Si bemol)",
   "meli": "https://meli.la/21cT4BP",
-  "preco": 1459,
-  "precoEm": "2026-11-30",
+  "preco": 1499,
+  "precoEm": "2026-12-02",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-11-21",
       "preco": 1459
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1499
     }
   ],
   "nota": 4.4,
@@ -44,8 +48,8 @@
     "status": "ativo",
     "desde": "2026-11-21",
     "antes": 1999,
-    "off": 27,
-    "parcelas": "12x R$ 141,63",
+    "off": 25,
+    "parcelas": "12x R$ 145,52",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-soprano-profissional-vedo-em-si-bemol-com-estojo/up/MLBU4316890094"
   }

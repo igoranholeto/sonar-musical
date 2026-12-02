@@ -1,8 +1,8 @@
 {
   "nome": "Gaita diatônica Don Caprini em Dó",
   "meli": "https://meli.la/1wf2yrH",
-  "preco": 38,
-  "precoEm": "2026-11-30",
+  "preco": 37,
+  "precoEm": "2026-12-02",
   "categoria": "sopro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-12",
       "preco": 38
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 37
     }
   ],
   "imagemAlt": "Gaita diatônica Don Caprini em Dó",
@@ -19,7 +23,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 70,
-    "off": 46,
+    "off": 47,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/gaita-de-boca-diatonica-harmonica-profissional-premium-em-do-c-10-furos-20-tons-cromada-para-blues-folk-rock-com-estojo-don-caprini/p/MLB65113134"
   },

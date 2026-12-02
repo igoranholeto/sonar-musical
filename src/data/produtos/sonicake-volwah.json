@@ -1,8 +1,8 @@
 {
   "nome": "Pedal Sonicake VolWah (mini wah e volume)",
   "meli": "https://meli.la/1XjXw2d",
-  "preco": 400,
-  "precoEm": "2026-11-30",
+  "preco": 460,
+  "precoEm": "2026-12-02",
   "categoria": "pedal",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-11-30",
       "preco": 400
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 460
     }
   ],
   "nota": 4.8,
@@ -53,7 +57,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "12x R$ 39,13",
+    "parcelas": "9x R$ 51,10 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sonicake-volwah-mini-pedal-volume-wah-wah-analogo-guitarra-eletrica-preto/p/MLB18029443"
   },

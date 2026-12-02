@@ -1,13 +1,17 @@
 {
   "nome": "Joyo Momix (mini interface para celular e PC)",
   "meli": "https://meli.la/2Mkh2au",
-  "preco": 114,
-  "precoEm": "2026-11-30",
+  "preco": 113,
+  "precoEm": "2026-12-02",
   "categoria": "interface",
   "historico": [
     {
       "data": "2026-11-27",
       "preco": 114
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 113
     }
   ],
   "nota": 4.8,
@@ -41,8 +45,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 197,
-    "off": 42,
+    "antes": 128,
+    "off": 11,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mini-interface-de-audio-usb-joyo-momix-cab-lig-net-adaptador-mini-mixer-para-celular-iphone-android-pc-gravacao-streaming-guitarra-plug-play-compacta-profissional-preto/p/MLB65943226"
   },

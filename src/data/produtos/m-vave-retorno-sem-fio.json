@@ -1,8 +1,8 @@
 {
   "nome": "Retorno in-ear sem fio M-Vave (com fone)",
   "meli": "https://meli.la/2JHYWhK",
-  "preco": 305,
-  "precoEm": "2026-11-30",
+  "preco": 304.68,
+  "precoEm": "2026-12-02",
   "categoria": "fone",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-30",
       "preco": 305
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 304.68
     }
   ],
   "nota": 4.8,
@@ -40,7 +44,7 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-11-27",
+    "desde": "2026-12-02",
     "antes": 349,
     "off": 12,
     "parcelas": "6x R$ 50,78 sem juros",

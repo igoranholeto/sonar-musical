@@ -1,8 +1,8 @@
 {
   "nome": "Mooer GE150",
   "meli": "https://meli.la/2DSqumj",
-  "preco": 965,
-  "precoEm": "2026-11-30",
+  "preco": 817,
+  "precoEm": "2026-12-02",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-26",
       "preco": 965
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 817
     }
   ],
   "imagem": "/images/produtos/mooer-ge150.webp",
@@ -36,8 +40,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1484,
-    "off": 35,
-    "parcelas": "12x R$ 93,65",
+    "off": 44,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-mooer-ge150-para-guitarra-com-multi-efeitos-e-pedal-de-expressao/p/MLB17756477"
   },

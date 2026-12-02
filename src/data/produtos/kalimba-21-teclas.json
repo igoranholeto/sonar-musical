@@ -1,13 +1,17 @@
 {
   "nome": "Kalimba 21 teclas (com suporte e estojo)",
   "meli": "https://meli.la/2aFLwZd",
-  "preco": 74,
-  "precoEm": "2026-11-30",
+  "preco": 79,
+  "precoEm": "2026-12-02",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 74
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 79
     }
   ],
   "nota": 5,
@@ -38,7 +42,7 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 169,
-    "off": 56,
+    "off": 53,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kalimba-21-chaves-piano-dedo-instrumento-percussao-marrom-es/up/MLBU3826165982"
   },

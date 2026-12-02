@@ -1,8 +1,8 @@
 {
   "nome": "Hofma HE215E12 12 cordas",
   "meli": "https://meli.la/1aURjX3",
-  "preco": 1199,
-  "precoEm": "2026-11-30",
+  "preco": 1395,
+  "precoEm": "2026-12-02",
   "categoria": "violao",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-11-27",
       "preco": 1199
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1395
     }
   ],
   "nota": 4.9,
@@ -30,8 +34,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1999,
-    "off": 40,
-    "parcelas": "10x R$ 119,99 sem juros",
+    "off": 30,
+    "parcelas": "10x R$ 139,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-folk-hofma-he215e12-dreadnought-eletroacustico-12-cordas-piezo-audisys/p/MLB15247574"
   },

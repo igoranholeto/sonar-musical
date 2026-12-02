@@ -1,13 +1,17 @@
 {
   "nome": "Pele Remo Emperor porosa 14\"",
   "meli": "https://meli.la/1uqLwzr",
-  "preco": 152.1,
-  "precoEm": "2026-11-30",
+  "preco": 159,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-25",
       "preco": 152.1
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 159
     }
   ],
   "nota": 4.9,
@@ -38,8 +42,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 169,
-    "off": 10,
-    "parcelas": "5x R$ 30,42 sem juros",
+    "off": 5,
+    "parcelas": "5x R$ 31,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pele-14-emperor-porosa-remo-be-0114-00/p/MLB27057483"
   },

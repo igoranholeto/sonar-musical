@@ -1,13 +1,17 @@
 {
   "nome": "Correia D'Addario Auto Lock PWSPL200 (com trava)",
   "meli": "https://meli.la/2ENSgXM",
-  "preco": 156,
-  "precoEm": "2026-11-30",
+  "preco": 170,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-27",
       "preco": 156
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 170
     }
   ],
   "nota": 5,
@@ -37,8 +41,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 170,
-    "off": 8,
+    "parcelas": "12x R$ 16,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/correia-guitarra-com-trava-daddario-pwspl200-lock-preto/p/MLB66978075"
   },

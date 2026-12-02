@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Michael WTRM30 (laqueado)",
   "meli": "https://meli.la/1WZ47yL",
-  "preco": 1208,
-  "precoEm": "2026-11-30",
+  "preco": 1239,
+  "precoEm": "2026-12-02",
   "categoria": "sopro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-29",
       "preco": 1208
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1239
     }
   ],
   "nota": 4.8,
@@ -45,11 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 1272,
-    "off": 5,
-    "pix": true,
-    "cartao": 1272,
-    "parcelas": "10x R$ 127,20 sem juros",
+    "parcelas": "10x R$ 123,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-michael-wtrm30-3-valvulas-laqueado-com-capa-cor-dourado/p/MLB28328950"
   },

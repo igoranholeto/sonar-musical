@@ -1,8 +1,8 @@
 {
   "nome": "D'Addario EXL170 para baixo",
   "meli": "https://meli.la/1Sec15T",
-  "preco": 155,
-  "precoEm": "2026-11-30",
+  "preco": 169,
+  "precoEm": "2026-12-02",
   "categoria": "cordas",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-10",
       "preco": 155
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 169
     }
   ],
   "imagem": "/images/produtos/daddario-exl170-para-baixo.webp",
@@ -19,8 +23,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 169,
-    "off": 8,
+    "parcelas": "12x R$ 16,74",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-daddario-baixo-4-cordas-exl170-045-original/up/MLBU3701098360"
   },

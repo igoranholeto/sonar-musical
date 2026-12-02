@@ -1,8 +1,8 @@
 {
   "nome": "Cajon FSA Strike SK1000",
   "meli": "https://meli.la/33vGmrh",
-  "preco": 340,
-  "precoEm": "2026-11-30",
+  "preco": 308,
+  "precoEm": "2026-12-02",
   "categoria": "percussao",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-11-30",
       "preco": 340
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 308
     }
   ],
   "imagemAlt": "Cajon FSA Strike SK1000",
@@ -39,8 +43,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 500,
-    "off": 32,
-    "parcelas": "12x R$ 33,25",
+    "off": 38,
+    "parcelas": "12x R$ 30,13",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cajon-fsa-strike-sk1000-natural-acustico-com-esteira-12-fios/p/MLB27987816"
   },

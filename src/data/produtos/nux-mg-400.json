@@ -1,8 +1,8 @@
 {
   "nome": "Nux MG-400",
   "meli": "https://meli.la/29gR61X",
-  "preco": 1029,
-  "precoEm": "2026-11-30",
+  "preco": 1173,
+  "precoEm": "2026-12-02",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-24",
       "preco": 1029
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1173
     }
   ],
   "nota": 4.8,
@@ -26,8 +30,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1379,
-    "off": 25,
-    "parcelas": "12x R$ 99,99",
+    "off": 14,
+    "parcelas": "12x R$ 113,97",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-nux-mg-400-preto/p/MLB19794621"
   },

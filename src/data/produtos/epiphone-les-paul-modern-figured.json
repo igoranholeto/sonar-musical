@@ -1,22 +1,24 @@
 {
   "nome": "Epiphone Les Paul Modern Figured",
   "meli": "https://meli.la/1bN3c6q",
-  "preco": 11094,
-  "precoEm": "2026-11-30",
+  "preco": 11437,
+  "precoEm": "2026-12-02",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-11-11",
       "preco": 11094
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 11437
     }
   ],
   "imagemAlt": "Epiphone Les Paul Modern Figured",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 11437,
-    "off": 2,
-    "parcelas": "10x R$ 1.109 sem juros",
+    "parcelas": "10x R$ 1.143 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-les-paul-modern-figured-6-cordas-amarelo/p/MLB37232471"
   },

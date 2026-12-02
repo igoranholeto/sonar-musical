@@ -1,8 +1,8 @@
 {
   "nome": "Nux MG-300",
   "meli": "https://meli.la/2f8zWuv",
-  "preco": 1359,
-  "precoEm": "2026-11-30",
+  "preco": 1345,
+  "precoEm": "2026-12-02",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-21",
       "preco": 1359
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1345
     }
   ],
   "imagem": "/images/produtos/nux-mg-300.webp",
@@ -35,9 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1598,
-    "off": 15,
-    "parcelas": "10x R$ 135,90 sem juros",
+    "parcelas": "10x R$ 134,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-nux-mg-300-preto/p/MLB17366238"
   },

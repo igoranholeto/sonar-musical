@@ -1,8 +1,8 @@
 {
   "nome": "Banco de bateria Don Caprini TR25",
   "meli": "https://meli.la/1Bbe759",
-  "preco": 152,
-  "precoEm": "2026-11-30",
+  "preco": 185,
+  "precoEm": "2026-12-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-11-26",
       "preco": 152
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 185
     }
   ],
   "imagemAlt": "Banco de bateria Don Caprini TR25",
@@ -31,8 +35,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 267,
-    "off": 43,
-    "parcelas": "5x R$ 32,06 sem juros",
+    "off": 30,
+    "parcelas": "6x R$ 30,83 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banco-de-bateria-don-caprini-tr25-cinza-escuro-3-pes-altura-ajustavel-60cm-dc-music/p/MLB63081372"
   },

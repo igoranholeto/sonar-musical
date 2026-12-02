@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha PSR-E383",
   "meli": "https://meli.la/2SUjrXC",
-  "preco": 1858,
-  "precoEm": "2026-11-30",
+  "preco": 1553,
+  "precoEm": "2026-12-02",
   "categoria": "teclado",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-11-30",
       "preco": 1858
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 1553
     }
   ],
   "nota": 4.9,
@@ -85,7 +89,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 185,80 sem juros",
+    "antes": 2269,
+    "off": 31,
+    "pix": true,
+    "cartao": 1688,
+    "parcelas": "10x R$ 168,81 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-yamaha-psr-e383-61-teclas-sensitivas/p/MLB37340366"
   },

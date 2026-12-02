@@ -1,13 +1,17 @@
 {
   "nome": "Vox AC15C2 Twin",
   "meli": "https://meli.la/2rvCLBg",
-  "preco": 11650,
-  "precoEm": "2026-11-30",
+  "preco": 12010,
+  "precoEm": "2026-12-02",
   "categoria": "amplificador",
   "historico": [
     {
       "data": "2026-11-24",
       "preco": 11650
+    },
+    {
+      "data": "2026-12-02",
+      "preco": 12010
     }
   ],
   "imagem": "/images/produtos/vox-ac15c2-twin.webp",
@@ -15,9 +19,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "antes": 12010,
-    "off": 3,
-    "parcelas": "12x R$ 1.119",
+    "parcelas": "12x R$ 1.154",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-guitarra-vox-ac15c2-twin-valvulado-15w/up/MLBU4523220240"
   },
