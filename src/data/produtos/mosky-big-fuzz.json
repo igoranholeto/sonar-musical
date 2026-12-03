@@ -1,8 +1,8 @@
 {
   "nome": "Pedal Mosky Big Fuzz (4 modos)",
   "meli": "https://meli.la/1DRQGip",
-  "preco": 325,
-  "precoEm": "2026-12-02",
+  "preco": 293,
+  "precoEm": "2026-12-03",
   "categoria": "pedal",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 325
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 293
     }
   ],
   "nota": 4.8,
@@ -41,7 +45,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "6x R$ 54,23 sem juros",
+    "antes": 325,
+    "off": 10,
+    "parcelas": "6x R$ 48,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-guitarra-mosky-big-fuzz-4-modos/up/MLBU2701010000"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Schecter Omen Extreme-7",
   "meli": "https://meli.la/2XqbP8r",
-  "preco": 6907,
-  "precoEm": "2026-12-02",
+  "preco": 6423,
+  "precoEm": "2026-12-03",
   "categoria": "guitarra",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-02",
       "preco": 6907
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 6423
     }
   ],
   "imagem": "/images/produtos/schecter-omen-extreme-7.webp",
@@ -27,9 +31,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 8634,
+    "antes": 8029,
     "off": 20,
-    "parcelas": "10x R$ 690,73 sem juros",
+    "parcelas": "12x R$ 617,43",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-schecter-omen-extreme-7-mogno-7-cordas-preto/p/MLB17844044"
   },

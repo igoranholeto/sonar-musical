@@ -1,8 +1,8 @@
 {
   "nome": "Capa acolchoada Bonga Luxo para cavaquinho",
   "meli": "https://meli.la/2tgQrBn",
-  "preco": 75,
-  "precoEm": "2026-12-02",
+  "preco": 78,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 75
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 78
     }
   ],
   "nota": 4.8,
@@ -67,8 +71,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
-    "antes": 78,
-    "off": 3,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/capa-bag-case-bonga-luxo-cavaquinho-acolchoada-impermeavel/up/MLBU595119107"
   }

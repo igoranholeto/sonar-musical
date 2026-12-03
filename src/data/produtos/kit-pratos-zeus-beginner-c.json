@@ -1,8 +1,8 @@
 {
   "nome": "Kit de pratos Zeus Beginner Set C 14/16/20 (com bag)",
   "meli": "https://meli.la/16C4v2o",
-  "preco": 1299,
-  "precoEm": "2026-12-02",
+  "preco": 1104,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 1299
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1104
     }
   ],
   "nota": 4.8,
@@ -41,6 +45,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
+    "antes": 1299,
+    "off": 15,
+    "pix": true,
+    "cartao": 1299,
     "parcelas": "10x R$ 129,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-pratos-bateria-zeus-beginner-set-c-141620-com-bag-/p/MLB26892909"

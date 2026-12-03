@@ -1,8 +1,8 @@
 {
   "nome": "Correia Basso Confort 12,5 cm (para baixo)",
   "meli": "https://meli.la/2aivNMD",
-  "preco": 164,
-  "precoEm": "2026-12-02",
+  "preco": 175,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 164
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 175
     }
   ],
   "nota": 4.9,
@@ -42,7 +46,8 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 189,
-    "off": 13,
+    "off": 7,
+    "parcelas": "12x R$ 17,24",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/correia-para-guitarra-e-contrabaixo-basso-confort-125-cm-preta/p/MLB62606427"
   },

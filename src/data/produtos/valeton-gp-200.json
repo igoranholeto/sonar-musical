@@ -1,8 +1,8 @@
 {
   "nome": "Valeton GP-200",
   "meli": "https://meli.la/32VUAui",
-  "preco": 1918,
-  "precoEm": "2026-12-02",
+  "preco": 1980,
+  "precoEm": "2026-12-03",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -96,6 +96,10 @@
     {
       "data": "2026-12-02",
       "preco": 1918
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1980
     }
   ],
   "nota": 4.9,
@@ -105,9 +109,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2019,
-    "off": 5,
-    "pix": true,
+    "parcelas": "12x R$ 190,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-valeton-gp-200-multi-effects-processor-preto/p/MLB18956422"
   },

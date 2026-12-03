@@ -1,8 +1,8 @@
 {
   "nome": "Bandolim Marquês BND-100",
   "meli": "https://meli.la/2F237Rf",
-  "preco": 949,
-  "precoEm": "2026-12-02",
+  "preco": 659,
+  "precoEm": "2026-12-03",
   "categoria": "bandolim",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-13",
       "preco": 949
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 659
     }
   ],
   "nota": 5,
@@ -25,7 +29,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 94,88 sem juros",
+    "antes": 793,
+    "off": 16,
+    "parcelas": "12x R$ 63,76",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bandolim-marques-estudante-natural-fosco-acusticobnd-100nsac/p/MLB26590911"
   },

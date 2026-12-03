@@ -1,8 +1,8 @@
 {
   "nome": "Pioneer DJ DDJ-FLX2",
   "meli": "https://meli.la/1JajQVW",
-  "preco": 1727,
-  "precoEm": "2026-12-02",
+  "preco": 1675,
+  "precoEm": "2026-12-03",
   "categoria": "controlador",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-02",
       "preco": 1727
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1675
     }
   ],
   "nota": 4.8,
@@ -91,7 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "parcelas": "12x R$ 165,99",
+    "antes": 2065,
+    "off": 18,
+    "parcelas": "10x R$ 167,58 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controladora-pioneer-dj-ddj-flx2-rekordbox-serato-djay-cor-preto/p/MLB45220958"
   }

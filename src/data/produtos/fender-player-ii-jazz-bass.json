@@ -1,13 +1,17 @@
 {
   "nome": "Fender Player II Jazz Bass",
   "meli": "https://meli.la/1MW6Cym",
-  "preco": 9160,
-  "precoEm": "2026-12-02",
+  "preco": 7786,
+  "precoEm": "2026-12-03",
   "categoria": "baixo",
   "historico": [
     {
       "data": "2026-11-06",
       "preco": 9160
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 7786
     }
   ],
   "imagemAlt": "Fender Player II Jazz Bass",
@@ -15,7 +19,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 916,10 sem juros",
+    "antes": 9160,
+    "off": 15,
+    "parcelas": "10x R$ 778,68 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-4-cordas-fender-player-ii-jazz-bass-polar-white/up/MLBU2923391289"
   },

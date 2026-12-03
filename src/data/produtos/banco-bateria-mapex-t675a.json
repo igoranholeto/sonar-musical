@@ -1,8 +1,8 @@
 {
   "nome": "Banco de bateria Mapex T675A (selim)",
   "meli": "https://meli.la/13ZeV5G",
-  "preco": 691,
-  "precoEm": "2026-12-02",
+  "preco": 722,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-11-30",
       "preco": 691
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 722
     }
   ],
   "nota": 4.9,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 1004,
-    "off": 31,
-    "parcelas": "12x R$ 66,82",
+    "off": 28,
+    "parcelas": "10x R$ 72,17 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banco-de-bateria-mapex-t675a-selim-ferragem-dupla/p/MLB25912256"
   },

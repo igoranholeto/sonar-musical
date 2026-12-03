@@ -1,8 +1,8 @@
 {
   "nome": "Giannini GUK-23 Concert",
   "meli": "https://meli.la/2re4xqT",
-  "preco": 343,
-  "precoEm": "2026-12-02",
+  "preco": 369,
+  "precoEm": "2026-12-03",
   "categoria": "ukulele",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-02",
       "preco": 343
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 369
     }
   ],
   "nota": 4.8,
@@ -73,9 +77,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 900,
-    "off": 61,
-    "parcelas": "7x R$ 50,71 sem juros",
+    "antes": 493,
+    "off": 25,
+    "parcelas": "7x R$ 52,71 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-concert-giannini-guk-23-acustico-nylon-com-bag-cor-walnut-satin/p/MLB36293035"
   },

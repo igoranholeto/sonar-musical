@@ -1,8 +1,8 @@
 {
   "nome": "Trava de correia Dunlop Straplok (par)",
   "meli": "https://meli.la/1oUgpPA",
-  "preco": 213,
-  "precoEm": "2026-12-02",
+  "preco": 189,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -25,7 +25,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "12x R$ 21,08",
+    "antes": 213,
+    "off": 11,
+    "parcelas": "12x R$ 18,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/strap-lock-trava-de-correia-dunlop-straplok-traditional-sls1503bk-preto-black-oxide-para-guitarra-baixo-e-violao-par-palheta-groover/p/MLB81044159"
   },
@@ -41,6 +43,10 @@
     {
       "data": "2026-12-02",
       "preco": 213
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 189
     }
   ],
   "imagem": "/images/produtos/dunlop-straplok.webp",

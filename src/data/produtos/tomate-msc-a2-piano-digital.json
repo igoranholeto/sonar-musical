@@ -1,8 +1,8 @@
 {
   "nome": "Tomate MSC-A2 (piano digital)",
   "meli": "https://meli.la/1CVCdsr",
-  "preco": 1304,
-  "precoEm": "2026-12-02",
+  "preco": 1349,
+  "precoEm": "2026-12-03",
   "categoria": "piano",
   "historico": [
     {
@@ -28,15 +28,17 @@
     {
       "data": "2026-12-02",
       "preco": 1304
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1349
     }
   ],
   "imagemAlt": "Tomate MSC-A2 (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1499,
-    "off": 13,
-    "parcelas": "12x R$ 126,68",
+    "parcelas": "12x R$ 131,05",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-tomate-msc-a2-de-88-teclas-sensiveis-marrom-com-movel-e-pedal/p/MLB63558268"
   },

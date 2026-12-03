@@ -1,8 +1,8 @@
 {
   "nome": "Microfone sem fio JWL U-585 (2 de mão)",
   "meli": "https://meli.la/2yXK8id",
-  "preco": 411,
-  "precoEm": "2026-12-02",
+  "preco": 447,
+  "precoEm": "2026-12-03",
   "categoria": "microfone",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-02",
       "preco": 411
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 447
     }
   ],
   "nota": 4.9,
@@ -57,9 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "antes": 447,
-    "off": 8,
-    "pix": true,
+    "parcelas": "12x R$ 43,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfones-jwl-u-585-dinamico-unidirecional-cor-preto/up/MLBU1757337440"
   },

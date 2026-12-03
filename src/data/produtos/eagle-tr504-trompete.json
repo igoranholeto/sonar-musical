@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Eagle TR504",
   "meli": "https://meli.la/1UVM1ob",
-  "preco": 1709,
-  "precoEm": "2026-12-02",
+  "preco": 1799,
+  "precoEm": "2026-12-03",
   "categoria": "sopro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-02",
       "preco": 1709
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1799
     }
   ],
   "imagemAlt": "Trompete Eagle TR504",
@@ -43,8 +47,8 @@
     "status": "ativo",
     "desde": "2026-11-13",
     "antes": 3699,
-    "off": 53,
-    "pix": true,
+    "off": 51,
+    "parcelas": "12x R$ 173,01",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-eagle-tr504-l-laqueado-profissional-tr-504-estojo/p/MLB28193790"
   },

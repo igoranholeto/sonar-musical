@@ -1,8 +1,8 @@
 {
   "nome": "Groove Drums GD922 (bateria acústica)",
   "meli": "https://meli.la/2A6MFoN",
-  "preco": 2689,
-  "precoEm": "2026-12-02",
+  "preco": 2420,
+  "precoEm": "2026-12-03",
   "categoria": "bateria",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-11-28",
       "preco": 2689
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 2420
     }
   ],
   "imagemAlt": "Groove Drums GD922 (bateria acústica)",
@@ -39,8 +43,8 @@
     "status": "ativo",
     "desde": "2026-11-17",
     "antes": 3599,
-    "off": 25,
-    "parcelas": "12x R$ 258,55",
+    "off": 32,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-completa-groove-drums-banco-pratos-pedal-pele-hidraulica-gd922-bumbo-22-black/p/MLB42464679"
   },

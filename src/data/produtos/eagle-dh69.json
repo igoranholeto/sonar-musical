@@ -1,8 +1,8 @@
 {
   "nome": "Eagle DH69 Clássico com Capa",
   "meli": "https://meli.la/2r6oW2t",
-  "preco": 1250,
-  "precoEm": "2026-12-02",
+  "preco": 1103,
+  "precoEm": "2026-12-03",
   "categoria": "violao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-02",
       "preco": 1250
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1103
     }
   ],
   "nota": 4.6,
@@ -37,7 +41,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 125 sem juros",
+    "antes": 1499,
+    "off": 26,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eagle-dh69-classico-nylon-mogno-pro-series-capa-cor-vintage-orientacao-da-mao-destro/p/MLB34143415"
   },

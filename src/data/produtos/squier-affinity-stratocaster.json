@@ -1,8 +1,8 @@
 {
   "nome": "Squier Affinity Stratocaster",
-  "meli": "https://meli.la/26ELWyG",
-  "preco": 3043,
-  "precoEm": "2026-12-02",
+  "meli": "https://meli.la/1ReKSCc",
+  "preco": 2188,
+  "precoEm": "2026-12-03",
   "categoria": "guitarra",
   "historico": [
     {
@@ -68,16 +68,22 @@
     {
       "data": "2026-12-02",
       "preco": 3043
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 2188
     }
   ],
   "imagem": "/images/produtos/squier-affinity-stratocaster.webp",
   "imagemAlt": "Squier Affinity Stratocaster",
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-11-11",
-    "parcelas": "10x R$ 304,37 sem juros",
+    "desde": "2026-12-03",
+    "antes": 2724,
+    "off": 16,
+    "parcelas": "12x R$ 219,63",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-affinity-series-stratocaster-de-choupo-olympic-white-brilhante-com-diapasao-de-bordo/p/MLB18905278"
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-affinity-series-stratocaster-de-choupo-lake-placid-blue-brilhante-com-diapasao-de-bordo/p/MLB18905279"
   },
   "ficha": [
     [
@@ -102,7 +108,7 @@
     ],
     [
       "Cor",
-      "Olympic white"
+      "Lake placid blue"
     ],
     [
       "Tipo de madeira do corpo",

@@ -1,13 +1,17 @@
 {
   "nome": "Rowin LT-910",
   "meli": "https://meli.la/2eckqvR",
-  "preco": 115,
-  "precoEm": "2026-12-02",
+  "preco": 103,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-12-02",
       "preco": 115
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 103
     }
   ],
   "imagem": "/images/produtos/rowin-lt-910.webp",
@@ -16,8 +20,9 @@
     "status": "ativo",
     "desde": "2026-12-02",
     "antes": 135,
-    "off": 15,
-    "parcelas": "12x R$ 11,34",
+    "off": 23,
+    "pix": true,
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/afinador-tuner-de-guitarra-e-baixo-cromatico-rowin-lt-910-top-cor-prateado/p/MLB23141475"
   },
   "ficha": [

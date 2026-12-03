@@ -1,8 +1,8 @@
 {
   "nome": "Suporte de chão Don Caprini",
   "meli": "https://meli.la/1o3S9EF",
-  "preco": 45,
-  "precoEm": "2026-12-02",
+  "preco": 44,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-02",
       "preco": 45
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 44
     }
   ],
   "imagemAlt": "Suporte de chão Don Caprini",
@@ -23,7 +27,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 79,
-    "off": 42,
+    "off": 43,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/suporte-de-chao-dobravel-don-caprini-para-violao-guitarra-e-baixo-universal-e-portatil/p/MLB67662721"
   },

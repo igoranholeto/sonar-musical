@@ -1,8 +1,8 @@
 {
   "nome": "Pedal Joyo JF-12 Voodoo Octave (fuzz e oitavador)",
   "meli": "https://meli.la/1uGCcbH",
-  "preco": 350,
-  "precoEm": "2026-12-02",
+  "preco": 315,
+  "precoEm": "2026-12-03",
   "categoria": "pedal",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 350
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 315
     }
   ],
   "nota": 4.6,
@@ -45,7 +49,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "12x R$ 34,23",
+    "antes": 350,
+    "off": 10,
+    "parcelas": "12x R$ 30,81",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-efeito-joyo-voodoo-octave-jf-12-fuzz-guitarra-eletrica-verde/p/MLB17929760"
   },

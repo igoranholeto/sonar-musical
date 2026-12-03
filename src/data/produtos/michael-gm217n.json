@@ -1,8 +1,8 @@
 {
   "nome": "Michael GM217N Stratocaster",
   "meli": "https://meli.la/2seMNk3",
-  "preco": 873,
-  "precoEm": "2026-12-02",
+  "preco": 844,
+  "precoEm": "2026-12-03",
   "categoria": "guitarra",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-29",
       "preco": 873
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 844
     }
   ],
   "imagemAlt": "Michael GM217N Stratocaster",
@@ -36,8 +40,8 @@
     "status": "ativo",
     "desde": "2026-11-13",
     "antes": 919,
-    "off": 5,
-    "parcelas": "12x R$ 84,42",
+    "off": 8,
+    "parcelas": "12x R$ 81,66",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-strato-michael-gm217n-vintage-sunburst-madeira-ebano-destro/p/MLB18514050"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Kit Behringer XM1800S (3 microfones dinâmicos)",
   "meli": "https://meli.la/2iP1ua5",
-  "preco": 409,
-  "precoEm": "2026-12-02",
+  "preco": 399,
+  "precoEm": "2026-12-03",
   "categoria": "microfone",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-02",
       "preco": 409
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 399
     }
   ],
   "nota": 4.8,
@@ -57,7 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "12x R$ 39,55",
+    "parcelas": "12x R$ 39,03",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-microfone-behringer-ultravoice-xm1800s-dinamico-supercardioide-preto/p/MLB7567473"
   },

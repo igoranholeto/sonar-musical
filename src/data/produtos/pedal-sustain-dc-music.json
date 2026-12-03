@@ -1,8 +1,8 @@
 {
   "nome": "Pedal sustain DC Music",
   "meli": "https://meli.la/2oihmYS",
-  "preco": 42,
-  "precoEm": "2026-12-02",
+  "preco": 40,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-02",
       "preco": 42
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 40
     }
   ],
   "imagemAlt": "Pedal sustain DC Music",
@@ -23,7 +27,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 78,
-    "off": 46,
+    "off": 48,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-sustain-teclado-universal-para-casio-yamaha-roland-smart-piano-marca-dc-music/p/MLB51986542"
   },

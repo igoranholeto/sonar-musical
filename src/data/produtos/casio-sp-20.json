@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de sustain Casio SP-20",
   "meli": "https://meli.la/1qeUZRn",
-  "preco": 251,
-  "precoEm": "2026-12-02",
+  "preco": 299,
+  "precoEm": "2026-12-03",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 251
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 299
     }
   ],
   "nota": 4.9,
@@ -37,9 +41,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 323,
-    "off": 22,
-    "parcelas": "12x R$ 24,58",
+    "parcelas": "6x R$ 49,83 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-para-teclado-e-piano-casio-sp-20/p/MLB37960771"
   },

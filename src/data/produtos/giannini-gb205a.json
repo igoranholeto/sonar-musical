@@ -1,8 +1,8 @@
 {
   "nome": "Giannini GB205A (5 cordas)",
   "meli": "https://meli.la/2AxzSYC",
-  "preco": 1192,
-  "precoEm": "2026-12-02",
+  "preco": 1296,
+  "precoEm": "2026-12-03",
   "categoria": "baixo",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-02",
       "preco": 1192
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1296
     }
   ],
   "nota": 4.8,
@@ -46,9 +50,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1790,
-    "off": 33,
-    "pix": true,
-    "cartao": 1296,
+    "off": 27,
     "parcelas": "10x R$ 129,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-5-cordas-ativo-giannini-gb205a-preto-verniz-brilhante/p/MLB28450172"

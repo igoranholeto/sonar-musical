@@ -1,8 +1,8 @@
 {
   "nome": "Pedal Fuhrmann Moskito Octafuzz OZ10",
   "meli": "https://meli.la/2A82ZDj",
-  "preco": 446,
-  "precoEm": "2026-12-02",
+  "preco": 431,
+  "precoEm": "2026-12-03",
   "categoria": "pedal",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 446
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 431
     }
   ],
   "nota": 4.7,
@@ -46,7 +50,7 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 612,
-    "off": 27,
+    "off": 29,
     "parcelas": "8x R$ 55,75 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-moskito-octafuzz-fuhrmann/p/MLB18592508"

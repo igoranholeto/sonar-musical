@@ -1,8 +1,8 @@
 {
   "nome": "Michael GM385N Telecaster",
   "meli": "https://meli.la/1PqBwA4",
-  "preco": 983,
-  "precoEm": "2026-12-02",
+  "preco": 994,
+  "precoEm": "2026-12-03",
   "categoria": "guitarra",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-02",
       "preco": 983
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 994
     }
   ],
   "nota": 4.6,
@@ -85,7 +89,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 98,30 sem juros",
+    "antes": 1067,
+    "off": 6,
+    "parcelas": "10x R$ 99,39 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-michael-telecaster-gm385n-6-cordas-tilia-preto/p/MLB17488705"
   },

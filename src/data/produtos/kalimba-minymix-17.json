@@ -1,8 +1,8 @@
 {
   "nome": "Kalimba MinyMix 17 teclas",
   "meli": "https://meli.la/32an1nX",
-  "preco": 66,
-  "precoEm": "2026-12-02",
+  "preco": 63,
+  "precoEm": "2026-12-03",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 66
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 63
     }
   ],
   "nota": 4.9,
@@ -41,6 +45,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
+    "antes": 66,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kalimba-minymix-piano-kalimpa-17-teclas-madeira-cromatica-marrom-claro/p/MLB26006023"
   },

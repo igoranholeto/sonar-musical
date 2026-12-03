@@ -1,8 +1,8 @@
 {
   "nome": "Seizi Vintage Fun Budokan HSS",
   "meli": "https://meli.la/1BxbY4e",
-  "preco": 1206,
-  "precoEm": "2026-12-02",
+  "preco": 1316,
+  "precoEm": "2026-12-03",
   "categoria": "guitarra",
   "historico": [
     {
@@ -40,15 +40,21 @@
     {
       "data": "2026-12-02",
       "preco": 1206
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 1316
     }
   ],
   "imagemAlt": "Seizi Vintage Fun Budokan HSS",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 1270,
-    "off": 5,
+    "antes": 1549,
+    "off": 15,
     "pix": true,
+    "cartao": 1462,
+    "parcelas": "10x R$ 146,26 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-seizi-vintage-fun-budokan-hss-destro-surf-green/p/MLB66086016"
   },

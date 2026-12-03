@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave SMC-Mixer",
   "meli": "https://meli.la/1oAQZew",
-  "preco": 261,
-  "precoEm": "2026-12-02",
+  "preco": 218,
+  "precoEm": "2026-12-03",
   "categoria": "controlador",
   "historico": [
     {
@@ -28,13 +28,19 @@
     {
       "data": "2026-12-02",
       "preco": 261
+    },
+    {
+      "data": "2026-12-03",
+      "preco": 218
     }
   ],
   "imagemAlt": "M-Vave SMC-Mixer",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 25,53",
+    "antes": 260,
+    "off": 16,
+    "parcelas": "12x R$ 21,62",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/console-mixagem-controller-midi-sem-fio-43-botoes-8-pads-smc-mixer/p/MLB52863472"
   },
