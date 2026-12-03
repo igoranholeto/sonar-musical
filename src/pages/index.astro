@@ -27,9 +27,11 @@ import HomeAlerta from '../components/home/HomeAlerta.astro';
 <style is:global>
   /* Fotos adiadas: entram com fade quando chegam. */
   [data-adiar] img[data-src] { opacity: 0; }
-  [data-adiar] img.chegou { animation: foto-chega 0.5s ease both; }
+  /* Só a parede do topo faz fade: nas outras seções o card já tem entrada própria e a foto
+     fazendo outro fade por cima dava a impressão de a animação rodar duas vezes. */
+  [data-adiar='load'] img.chegou { animation: foto-chega 0.5s ease both; }
   @keyframes foto-chega { from { opacity: 0; } to { opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { [data-adiar] img.chegou { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { [data-adiar='load'] img.chegou { animation: none; } }
 </style>
 
 <script>

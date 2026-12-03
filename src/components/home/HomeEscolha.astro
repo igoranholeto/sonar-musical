@@ -525,6 +525,7 @@ const paineis = LINHAS.map((l) => {
   .card__link:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
 
   /* Entrada de um painel (troca de instrumento). */
+  .painel.is-esperando .card:not(.is-fora) { opacity: 0; }
   .painel.is-entrando .card:not(.is-fora) { animation: card-entra 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--ord, 0) * 55ms); }
   .painel.barras-zero .hist__barra { transition: none; transform: scaleY(0); }
   .painel.is-entrando .painel__nome { animation: nome-entra 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
@@ -561,7 +562,13 @@ const paineis = LINHAS.map((l) => {
     .painel.is-entrando .card:not(.is-fora), .painel.is-entrando .painel__nome, .painel__guia.is-novo { animation: none; }
     .painel.barras-zero .hist__barra { transform: scaleY(var(--h)); }
   }
-  :global(::view-transition-group(*)) { animation-duration: 0.42s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }
+  /* Na troca de orçamento só os cards fazem a view transition. A página em si não faz o
+     crossfade padrão: o histograma e a marca já animam sozinhos, e o crossfade por cima deixava
+     um fantasma da marca na posição antiga (parecia animar duas vezes). Fica restrito à classe
+     para não mexer na transição entre páginas. */
+  :global(html.vt-orc::view-transition-group(*)) { animation-duration: 0.42s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }
+  :global(html.vt-orc::view-transition-old(root)) { animation: none; opacity: 0; }
+  :global(html.vt-orc::view-transition-new(root)) { animation: none; }
 </style>
 
 <script>
@@ -689,20 +696,60 @@ const paineis = LINHAS.map((l) => {
 
     const comTransicao = (fn: () => void) => {
       const d = document as Document & { startViewTransition?: (cb: () => void) => unknown };
-      if (!reduz && d.startViewTransition) d.startViewTransition(fn);
-      else fn();
+      if (reduz || !d.startViewTransition) return fn();
+      const raizHtml = document.documentElement;
+      raizHtml.classList.add('vt-orc');
+      const vt = d.startViewTransition(fn) as { finished?: Promise<void> };
+      const fim = () => raizHtml.classList.remove('vt-orc');
+      if (vt?.finished) vt.finished.then(fim, fim);
+      else setTimeout(fim, 600);
     };
 
+    // Fotos do painel inteiro (todos os orçamentos) baixam antes de serem pedidas, para o
+    // card entrar já com a foto, em vez de entrar vazio e a foto chegar depois.
+    const aquecidos = new WeakSet<Element>();
+    const aquece = (el: Element | undefined) => {
+      if (!el || aquecidos.has(el)) return;
+      aquecidos.add(el);
+      for (const img of el.querySelectorAll<HTMLImageElement>('img')) {
+        img.loading = 'eager';
+        const src = img.dataset.src;
+        if (src && img.getAttribute('src') !== src) {
+          const fim = () => img.removeAttribute('data-src');
+          img.addEventListener('load', fim, { once: true });
+          img.addEventListener('error', fim, { once: true });
+          img.src = src;
+        }
+      }
+    };
+    const fotosProntas = (p: HTMLElement, limite: number) => {
+      const faltam = [...p.querySelectorAll<HTMLImageElement>('.card:not(.is-fora) img')].filter((i) => !i.complete);
+      if (!faltam.length) return Promise.resolve();
+      return Promise.race([
+        Promise.all(faltam.map((i) => new Promise((ok) => { i.addEventListener('load', ok, { once: true }); i.addEventListener('error', ok, { once: true }); }))),
+        new Promise((ok) => setTimeout(ok, limite)),
+      ]);
+    };
+    const painelDa = (f: Element | null) => (f instanceof HTMLElement && f.dataset.alvo ? paineis.get(f.dataset.alvo) : undefined);
+
+    let pedido = 0;
     const abre = (id: string, foco = false) => {
       const p = paineis.get(id);
       if (!p || p === atual) return;
-      atual.classList.remove('is-ativo', 'is-entrando');
+      atual.classList.remove('is-ativo', 'is-entrando', 'is-esperando');
       atual = p;
+      aquece(p);
       pinta(p, false);
       p.classList.add('is-ativo');
       if (!reduz) {
-        p.classList.add('is-entrando');
+        const meu = ++pedido;
+        p.classList.add('is-esperando');
         cresceBarras(p);
+        fotosProntas(p, 450).then(() => {
+          if (meu !== pedido || atual !== p) return;
+          p.classList.remove('is-esperando');
+          p.classList.add('is-entrando');
+        });
       }
       for (const f of fichas) {
         const sel = f.dataset.alvo === id;
@@ -720,6 +767,22 @@ const paineis = LINHAS.map((l) => {
       abre(f.dataset.alvo!);
       f.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
+    // O dedo encosta antes do clique: dá para começar a baixar as fotos ali.
+    for (const ev of ['pointerdown', 'pointerover', 'focusin'] as const)
+      lista.addEventListener(ev, (e) => aquece(painelDa((e.target as HTMLElement).closest('[data-alvo]'))), { passive: true });
+    // Quando o seletor se aproxima: fotos das fichas e do painel aberto, em todos os orçamentos.
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        aquece(lista);
+        aquece(atual);
+      }, { rootMargin: '600px 0px' });
+      io.observe(raiz);
+    } else {
+      aquece(lista);
+      aquece(atual);
+    }
     lista.addEventListener('keydown', (e) => {
       const i = fichas.findIndex((f) => f.getAttribute('aria-selected') === 'true');
       const passo = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
@@ -733,7 +796,7 @@ const paineis = LINHAS.map((l) => {
       const alvo = e.target as HTMLInputElement;
       if (alvo.name !== 'orcamento') return;
       orc = Number(alvo.value);
-      atual.classList.remove('is-entrando');
+      atual.classList.remove('is-entrando', 'is-esperando');
       // A view transition chama o callback depois (assíncrono): o aviso sai de dentro dele.
       comTransicao(() => {
         const n = pinta(atual, true);

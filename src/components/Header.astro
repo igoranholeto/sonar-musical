@@ -493,11 +493,12 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
   .bf-btn:hover,
   .bf-btn.is-on { transform: translateY(-1px); box-shadow: 0 0 26px rgba(253, 224, 71, 0.4); }
   .bf-btn__ico { color: #fde047; animation: bf-chama 1.4s ease-in-out infinite alternate; transform-origin: 50% 90%; }
-  .bf-btn--compacto { padding: 6px 10px; font-size: 12px; }
+  .bf-btn--compacto { flex-shrink: 0; padding: 6px 10px; font-size: 12px; }
   /* O CSS global ganha das utilidades do Tailwind (lg:hidden), então o sumiço no desktop fica aqui. */
   @media (min-width: 1024px) { .bf-btn--compacto { display: none; } }
-  /* Celular estreito: só a chama, para não encostar no logo. */
-  @media (max-width: 420px) {
+  /* Celular: só o ícone, para não encostar no logo (com o negrito da Inter variável, o texto
+     não cabe ao lado do logo nem num iPhone Pro Max, 430 px). */
+  @media (max-width: 480px) {
     .bf-btn--compacto { padding: 6px; }
     .bf-btn--compacto span { display: none; }
     nav > div:has(> .bf-btn--compacto) { gap: 2px; }
