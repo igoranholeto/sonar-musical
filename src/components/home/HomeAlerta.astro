@@ -1,0 +1,276 @@
+---
+// Fecho da home: alerta de preço por e-mail num campo da cor da marca. É o mesmo
+// formulário do Newsletter.astro (Netlify Forms "newsletter"): manter os campos iguais.
+//
+// Ao lado, a linha de preço de verdade de um produto do catálogo que está no menor preço
+// que registramos (escolhido no build): é o tipo de queda que o alerta avisa. A linha se
+// desenha quando a seção aparece na tela.
+import { carregarOfertas, reais, fmtData, type Oferta } from '../../utils/ofertas';
+
+const ofertas = [...(await carregarOfertas()).values()];
+const maxDe = (o: Oferta) => Math.max(...o.historico.map((h) => h.preco));
+const queda = (o: Oferta) => (maxDe(o) - o.preco) / maxDe(o);
+const exemplo = ofertas
+  .filter(
+    (o) =>
+      o.status === 'ativo' &&
+      o.imagem &&
+      o.posts.length &&
+      (o.avaliacoes ?? 0) >= 200 &&
+      o.historico.length >= 8 &&
+      o.preco <= o.menor.preco * 1.03 &&
+      queda(o) >= 0.12 &&
+      queda(o) <= 0.45
+  )
+  .sort((a, b) => queda(b) - queda(a))[0];
+
+// Gráfico em degraus: cada ponto do histórico é o dia em que o preço mudou.
+const W = 600;
+const H = 200;
+const P = { t: 14, r: 14, b: 28, l: 10 };
+let grafico:
+  | { d: string; area: string; topo: { x: number; y: number; preco: number; em: Date }; fim: { x: number; y: number }; inicio: Date; fimData: Date }
+  | undefined;
+if (exemplo) {
+  let pts = exemplo.historico.map((h) => ({ t: h.data.valueOf(), p: h.preco }));
+  const ultimo = pts.at(-1)!;
+  if (exemplo.precoEm.valueOf() > ultimo.t) pts.push({ t: exemplo.precoEm.valueOf(), p: exemplo.preco });
+  // Janela dos últimos 45 dias: antes disso o preço costuma ficar parado e a reta longa
+  // espremia as mudanças recentes no canto do gráfico.
+  const corte = pts.at(-1)!.t - 45 * 86400000;
+  if (pts[0].t < corte) {
+    const antes = pts.filter((x) => x.t <= corte).at(-1)!;
+    pts = [{ t: corte, p: antes.p }, ...pts.filter((x) => x.t > corte)];
+  }
+  const t0 = pts[0].t;
+  const t1 = pts.at(-1)!.t;
+  const pMax = Math.max(...pts.map((x) => x.p));
+  const pMin = Math.min(...pts.map((x) => x.p));
+  const folga = (pMax - pMin) * 0.12 || pMax * 0.05;
+  const X = (t: number) => P.l + ((t - t0) / Math.max(t1 - t0, 1)) * (W - P.l - P.r);
+  const Y = (p: number) => P.t + (1 - (p - (pMin - folga)) / (pMax + folga - (pMin - folga))) * (H - P.t - P.b);
+  let d = `M${X(pts[0].t).toFixed(1)} ${Y(pts[0].p).toFixed(1)}`;
+  for (let i = 1; i < pts.length; i++) d += ` H${X(pts[i].t).toFixed(1)} V${Y(pts[i].p).toFixed(1)}`;
+  const area = `${d} V${H - P.b} H${X(t0).toFixed(1)} Z`;
+  const iTopo = pts.findIndex((x) => x.p === pMax);
+  grafico = {
+    d,
+    area,
+    topo: { x: X(pts[iTopo].t), y: Y(pMax), preco: pMax, em: new Date(pts[iTopo].t) },
+    fim: { x: X(t1), y: Y(pts.at(-1)!.p) },
+    inicio: new Date(t0),
+    fimData: new Date(t1),
+  };
+}
+---
+
+<section class="alerta" id="newsletter" aria-labelledby="alerta-titulo" data-alerta data-adiar>
+  <div class="alerta__wrap">
+    <div class="alerta__texto">
+      <h2 id="alerta-titulo" class="alerta__titulo">Alerta de preço</h2>
+      <p class="alerta__frase">
+        Quando um instrumento dos guias baixa de preço, a gente avisa. No Natal e na Black Friday, só o que baixou de
+        verdade.
+      </p>
+      <form
+        class="alerta__form"
+        aria-label="Inscrição no alerta de preço"
+        name="newsletter"
+        method="POST"
+        action="/newsletter/confirme/"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+      >
+        <input type="hidden" name="form-name" value="newsletter" />
+        <p class="hidden" aria-hidden="true">
+          <label>Não preencha: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+        </p>
+        <label for="alerta-email" class="alerta__rotulo">Seu e-mail</label>
+        <div class="alerta__campo">
+          <input id="alerta-email" type="email" name="email" placeholder="voce@email.com" autocomplete="email" required />
+          <button type="submit">Quero o alerta</button>
+        </div>
+        <p class="alerta__nota">
+          No máximo um e-mail por semana. Cancele com um clique.
+          <a href="/privacidade/">Política de privacidade</a>.
+        </p>
+      </form>
+    </div>
+
+    {exemplo && grafico && (
+      <figure class="linha-preco" data-linha-preco>
+        <div class="linha-preco__cab">
+          <a href={`/produto/${exemplo.id}/`} class="linha-preco__produto">
+            <span class="linha-preco__foto">
+              <img data-src={exemplo.imagem} alt={exemplo.imagemAlt} width="256" height="256" loading="lazy" decoding="async" />
+            </span>
+            <span class="linha-preco__nome">{exemplo.nome}</span>
+          </a>
+        </div>
+        <dl class="linha-preco__numeros">
+          <div>
+            <dt>Maior preço registrado</dt>
+            <dd>{reais(grafico.topo.preco)} <small>em {fmtData(grafico.topo.em)}</small></dd>
+          </div>
+          <div class="linha-preco__hoje">
+            <dt>Hoje, o menor registrado</dt>
+            <dd>{reais(exemplo.preco)} <small>{Math.round(queda(exemplo) * 100)}% abaixo do maior</small></dd>
+          </div>
+        </dl>
+        <svg viewBox={`0 0 ${W} ${H}`} class="linha-preco__svg" role="img" aria-label={`Preço do ${exemplo.nome} de ${fmtData(grafico.inicio)} a ${fmtData(grafico.fimData)}: chegou a ${reais(grafico.topo.preco)} e hoje está em ${reais(exemplo.preco)}.`}>
+          {[0.25, 0.5, 0.75].map((f) => (
+            <line x1={P.l} x2={W - P.r} y1={P.t + f * (H - P.t - P.b)} y2={P.t + f * (H - P.t - P.b)} class="linha-preco__grade" />
+          ))}
+          <path d={grafico.area} class="linha-preco__area" />
+          <path d={grafico.d} class="linha-preco__traco" pathLength="1" />
+          <circle cx={grafico.topo.x} cy={grafico.topo.y} r="6" class="linha-preco__ponto linha-preco__ponto--topo" />
+          <circle cx={grafico.fim.x} cy={grafico.fim.y} r="8" class="linha-preco__ponto linha-preco__ponto--fim" />
+          <text x={P.l} y={H - 6} class="linha-preco__eixo">{fmtData(grafico.inicio)}</text>
+          <text x={W - P.r} y={H - 6} class="linha-preco__eixo linha-preco__eixo--fim">{fmtData(grafico.fimData)}</text>
+        </svg>
+        <figcaption class="linha-preco__leg">
+          Preço do {exemplo.nome} no Mercado Livre de {fmtData(grafico.inicio)} a {fmtData(grafico.fimData)}, consultado pelo Sonar Musical. É esse tipo
+          de queda que o alerta avisa.
+        </figcaption>
+      </figure>
+    )}
+  </div>
+</section>
+
+<style>
+  .alerta {
+    background: var(--color-brand-fill);
+    color: #fff;
+    padding: clamp(4rem, 8vw, 7rem) 0;
+    overflow: hidden;
+  }
+  .alerta__wrap {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 1.25rem;
+    row-gap: 3rem;
+    align-items: center;
+  }
+  .alerta__texto { grid-column: 1 / span 5; }
+  .alerta__titulo {
+    margin: 0;
+    font-size: clamp(2.75rem, 6.4vw, 5.5rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 0.95;
+  }
+  .alerta__frase {
+    margin: 1.5rem 0 0;
+    max-width: 30rem;
+    font-size: 1.25rem;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+  }
+  .alerta__form { margin-top: 2rem; }
+  .alerta__rotulo { display: block; margin-bottom: 0.6rem; font-size: 1rem; font-weight: 600; }
+  .alerta__campo { display: flex; gap: 0.5rem; }
+  .alerta__campo input {
+    flex: 1;
+    min-width: 0;
+    height: 3.25rem;
+    padding: 0 1.1rem;
+    border: 0;
+    border-radius: 999px;
+    background: #fff;
+    color: #0a0a0a;
+    font-size: 1rem;
+  }
+  .alerta__campo input::placeholder { color: #6b6b6b; }
+  .alerta__campo input:focus-visible { outline: 3px solid #0a0a0a; outline-offset: 2px; }
+  .alerta__campo button {
+    flex: none;
+    height: 3.25rem;
+    padding: 0 1.5rem;
+    border: 0;
+    border-radius: 999px;
+    background: #0a0a0a;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.18s ease;
+  }
+  .alerta__campo button:hover { background: #262626; transform: translateY(-1px); }
+  .alerta__campo button:active { transform: scale(0.97); }
+  .alerta__campo button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .alerta__nota { margin: 0.9rem 0 0; font-size: 0.875rem; line-height: 1.5; }
+  .alerta__nota a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Linha de preço */
+  .linha-preco {
+    grid-column: 7 / -1;
+    margin: 0;
+    padding: 1.25rem 1.25rem 1.1rem;
+    border-radius: 1.5rem;
+    background: #0a0a0a;
+    color: #fff;
+  }
+  .linha-preco__cab { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .linha-preco__produto { display: flex; align-items: center; gap: 0.75rem; min-width: 0; color: #fff; text-decoration: none; }
+  .linha-preco__produto:hover .linha-preco__nome { text-decoration: underline; text-underline-offset: 3px; }
+  .linha-preco__foto { position: relative; flex: none; width: 3.5rem; height: 3.5rem; border-radius: 0.75rem; background: #ececea; overflow: hidden; }
+  .linha-preco__foto img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
+  .linha-preco__nome { font-size: 1.0625rem; font-weight: 700; line-height: 1.25; }
+  .linha-preco__numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.25rem 0 0; }
+  .linha-preco__numeros div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 0.25rem; min-width: 0; }
+  .linha-preco__numeros dt { font-size: 0.875rem; color: rgba(255, 255, 255, 0.7); }
+  .linha-preco__numeros dd { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .linha-preco__numeros small { display: block; margin-top: 0.2rem; font-size: 0.875rem; font-weight: 600; letter-spacing: 0; color: rgba(255, 255, 255, 0.7); }
+  .linha-preco__hoje dd, .linha-preco__hoje small { color: #2fbf71; }
+  .linha-preco__svg { display: block; width: 100%; height: auto; margin-top: 1rem; overflow: visible; }
+  .linha-preco__grade { stroke: #fff; stroke-opacity: 0.1; stroke-dasharray: 3 5; }
+  .linha-preco__area { fill: #fff; fill-opacity: 0.07; }
+  .linha-preco__traco { fill: none; stroke: #fff; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+  .linha-preco__ponto--topo { fill: #0a0a0a; stroke: #fff; stroke-width: 2.5; }
+  .linha-preco__ponto--fim { fill: #2fbf71; stroke: #0a0a0a; stroke-width: 3; }
+  .linha-preco__eixo { fill: #fff; fill-opacity: 0.55; font-size: 13px; }
+  .linha-preco__eixo--fim { text-anchor: end; }
+  .linha-preco__leg { margin-top: 0.75rem; font-size: 0.875rem; line-height: 1.5; color: rgba(255, 255, 255, 0.75); }
+
+  /* A linha se desenha quando aparece (só com JS e IntersectionObserver). */
+  .linha-preco.js-anima .linha-preco__traco { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2.2s cubic-bezier(0.6, 0, 0.2, 1); }
+  .linha-preco.js-anima .linha-preco__area,
+  .linha-preco.js-anima .linha-preco__ponto { opacity: 0; transition: opacity 0.6s ease 1.6s; }
+  .linha-preco.js-anima .linha-preco__ponto--fim { transform-box: fill-box; transform-origin: center; transform: scale(0); transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 2.1s, opacity 0.2s ease 2.1s; }
+  .linha-preco.is-in .linha-preco__traco { stroke-dashoffset: 0; }
+  .linha-preco.is-in .linha-preco__area,
+  .linha-preco.is-in .linha-preco__ponto { opacity: 1; }
+  .linha-preco.is-in .linha-preco__ponto--fim { transform: none; }
+
+  @media (max-width: 899px) {
+    .alerta__texto, .linha-preco { grid-column: 1 / -1; }
+  }
+  @media (max-width: 479px) {
+    .alerta__campo { flex-direction: column; }
+    .alerta__campo button { width: 100%; }
+    .linha-preco { padding: 1rem 0.9rem; }
+    .linha-preco__eixo { font-size: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .alerta__campo button { transition: none; }
+  }
+</style>
+
+<script>
+  const fig = document.querySelector<HTMLElement>('[data-linha-preco]');
+  if (fig && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    fig.classList.add('js-anima');
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        requestAnimationFrame(() => fig.classList.add('is-in'));
+      },
+      { rootMargin: '0px 0px -20% 0px' }
+    );
+    io.observe(fig);
+  }
+</script>

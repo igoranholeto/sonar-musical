@@ -1,22 +1,12 @@
 ---
-import { isPublished } from '../utils/posts';
-import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Hero from '../components/Hero.astro';
-import PostCard from '../components/PostCard.astro';
-import CategoryGrid from '../components/CategoryGrid.astro';
-import ExploreSection from '../components/ExploreSection.astro';
-import StatsStrip from '../components/StatsStrip.astro';
-import EquipmentFinder from '../components/EquipmentFinder.astro';
-import ComparadorRapido from '../components/ComparadorRapido.astro';
-import Newsletter from '../components/Newsletter.astro';
-import BlackFridayLinks from '../components/ofertas/BlackFridayLinks.astro';
-import PresentesLinks from '../components/ofertas/PresentesLinks.astro';
-
-const allPosts = await getCollection('blog', isPublished);
-const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const featuredPosts = posts.filter((p) => p.data.featured).slice(0, 3);
-const latestPosts = posts.slice(0, 6);
+import HomeTopo from '../components/home/HomeTopo.astro';
+import HomeEscolha from '../components/home/HomeEscolha.astro';
+import HomeGuias from '../components/home/HomeGuias.astro';
+import HomeDuvidas from '../components/home/HomeDuvidas.astro';
+import HomeFerramentas from '../components/home/HomeFerramentas.astro';
+import HomeBandas from '../components/home/HomeBandas.astro';
+import HomeAlerta from '../components/home/HomeAlerta.astro';
 // O schema WebSite + SearchAction da home é emitido pelo BaseLayout (isHome),
 // com o urlTemplate canônico /busca/?q=. Evita nó WebSite duplicado.
 ---
@@ -25,124 +15,73 @@ const latestPosts = posts.slice(0, 6);
   title="Sonar Musical: Guias e Análises de Equipamento Musical"
   description="Análises honestas, guias de compra e dicas sobre guitarras, amplificadores, pedais e mais. Encontre o equipamento certo sem enrolação."
 >
-  <Hero postsCount={posts.length} />
-
-  <!-- Black Friday: link para a página geral e as páginas por categoria -->
-  <BlackFridayLinks variante="home" />
-
-  <!-- Presentes: só nas datas comemorativas (Natal, Namorados, Pais, Crianças) -->
-  <PresentesLinks variante="home" />
-
-  <!-- Posts em destaque -->
-  {featuredPosts.length > 0 && (
-    <section class="py-16 max-w-6xl mx-auto px-4">
-      <div class="flex items-center justify-between mb-8">
-        <h2 class="text-2xl font-bold">Análises em Destaque</h2>
-        <a href="/blog/" class="text-sm text-brand font-medium hover:underline underline-offset-2">
-          Ver todas →
-        </a>
-      </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {featuredPosts.map((post, i) => (
-          <PostCard
-            title={post.data.title}
-            description={post.data.description}
-            slug={post.id}
-            pubDate={post.data.pubDate}
-            category={post.data.category}
-            image={post.data.image}
-            imageAlt={post.data.imageAlt}
-            rating={post.data.rating}
-            featured={post.data.featured}
-            eager={i === 0}
-          />
-        ))}
-      </div>
-    </section>
-  )}
-
-  <!-- Números do site (count-up) -->
-  <div class="cv-auto"><StatsStrip /></div>
-
-  <!-- Finder: qual equipamento é pra você? -->
-  <div class="cv-auto"><EquipmentFinder /></div>
-
-  <!-- Comparador rápido: confrontos X vs Y -->
-  <div class="cv-auto"><ComparadorRapido /></div>
-
-  <!-- Grid de categorias -->
-  <div class="cv-auto"><CategoryGrid /></div>
-
-  <!-- Explorar mais (bandas, tablaturas, jogo) -->
-  <div class="cv-auto"><ExploreSection /></div>
-
-  <!-- Artigos mais recentes -->
-  <section class="py-16 max-w-6xl mx-auto px-4 cv-auto">
-    <div class="flex items-center justify-between mb-8">
-      <h2 class="text-2xl font-bold">Artigos Recentes</h2>
-      <a href="/blog/" class="text-sm text-brand font-medium hover:underline underline-offset-2">
-        Ver todos →
-      </a>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      {latestPosts.map((post, i) => (
-        <div class="post-reveal reveal" style={`transition-delay:${Math.min(i, 6) * 70}ms`}>
-          <PostCard
-            title={post.data.title}
-            description={post.data.description}
-            slug={post.id}
-            pubDate={post.data.pubDate}
-            category={post.data.category}
-            image={post.data.image}
-            imageAlt={post.data.imageAlt}
-            rating={post.data.rating}
-            featured={post.data.featured}
-          />
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <div class="cv-auto"><Newsletter /></div>
+  <HomeTopo />
+  <HomeEscolha />
+  <div class="cv-auto"><HomeGuias /></div>
+  <div class="cv-auto"><HomeDuvidas /></div>
+  <div class="cv-auto"><HomeFerramentas /></div>
+  <div class="cv-auto"><HomeBandas /></div>
+  <HomeAlerta />
 </BaseLayout>
 
-<style>
-  .reveal {
-    opacity: 0;
-    transform: translateY(22px);
-    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .reveal.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal {
-      opacity: 1;
-      transform: none;
-      transition: none;
-    }
-  }
+<style is:global>
+  /* Fotos adiadas: entram com fade quando chegam. */
+  [data-adiar] img[data-src] { opacity: 0; }
+  [data-adiar] img.chegou { animation: foto-chega 0.5s ease both; }
+  @keyframes foto-chega { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { [data-adiar] img.chegou { animation: none; } }
 </style>
 
 <script>
-  const revealEls = document.querySelectorAll<HTMLElement>('.post-reveal.reveal');
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
+  // As fotos da home não entram na disputa de banda com o HTML e a fonte do título: nada
+  // baixa antes da primeira pintura. As da parede do topo vêm depois do load; as das outras
+  // seções, quando a seção chega perto da tela. As imagens continuam com loading="lazy" (as de painel escondido
+  // só baixam quando o painel abre).
+  const carrega = (raiz: Element) => {
+    for (const img of raiz.querySelectorAll<HTMLImageElement>('img[data-src]')) {
+      const fim = () => {
+        img.removeAttribute('data-src');
+        img.classList.add('chegou');
+      };
+      img.addEventListener('load', fim, { once: true });
+      img.addEventListener('error', fim, { once: true });
+      img.src = img.dataset.src!;
+    }
+  };
+  // Espera a primeira pintura (o título é o LCP) e o load: só então as fotos começam.
+  const aposPintura = new Promise<void>((ok) => {
+    if (typeof PerformanceObserver === 'undefined' || !PerformanceObserver.supportedEntryTypes?.includes('paint')) return ok();
+    const po = new PerformanceObserver((l) => {
+      if (l.getEntriesByName('first-contentful-paint').length) {
+        po.disconnect();
+        ok();
+      }
+    });
+    po.observe({ type: 'paint', buffered: true });
+    setTimeout(ok, 3000);
+  });
+  const aposLoad = new Promise<void>((ok) =>
+    document.readyState === 'complete' ? ok() : addEventListener('load', () => ok(), { once: true })
+  );
+
+  const grupos = [...document.querySelectorAll<HTMLElement>('[data-adiar]')];
+  const parede = grupos.filter((g) => g.dataset.adiar === 'load');
+  const outros = grupos.filter((g) => g.dataset.adiar !== 'load');
+  Promise.all([aposPintura, aposLoad]).then(() => setTimeout(() => parede.forEach(carrega), 0));
+  aposPintura.then(() => {
+    if (!('IntersectionObserver' in window)) return outros.forEach(carrega);
+    // Seções dentro de .cv-auto só ganham layout perto da tela: observa o invólucro.
+    const alvo = new Map(outros.map((g) => [g.closest('.cv-auto') ?? g, g]));
+    const io = new IntersectionObserver(
+      (es) => {
+        for (const e of es)
+          if (e.isIntersecting) {
+            carrega(alvo.get(e.target)!);
+            io.unobserve(e.target);
           }
-        });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      { rootMargin: '900px 0px' }
     );
-    revealEls.forEach((el) => observer.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('is-visible'));
-  }
-  // Rede de segurança: garante que o conteúdo nunca fique preso invisível
-  setTimeout(() => revealEls.forEach((el) => el.classList.add('is-visible')), 2500);
+    alvo.forEach((_, el) => io.observe(el));
+  });
 </script>

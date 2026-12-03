@@ -1,0 +1,543 @@
+---
+// Ferramentas grátis em blocos (bento). Cada bloco tem um desenho animado do que a
+// ferramenta faz (agulha do afinador, pêndulo do metrônomo, notas acendendo no braço...).
+// As animações são só CSS (transform/opacity) e só rodam enquanto a seção aparece na tela.
+// O bloco inteiro é clicável (link esticado); o do afinador lista os outros afinadores.
+
+const AFINADORES = [
+  { href: '/afinador/cavaquinho/', nome: 'Cavaquinho', desc: 'Ré Sol Si Ré, a do samba e do choro, e a natural Ré Sol Si Mi, pelo microfone do celular.' },
+  { href: '/afinador/ukulele/', nome: 'Ukulele', desc: 'Sol Dó Mi Lá, Sol grave e barítono, direto no navegador.' },
+  { href: '/afinador/viola-caipira/', nome: 'Viola caipira', desc: 'Cebolão em Ré, Cebolão em Mi, Rio Abaixo e Natural, par por par.' },
+  { href: '/afinador/bandolim/', nome: 'Bandolim', desc: 'Sol Ré Lá Mi, a mesma afinação do violino, pelo microfone.' },
+];
+
+// Marcas do mostrador do afinador (-50 a +50 cents).
+const marcas = Array.from({ length: 11 }, (_, i) => {
+  const a = ((-55 + i * 11) * Math.PI) / 180;
+  const r1 = i === 5 ? 78 : 84;
+  return { x1: 120 + Math.sin(a) * r1, y1: 112 - Math.cos(a) * r1, x2: 120 + Math.sin(a) * 94, y2: 112 - Math.cos(a) * 94, c: i === 5 };
+});
+
+// Pentatônica de Lá menor na 5ª casa (casa, corda; corda 0 = Mi grave), em ordem de subida.
+const PENTA: [number, number][] = [[5, 0], [8, 0], [5, 1], [7, 1], [5, 2], [7, 2], [5, 3], [7, 3], [5, 4], [8, 4], [5, 5], [8, 5]];
+const casaX = (c: number) => 20 + (c - 0.5) * 28;
+const cordaY = (s: number) => 95 - s * 16;
+
+// Riff de exemplo na tablatura (posição, corda de cima para baixo, casa).
+const TAB: [number, number, string][] = [[10, 4, '5'], [32, 4, '7'], [54, 3, '5'], [76, 3, '7'], [98, 2, '5'], [120, 2, '7'], [142, 3, '7'], [164, 4, '5'], [186, 5, '8'], [208, 5, '5']];
+
+// Guitarrinha em pixel art (coluna, linha) para o Rock Star Quest.
+const PIX_CORPO: [number, number][] = [];
+for (const [y, a, b] of [[6, 4, 7], [7, 3, 8], [8, 2, 8], [9, 2, 7], [10, 2, 8], [11, 3, 7], [12, 4, 6]] as const)
+  for (let x = a; x <= b; x++) PIX_CORPO.push([x, y]);
+const PIX_BRACO: [number, number][] = [[11, 0], [12, 0], [11, 1], [12, 1], [10, 2], [9, 3], [8, 4], [7, 5]];
+---
+
+<section class="ferr" aria-labelledby="ferr-titulo" data-ferr>
+  <div class="ferr__wrap">
+    <div class="ferr__topo">
+      <h2 id="ferr-titulo" class="ferr__titulo">Ferramentas grátis</h2>
+      <p class="ferr__frase">Tudo abre no navegador, sem instalar nada e sem cadastro.</p>
+    </div>
+
+    <div class="bento">
+      <!-- Afinador -->
+      <div class="t t--afinador">
+        <div class="viz" aria-hidden="true">
+          <svg viewBox="0 0 240 124" width="240" height="124">
+            {marcas.map((m) => (
+              <line x1={m.x1.toFixed(1)} y1={m.y1.toFixed(1)} x2={m.x2.toFixed(1)} y2={m.y2.toFixed(1)} class:list={['afi__marca', { 'afi__marca--c': m.c }]} />
+            ))}
+            <rect class="afi__agulha" x="118.5" y="26" width="3" height="86" rx="1.5" />
+            <circle cx="120" cy="112" r="7" class="afi__eixo" />
+            <circle cx="120" cy="10" r="5" class="afi__ok" />
+          </svg>
+          <span class="afi__nota">E<small>82,4 Hz</small></span>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/afinador/">Afinador de guitarra e violão</a></h3>
+        <p class="t__desc">Afina pelo microfone, com detecção automática da nota e afinações prontas como Drop D e Open G.</p>
+        <ul class="afi__outros" role="list">
+          {AFINADORES.map((a) => (
+            <li>
+              <a href={a.href}>Afinador de {a.nome.toLowerCase()}</a>
+              <span>{a.desc}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Metrônomo -->
+      <div class="t t--metronomo">
+        <div class="viz" aria-hidden="true">
+          <svg viewBox="0 0 120 124" width="120" height="124">
+            <path d="M34 120 L86 120 L72 8 L48 8 Z" class="met__corpo" />
+            <g class="met__pendulo">
+              <rect x="58.5" y="16" width="3" height="92" rx="1.5" class="met__haste" />
+              <rect x="52" y="34" width="16" height="12" rx="3" class="met__peso" />
+            </g>
+            <circle cx="60" cy="108" r="5" class="met__eixo" />
+          </svg>
+          <span class="met__bpm">120<small>BPM</small></span>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/metronomo/">Metrônomo</a></h3>
+        <p class="t__desc">BPM, compasso, subdivisões e tap tempo para treinar o tempo e a troca de acordes.</p>
+      </div>
+
+      <!-- Acordes -->
+      <div class="t t--acordes">
+        <div class="viz" aria-hidden="true">
+          <svg viewBox="0 0 120 130" width="120" height="130">
+            {[0, 1, 2, 3, 4, 5].map((i) => <line x1={20 + i * 16} y1="26" x2={20 + i * 16} y2="126" class="ac__corda" />)}
+            {[0, 1, 2, 3, 4].map((j) => <line x1="20" y1={26 + j * 25} x2="100" y2={26 + j * 25} class:list={['ac__traste', { 'ac__traste--pestana': j === 0 }]} />)}
+            <text x="20" y="16" class="ac__x">×</text>
+            <circle cx="68" cy="12" r="4.5" class="ac__solta" />
+            <circle cx="100" cy="12" r="4.5" class="ac__solta" />
+            <circle cx="36" cy="88.5" r="7" class="ac__dedo" style="--d:0" />
+            <circle cx="52" cy="63.5" r="7" class="ac__dedo" style="--d:1" />
+            <circle cx="84" cy="38.5" r="7" class="ac__dedo" style="--d:2" />
+          </svg>
+          <span class="ac__nome">C</span>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/acordes/">Dicionário de acordes</a></h3>
+        <p class="t__desc">Escolha a tônica e o tipo e veja o diagrama de digitação, com o som de cada acorde.</p>
+      </div>
+
+      <!-- Escalas -->
+      <div class="t t--escalas">
+        <div class="viz viz--largo" aria-hidden="true">
+          <svg viewBox="0 0 360 110" width="360" height="110" preserveAspectRatio="xMidYMid meet">
+            {[3, 5, 7, 9].map((c) => <circle cx={casaX(c)} cy="55" r="4" class="esc__marcador" />)}
+            <circle cx={casaX(12)} cy="39" r="4" class="esc__marcador" />
+            <circle cx={casaX(12)} cy="71" r="4" class="esc__marcador" />
+            {Array.from({ length: 13 }, (_, f) => <line x1={20 + f * 28} y1="15" x2={20 + f * 28} y2="95" class:list={['esc__traste', { 'esc__traste--pestana': f === 0 }]} />)}
+            {[0, 1, 2, 3, 4, 5].map((s) => <line x1="20" y1={cordaY(s)} x2="356" y2={cordaY(s)} class="esc__corda" style={`stroke-width:${(2.2 - s * 0.3).toFixed(1)}`} />)}
+            {PENTA.map(([c, s], i) => <circle cx={casaX(c)} cy={cordaY(s)} r="7" class:list={['esc__nota', { 'esc__nota--tonica': (c === 5 && (s === 0 || s === 5)) || (c === 7 && s === 2) }]} style={`--d:${i}`} />)}
+          </svg>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/gerador-de-escalas/">Gerador de escalas</a></h3>
+        <p class="t__desc">Maior, menor, pentatônica e blues: as notas acendem no braço da guitarra, com áudio.</p>
+      </div>
+
+      <!-- Tablaturas -->
+      <div class="t t--tabs">
+        <div class="viz" aria-hidden="true">
+          <svg viewBox="0 0 220 110" width="220" height="110">
+            <defs>
+              <clipPath id="tab-janela"><rect x="0" y="0" width="220" height="110" /></clipPath>
+            </defs>
+            {[0, 1, 2, 3, 4, 5].map((s) => <line x1="0" y1={15 + s * 16} x2="220" y2={15 + s * 16} class="tab__linha" />)}
+            <g clip-path="url(#tab-janela)">
+              <g class="tab__fita">
+                {[0, 220].map((dx) => TAB.map(([x, s, n]) => (
+                  <text x={x + dx} y={15 + s * 16 + 4} class="tab__num">{n}</text>
+                )))}
+              </g>
+            </g>
+            <line x1="110" y1="6" x2="110" y2="104" class="tab__cursor" />
+          </svg>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/tablaturas/">Tablaturas em PDF</a></h3>
+        <p class="t__desc">Riffs clássicos por música ou artista, para abrir no navegador ou baixar em PDF.</p>
+      </div>
+
+      <!-- Rock Star Quest -->
+      <div class="t t--quest">
+        <div class="viz" aria-hidden="true">
+          <svg viewBox="0 0 160 110" width="160" height="110" shape-rendering="crispEdges">
+            <g class="quest__heroi" transform="translate(14 18)">
+              {PIX_BRACO.map(([x, y]) => <rect x={x * 6} y={y * 6} width="6" height="6" class="quest__braco" />)}
+              {PIX_CORPO.map(([x, y]) => <rect x={x * 6} y={y * 6} width="6" height="6" class="quest__corpo" />)}
+              <rect x="30" y="48" width="6" height="12" class="quest__boca" />
+            </g>
+            <text x="104" y="30" class="quest__hp">HP</text>
+            <rect x="104" y="36" width="48" height="8" class="quest__barra-fundo" />
+            <rect x="104" y="36" width="48" height="8" class="quest__barra" />
+            <text x="104" y="74" class="quest__xp">+10 XP</text>
+          </svg>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/aprender/">Rock Star Quest</a></h3>
+        <p class="t__desc">Um RPG de pixel art: responda perguntas de teoria musical para derrotar os inimigos do rock.</p>
+      </div>
+
+      <!-- Qual guitarra -->
+      <div class="t t--qual">
+        <div class="viz viz--pilhas" aria-hidden="true">
+          <span class="qual__p" style="--d:0">Nível</span>
+          <span class="qual__p" style="--d:1">Estilo</span>
+          <span class="qual__p" style="--d:2">Orçamento</span>
+          <span class="qual__res">Sua guitarra</span>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/qual-guitarra/">Qual guitarra é pra você?</a></h3>
+        <p class="t__desc">Três perguntas sobre nível, estilo e orçamento e o tipo de guitarra que combina com você.</p>
+      </div>
+
+      <!-- Calculadora de fonte -->
+      <div class="t t--fonte">
+        <div class="viz viz--pilhas" aria-hidden="true">
+          <div class="fonte__barra">
+            <span class="fonte__seg" style="--d:0;--w:18%">Drive</span>
+            <span class="fonte__seg" style="--d:1;--w:30%">Delay</span>
+            <span class="fonte__seg" style="--d:2;--w:14%">Chorus</span>
+            <span class="fonte__seg" style="--d:3;--w:12%">Afinador</span>
+            <span class="fonte__limite"></span>
+          </div>
+          <span class="fonte__txt">Cabe na saída</span>
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/calculadora-de-fonte-para-pedais/">Calculadora de fonte para pedais</a></h3>
+        <p class="t__desc">Monte o pedalboard e veja o consumo de cada pedal e quais fontes dão conta, saída por saída.</p>
+      </div>
+
+      <!-- Upgrade -->
+      <div class="t t--upgrade">
+        <div class="viz viz--pilhas" aria-hidden="true">
+          {['Captadores', 'Tarraxas', 'Ponte', 'Rastilho'].map((p, i) => (
+            <span class="up__p" style={`--d:${i}`}>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10" /></svg>
+              {p}
+            </span>
+          ))}
+        </div>
+        <h3 class="t__nome"><a class="t__link" href="/upgrade-de-guitarra/">Upgrade de guitarra</a></h3>
+        <p class="t__desc">O que vem de fábrica na sua guitarra e quais captadores, tarraxas e peças servem nela.</p>
+      </div>
+
+      <!-- Busca: um formulário de verdade que abre /busca/?q= -->
+      <div class="t t--busca">
+        <div class="busca__texto">
+          <h3 class="t__nome"><a href="/busca/">Busca de produtos e guias</a></h3>
+          <p class="t__desc">Procure um instrumento, uma marca ou um modelo e veja os produtos com preço e os guias sobre ele.</p>
+        </div>
+        <form class="busca__form" action="/busca/" method="get" role="search">
+          <label for="ferr-busca" class="sr-only">Buscar produtos e guias</label>
+          <input id="ferr-busca" type="search" name="q" placeholder="Tagima TG-510" autocomplete="off" data-busca />
+          <button type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ferr { padding: clamp(4rem, 9vw, 7.5rem) 0; background: var(--color-elevated); }
+  :global(.dark) .ferr { background: #101010; }
+  .ferr__wrap { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+  .ferr__topo {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 1.25rem;
+    row-gap: 1rem;
+    align-items: end;
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+  }
+  .ferr__titulo {
+    grid-column: 1 / span 7;
+    margin: 0;
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .ferr__frase { grid-column: 8 / -1; margin: 0; font-size: 1.125rem; line-height: 1.45; }
+
+  .bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0.875rem; }
+  .t {
+    --tinta: var(--color-foreground);
+    --fundo-t: var(--color-surface);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 1.25rem 1.35rem 1.4rem;
+    border-radius: 1.25rem;
+    background: var(--fundo-t);
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  :global(.dark) .t { --fundo-t: #181818; }
+  .t:hover { transform: translateY(-3px); }
+  .t--afinador { grid-column: span 6; grid-row: span 2; }
+  .t--metronomo, .t--acordes { grid-column: span 3; }
+  .t--escalas { grid-column: span 6; }
+  .t--tabs, .t--quest { grid-column: span 3; }
+  .t--qual, .t--fonte, .t--upgrade { grid-column: span 4; }
+  .t--busca { grid-column: span 12; }
+  /* Escalas e tablaturas/quest dividem a linha com o afinador alto à esquerda. */
+  .t--metronomo { grid-column: 7 / span 3; }
+  .t--acordes { grid-column: 10 / span 3; }
+  .t--escalas { grid-column: 7 / span 6; }
+  .t--tabs { grid-column: 1 / span 3; }
+  .t--quest { grid-column: 4 / span 3; }
+  .t--qual { grid-column: 7 / span 6; }
+  .t--fonte { grid-column: 1 / span 6; }
+  .t--upgrade { grid-column: 7 / span 6; }
+
+  .viz {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8.5rem;
+    margin-bottom: 1rem;
+    color: var(--tinta);
+  }
+  .viz svg { max-width: 100%; height: 100%; overflow: visible; }
+  .viz--largo svg { width: 100%; }
+  .viz--pilhas { flex-wrap: wrap; align-content: center; gap: 0.5rem; }
+
+  .t__nome { margin: 0; font-size: 1.1875rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.015em; }
+  .t__nome a { color: var(--color-foreground); text-decoration: none; }
+  .t__link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+  .t:hover .t__nome a { color: var(--color-brand); }
+  .t__link:focus-visible { outline: none; }
+  .t:has(.t__link:focus-visible) { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+  .t__desc { margin: 0.4rem 0 0; font-size: 0.9375rem; line-height: 1.5; color: var(--color-muted); }
+
+  /* Afinador */
+  .t--afinador .viz { height: 11rem; }
+  .afi__marca { stroke: var(--tinta); stroke-width: 2.5; stroke-linecap: round; opacity: 0.35; }
+  .afi__marca--c { stroke: #2fbf71; opacity: 1; stroke-width: 3.5; }
+  .afi__agulha { fill: var(--color-brand); transform-box: fill-box; transform-origin: 50% 100%; transform: rotate(-38deg); }
+  .afi__eixo { fill: var(--tinta); }
+  .afi__ok { fill: #2fbf71; opacity: 0.2; }
+  .afi__nota {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 2.75rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+  .afi__nota small { font-size: 0.8125rem; font-weight: 500; letter-spacing: 0; color: var(--color-muted); margin-top: 0.2rem; }
+  .afi__outros { position: relative; z-index: 1; list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+  .afi__outros li { display: flex; flex-direction: column; gap: 0.1rem; }
+  .afi__outros a { align-self: flex-start; font-size: 1rem; font-weight: 600; color: var(--color-foreground); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--color-foreground) 30%, transparent); text-underline-offset: 3px; }
+  .afi__outros a:hover { color: var(--color-brand); text-decoration-color: currentColor; }
+  .afi__outros span { font-size: 0.875rem; line-height: 1.45; color: var(--color-muted); }
+
+  /* Metrônomo */
+  .met__corpo { fill: none; stroke: var(--tinta); stroke-width: 3; stroke-linejoin: round; opacity: 0.5; }
+  .met__pendulo { transform-box: fill-box; transform-origin: 50% 100%; transform: rotate(-26deg); }
+  .met__haste { fill: var(--tinta); }
+  .met__peso { fill: var(--color-brand); }
+  .met__eixo { fill: var(--tinta); }
+  .met__bpm { position: absolute; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: flex-end; font-size: 1.75rem; font-weight: 800; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+  .met__bpm small { font-size: 0.75rem; font-weight: 600; letter-spacing: 0; color: var(--color-muted); }
+
+  /* Acordes */
+  .ac__corda { stroke: var(--tinta); stroke-width: 1.5; opacity: 0.6; }
+  .ac__traste { stroke: var(--tinta); stroke-width: 1.5; opacity: 0.35; }
+  .ac__traste--pestana { stroke-width: 5; opacity: 1; }
+  .ac__x { fill: var(--tinta); font-size: 15px; font-weight: 700; text-anchor: middle; }
+  .ac__solta { fill: none; stroke: var(--tinta); stroke-width: 2; }
+  .ac__dedo { fill: var(--color-brand); transform-box: fill-box; transform-origin: center; }
+  .ac__nome { position: absolute; right: 0; bottom: 0; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; }
+
+  /* Escalas */
+  .esc__corda { stroke: var(--tinta); opacity: 0.55; }
+  .esc__traste { stroke: var(--tinta); stroke-width: 1.5; opacity: 0.25; }
+  .esc__traste--pestana { stroke-width: 5; opacity: 0.9; }
+  .esc__marcador { fill: var(--tinta); opacity: 0.12; }
+  .esc__nota { fill: var(--tinta); opacity: 0.18; transform-box: fill-box; transform-origin: center; }
+  .esc__nota--tonica { fill: var(--color-brand); }
+
+  /* Tablaturas */
+  .tab__linha { stroke: var(--tinta); stroke-width: 1.2; opacity: 0.4; }
+  .tab__num { fill: var(--tinta); font-size: 13px; font-weight: 700; text-anchor: middle; paint-order: stroke; stroke: var(--fundo-t); stroke-width: 6px; font-variant-numeric: tabular-nums; }
+  .tab__cursor { stroke: var(--color-brand); stroke-width: 2.5; stroke-linecap: round; }
+
+  /* Rock Star Quest */
+  .quest__corpo { fill: var(--color-brand); }
+  .quest__braco { fill: var(--tinta); }
+  .quest__boca { fill: var(--fundo-t); }
+  .quest__hp, .quest__xp { fill: var(--tinta); font-size: 12px; font-weight: 800; }
+  .quest__xp { fill: #2fbf71; opacity: 0; }
+  .quest__barra-fundo { fill: var(--tinta); opacity: 0.15; }
+  .quest__barra { fill: #2fbf71; transform-box: fill-box; transform-origin: left center; }
+
+  /* Pílulas (qual guitarra, upgrade) */
+  .qual__p, .up__p, .qual__res {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 2.25rem;
+    padding: 0 0.9rem;
+    border-radius: 999px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--tinta) 25%, transparent);
+  }
+  .qual__res { background: var(--color-foreground); color: var(--color-surface); box-shadow: none; }
+  .up__p svg { color: #2fbf71; }
+
+  /* Calculadora de fonte */
+  .fonte__barra {
+    position: relative;
+    display: flex;
+    width: 100%;
+    max-width: 26rem;
+    height: 2.75rem;
+    padding: 4px;
+    border-radius: 0.75rem;
+    box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--tinta) 25%, transparent);
+  }
+  .fonte__seg {
+    display: grid;
+    place-items: center;
+    width: var(--w);
+    margin-right: 3px;
+    border-radius: 0.5rem;
+    background: var(--tinta);
+    color: var(--fundo-t);
+    font-size: 0.75rem;
+    font-weight: 700;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .fonte__seg:nth-child(2) { background: var(--color-brand); color: #fff; }
+  .fonte__limite { position: absolute; top: -6px; bottom: -6px; left: 82%; width: 2px; background: #2fbf71; }
+  .fonte__txt { width: 100%; max-width: 26rem; font-size: 0.875rem; font-weight: 600; color: #2fbf71; }
+  :global(html:not(.dark)) .fonte__txt, :global(html:not(.dark)) .up__p svg { color: #1a8a4f; }
+
+  /* Busca */
+  .t--busca { flex-direction: row; align-items: center; gap: 1.5rem 2.5rem; flex-wrap: wrap; }
+  .t--busca:hover { transform: none; }
+  .busca__texto { flex: 1 1 22rem; }
+  .busca__texto a:hover { color: var(--color-brand); }
+  .busca__form { flex: 1 1 26rem; display: flex; gap: 0.5rem; }
+  .busca__form input {
+    flex: 1;
+    min-width: 0;
+    height: 3.25rem;
+    padding: 0 1.1rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-elevated);
+    color: var(--color-foreground);
+    font: inherit;
+    font-size: 1rem;
+  }
+  :global(.dark) .busca__form input { background: #262626; }
+  .busca__form input::placeholder { color: var(--color-muted); }
+  .busca__form input:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  .busca__form button {
+    flex: none;
+    height: 3.25rem;
+    padding: 0 1.5rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-brand-fill);
+    color: #fff;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.18s ease;
+  }
+  .busca__form button:hover { background: var(--color-brand-dark); }
+  .busca__form button:active { transform: scale(0.96); }
+
+  /* Animações: só com a seção na tela (.is-vivo) e sem movimento reduzido. */
+  @media (prefers-reduced-motion: no-preference) {
+    .ferr.is-vivo .afi__agulha { animation: afi-agulha 4.2s cubic-bezier(0.3, 0.7, 0.3, 1) infinite; }
+    .ferr.is-vivo .afi__ok { animation: afi-ok 4.2s ease infinite; }
+    .ferr.is-vivo .met__pendulo { animation: met-vai 0.5s ease-in-out infinite alternate; }
+    .ferr.is-vivo .met__peso { animation: met-bate 1s steps(1) infinite; }
+    .ferr.is-vivo .ac__dedo { animation: ac-dedo 3.6s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; animation-delay: calc(var(--d) * 0.25s); }
+    .ferr.is-vivo .esc__nota { animation: esc-nota 4.8s ease infinite; animation-delay: calc(var(--d) * 0.2s); }
+    .ferr.is-vivo .tab__fita { animation: tab-anda 7s linear infinite; }
+    .ferr.is-vivo .quest__heroi { animation: quest-pula 0.8s steps(2) infinite; }
+    .ferr.is-vivo .quest__barra { animation: quest-hp 4s steps(4) infinite; }
+    .ferr.is-vivo .quest__xp { animation: quest-xp 4s ease infinite; }
+    .ferr.is-vivo .qual__p { animation: qual-p 4.8s ease infinite; animation-delay: calc(var(--d) * 0.6s); }
+    .ferr.is-vivo .qual__res { animation: qual-res 4.8s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+    .ferr.is-vivo .fonte__seg { animation: fonte-seg 4.8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; animation-delay: calc(var(--d) * 0.35s); }
+    .ferr.is-vivo .fonte__txt { animation: fonte-txt 4.8s ease infinite; }
+    .ferr.is-vivo .up__p svg { animation: up-ok 4.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; animation-delay: calc(var(--d) * 0.45s); }
+  }
+  @keyframes afi-agulha {
+    0% { transform: rotate(-38deg); }
+    18% { transform: rotate(24deg); }
+    32% { transform: rotate(-12deg); }
+    44% { transform: rotate(6deg); }
+    54% { transform: rotate(-2deg); }
+    62%, 88% { transform: rotate(0deg); }
+    100% { transform: rotate(-38deg); }
+  }
+  @keyframes afi-ok { 0%, 58% { opacity: 0.2; } 64%, 88% { opacity: 1; } 100% { opacity: 0.2; } }
+  @keyframes met-vai { from { transform: rotate(-26deg); } to { transform: rotate(26deg); } }
+  @keyframes met-bate { 0% { opacity: 1; } 50% { opacity: 0.55; } }
+  @keyframes ac-dedo { 0% { transform: scale(0); } 10% { transform: scale(1); } 80% { transform: scale(1); } 90%, 100% { transform: scale(0); } }
+  @keyframes esc-nota {
+    0% { opacity: 0.18; transform: scale(0.8); }
+    5% { opacity: 1; transform: scale(1.3); }
+    10% { opacity: 1; transform: scale(1); }
+    62% { opacity: 1; transform: scale(1); }
+    72%, 100% { opacity: 0.18; transform: scale(0.8); }
+  }
+  @keyframes tab-anda { from { transform: translateX(0); } to { transform: translateX(-220px); } }
+  @keyframes quest-pula { 0% { transform: translate(14px, 18px); } 50% { transform: translate(14px, 12px); } }
+  @keyframes quest-hp { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+  @keyframes quest-xp { 0%, 70% { opacity: 0; transform: translateY(6px); } 78%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+  @keyframes qual-p {
+    0%, 4% { background: transparent; color: var(--tinta); }
+    10%, 80% { background: var(--color-brand-fill); color: #fff; box-shadow: none; }
+    90%, 100% { background: transparent; color: var(--tinta); }
+  }
+  @keyframes qual-res { 0%, 38% { opacity: 0; transform: scale(0.6); } 46%, 84% { opacity: 1; transform: none; } 92%, 100% { opacity: 0; transform: scale(0.9); } }
+  @keyframes fonte-seg { 0% { opacity: 0; transform: translateY(-14px); } 8%, 82% { opacity: 1; transform: none; } 92%, 100% { opacity: 0; transform: none; } }
+  @keyframes fonte-txt { 0%, 30% { opacity: 0; } 38%, 82% { opacity: 1; } 92%, 100% { opacity: 0; } }
+  @keyframes up-ok { 0% { transform: scale(0); } 8%, 80% { transform: scale(1); } 90%, 100% { transform: scale(0); } }
+
+  @media (max-width: 1023px) {
+    .ferr__titulo, .ferr__frase { grid-column: 1 / -1; }
+    .t--afinador { grid-column: 1 / -1; grid-row: auto; }
+    .afi__outros { grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
+    .t--metronomo, .t--acordes, .t--tabs, .t--quest, .t--fonte, .t--upgrade { grid-column: span 6; }
+    .t--escalas, .t--qual { grid-column: 1 / -1; }
+  }
+  @media (max-width: 639px) {
+    .bento { gap: 0.625rem; }
+    .t--metronomo, .t--acordes, .t--tabs, .t--quest { grid-column: span 6; padding: 1rem; }
+    .t--fonte, .t--upgrade { grid-column: 1 / -1; }
+    .afi__outros { grid-template-columns: 1fr; }
+    .viz { height: 6.5rem; }
+    .t--afinador .viz { height: 9rem; }
+    .t--metronomo .viz, .t--acordes .viz { justify-content: flex-start; }
+    .met__bpm { font-size: 1.375rem; }
+    .ac__nome { font-size: 1.625rem; }
+    .t__nome { font-size: 1.0625rem; }
+    .t--metronomo .t__desc, .t--acordes .t__desc, .t--tabs .t__desc, .t--quest .t__desc { font-size: 0.875rem; }
+    .busca__form { flex-basis: 100%; }
+    .busca__form button { padding: 0 1.1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .t { transition: none; }
+    .t:hover { transform: none; }
+    .afi__agulha { transform: rotate(0deg); }
+    .afi__ok { opacity: 1; }
+  }
+</style>
+
+<script>
+  const sec = document.querySelector<HTMLElement>('[data-ferr]');
+  if (sec) {
+    // As animações só rodam com a seção na tela (economiza CPU no resto da página).
+    if ('IntersectionObserver' in window)
+      new IntersectionObserver(([e]) => sec.classList.toggle('is-vivo', e.isIntersecting), { rootMargin: '80px 0px' }).observe(sec);
+    else sec.classList.add('is-vivo');
+
+    // O campo da busca mostra exemplos de procura, um por vez.
+    const campo = sec.querySelector<HTMLInputElement>('[data-busca]');
+    const EXEMPLOS = ['Tagima TG-510', 'pedaleira até R$ 1.000', 'violão Giannini', 'teclado Casio', 'interface de áudio'];
+    let i = 0;
+    if (campo)
+      setInterval(() => {
+        if (!sec.classList.contains('is-vivo') || document.activeElement === campo || campo.value) return;
+        i = (i + 1) % EXEMPLOS.length;
+        campo.placeholder = EXEMPLOS[i];
+      }, 2600);
+  }
+</script>

@@ -1,0 +1,373 @@
+---
+// "Um ou outro?": as dúvidas que aparecem antes de qualquer compra, como cartas de duelo.
+// Em cima, os dois lados com a foto de um produto do catálogo; embaixo, a pergunta (link
+// para o comparativo completo) e um botão que vira a carta e mostra a resposta curta.
+// A resposta fica sempre no HTML. As respostas resumem a resposta rápida de cada post:
+// ao mudar um post, conferir aqui.
+import { getCollection } from 'astro:content';
+import { isPublished } from '../../utils/posts';
+import { carregarOfertas } from '../../utils/ofertas';
+
+type Lado = [rotulo: string, produto?: string];
+const DUVIDAS: [slug: string, pergunta: string, resposta: string, a: Lado, b: Lado][] = [
+  [
+    'violao-ou-guitarra-por-onde-comecar',
+    'Violão ou guitarra para começar?',
+    'Vá pela música que você quer tocar. O violão dispensa amplificador e acompanha a voz em qualquer lugar; a guitarra precisa de amplificador e é o caminho para riffs e solos.',
+    ['Violão', 'violao-queens-conthey-d13751'],
+    ['Guitarra', 'tagima-tg-510'],
+  ],
+  [
+    'violao-nylon-ou-aco',
+    'Violão de nylon ou de aço?',
+    'Nylon tem som suave e cordas macias, é o violão da MPB, do samba e do gospel. Aço soa brilhante e projetado, é o do pop, do rock e do sertanejo.',
+    ['Nylon', 'giannini-n14-natural'],
+    ['Aço', 'yamaha-f310-tobacco-brown-sunburst'],
+  ],
+  [
+    'guitarra-ou-baixo',
+    'Guitarra ou baixo?',
+    'Escolha pelo papel na banda: guitarra para acordes, riffs e solos; baixo para segurar a levada junto com a bateria. Nenhum dos dois é mais fácil, os desafios mudam.',
+    ['Guitarra', 'tagima-tg-510'],
+    ['Baixo', 'giannini-gb100-jazz-bass'],
+  ],
+  [
+    'fender-vs-gibson-qual-escolher',
+    'Fender ou Gibson?',
+    'Fender (Stratocaster, Telecaster) soa brilhante e é mais leve; Gibson (Les Paul, SG) soa grossa e quente, com mais sustain. As versões de entrada são Squier e Epiphone.',
+    ['Fender', 'fender-standard-stratocaster'],
+    ['Gibson', 'gibson-les-paul-studio'],
+  ],
+  [
+    'squier-vs-fender',
+    'Squier ou Fender?',
+    'A Squier é a marca de entrada da própria Fender, com os mesmos modelos e peças mais simples. Uma Squier bem regulada atende a maioria; a Fender compensa para quem quer o instrumento definitivo.',
+    ['Squier', 'squier-debut-stratocaster'],
+    ['Fender', 'fender-player-ii-stratocaster'],
+  ],
+  [
+    'stratocaster-vs-telecaster',
+    'Stratocaster ou Telecaster?',
+    'A Strato é mais versátil, com três captadores e alavanca. A Tele é mais simples, com dois captadores e um som cortante. Quem toca de tudo vai de Strato.',
+    ['Stratocaster', 'squier-affinity-stratocaster'],
+    ['Telecaster', 'squier-debut-telecaster'],
+  ],
+  [
+    'single-coil-vs-humbucker',
+    'Single coil ou humbucker?',
+    'Single coil soa brilhante e definido, mas chia; humbucker cancela o ruído e soa mais grosso, bom para som pesado. Guitarras HSS trazem os dois.',
+    ['Single coil', 'squier-debut-stratocaster'],
+    ['Humbucker', 'tagima-almach-les-paul'],
+  ],
+  [
+    'cordas-de-guitarra-009-ou-010',
+    'Corda 009 ou 010?',
+    '009 tem menos tensão e facilita o bend, boa para começar. 010 dá mais corpo e sustain e segura melhor as afinações mais baixas.',
+    ['.009'],
+    ['.010'],
+  ],
+  [
+    'amplificador-valvulado-ou-transistor',
+    'Amplificador valvulado ou transistor?',
+    'O valvulado satura de um jeito mais orgânico, mas é caro, pesado e pede manutenção. O transistor é leve e barato para praticar, e o digital simula os dois.',
+    ['Valvulado', 'fender-blues-junior-iv'],
+    ['Transistor', 'meteoro-space-junior-35gs'],
+  ],
+  [
+    'pedaleira-vs-plugin',
+    'Pedaleira ou plugin?',
+    'Para gravar em casa, o plugin costuma sair mais barato e soar tão bem quanto. Para ensaio e palco, a pedaleira liga e toca sem depender de computador.',
+    ['Pedaleira', 'nux-mg-300'],
+    ['Plugin', 'focusrite-scarlett-solo-4-geracao'],
+  ],
+  [
+    'piano-digital-ou-teclado',
+    'Piano digital ou teclado?',
+    'Piano digital tem 88 teclas com peso, para quem quer aprender piano. Teclado tem 61 teclas leves, timbres e ritmos para tocar com acompanhamento.',
+    ['Piano digital', 'yamaha-p-45-piano-digital'],
+    ['Teclado', 'casio-ct-s300'],
+  ],
+  [
+    'baixo-4-ou-5-cordas',
+    'Baixo de 4 ou 5 cordas?',
+    '4 cordas para começar e para a maioria das músicas. O 5 cordas acrescenta um Si grave, muito usado no gospel, no pop atual e no metal.',
+    ['4 cordas', 'giannini-gb100-jazz-bass'],
+    ['5 cordas', 'yamaha-trbx305'],
+  ],
+];
+
+const [posts, ofertas] = await Promise.all([getCollection('blog', isPublished), carregarOfertas()]);
+const publicados = new Set(posts.map((p) => p.id));
+const foto = (id?: string) => (id ? ofertas.get(id)?.imagem : undefined);
+const itens = DUVIDAS.filter(([slug]) => publicados.has(slug)).map(([slug, pergunta, resposta, a, b]) => ({
+  slug,
+  pergunta,
+  resposta,
+  lados: [
+    { rotulo: a[0], img: foto(a[1]) },
+    { rotulo: b[0], img: foto(b[1]) },
+  ],
+}));
+---
+
+<section class="duelos" aria-labelledby="duelos-titulo" data-duelos data-adiar>
+  <div class="duelos__wrap">
+    <div class="duelos__topo">
+      <h2 id="duelos-titulo" class="duelos__titulo">Um ou outro?</h2>
+      <p class="duelos__frase">
+        As dúvidas que aparecem antes de qualquer compra, com a resposta curta. A pergunta leva ao comparativo completo.
+      </p>
+    </div>
+
+    <ul class="duelos__grade" role="list">
+      {itens.map((d, i) => (
+        <li class="duelo" style={`--i:${i % 3}`}>
+          <div class="duelo__ringue">
+            <div class="duelo__lados" aria-hidden="true">
+              {d.lados.map((l, li) => (
+                <span class:list={['duelo__lado', li ? 'duelo__lado--b' : 'duelo__lado--a', { 'duelo__lado--texto': !l.img }]}>
+                  {l.img ? (
+                    <img data-src={l.img} alt="" width="256" height="256" loading="lazy" decoding="async" />
+                  ) : (
+                    <span class="duelo__grande">{l.rotulo}</span>
+                  )}
+                  {l.img && <span class="duelo__rotulo">{l.rotulo}</span>}
+                </span>
+              ))}
+              <span class="duelo__ou">ou</span>
+            </div>
+            <div class="duelo__resposta" id={`resp-${d.slug}`}>
+              <p>{d.resposta}</p>
+            </div>
+          </div>
+          <h3 class="duelo__pergunta">
+            <a href={`/blog/${d.slug}/`}>{d.pergunta}</a>
+          </h3>
+          <button type="button" class="duelo__botao" aria-expanded="false" aria-controls={`resp-${d.slug}`} data-vira>
+            <span data-vira-txt>Ver a resposta curta</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5" /></svg>
+          </button>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .duelos { padding: clamp(4rem, 9vw, 7.5rem) 0; overflow: hidden; }
+  .duelos__wrap { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+  .duelos__topo {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 1.25rem;
+    row-gap: 1rem;
+    align-items: end;
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+  }
+  .duelos__titulo {
+    grid-column: 1 / span 7;
+    margin: 0;
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .duelos__frase { grid-column: 8 / -1; margin: 0; font-size: 1.125rem; line-height: 1.45; }
+
+  .duelos__grade {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+  }
+  .duelo { display: flex; flex-direction: column; min-width: 0; }
+
+  .duelo__ringue {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 1.1rem;
+    background: #fff;
+    color: #0a0a0a;
+    overflow: hidden;
+  }
+  :global(.dark) .duelo__ringue { background: #ececea; }
+  .duelo__lados {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.4s ease;
+  }
+  .duelo__lado {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 0.75rem 0.75rem 2rem;
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.5s ease;
+  }
+  .duelo__lado--b { background: rgba(10, 10, 10, 0.06); }
+  .duelo__lado img {
+    position: absolute;
+    top: 8%;
+    left: 10%;
+    width: 80%;
+    height: 72%;
+    object-fit: contain;
+    transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .duelo__rotulo {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0.6rem;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+  .duelo__grande {
+    font-size: clamp(2.5rem, 5vw, 3.75rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    font-variant-numeric: tabular-nums;
+  }
+  .duelo__lado--texto { padding-bottom: 0.75rem; }
+  .duelo__ou {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin: -1.375rem 0 0 -1.375rem;
+    border-radius: 999px;
+    background: var(--color-brand-fill);
+    color: #fff;
+    font-size: 0.9375rem;
+    font-weight: 800;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .duelo:hover .duelo__lado--a img { transform: rotate(-6deg) scale(1.04); }
+  .duelo:hover .duelo__lado--b img { transform: rotate(6deg) scale(1.04); }
+  .duelo:hover .duelo__ou { transform: scale(1.12) rotate(-8deg); }
+
+  .duelo__resposta {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    background: #0a0a0a;
+    color: #fff;
+    transform: translateY(101%);
+    transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+    overflow-y: auto;
+  }
+  :global(.dark) .duelo__resposta { background: var(--color-brand-fill); }
+  .duelo__resposta p { margin: 0; font-size: 0.9375rem; line-height: 1.45; }
+  .duelo.is-virada .duelo__resposta { transform: none; }
+  .duelo.is-virada .duelo__lados { transform: translateY(-22%) scale(0.92); opacity: 0; }
+
+  .duelo__pergunta { margin: 0.9rem 0 0; font-size: 1.1875rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.015em; }
+  .duelo__pergunta a { color: var(--color-foreground); text-decoration: none; }
+  .duelo__pergunta a:hover { color: var(--color-brand); text-decoration: underline; text-underline-offset: 3px; }
+  .duelo__botao {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 2.5rem;
+    margin-top: 0.4rem;
+    padding: 0 0.1rem;
+    border: 0;
+    background: none;
+    color: var(--color-brand);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .duelo__botao svg { transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .duelo__botao:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .duelo__botao:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; border-radius: 4px; }
+  .duelo.is-virada .duelo__botao svg { transform: rotate(-180deg); }
+
+  /* Sem JS o botão não faz nada: some, e a resposta aparece embaixo da pergunta. */
+  .duelos:not(.is-js) .duelo__botao { display: none; }
+  .duelos:not(.is-js) .duelo__resposta { position: static; transform: none; background: none; color: var(--color-foreground); padding: 0.5rem 0 0; }
+  .duelos:not(.is-js) .duelo__ringue { aspect-ratio: auto; background: none; overflow: visible; }
+  .duelos:not(.is-js) .duelo__lados { position: relative; aspect-ratio: 16 / 9; border-radius: 1.1rem; background: #fff; color: #0a0a0a; overflow: hidden; }
+
+  /* Entrada: os lados chegam de fora e o "ou" estala no meio. */
+  .duelos.js-anima .duelo:not(.is-in) .duelo__lado--a { opacity: 0; transform: translateX(-40%); }
+  .duelos.js-anima .duelo:not(.is-in) .duelo__lado--b { opacity: 0; transform: translateX(40%); }
+  .duelos.js-anima .duelo:not(.is-in) .duelo__ou { transform: scale(0); }
+  .duelos.js-anima .duelo__lado { transition-delay: calc(var(--i) * 90ms); }
+  .duelos.js-anima .duelo__ou { transition-delay: calc(var(--i) * 90ms + 0.25s); }
+  .duelos.js-anima .duelo.is-in .duelo__ou { transition-delay: 0s; }
+
+  @media (max-width: 1023px) {
+    .duelos__titulo, .duelos__frase { grid-column: 1 / -1; }
+    .duelos__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 639px) {
+    .duelos__grade {
+      grid-auto-flow: column;
+      grid-template-columns: none;
+      grid-auto-columns: 84%;
+      overflow-x: auto;
+      margin-inline: -1rem;
+      padding: 0 1rem 0.5rem;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: 1rem;
+      scrollbar-width: none;
+    }
+    .duelos__grade::-webkit-scrollbar { display: none; }
+    .duelo { scroll-snap-align: start; }
+    .duelo__ringue { aspect-ratio: 4 / 3; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .duelo__lados, .duelo__lado, .duelo__lado img, .duelo__ou, .duelo__resposta, .duelo__botao svg { transition: none; }
+    .duelo:hover .duelo__lado--a img, .duelo:hover .duelo__lado--b img, .duelo:hover .duelo__ou { transform: none; }
+    .duelos.js-anima .duelo:not(.is-in) .duelo__lado--a,
+    .duelos.js-anima .duelo:not(.is-in) .duelo__lado--b { opacity: 1; transform: none; }
+    .duelos.js-anima .duelo:not(.is-in) .duelo__ou { transform: none; }
+  }
+</style>
+
+<script>
+  const sec = document.querySelector<HTMLElement>('[data-duelos]');
+  if (sec) {
+    sec.classList.add('is-js');
+    sec.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-vira]');
+      if (!b) return;
+      const carta = b.closest('.duelo')!;
+      const aberta = carta.classList.toggle('is-virada');
+      b.setAttribute('aria-expanded', String(aberta));
+      b.querySelector('[data-vira-txt]')!.textContent = aberta ? 'Voltar' : 'Ver a resposta curta';
+    });
+
+    const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduz && 'IntersectionObserver' in window) {
+      const cartas = [...sec.querySelectorAll<HTMLElement>('.duelo')];
+      for (const c of cartas) if (c.getBoundingClientRect().top < innerHeight) c.classList.add('is-in');
+      sec.classList.add('js-anima');
+      const io = new IntersectionObserver(
+        (es) => {
+          for (const e of es)
+            if (e.isIntersecting) {
+              e.target.classList.add('is-in');
+              io.unobserve(e.target);
+            }
+        },
+        { rootMargin: '0px 0px -10% 0px' }
+      );
+      cartas.forEach((c) => io.observe(c));
+    }
+  }
+</script>

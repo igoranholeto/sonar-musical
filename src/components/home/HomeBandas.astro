@@ -1,0 +1,176 @@
+---
+// Bandas mapeadas, como uma folha densa de fotos. As fotos são do Wikimedia Commons
+// (Creative Commons): os créditos completos ficam em /creditos/ e a linha de crédito
+// fica embaixo da folha.
+//
+// Cada foto entra inteira, na proporção dela (lida do arquivo no build): metade das fotos é
+// de palco na horizontal e metade é retrato, e cortar para uma proporção fixa escondia
+// integrantes.
+import path from 'node:path';
+import sharp from 'sharp';
+import { getCollection } from 'astro:content';
+import { cardImg } from '../../utils/image';
+
+const bandas = await Promise.all(
+  (await getCollection('bandas'))
+    .filter((b) => b.data.fotoCapa)
+    .sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'))
+    .map(async (b) => {
+      const src = cardImg(b.data.fotoCapa)!;
+      let w = 800;
+      let h = 533;
+      try {
+        const m = await sharp(path.join(process.cwd(), 'public', src)).metadata();
+        if (m.width && m.height) [w, h] = [m.width, m.height];
+      } catch {
+        /* sem arquivo local: fica 3:2 */
+      }
+      return { b, src, w, h };
+    })
+);
+const exemplo = ['metallica', 'chitaozinho-e-xororo'].every((s) => bandas.some(({ b }) => b.id === s));
+---
+
+<section class="bandas" aria-labelledby="bandas-titulo" data-adiar>
+  <div class="bandas__wrap">
+    <div class="bandas__topo">
+      <h2 id="bandas-titulo" class="bandas__titulo">O equipamento das bandas</h2>
+      <p class="bandas__frase">
+        O que cada integrante usa no palco e, quando existe, uma opção mais em conta para chegar perto do
+        som{exemplo ? ', de Metallica a Chitãozinho & Xororó' : ''}.
+        <a href="/bandas/">Ver as {bandas.length} bandas</a>
+      </p>
+    </div>
+    <ul class="folha-bandas" role="list" data-folha-bandas>
+      {bandas.map(({ b, src, w, h }, i) => (
+        <li style={`--i:${i % 4}`}>
+          <a href={`/bandas/${b.id}/`} class="banda">
+            <span class="banda__foto" style={`aspect-ratio:${w} / ${h}`}>
+              <img
+                data-src={src}
+                alt={b.data.fotoCapaAlt ?? b.data.nome}
+                loading="lazy"
+                decoding="async"
+                width={w}
+                height={h}
+              />
+            </span>
+            <span class="banda__nome">{b.data.nome}, {b.data.genero === 'R&B' ? 'R&B' : b.data.genero.toLowerCase()}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="bandas__credito">
+      Fotos do Wikimedia Commons sob licenças Creative Commons. Autores e licenças em
+      <a href="/creditos/">créditos de imagem</a>.
+    </p>
+  </div>
+</section>
+
+<style>
+  .bandas { padding: clamp(4rem, 9vw, 8rem) 0; }
+  .bandas__wrap { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+  .bandas__topo {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 1.25rem;
+    row-gap: 1.25rem;
+    align-items: end;
+    margin-bottom: clamp(2rem, 4vw, 3.5rem);
+  }
+  .bandas__titulo {
+    grid-column: 1 / span 6;
+    margin: 0;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+  .bandas__frase {
+    grid-column: 8 / -1;
+    margin: 0;
+    font-size: 1.375rem;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    color: var(--color-foreground);
+  }
+  .bandas__frase a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-brand);
+    text-decoration: none;
+  }
+  .bandas__frase a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  .folha-bandas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    columns: 4;
+    column-gap: 0.375rem;
+  }
+  .folha-bandas li { break-inside: avoid; margin-bottom: 1.1rem; }
+  /* Entrada: as fotos sobem e descobrem de baixo para cima (só com JS e IntersectionObserver). */
+  .folha-bandas.js-anima li:not(.is-in) .banda__foto { clip-path: inset(100% 0 0 0 round 0.75rem); }
+  .folha-bandas.js-anima li:not(.is-in) { opacity: 0; transform: translateY(30px); }
+  .folha-bandas.js-anima li { transition: opacity 0.6s ease calc(var(--i) * 90ms), transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 90ms); }
+  .folha-bandas.js-anima .banda__foto { transition: clip-path 0.9s cubic-bezier(0.7, 0, 0.2, 1) calc(var(--i) * 90ms); }
+  .banda { display: block; text-decoration: none; color: var(--color-foreground); }
+  .banda__foto { display: block; overflow: hidden; border-radius: 0.75rem; background: var(--color-card); }
+  .banda__foto img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(0.35);
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.4s ease;
+  }
+  .banda:hover .banda__foto img,
+  .banda:focus-visible .banda__foto img { transform: scale(1.06); filter: none; }
+  .banda:focus-visible { outline: none; }
+  .banda:focus-visible .banda__foto { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  .banda__nome {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.875rem;
+    line-height: 1.3;
+  }
+  .banda:hover .banda__nome { color: var(--color-brand); }
+  .bandas__credito { margin: 1rem 0 0; font-size: 0.875rem; color: var(--color-muted); }
+  .bandas__credito a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 899px) {
+    .bandas__titulo, .bandas__frase { grid-column: 1 / -1; }
+    .bandas__frase { font-size: 1.1875rem; }
+    .folha-bandas { columns: 3; }
+  }
+  @media (max-width: 559px) {
+    .folha-bandas { columns: 2; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .banda__foto img { transition: none; }
+    .banda:hover .banda__foto img, .banda:focus-visible .banda__foto img { transform: none; }
+  }
+</style>
+
+<script>
+  const folha = document.querySelector<HTMLElement>('[data-folha-bandas]');
+  if (folha && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const itens = [...folha.querySelectorAll<HTMLElement>('li')];
+    for (const li of itens) if (li.getBoundingClientRect().top < innerHeight) li.classList.add('is-in');
+    folha.classList.add('js-anima');
+    const io = new IntersectionObserver(
+      (es) => {
+        for (const e of es)
+          if (e.isIntersecting) {
+            e.target.classList.add('is-in');
+            io.unobserve(e.target);
+          }
+      },
+      { rootMargin: '0px 0px -8% 0px' }
+    );
+    itens.forEach((li) => io.observe(li));
+  }
+</script>

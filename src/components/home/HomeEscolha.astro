@@ -1,0 +1,766 @@
+---
+// Seletor da home: o visitante escolhe o instrumento (fichas com foto) e quanto quer gastar.
+// O painel do instrumento mostra o histograma de preços do catálogo com o orçamento
+// marcado, quantos produtos cabem, os mais avaliados que cabem e o guia certo para o valor.
+//
+// Sem JS, os painéis aparecem empilhados (noscript) e cada ficha é um link para o painel.
+// Todos os painéis ficam no HTML; o JS só mostra um por vez e troca o orçamento.
+import { getCollection } from 'astro:content';
+import { isPublished } from '../../utils/posts';
+import { carregarOfertas, reais, type Oferta } from '../../utils/ofertas';
+
+type Ate = [valor: number, slug: string, nome: string];
+interface Linha {
+  id: string;
+  nome: string;
+  curto: string;
+  cats: string[];
+  geral: [slug: string, rotulo: string];
+  ate: Ate[];
+}
+
+const ateDe = (base: string, nome: string, valores: number[]): Ate[] =>
+  valores.map((v) => [v, `melhor-${base}-ate-${v}-reais`, nome]);
+
+const LINHAS: Linha[] = [
+  { id: 'guitarra', nome: 'Guitarras', curto: 'Guitarra', cats: ['guitarra'], geral: ['melhores-guitarras-eletricas-para-iniciantes-2026', 'Melhores guitarras para começar'], ate: ateDe('guitarra', 'Guitarras', [1000, 1500, 2000, 3000, 4000, 5000]) },
+  { id: 'violao', nome: 'Violões', curto: 'Violão', cats: ['violao'], geral: ['melhores-violoes-2026', 'Melhores violões de 2026'], ate: ateDe('violao', 'Violões', [300, 500, 1000, 1500, 2000, 3000]) },
+  { id: 'teclado', nome: 'Teclados e pianos', curto: 'Teclado', cats: ['teclado', 'piano'], geral: ['melhor-teclado-para-iniciantes', 'Melhor teclado para começar'], ate: [...ateDe('teclado', 'Teclados', [500, 1000, 2000, 3000]), [5000, 'melhor-piano-digital-ate-5000-reais', 'Pianos digitais']] },
+  { id: 'baixo', nome: 'Baixos', curto: 'Baixo', cats: ['baixo'], geral: ['melhor-baixo-para-iniciante', 'Melhor baixo para começar'], ate: ateDe('baixo', 'Baixos', [1000, 1500, 2000, 3000]) },
+  { id: 'bateria', nome: 'Baterias e percussão', curto: 'Bateria', cats: ['bateria', 'percussao'], geral: ['melhor-bateria-eletronica-custo-beneficio', 'Melhor bateria eletrônica'], ate: [[500, 'melhor-cajon-ate-500-reais', 'Cajóns'], ...ateDe('bateria-eletronica', 'Baterias eletrônicas', [2000, 3000])] },
+  { id: 'amplificador', nome: 'Amplificadores', curto: 'Amplificador', cats: ['amplificador'], geral: ['melhor-amplificador-de-guitarra-2026', 'Melhores amplificadores de guitarra'], ate: ateDe('amplificador-de-guitarra', 'Amplificadores', [500, 1000, 2000]) },
+  { id: 'pedais', nome: 'Pedais e pedaleiras', curto: 'Pedais', cats: ['pedal', 'pedaleira'], geral: ['melhor-pedaleira-de-guitarra-2026', 'Melhores pedaleiras de 2026'], ate: [[300, 'melhor-pedal-de-overdrive-ate-300-reais', 'Overdrives'], [1000, 'melhor-pedaleira-ate-1000-reais', 'Pedaleiras'], [2000, 'melhor-pedaleira-ate-2000-reais', 'Pedaleiras']] },
+  { id: 'estudio', nome: 'Home studio', curto: 'Home studio', cats: ['interface', 'microfone', 'estudio', 'fone'], geral: ['melhor-interface-de-audio-para-guitarra-2026', 'Melhor interface de áudio'], ate: [...ateDe('interface-de-audio', 'Interfaces de áudio', [500, 1000]), [1500, 'melhor-monitor-de-referencia-ate-1500-reais', 'Monitores'], [2000, 'melhor-interface-de-audio-ate-2000-reais', 'Interfaces de áudio']] },
+  { id: 'cordas-br', nome: 'Cavaquinho, ukulele e viola', curto: 'Cavaquinho', cats: ['cavaquinho', 'ukulele', 'viola', 'bandolim'], geral: ['melhor-cavaquinho-para-iniciante', 'Melhor cavaquinho para começar'], ate: [[300, 'melhor-ukulele-ate-300-reais', 'Ukuleles'], ...ateDe('cavaquinho', 'Cavaquinhos', [500, 1000])] },
+  { id: 'orquestra', nome: 'Violino e sopro', curto: 'Violino', cats: ['violino', 'sopro'], geral: ['melhor-violino-para-iniciantes', 'Melhor violino para começar'], ate: ateDe('violino', 'Violinos', [1000]) },
+  { id: 'midi', nome: 'MIDI e DJ', curto: 'MIDI e DJ', cats: ['controlador'], geral: ['melhor-controlador-midi', 'Melhor controlador MIDI'], ate: [[1000, 'melhor-controlador-midi-ate-1000-reais', 'Controladores MIDI'], [2000, 'melhor-controladora-dj-ate-2000-reais', 'Controladoras de DJ']] },
+];
+
+/** Orçamentos do seletor. 0 = qualquer valor. */
+const ORCAMENTOS = [500, 1000, 2000, 3000, 5000];
+const TODOS = [0, ...ORCAMENTOS];
+const POR_ORC = 6;
+const BARRAS = 34;
+
+const [mapa, posts] = await Promise.all([carregarOfertas(), getCollection('blog', isPublished)]);
+const publicados = new Set(posts.map((p) => p.id));
+const ativas = [...mapa.values()].filter((o) => o.status === 'ativo');
+const fmtNum = (n: number) => n.toLocaleString('pt-BR');
+const fmtNota = (n: number) => n.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+// Nota pesa muito (um 4,2 com mil avaliações perde para um 4,8 com quinhentas) e os
+// produtos que os guias recomendam ganham um empurrão.
+const pontos = (o: Oferta) => (o.avaliacoes ?? 0) * Math.pow((o.nota ?? 4) / 5, 8) * (o.posts.length ? 1.6 : 1);
+
+const paineis = LINHAS.map((l) => {
+  const grupo = ativas.filter((o) => o.categoria && l.cats.includes(o.categoria));
+  const comFoto = grupo.filter((o) => o.imagem);
+  const precos = grupo.map((o) => o.preco).sort((a, b) => a - b);
+  if (precos.length < 4 || comFoto.length < 4) return undefined;
+  const min = precos[0];
+  const max = precos.at(-1)!;
+
+  // Cards: os mais avaliados em cada orçamento. Se nada cabe, os três mais baratos.
+  const onde = new Map<string, Set<number>>();
+  const vazio: number[] = [];
+  for (const b of TODOS) {
+    let sel = comFoto.filter((o) => !b || o.preco <= b).sort((a, z) => pontos(z) - pontos(a)).slice(0, POR_ORC);
+    if (!sel.length) {
+      vazio.push(b);
+      sel = [...comFoto].sort((a, z) => a.preco - z.preco).slice(0, 3);
+    }
+    for (const o of sel) (onde.get(o.id) ?? onde.set(o.id, new Set()).get(o.id)!).add(b);
+  }
+  const cards = comFoto.filter((o) => onde.has(o.id)).sort((a, z) => a.preco - z.preco);
+
+  // Histograma em escala log: cada barra é uma faixa de preço.
+  const lmin = Math.log(min);
+  const lspan = Math.max(Math.log(max) - lmin, 0.0001);
+  const cont = new Array(BARRAS).fill(0);
+  for (const p of precos) cont[Math.min(BARRAS - 1, Math.floor(((Math.log(p) - lmin) / lspan) * BARRAS))]++;
+  const maxCont = Math.max(...cont);
+  const barras = cont.map((n, i) => ({
+    h: n ? Math.max(0.08, Math.sqrt(n / maxCont)) : 0.03,
+    de: Math.round(Math.exp(lmin + (i / BARRAS) * lspan)),
+  }));
+
+  // Guia por orçamento: o maior "até R$" que cabe; sem nenhum, o guia geral.
+  const ate = l.ate.filter(([, slug]) => publicados.has(slug));
+  const geral = publicados.has(l.geral[0]) ? { href: `/blog/${l.geral[0]}/`, rotulo: l.geral[1] } : undefined;
+  const guias: Record<string, [string, string]> = {};
+  for (const b of ORCAMENTOS) {
+    const g = [...ate].filter(([v]) => v <= b).sort((a, z) => z[0] - a[0])[0];
+    if (g) guias[b] = [`/blog/${g[1]}/`, `${g[2]} até ${reais(g[0])}`];
+  }
+  const cabem = Object.fromEntries(ORCAMENTOS.map((b) => [b, precos.filter((p) => p <= b).length]));
+  const rosto = [...comFoto].sort((a, z) => (z.avaliacoes ?? 0) - (a.avaliacoes ?? 0))[0];
+
+  return {
+    ...l,
+    cards: cards.map((o) => ({ o, orc: [...onde.get(o.id)!].join(' ') })),
+    vazio,
+    total: precos.length,
+    min,
+    max,
+    barras,
+    guias,
+    cabem,
+    geral: geral ?? (ate[0] ? { href: `/blog/${ate[0][1]}/`, rotulo: `${ate[0][2]} até ${reais(ate[0][0])}` } : undefined),
+    rosto,
+    ofertas: `/black-friday/${l.cats[0]}/`,
+  };
+}).filter((p): p is NonNullable<typeof p> => !!p);
+---
+
+<section class="escolha" id="escolha" aria-labelledby="escolha-titulo" data-escolha data-adiar>
+  <div class="escolha__wrap">
+    <div class="escolha__topo">
+      <h2 id="escolha-titulo" class="escolha__titulo">Escolha o instrumento</h2>
+      <p class="escolha__frase">
+        Veja quanto custa cada instrumento hoje, quantos cabem no seu bolso e os mais bem avaliados dentro do valor.
+      </p>
+    </div>
+
+    <nav class="fichas" aria-label="Instrumentos" data-fichas>
+      {paineis.map((p, i) => (
+        <a class="ficha" href={`#painel-${p.id}`} data-alvo={p.id} aria-current={i === 0 ? 'true' : undefined}>
+          <span class="ficha__img">
+            <img data-src={p.rosto.imagem} alt="" width="256" height="256" loading="lazy" decoding="async" />
+          </span>
+          <span class="ficha__nome">{p.curto}</span>
+        </a>
+      ))}
+    </nav>
+
+    <fieldset class="orc" data-orc>
+      <legend class="orc__legenda">Quanto você quer gastar?</legend>
+      <div class="orc__opcoes">
+        {ORCAMENTOS.map((b) => (
+          <label class="orc__op">
+            <input type="radio" name="orcamento" value={b} />
+            <span>Até {reais(b)}</span>
+          </label>
+        ))}
+        <label class="orc__op">
+          <input type="radio" name="orcamento" value="0" checked />
+          <span>Qualquer valor</span>
+        </label>
+      </div>
+    </fieldset>
+
+    <p class="sr-only" aria-live="polite" data-anuncio></p>
+
+    <div class="paineis">
+      {paineis.map((p, pi) => (
+        <article
+          class:list={['painel', { 'is-ativo': pi === 0 }]}
+          id={`painel-${p.id}`}
+          data-painel={p.id}
+          data-guias={JSON.stringify(p.guias)}
+          data-cabem={JSON.stringify(p.cabem)}
+          data-vazio={p.vazio.join(' ')}
+          data-min={p.min}
+          data-max={p.max}
+          aria-labelledby={`painel-${p.id}-nome`}
+        >
+          <div class="painel__info">
+            <h3 class="painel__nome" id={`painel-${p.id}-nome`}>{p.nome}</h3>
+            <p class="painel__conta">
+              <strong data-cabem-n>{fmtNum(p.total)}</strong>
+              <span data-cabem-txt>produtos com preço, de {reais(p.min)} a {reais(p.max)}</span>
+            </p>
+
+            <div class="hist" aria-hidden="true">
+              <div class="hist__barras">
+                {p.barras.map((b, i) => (
+                  <span class="hist__barra" data-de={b.de} style={`--h:${b.h.toFixed(3)};--i:${i}`}></span>
+                ))}
+              </div>
+              <span class="hist__marca" data-marca><span data-marca-txt></span></span>
+              <div class="hist__eixo">
+                <span>{reais(p.min)}</span>
+                <span>{reais(p.max)}</span>
+              </div>
+            </div>
+
+            {p.geral && (
+              <a class="painel__guia" href={p.geral.href} data-guia data-href-geral={p.geral.href} data-rotulo-geral={p.geral.rotulo}>
+                <span class="painel__guia-pre">Guia</span>
+                <span data-guia-txt>{p.geral.rotulo}</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            )}
+            <a class="painel__todos" href={p.ofertas}>Todos os preços de {p.nome.toLowerCase()}</a>
+          </div>
+
+          <div class="painel__vitrine">
+            <p class="painel__rotulo" data-rotulo>Os mais bem avaliados</p>
+            <ul class="cards" role="list">
+              {p.cards.map(({ o, orc }, i) => (
+                <li
+                  class:list={['card', { 'is-fora': !orc.split(' ').includes('0') }]}
+                  data-orc={orc}
+                  data-preco={o.preco}
+                  style={`--i:${i};view-transition-name:c-${o.id}`}
+                >
+                  <a href={`/produto/${o.id}/`} class="card__link">
+                    <span class="card__img">
+                      <img data-src={o.imagem} alt={o.imagemAlt} width="256" height="256" loading="lazy" decoding="async" />
+                    </span>
+                    <span class="card__nome">{o.nome}</span>
+                    <span class="card__preco">{reais(o.preco)}</span>
+                    {o.nota && (
+                      <span class="card__nota">
+                        <span class="card__estrela" aria-hidden="true"></span> {fmtNota(o.nota)}
+                        <span class="card__aval">({fmtNum(o.avaliacoes ?? 0)} avaliações)</span>
+                      </span>
+                    )}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+  <noscript>
+    <style is:inline>
+      [data-painel]{display:grid !important;margin-bottom:4rem}
+      [data-orc]{display:none !important}
+    </style>
+  </noscript>
+</section>
+
+<style>
+  .escolha { padding: clamp(3.5rem, 8vw, 7rem) 0; scroll-margin-top: 4rem; overflow-x: clip; }
+  .escolha__wrap { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+  .escolha__topo {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 1.25rem;
+    row-gap: 1rem;
+    align-items: end;
+  }
+  .escolha__titulo {
+    grid-column: 1 / span 7;
+    margin: 0;
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .escolha__frase {
+    grid-column: 8 / -1;
+    margin: 0;
+    font-size: 1.125rem;
+    line-height: 1.45;
+    color: var(--color-foreground);
+  }
+
+  /* Fichas de instrumento com foto. */
+  .fichas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: clamp(2rem, 4vw, 3rem);
+  }
+  .ficha {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 3.25rem;
+    padding: 0.3rem 1.05rem 0.3rem 0.3rem;
+    border-radius: 999px;
+    background: var(--color-elevated);
+    color: var(--color-foreground);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  :global(.dark) .ficha { background: var(--color-card); }
+  .ficha__img {
+    display: grid;
+    place-items: center;
+    width: 2.65rem;
+    height: 2.65rem;
+    border-radius: 999px;
+    background: #fff;
+    overflow: hidden;
+  }
+  :global(.dark) .ficha__img { background: #ececea; }
+  .ficha__img img { width: 86%; height: 86%; object-fit: contain; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .ficha:hover { transform: translateY(-2px); }
+  .ficha:hover .ficha__img img { transform: scale(1.15) rotate(-8deg); }
+  .ficha:active { transform: scale(0.97); }
+  .ficha[aria-current='true'], .ficha[aria-selected='true'] { background: var(--color-foreground); color: var(--color-surface); }
+  .ficha:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+
+  /* Orçamento. */
+  .orc { margin: 1.5rem 0 0; padding: 0; border: 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; }
+  .orc__legenda { float: left; padding: 0; margin: 0 0.25rem 0 0; font-size: 1.0625rem; font-weight: 600; color: var(--color-foreground); }
+  .orc__opcoes { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .orc__op { position: relative; }
+  .orc__op input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .orc__op span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 1.1rem;
+    border-radius: 999px;
+    box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--color-foreground) 22%, transparent);
+    color: var(--color-foreground);
+    font-size: 1rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease, transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .orc__op:hover span { box-shadow: inset 0 0 0 1.5px var(--color-brand); }
+  .orc__op input:active + span { transform: scale(0.96); }
+  .orc__op input:checked + span { background: var(--color-brand-fill); box-shadow: none; color: #fff; }
+  .orc__op input:focus-visible + span { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+
+  /* Painel do instrumento. */
+  .paineis { margin-top: clamp(2rem, 4vw, 3rem); }
+  .painel {
+    display: none;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    column-gap: clamp(1.5rem, 4vw, 3.5rem);
+    row-gap: 2rem;
+    align-items: start;
+    scroll-margin-top: 5rem;
+  }
+  .painel.is-ativo { display: grid; }
+  .painel__info { display: flex; flex-direction: column; min-width: 0; }
+  .painel__nome {
+    margin: 0;
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.05;
+  }
+  .painel__conta { margin: 1.25rem 0 0; display: flex; flex-direction: column; gap: 0.2rem; }
+  .painel__conta strong {
+    font-size: clamp(3rem, 6vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 0.95;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-brand);
+  }
+  .painel__conta span { font-size: 1rem; line-height: 1.4; color: var(--color-foreground); }
+
+  .hist { position: relative; margin-top: 1.5rem; padding-top: 1.75rem; }
+  .hist__barras { display: flex; align-items: flex-end; gap: 2px; height: 4.5rem; }
+  .hist__barra {
+    flex: 1;
+    height: 100%;
+    border-radius: 2px 2px 0 0;
+    background: var(--color-foreground);
+    transform-origin: bottom;
+    transform: scaleY(var(--h));
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 14ms), opacity 0.3s ease;
+  }
+  .hist__barra.is-fora { opacity: 0.16; }
+  .hist__marca {
+    position: absolute;
+    top: 0;
+    bottom: 1.6rem;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateX(calc(var(--x, 1) * 100%));
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.3s ease;
+  }
+  .hist__marca::before {
+    content: '';
+    position: absolute;
+    left: -1px;
+    top: 1.4rem;
+    bottom: -0.25rem;
+    width: 2px;
+    background: var(--color-brand);
+  }
+  .hist__marca > span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateX(-50%);
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    background: var(--color-brand-fill);
+    color: #fff;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .hist.tem-marca .hist__marca { opacity: 1; }
+  .hist__eixo {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--color-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .painel__guia {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    align-self: flex-start;
+    max-width: 100%;
+    margin-top: 1.75rem;
+    padding: 0.85rem 1.25rem 0.85rem 0.85rem;
+    border-radius: 1rem;
+    background: var(--color-foreground);
+    color: var(--color-surface);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .painel__guia-pre {
+    flex: none;
+    padding: 0.2rem 0.55rem;
+    border-radius: 0.5rem;
+    background: var(--color-brand-fill);
+    color: #fff;
+    font-size: 0.8125rem;
+  }
+  .painel__guia svg { flex: none; transition: transform 0.2s ease; }
+  .painel__guia:hover { transform: translateY(-2px); }
+  .painel__guia:hover svg { transform: translateX(3px); }
+  .painel__guia:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+  .painel__guia.is-novo { animation: guia-novo 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  @keyframes guia-novo { from { transform: translateY(8px) scale(0.97); opacity: 0.3; } to { transform: none; opacity: 1; } }
+  .painel__todos {
+    align-self: flex-start;
+    margin-top: 1rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--color-foreground);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--color-foreground) 30%, transparent);
+    text-underline-offset: 4px;
+  }
+  .painel__todos:hover { color: var(--color-brand); text-decoration-color: currentColor; }
+
+  .painel__vitrine { min-width: 0; }
+  .painel__rotulo { margin: 0 0 0.85rem; font-size: 1.0625rem; font-weight: 600; color: var(--color-foreground); }
+  .cards {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  .card.is-fora { display: none; }
+  .card__link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0.5rem 0.5rem 0.9rem;
+    border-radius: 1.1rem;
+    background: var(--color-elevated);
+    color: var(--color-foreground);
+    text-decoration: none;
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.2s ease;
+  }
+  :global(.dark) .card__link { background: #141414; }
+  /* As fotos do catálogo têm no máximo 256 px no lado maior: a caixa trava a proporção e a
+     foto fica contida nela, sem ser esticada além do tamanho do arquivo. */
+  .card__img {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    min-height: 0;
+    max-height: 13rem;
+    margin-bottom: 0.7rem;
+    border-radius: 0.8rem;
+    background: #fff;
+    overflow: hidden;
+  }
+  :global(.dark) .card__img { background: #ececea; }
+  .card__img img {
+    position: absolute;
+    inset: 7%;
+    width: 86%;
+    height: 86%;
+    object-fit: contain;
+    transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .card__nome, .card__preco, .card__nota { padding-inline: 0.35rem; }
+  .card__nome {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.6em;
+  }
+  .card__preco { margin-top: 0.45rem; font-size: 1.375rem; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .card__nota { margin-top: 0.15rem; font-size: 0.875rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .card__estrela {
+    display: inline-block;
+    width: 0.85em;
+    height: 0.85em;
+    vertical-align: -0.05em;
+    background: #f5a524;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .card__aval { font-weight: 400; color: var(--color-muted); }
+  .card__link:hover { transform: translateY(-4px); }
+  .card__link:hover img { transform: scale(1.08) rotate(-3deg); }
+  .card__link:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+
+  /* Entrada de um painel (troca de instrumento). */
+  .painel.is-entrando .card:not(.is-fora) { animation: card-entra 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--ord, 0) * 55ms); }
+  .painel.barras-zero .hist__barra { transition: none; transform: scaleY(0); }
+  .painel.is-entrando .painel__nome { animation: nome-entra 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  @keyframes card-entra { from { opacity: 0; transform: translateY(18px) scale(0.97); } to { opacity: 1; transform: none; } }
+  @keyframes nome-entra { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+
+  @media (max-width: 1023px) {
+    .escolha__titulo, .escolha__frase { grid-column: 1 / -1; }
+    .painel { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 767px) {
+    .fichas {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin-inline: -1rem;
+      padding: 0.25rem 1rem;
+      scroll-snap-type: x proximity;
+      scrollbar-width: none;
+    }
+    .fichas::-webkit-scrollbar { display: none; }
+    .ficha { flex: none; scroll-snap-align: start; }
+    .orc__legenda { float: none; width: 100%; }
+    .orc__opcoes { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1rem; padding: 0.25rem 1rem; scrollbar-width: none; }
+    .orc__opcoes::-webkit-scrollbar { display: none; }
+    .orc__op { flex: none; }
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+    .card__link { padding: 0.6rem 0.7rem 0.85rem; }
+    .card__preco { font-size: 1.1875rem; }
+    .card__aval { display: block; font-size: 0.8125rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ficha, .ficha__img img, .orc__op span, .hist__barra, .hist__marca, .painel__guia, .painel__guia svg, .card__link, .card__img img { transition: none; }
+    .painel.is-entrando .card:not(.is-fora), .painel.is-entrando .painel__nome, .painel__guia.is-novo { animation: none; }
+    .painel.barras-zero .hist__barra { transform: scaleY(var(--h)); }
+  }
+  :global(::view-transition-group(*)) { animation-duration: 0.42s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }
+</style>
+
+<script>
+  const fmt = (n: number) => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const raiz = document.querySelector<HTMLElement>('[data-escolha]');
+  if (raiz) {
+    const fichas = [...raiz.querySelectorAll<HTMLAnchorElement>('[data-alvo]')];
+    const paineis = new Map(
+      [...raiz.querySelectorAll<HTMLElement>('[data-painel]')].map((el) => [el.dataset.painel!, el])
+    );
+    const anuncio = raiz.querySelector<HTMLElement>('[data-anuncio]');
+    let orc = 0;
+    let atual = [...paineis.values()].find((p) => p.classList.contains('is-ativo'))!;
+
+    // Fichas viram abas.
+    const lista = raiz.querySelector<HTMLElement>('[data-fichas]')!;
+    lista.setAttribute('role', 'tablist');
+    lista.setAttribute('aria-label', 'Instrumentos');
+    for (const f of fichas) {
+      const p = paineis.get(f.dataset.alvo!)!;
+      f.setAttribute('role', 'tab');
+      f.id = `aba-${f.dataset.alvo}`;
+      f.setAttribute('aria-controls', p.id);
+      f.setAttribute('aria-selected', String(p === atual));
+      f.removeAttribute('aria-current');
+      f.tabIndex = p === atual ? 0 : -1;
+      p.setAttribute('role', 'tabpanel');
+      p.setAttribute('aria-labelledby', f.id);
+    }
+
+    const contaAte = (el: HTMLElement, para: number) => {
+      const de = Number(el.dataset.v ?? el.textContent?.replace(/\D/g, '') ?? para);
+      el.dataset.v = String(para);
+      if (reduz || de === para) {
+        el.textContent = para.toLocaleString('pt-BR');
+        return;
+      }
+      const ini = performance.now();
+      const passo = (t: number) => {
+        const k = Math.min(1, (t - ini) / 500);
+        const e = 1 - Math.pow(1 - k, 3);
+        el.textContent = Math.round(de + (para - de) * e).toLocaleString('pt-BR');
+        if (k < 1 && el.dataset.v === String(para)) requestAnimationFrame(passo);
+      };
+      requestAnimationFrame(passo);
+    };
+
+    const pinta = (p: HTMLElement, animaNumero: boolean) => {
+      const min = Number(p.dataset.min);
+      const max = Number(p.dataset.max);
+      const cabem = JSON.parse(p.dataset.cabem || '{}') as Record<string, number>;
+      const guias = JSON.parse(p.dataset.guias || '{}') as Record<string, [string, string]>;
+      const vazio = (p.dataset.vazio || '').split(' ').filter(Boolean).map(Number);
+
+      // Cards
+      let ord = 0;
+      for (const c of p.querySelectorAll<HTMLElement>('.card')) {
+        const dentro = (c.dataset.orc || '').split(' ').includes(String(orc));
+        c.classList.toggle('is-fora', !dentro);
+        if (dentro) c.style.setProperty('--ord', String(ord++));
+      }
+      const rotulo = p.querySelector<HTMLElement>('[data-rotulo]')!;
+      rotulo.textContent = vazio.includes(orc)
+        ? `Nada até ${fmt(orc)} no catálogo. Os mais em conta:`
+        : orc
+          ? `Os mais bem avaliados até ${fmt(orc)}`
+          : 'Os mais bem avaliados';
+
+      // Contagem
+      const n = p.querySelector<HTMLElement>('[data-cabem-n]')!;
+      const txt = p.querySelector<HTMLElement>('[data-cabem-txt]')!;
+      const totalP = Number(n.dataset.total ?? (n.dataset.total = n.textContent!.replace(/\D/g, '')));
+      const alvo = orc ? (cabem[orc] ?? 0) : totalP;
+      if (animaNumero) contaAte(n, alvo);
+      else {
+        n.textContent = alvo.toLocaleString('pt-BR');
+        n.dataset.v = String(alvo);
+      }
+      txt.textContent = orc
+        ? alvo
+          ? `de ${totalP.toLocaleString('pt-BR')} cabem até ${fmt(orc)}`
+          : `nenhum até ${fmt(orc)}; o mais barato custa ${fmt(min)}`
+        : `produtos com preço, de ${fmt(min)} a ${fmt(max)}`;
+
+      // Histograma
+      const hist = p.querySelector<HTMLElement>('.hist')!;
+      for (const b of hist.querySelectorAll<HTMLElement>('.hist__barra'))
+        b.classList.toggle('is-fora', !!orc && Number(b.dataset.de) > orc);
+      const marca = hist.querySelector<HTMLElement>('[data-marca]')!;
+      if (orc) {
+        const x = Math.min(1, Math.max(0, Math.log(orc / min) / Math.log(max / min)));
+        marca.style.setProperty('--x', x.toFixed(4));
+        marca.querySelector('[data-marca-txt]')!.textContent = fmt(orc);
+        hist.classList.toggle('tem-marca', orc < max);
+      } else hist.classList.remove('tem-marca');
+
+      // Guia
+      const guia = p.querySelector<HTMLAnchorElement>('[data-guia]');
+      if (guia) {
+        const g = orc ? guias[String(orc)] : undefined;
+        const href = g ? g[0] : guia.dataset.hrefGeral!;
+        const rot = g ? g[1] : guia.dataset.rotuloGeral!;
+        const span = guia.querySelector('[data-guia-txt]')!;
+        if (span.textContent !== rot) {
+          guia.href = href;
+          span.textContent = rot;
+          if (animaNumero && !reduz) {
+            guia.classList.remove('is-novo');
+            void guia.offsetWidth;
+            guia.classList.add('is-novo');
+          }
+        }
+      }
+      return alvo;
+    };
+
+    // As barras do histograma nascem do zero (tirar a classe libera a transição).
+    const cresceBarras = (p: HTMLElement) => {
+      p.classList.add('barras-zero');
+      void p.offsetWidth;
+      requestAnimationFrame(() => requestAnimationFrame(() => p.classList.remove('barras-zero')));
+    };
+
+    const comTransicao = (fn: () => void) => {
+      const d = document as Document & { startViewTransition?: (cb: () => void) => unknown };
+      if (!reduz && d.startViewTransition) d.startViewTransition(fn);
+      else fn();
+    };
+
+    const abre = (id: string, foco = false) => {
+      const p = paineis.get(id);
+      if (!p || p === atual) return;
+      atual.classList.remove('is-ativo', 'is-entrando');
+      atual = p;
+      pinta(p, false);
+      p.classList.add('is-ativo');
+      if (!reduz) {
+        p.classList.add('is-entrando');
+        cresceBarras(p);
+      }
+      for (const f of fichas) {
+        const sel = f.dataset.alvo === id;
+        f.setAttribute('aria-selected', String(sel));
+        f.tabIndex = sel ? 0 : -1;
+        if (sel && foco) f.focus();
+      }
+      if (anuncio) anuncio.textContent = `${p.querySelector('.painel__nome')?.textContent}.`;
+    };
+
+    lista.addEventListener('click', (e) => {
+      const f = (e.target as HTMLElement).closest<HTMLAnchorElement>('[data-alvo]');
+      if (!f) return;
+      e.preventDefault();
+      abre(f.dataset.alvo!);
+      f.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
+    lista.addEventListener('keydown', (e) => {
+      const i = fichas.findIndex((f) => f.getAttribute('aria-selected') === 'true');
+      const passo = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!passo) return;
+      e.preventDefault();
+      const prox = fichas[(i + passo + fichas.length) % fichas.length];
+      abre(prox.dataset.alvo!, true);
+    });
+
+    raiz.addEventListener('change', (e) => {
+      const alvo = e.target as HTMLInputElement;
+      if (alvo.name !== 'orcamento') return;
+      orc = Number(alvo.value);
+      atual.classList.remove('is-entrando');
+      // A view transition chama o callback depois (assíncrono): o aviso sai de dentro dele.
+      comTransicao(() => {
+        const n = pinta(atual, true);
+        if (anuncio)
+          anuncio.textContent = orc
+            ? `${n.toLocaleString('pt-BR')} ${atual.querySelector('.painel__nome')?.textContent?.toLowerCase()} até ${fmt(orc)}.`
+            : 'Mostrando todos os preços.';
+      });
+      for (const p of paineis.values()) if (p !== atual) pinta(p, false);
+    });
+
+    // Primeira vez que o seletor aparece na tela: o histograma cresce.
+    if (!reduz && 'IntersectionObserver' in window && atual.getBoundingClientRect().top > innerHeight) {
+      atual.classList.add('barras-zero');
+      const io = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        cresceBarras(atual);
+      }, { rootMargin: '0px 0px -15% 0px' });
+      io.observe(atual.querySelector('.hist')!);
+    }
+
+    // Se o navegador lembrou outro orçamento marcado (voltar da página anterior).
+    const marcado = raiz.querySelector<HTMLInputElement>('input[name="orcamento"]:checked');
+    if (marcado && Number(marcado.value)) {
+      orc = Number(marcado.value);
+      for (const p of paineis.values()) pinta(p, false);
+    }
+  }
+</script>
