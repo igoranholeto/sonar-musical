@@ -81,9 +81,15 @@ fs.mkdirSync('covers-src', { recursive: true });
 fs.writeFileSync('covers-src/_afiliados-check.json', JSON.stringify(resultado, null, 2));
 
 // Preço do dia: o og:title termina em " - R$ 1.234" ou " - R$ 1.234,56".
+// --trava-variacao (usado pela Action precos-ml.yml): preço que caiu para menos da metade
+// ou mais que dobrou de uma checagem para outra não é gravado. Quase sempre é o link
+// apontando para outro anúncio (Scarlett Solo "RED" de R$ 2.950 no lugar da de R$ 1.098);
+// fica como SUSPEITO, com o preço e a data antigos, para conferir à mão.
 if (process.argv.includes('--atualizar-precos')) {
   const hoje = hojeISO();
+  const trava = process.argv.includes('--trava-variacao');
   const conferidos = [];
+  const suspeitos = [];
   const antigos = {};
   let mudaram = 0;
   for (const r of resultado) {
@@ -97,6 +103,12 @@ if (process.argv.includes('--atualizar-precos')) {
     for (const id of r.ids) {
       const prod = catalogo.get(id);
       if (!prod) continue;
+      const razao = preco > 0 && prod.preco > 0 ? preco / prod.preco : 1;
+      if (trava && (razao < 0.5 || razao > 2)) {
+        console.log(`SUSPEITO\t${id}: ${fmtPreco(prod.preco)} -> ${fmtPreco(preco)} (não gravado)\t${r.ml}`);
+        suspeitos.push({ id, de: prod.preco, para: preco, ml: r.ml, url: r.url });
+        continue;
+      }
       if (preco > 0) {
         conferidos.push(id);
         if (Math.round(prod.preco) !== preco) {
@@ -114,7 +126,8 @@ if (process.argv.includes('--atualizar-precos')) {
       fs.writeFileSync(path.join(CAT, `${id}.json`), JSON.stringify(prod, null, 2) + '\n');
     }
   }
-  console.log(`\n${conferidos.length} preços conferidos, ${mudaram} mudaram.\n`);
+  console.log(`\n${conferidos.length} preços conferidos, ${mudaram} mudaram${suspeitos.length ? `, ${suspeitos.length} suspeitos não gravados` : ''}.\n`);
+  fs.writeFileSync('covers-src/_precos-rodada.json', JSON.stringify({ hoje, conferidos: conferidos.length, mudaram, suspeitos }, null, 2));
   imprimirRelatorio(sincronizarPrecosTexto({ ids: conferidos, aplicar: true, hoje, antigos }), true);
 }
 

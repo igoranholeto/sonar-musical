@@ -1,0 +1,112 @@
+# Atualiza os preços do Mercado Livre no site 3 vezes por dia (8h, 13h e 19h em Brasília),
+# sem depender do Claude nem do PC ligado. Cada rodada:
+#   1. abre todos os links meli.la e grava o preço do dia no catálogo e no texto dos posts
+#      (check-afiliados --atualizar-precos); preço que caiu à metade ou dobrou não é gravado
+#      (SUSPEITO, quase sempre link apontando para outro anúncio);
+#   2. mede quanto o site no ar estava defasado antes desta rodada e grava uma linha em
+#      docs/monitor-precos.tsv (monitor-precos.mjs);
+#   3. confere o conteúdo e faz o build; só publica (commit + push = deploy da Netlify) se
+#      tudo passar e o ML tiver respondido;
+#   4. abre ou comenta a issue "Preços do site desatualizados" quando algo sai do esperado
+#      (o GitHub avisa por e-mail) e fecha a issue quando volta ao normal.
+# Troca de link encerrado/pausado continua na rotina manual (o painel de afiliados só gera
+# link no Chrome logado). Esta Action nunca troca link nem grava anúncio internacional.
+name: Preços do Mercado Livre
+
+on:
+  schedule:
+    - cron: '17 11 * * *' # 8h17 em Brasília
+    - cron: '17 16 * * *' # 13h17
+    - cron: '17 22 * * *' # 19h17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: precos-ml
+  cancel-in-progress: false
+
+env:
+  TZ: America/Sao_Paulo
+
+jobs:
+  precos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Conferir links e preços no ML
+        run: |
+          set +e
+          node scripts/check-afiliados.mjs --atualizar-precos --trava-variacao > check.log 2>&1
+          echo "saída do check: $?"
+          grep -E '^(SUSPEITO|LISTA|PAUSADO|INTERNACIONAL|ERRO)' check.log | head -60
+          tail -5 check.log
+
+      - name: Medir defasagem do site
+        id: monitor
+        run: |
+          node scripts/monitor-precos.mjs --md monitor.md --tsv docs/monitor-precos.tsv --github-output
+          cat monitor.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Descartar a rodada (ML não respondeu)
+        if: steps.monitor.outputs.publicar != '1'
+        run: git checkout -- src/data docs
+
+      - name: Conferir conteúdo
+        if: steps.monitor.outputs.publicar == '1'
+        run: node scripts/lint-conteudo.mjs
+
+      - name: Build (o mesmo da Netlify)
+        if: steps.monitor.outputs.publicar == '1'
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build > build.log 2>&1 || { tail -60 build.log; exit 1; }
+          tail -3 build.log
+
+      - name: Publicar
+        if: steps.monitor.outputs.publicar == '1'
+        run: |
+          git config user.name "Igor Silva Anholeto"
+          git config user.email "91543941+igoranholeto@users.noreply.github.com"
+          git add src/data/produtos src/data/blog docs/monitor-precos.tsv
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          mudaram=$(node -e "console.log(require('./covers-src/_precos-rodada.json').mudaram)")
+          git commit -q -m "chore(precos): preços do ML de $(date '+%d/%m %Hh') ($mudaram mudaram)"
+          # Outra pessoa pode ter dado push durante a rodada: rebase e tenta de novo.
+          # Conflito (mesmo produto ou post mexido à mão) aborta; a próxima rodada refaz.
+          for i in 1 2 3; do
+            if git pull --rebase --autostash -q origin master && git push -q origin HEAD:master; then echo "publicado"; exit 0; fi
+            git rebase --abort 2>/dev/null
+            sleep 30
+          done
+          echo "não consegui publicar depois de 3 tentativas"
+          exit 1
+
+      - name: Avisar (issue)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FALHOU: ${{ job.status != 'success' }}
+          ALERTA: ${{ steps.monitor.outputs.alerta }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          titulo="Preços do site desatualizados"
+          num=$(gh issue list --state open --search "$titulo in:title" --json number --jq '.[0].number')
+          [ -f monitor.md ] || echo "O monitor não rodou." > monitor.md
+          if [ "$FALHOU" = "true" ] || [ "$ALERTA" = "1" ]; then
+            { [ "$FALHOU" = "true" ] && echo "**A rodada falhou antes de publicar.** Veja o log: $RUN_URL" && echo; cat monitor.md; } > aviso.md
+            if [ -n "$num" ]; then gh issue comment "$num" --body-file aviso.md; else gh issue create --title "$titulo" --body-file aviso.md; fi
+          elif [ -n "$num" ]; then
+            { echo "Voltou ao normal nesta rodada ($RUN_URL)."; echo; cat monitor.md; } > aviso.md
+            gh issue comment "$num" --body-file aviso.md
+            gh issue close "$num"
+          fi
