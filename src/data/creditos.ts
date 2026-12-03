@@ -2789,4 +2789,18 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by/2.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/17735482",
   },
+  {
+    descricao: "Nilicule's software DJ setup (post: melhor-controladora-dj-ate-2000-reais)",
+    autor: "Remco Brink",
+    licenca: "CC BY-SA 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/16358269",
+  },
+  {
+    descricao: "Ashdown ABM 300 Bass Amplifier (post: melhor-amplificador-de-baixo-ate-500-reais)",
+    autor: "Andrew Plumb",
+    licenca: "CC BY-SA 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/11866308",
+  },
 ];

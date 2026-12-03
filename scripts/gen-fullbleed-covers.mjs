@@ -321,6 +321,8 @@ const MAP = {
   'melhor-cajon-ate-500-reais': { kicker: 'PERCUSSÃO · GUIA 2026', l1: 'CAJÓN', l2: 'ATÉ R$ 500', q: 'cajon', prefer: /caj[oó]n/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|player|festival|street/i },
   'melhor-afinador-de-guitarra': { kicker: 'ACESSÓRIOS · GUIA 2026', l1: 'AFINADOR', l2: 'DE GUITARRA', q: 'guitar tuner pedal', prefer: /tuner/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|piano|fork|car|radio/i },
   'melhor-controlador-midi-ate-1000-reais': { kicker: 'HOME STUDIO · 2026', l1: 'CONTROLADOR', l2: 'MIDI ATÉ R$ 1.000', q: 'MIDI keyboard controller', prefer: /midi|keyboard|controller/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|computer keyboard|typewriter|qwerty/i },
+  'melhor-controladora-dj-ate-2000-reais': { kicker: 'DJ · GUIA 2026', l1: 'CONTROLADORA DJ', l2: 'ATÉ R$ 2.000', q: 'DJ controller mixer', prefer: /controller|dj|mixer|numark|pioneer|hercules/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|game|xbox|playstation|nintendo|festival|crowd|denon dn-hc4500/i },
+  'melhor-amplificador-de-baixo-ate-500-reais': { kicker: 'BAIXO · AMPLIFICADOR', l1: 'AMP DE BAIXO', l2: 'ATÉ R$ 500', q: 'bass guitar amplifier', prefer: /bass amp|bass combo|bass amplifier|practice amp|bass/i, avoid: /logo|person|people|man|woman|concert|band|fish|circuit|schematic|marshall bass amp mb b30|festival|crowd/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).
