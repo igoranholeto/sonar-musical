@@ -500,7 +500,9 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
      não cabe ao lado do logo nem num iPhone Pro Max, 430 px). */
   @media (max-width: 480px) {
     .bf-btn--compacto { padding: 6px; }
-    .bf-btn--compacto span { display: none; }
+    .bf-btn--compacto span:not(.natal-fundo) { display: none; }
+    /* No botão só de ícone o Papai Noel não tem onde se esconder e aparecia por cima da árvore. */
+    .bf-btn--compacto .natal-noel { display: none; }
     nav > div:has(> .bf-btn--compacto) { gap: 2px; }
   }
   .bf-btn--linha { display: flex; justify-content: center; margin: 4px 0; padding: 10px 14px; font-size: 14px; }
