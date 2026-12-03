@@ -198,7 +198,7 @@ if (exemplo) {
     cursor: pointer;
     transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.18s ease;
   }
-  .alerta__campo button:hover { background: #262626; transform: translateY(-1px); }
+  @media (hover: hover) { .alerta__campo button:hover { background: #262626; transform: translateY(-1px); } }
   .alerta__campo button:active { transform: scale(0.97); }
   .alerta__campo button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   .alerta__nota { margin: 0.9rem 0 0; font-size: 0.875rem; line-height: 1.5; }

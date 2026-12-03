@@ -219,7 +219,7 @@ const desc = (slug: string) => porSlug.get(slug)?.data.description ?? '';
   }
   .guia__valor { margin-top: 0.5rem; font-size: 0.875rem; font-weight: 600; font-variant-numeric: tabular-nums; }
   .trilho--temporada .guia__valor { color: var(--color-brand); }
-  .guia__link:hover .guia__capa img, .guia__link:focus-visible .guia__capa img { transform: scale(1.06); }
+  @media (hover: hover) { .guia__link:hover .guia__capa img, .guia__link:focus-visible .guia__capa img { transform: scale(1.06); } }
   .guia__link:hover .guia__nome { color: var(--color-brand); }
   .guia__link:focus-visible { outline: none; }
   .guia__link:focus-visible .guia__capa { outline: 2px solid var(--color-brand); outline-offset: 3px; }

@@ -253,7 +253,7 @@ const PIX_BRACO: [number, number][] = [[11, 0], [12, 0], [11, 1], [12, 1], [10, 
     transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
   }
   :global(.dark) .t { --fundo-t: #181818; }
-  .t:hover { transform: translateY(-3px); }
+  @media (hover: hover) { .t:hover { transform: translateY(-3px); } }
   .t--afinador { grid-column: span 6; grid-row: span 2; }
   .t--metronomo, .t--acordes { grid-column: span 3; }
   .t--escalas { grid-column: span 6; }

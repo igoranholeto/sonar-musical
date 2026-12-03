@@ -201,7 +201,7 @@ const paineis = LINHAS.map((l) => {
                   class:list={['card', { 'is-fora': !orc.split(' ').includes('0') }]}
                   data-orc={orc}
                   data-preco={o.preco}
-                  style={`--i:${i};view-transition-name:c-${o.id}`}
+                  style={`--i:${i}`}
                 >
                   <a href={`/produto/${o.id}/`} class="card__link">
                     <span class="card__img">
@@ -292,8 +292,8 @@ const paineis = LINHAS.map((l) => {
   }
   :global(.dark) .ficha__img { background: #ececea; }
   .ficha__img img { width: 86%; height: 86%; object-fit: contain; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
-  .ficha:hover { transform: translateY(-2px); }
-  .ficha:hover .ficha__img img { transform: scale(1.15) rotate(-8deg); }
+  @media (hover: hover) { .ficha:hover { transform: translateY(-2px); } }
+  @media (hover: hover) { .ficha:hover .ficha__img img { transform: scale(1.15) rotate(-8deg); } }
   .ficha:active { transform: scale(0.97); }
   .ficha[aria-current='true'], .ficha[aria-selected='true'] { background: var(--color-foreground); color: var(--color-surface); }
   .ficha:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
@@ -435,8 +435,8 @@ const paineis = LINHAS.map((l) => {
     font-size: 0.8125rem;
   }
   .painel__guia svg { flex: none; transition: transform 0.2s ease; }
-  .painel__guia:hover { transform: translateY(-2px); }
-  .painel__guia:hover svg { transform: translateX(3px); }
+  @media (hover: hover) { .painel__guia:hover { transform: translateY(-2px); } }
+  @media (hover: hover) { .painel__guia:hover svg { transform: translateX(3px); } }
   .painel__guia:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
   .painel__guia.is-novo { animation: guia-novo 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
   @keyframes guia-novo { from { transform: translateY(8px) scale(0.97); opacity: 0.3; } to { transform: none; opacity: 1; } }
@@ -520,12 +520,17 @@ const paineis = LINHAS.map((l) => {
     mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z'/%3E%3C/svg%3E") center / contain no-repeat;
   }
   .card__aval { font-weight: 400; color: var(--color-muted); }
-  .card__link:hover { transform: translateY(-4px); }
-  .card__link:hover img { transform: scale(1.08) rotate(-3deg); }
+  @media (hover: hover) { .card__link:hover { transform: translateY(-4px); } }
+  @media (hover: hover) { .card__link:hover img { transform: scale(1.08) rotate(-3deg); } }
   .card__link:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
 
   /* Entrada de um painel (troca de instrumento). */
   .painel.is-esperando .card:not(.is-fora) { opacity: 0; }
+  /* Troca de orçamento: só os cards que acabaram de aparecer entram; os que ficam não se mexem. */
+  .card.is-novo { animation: card-novo 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--n, 0) * 45ms); }
+  @keyframes card-novo { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  /* A marca aparece já no lugar (sem deslizar do canto); depois desliza entre um valor e outro. */
+  .hist.marca-salta .hist__marca { transition: opacity 0.3s ease; }
   .painel.is-entrando .card:not(.is-fora) { animation: card-entra 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--ord, 0) * 55ms); }
   .painel.barras-zero .hist__barra { transition: none; transform: scaleY(0); }
   .painel.is-entrando .painel__nome { animation: nome-entra 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
@@ -559,16 +564,9 @@ const paineis = LINHAS.map((l) => {
 
   @media (prefers-reduced-motion: reduce) {
     .ficha, .ficha__img img, .orc__op span, .hist__barra, .hist__marca, .painel__guia, .painel__guia svg, .card__link, .card__img img { transition: none; }
-    .painel.is-entrando .card:not(.is-fora), .painel.is-entrando .painel__nome, .painel__guia.is-novo { animation: none; }
+    .painel.is-entrando .card:not(.is-fora), .painel.is-entrando .painel__nome, .painel__guia.is-novo, .card.is-novo { animation: none; }
     .painel.barras-zero .hist__barra { transform: scaleY(var(--h)); }
   }
-  /* Na troca de orçamento só os cards fazem a view transition. A página em si não faz o
-     crossfade padrão: o histograma e a marca já animam sozinhos, e o crossfade por cima deixava
-     um fantasma da marca na posição antiga (parecia animar duas vezes). Fica restrito à classe
-     para não mexer na transição entre páginas. */
-  :global(html.vt-orc::view-transition-group(*)) { animation-duration: 0.42s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }
-  :global(html.vt-orc::view-transition-old(root)) { animation: none; opacity: 0; }
-  :global(html.vt-orc::view-transition-new(root)) { animation: none; }
 </style>
 
 <script>
@@ -627,10 +625,18 @@ const paineis = LINHAS.map((l) => {
 
       // Cards
       let ord = 0;
+      let novos = 0;
       for (const c of p.querySelectorAll<HTMLElement>('.card')) {
         const dentro = (c.dataset.orc || '').split(' ').includes(String(orc));
+        const estava = !c.classList.contains('is-fora');
         c.classList.toggle('is-fora', !dentro);
+        c.classList.remove('is-novo');
         if (dentro) c.style.setProperty('--ord', String(ord++));
+        if (animaNumero && dentro && !estava && !reduz) {
+          c.style.setProperty('--n', String(novos++));
+          void c.offsetWidth;
+          c.classList.add('is-novo');
+        }
       }
       const rotulo = p.querySelector<HTMLElement>('[data-rotulo]')!;
       rotulo.textContent = vazio.includes(orc)
@@ -662,7 +668,13 @@ const paineis = LINHAS.map((l) => {
       const marca = hist.querySelector<HTMLElement>('[data-marca]')!;
       if (orc) {
         const x = Math.min(1, Math.max(0, Math.log(orc / min) / Math.log(max / min)));
+        const salta = !hist.classList.contains('tem-marca');
+        if (salta) hist.classList.add('marca-salta');
         marca.style.setProperty('--x', x.toFixed(4));
+        if (salta) {
+          void marca.offsetWidth;
+          requestAnimationFrame(() => hist.classList.remove('marca-salta'));
+        }
         marca.querySelector('[data-marca-txt]')!.textContent = fmt(orc);
         hist.classList.toggle('tem-marca', orc < max);
       } else hist.classList.remove('tem-marca');
@@ -694,16 +706,6 @@ const paineis = LINHAS.map((l) => {
       requestAnimationFrame(() => requestAnimationFrame(() => p.classList.remove('barras-zero')));
     };
 
-    const comTransicao = (fn: () => void) => {
-      const d = document as Document & { startViewTransition?: (cb: () => void) => unknown };
-      if (reduz || !d.startViewTransition) return fn();
-      const raizHtml = document.documentElement;
-      raizHtml.classList.add('vt-orc');
-      const vt = d.startViewTransition(fn) as { finished?: Promise<void> };
-      const fim = () => raizHtml.classList.remove('vt-orc');
-      if (vt?.finished) vt.finished.then(fim, fim);
-      else setTimeout(fim, 600);
-    };
 
     // Fotos do painel inteiro (todos os orçamentos) baixam antes de serem pedidas, para o
     // card entrar já com a foto, em vez de entrar vazio e a foto chegar depois.
@@ -797,14 +799,11 @@ const paineis = LINHAS.map((l) => {
       if (alvo.name !== 'orcamento') return;
       orc = Number(alvo.value);
       atual.classList.remove('is-entrando', 'is-esperando');
-      // A view transition chama o callback depois (assíncrono): o aviso sai de dentro dele.
-      comTransicao(() => {
-        const n = pinta(atual, true);
-        if (anuncio)
-          anuncio.textContent = orc
-            ? `${n.toLocaleString('pt-BR')} ${atual.querySelector('.painel__nome')?.textContent?.toLowerCase()} até ${fmt(orc)}.`
-            : 'Mostrando todos os preços.';
-      });
+      const n = pinta(atual, true);
+      if (anuncio)
+        anuncio.textContent = orc
+          ? `${n.toLocaleString('pt-BR')} ${atual.querySelector('.painel__nome')?.textContent?.toLowerCase()} até ${fmt(orc)}.`
+          : 'Mostrando todos os preços.';
       for (const p of paineis.values()) if (p !== atual) pinta(p, false);
     });
 

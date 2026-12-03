@@ -205,8 +205,8 @@ const colunas = [0, 1, 2].map((c) => parede.filter((_, i) => i % 3 === c));
     white-space: nowrap;
     transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.2s ease;
   }
-  .botao:hover { background: var(--color-brand-dark); transform: translateY(-2px); }
-  .botao:hover svg { transform: translateY(2px); }
+  @media (hover: hover) { .botao:hover { background: var(--color-brand-dark); transform: translateY(-2px); } }
+  @media (hover: hover) { .botao:hover svg { transform: translateY(2px); } }
   .botao:active { transform: scale(0.97); }
   .botao:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
   .botao svg { transition: transform 0.2s ease; }
@@ -261,7 +261,7 @@ const colunas = [0, 1, 2].map((c) => parede.filter((_, i) => i % 3 === c));
   }
   .parede__col--1 .parede__trilho { animation-name: parede-desce; animation-duration: 54s; }
   .parede__col--2 .parede__trilho { animation-duration: 40s; }
-  .parede:hover .parede__trilho,
+  @media (hover: hover) { .parede:hover .parede__trilho { animation-play-state: paused; } }
   .parede:focus-within .parede__trilho,
   .parede.is-parada .parede__trilho { animation-play-state: paused; }
   @keyframes parede-sobe { to { transform: translate3d(0, -50%, 0); } }
@@ -312,10 +312,10 @@ const colunas = [0, 1, 2].map((c) => parede.filter((_, i) => i % 3 === c));
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
   }
-  .peca__link:hover, .peca__link:focus-visible { transform: scale(1.03); }
-  .peca__link:hover img, .peca__link:focus-visible img { transform: scale(1.08) rotate(-2deg); }
-  .peca__link:hover .peca__nome, .peca__link:focus-visible .peca__nome { opacity: 1; transform: none; }
-  .peca__link:hover .peca__preco, .peca__link:focus-visible .peca__preco { background: var(--color-brand-fill); color: #fff; }
+  @media (hover: hover) { .peca__link:hover, .peca__link:focus-visible { transform: scale(1.03); } }
+  @media (hover: hover) { .peca__link:hover img, .peca__link:focus-visible img { transform: scale(1.08) rotate(-2deg); } }
+  @media (hover: hover) { .peca__link:hover .peca__nome, .peca__link:focus-visible .peca__nome { opacity: 1; transform: none; } }
+  @media (hover: hover) { .peca__link:hover .peca__preco, .peca__link:focus-visible .peca__preco { background: var(--color-brand-fill); color: #fff; } }
   .peca__link:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
 
   @keyframes topo-sobe { from { transform: translateY(24px); } to { transform: none; } }

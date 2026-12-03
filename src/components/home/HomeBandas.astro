@@ -127,7 +127,7 @@ const exemplo = ['metallica', 'chitaozinho-e-xororo'].every((s) => bandas.some((
     filter: grayscale(0.35);
     transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.4s ease;
   }
-  .banda:hover .banda__foto img,
+  @media (hover: hover) { .banda:hover .banda__foto img { transform: scale(1.06); filter: none; } }
   .banda:focus-visible .banda__foto img { transform: scale(1.06); filter: none; }
   .banda:focus-visible { outline: none; }
   .banda:focus-visible .banda__foto { outline: 2px solid var(--color-brand); outline-offset: 2px; }
