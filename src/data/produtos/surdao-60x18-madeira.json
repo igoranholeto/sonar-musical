@@ -1,13 +1,17 @@
 {
   "nome": "Surdo Luen 20155 18\" x 60 cm (madeira, 8 afinações)",
   "meli": "https://meli.la/2otNAK9",
-  "preco": 980,
+  "preco": 931,
   "precoEm": "2026-12-04",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-11-30",
       "preco": 980
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 931
     }
   ],
   "ficha": [
@@ -43,7 +47,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "parcelas": "10x R$ 97,99 sem juros",
+    "antes": 980,
+    "off": 5,
+    "parcelas": "10x R$ 93,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/surdosurdao-60-x-18-madeira-verniz-8-afin-cromado-luen/up/MLBU1428205724"
   },

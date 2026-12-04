@@ -1,7 +1,7 @@
 {
   "nome": "Giannini Roadman Nylon",
   "meli": "https://meli.la/1cmQHL4",
-  "preco": 1270,
+  "preco": 1380,
   "precoEm": "2026-12-04",
   "categoria": "violao",
   "historico": [
@@ -44,13 +44,19 @@
     {
       "data": "2026-12-02",
       "preco": 1270
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1380
     }
   ],
   "imagemAlt": "Giannini Roadman Nylon",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "10x R$ 127 sem juros",
+    "antes": 1659,
+    "off": 16,
+    "parcelas": "10x R$ 138,02 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-giannini-roadman-nylon-mogno-pre-amplificador/p/MLB38406421"
   },

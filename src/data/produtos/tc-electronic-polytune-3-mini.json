@@ -1,13 +1,17 @@
 {
   "nome": "TC Electronic PolyTune 3 Mini",
   "meli": "https://meli.la/24YLxJ9",
-  "preco": 698,
+  "preco": 629,
   "precoEm": "2026-12-04",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-12-02",
       "preco": 698
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 629
     }
   ],
   "imagem": "/images/produtos/tc-electronic-polytune-3-mini.webp",
@@ -15,7 +19,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "parcelas": "10x R$ 69,80 sem juros",
+    "parcelas": "12x R$ 60,82",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-afinador-cromatico-tc-electronic-polytune-3-mini-guitarra-branco-led/p/MLB21807536"
   },

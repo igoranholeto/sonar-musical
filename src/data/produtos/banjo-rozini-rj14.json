@@ -1,7 +1,7 @@
 {
   "nome": "Banjo Rozini RJ14ELFI Estudante (elétrico, caixa larga)",
   "meli": "https://meli.la/18zt5YL",
-  "preco": 1237,
+  "preco": 1138,
   "precoEm": "2026-12-04",
   "categoria": "cavaquinho",
   "historico": [
@@ -19,7 +19,7 @@
     },
     {
       "data": "2026-12-04",
-      "preco": 1237
+      "preco": 1138
     }
   ],
   "nota": 4.8,
@@ -66,8 +66,8 @@
     "status": "ativo",
     "desde": "2026-11-29",
     "antes": 1391,
-    "off": 11,
-    "parcelas": "12x R$ 120,08",
+    "off": 18,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banjo-rozini-estudante-eletrico-caixa-larga-verniz-fosco-rj14elfi/p/MLB27119866"
   },

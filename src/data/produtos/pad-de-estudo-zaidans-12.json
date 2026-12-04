@@ -1,7 +1,7 @@
 {
   "nome": "Pad de Estudo Zaidan's 12\"",
   "meli": "https://meli.la/1PFrULs",
-  "preco": 60,
+  "preco": 58,
   "precoEm": "2026-12-04",
   "categoria": "acessorio",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 60
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 58
     }
   ],
   "imagem": "/images/produtos/pad-de-estudo-zaidans-12.webp",
@@ -43,6 +47,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
+    "antes": 65,
+    "off": 10,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pad-estudo-praticavel-bateria-12-zaidans-cor-preto/p/MLB45377714"
   }

@@ -1,7 +1,7 @@
 {
   "nome": "Onerr Bruck30 Keyboard (amplificador para teclado)",
   "meli": "https://meli.la/2KF98Cm",
-  "preco": 1139,
+  "preco": 1059,
   "precoEm": "2026-12-04",
   "categoria": "amplificador",
   "historico": [
@@ -11,7 +11,7 @@
     },
     {
       "data": "2026-12-04",
-      "preco": 1139
+      "preco": 1059
     }
   ],
   "nota": 4.9,
@@ -70,7 +70,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "10x R$ 113,90 sem juros",
+    "antes": 1139,
+    "off": 7,
+    "parcelas": "10x R$ 105,93 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-amplificada-onerr-bruck30-para-teclado-e-piano-digital-preto/p/MLB30899654"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha APX600",
   "meli": "https://meli.la/2fbEqiV",
-  "preco": 2589,
+  "preco": 2106,
   "precoEm": "2026-12-04",
   "categoria": "violao",
   "historico": [
@@ -64,6 +64,10 @@
     {
       "data": "2026-11-29",
       "preco": 2589
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 2106
     }
   ],
   "nota": 4.9,
@@ -73,7 +77,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "parcelas": "10x R$ 258,90 sem juros",
+    "parcelas": "12x R$ 202,46",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-yamaha-apx600-para-destros-old-violin-sunburst-pau-rosa/p/MLB14034060"
   },

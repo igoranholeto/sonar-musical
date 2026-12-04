@@ -1,7 +1,7 @@
 {
   "nome": "Taramps T0202",
   "meli": "https://meli.la/2QSfRAA",
-  "preco": 154,
+  "preco": 149,
   "precoEm": "2026-12-04",
   "categoria": "interface",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 154
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 149
     }
   ],
   "nota": 4.8,
@@ -50,7 +54,9 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 199,
-    "off": 22,
+    "off": 25,
+    "pix": true,
+    "cartao": 154,
     "parcelas": "5x R$ 30,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-taramps-t0202-usb-de-2-canais-branca-com-led-rgb-e-phantom-power/p/MLB49101450"

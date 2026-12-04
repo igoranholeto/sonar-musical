@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha PSR-E283 (kit com suporte)",
   "meli": "https://meli.la/15Lpnjb",
-  "preco": 1303,
+  "preco": 1259,
   "precoEm": "2026-12-04",
   "categoria": "teclado",
   "historico": [
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-02",
       "preco": 1303
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1259
     }
   ],
   "imagemAlt": "Yamaha PSR-E283 (kit com suporte)",
@@ -59,7 +63,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1448,
-    "off": 10,
+    "off": 13,
     "pix": true,
     "cartao": 1448,
     "parcelas": "10x R$ 144,80 sem juros",

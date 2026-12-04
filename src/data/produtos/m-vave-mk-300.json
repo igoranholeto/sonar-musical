@@ -1,7 +1,7 @@
 {
   "nome": "M-Vave MK-300",
   "meli": "https://meli.la/2wQnrfH",
-  "preco": 830,
+  "preco": 815,
   "precoEm": "2026-12-04",
   "categoria": "pedaleira",
   "historico": [
@@ -75,7 +75,7 @@
     },
     {
       "data": "2026-12-04",
-      "preco": 830
+      "preco": 815
     }
   ],
   "imagem": "/images/produtos/m-vave-mk-300.webp",
@@ -83,9 +83,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1359,
-    "off": 38,
-    "parcelas": "12x R$ 80,26",
+    "antes": 1199,
+    "off": 32,
+    "pix": true,
+    "cartao": 858,
+    "parcelas": "10x R$ 85,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-multi-efeitos-para-guitarra-e-baixo-m-vave-mk-300-preto/p/MLB75412181"
   },

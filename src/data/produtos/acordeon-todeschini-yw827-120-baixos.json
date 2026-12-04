@@ -1,7 +1,7 @@
 {
   "nome": "Acordeon Todeschini YW827 Super 6 (120 baixos)",
   "meli": "https://meli.la/1jJfjBQ",
-  "preco": 7236,
+  "preco": 7036,
   "precoEm": "2026-12-04",
   "categoria": "teclado",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-03",
       "preco": 7236
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 7036
     }
   ],
   "nota": 4.7,
@@ -58,7 +62,9 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 9324,
-    "off": 22,
+    "off": 24,
+    "pix": true,
+    "cartao": 7236,
     "parcelas": "10x R$ 723,61 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/acordeon-todeschini-120-baixos-super-6-preto/p/MLB38676389"

@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha PSS-E30 Remie (37 mini teclas)",
   "meli": "https://meli.la/2jszJL8",
-  "preco": 552,
+  "preco": 617,
   "precoEm": "2026-12-04",
   "categoria": "teclado",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-02",
       "preco": 552
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 617
     }
   ],
   "nota": 4.9,
@@ -41,9 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "antes": 666,
-    "off": 17,
-    "parcelas": "10x R$ 55,20 sem juros",
+    "parcelas": "10x R$ 61,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-yamaha-remie-pss-e30-37-teclas-usb-5v-cor-branco/p/MLB19831321"
   },

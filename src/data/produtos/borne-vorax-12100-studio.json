@@ -1,7 +1,7 @@
 {
   "nome": "Borne Vorax 12100 Studio",
   "meli": "https://meli.la/341kuhx",
-  "preco": 1797,
+  "preco": 1877,
   "precoEm": "2026-12-04",
   "categoria": "amplificador",
   "historico": [
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-03",
       "preco": 1797
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1877
     }
   ],
   "imagem": "/images/produtos/borne-vorax-12100-studio.webp",
@@ -79,9 +83,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2453,
-    "off": 26,
-    "parcelas": "10x R$ 179,76 sem juros",
+    "antes": 2187,
+    "off": 14,
+    "parcelas": "12x R$ 180,41",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-borne-vorax-12100-para-guitarra-100w-com-reverb/p/MLB24059017"
   },

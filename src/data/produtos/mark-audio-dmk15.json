@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa Mark Audio DMK15 (15\", 800 W)",
   "meli": "https://meli.la/1VuNv9R",
-  "preco": 2858,
+  "preco": 2700,
   "precoEm": "2026-12-04",
   "categoria": "estudio",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-02",
       "preco": 2858
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 2700
     }
   ],
   "nota": 4.8,
@@ -69,7 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "10x R$ 285,80 sem juros",
+    "parcelas": "10x R$ 270 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-ativa-mark-audio-dmk15-digital-series-15-pol-800w-rms-bluetooth-usb-sd-fm-bivolt-dsp-profissional/p/MLB54397763"
   },

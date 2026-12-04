@@ -1,7 +1,7 @@
 {
   "nome": "Piano infantil Tomate MSC-A10 (37 teclas)",
   "meli": "https://meli.la/19TeP1t",
-  "preco": 300,
+  "preco": 292,
   "precoEm": "2026-12-04",
   "categoria": "teclado",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 300
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 292
     }
   ],
   "nota": 5,
@@ -54,8 +58,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 400,
-    "off": 25,
-    "parcelas": "12x R$ 29,35",
+    "off": 27,
+    "parcelas": "12x R$ 28,56",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-infantil-de-madeira-tomate-msc-a10-com-37-teclas-e-saida-para-fone/p/MLB76011650"
   },

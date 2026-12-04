@@ -1,7 +1,7 @@
 {
   "nome": "Ibanez Talman TMB100",
   "meli": "https://meli.la/2uXiXN4",
-  "preco": 3499,
+  "preco": 3324,
   "precoEm": "2026-12-04",
   "categoria": "baixo",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-03",
       "preco": 3499
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 3324
     }
   ],
   "nota": 5,
@@ -37,7 +41,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 349,99 sem juros",
+    "antes": 3499,
+    "off": 5,
+    "parcelas": "10x R$ 332,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-4-cordas-ibanez-talman-bass-tmb100-preto/p/MLB25070380"
   },

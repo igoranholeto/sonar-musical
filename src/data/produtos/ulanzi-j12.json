@@ -1,7 +1,7 @@
 {
   "nome": "Microfone de lapela sem fio Ulanzi J12 (USB-C, 2 mics)",
   "meli": "https://meli.la/1LihRGb",
-  "preco": 197,
+  "preco": 179,
   "precoEm": "2026-12-04",
   "categoria": "microfone",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 197
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 179
     }
   ],
   "nota": 4.7,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 320,
-    "off": 38,
-    "parcelas": "12x R$ 19,49",
+    "off": 44,
+    "parcelas": "12x R$ 17,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-j12-ulanzi-android-tipo-c-2-mics-c-nf/up/MLBU1976670907"
   },

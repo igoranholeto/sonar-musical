@@ -1,7 +1,7 @@
 {
   "nome": "Strinberg HBN4M (baixo headless)",
   "meli": "https://meli.la/2Ag5XXe",
-  "preco": 2351,
+  "preco": 2666,
   "precoEm": "2026-12-04",
   "categoria": "baixo",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-03",
       "preco": 2351
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 2666
     }
   ],
   "nota": 5,
@@ -75,9 +79,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "antes": 4155,
-    "off": 43,
-    "parcelas": "12x R$ 225,98",
+    "antes": 4796,
+    "off": 44,
+    "parcelas": "12x R$ 256,25",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-eletrico-ativo-strinberg-headless-4-cordas-hbn4m-acabamento-do-corpo-brilhante-cor-pearl-white-pw-orientacao-da-mao-destro/p/MLB53980706"
   }

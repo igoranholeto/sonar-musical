@@ -1,7 +1,7 @@
 {
   "nome": "Joyo MOMIX CAB",
   "meli": "https://meli.la/1UCwaKj",
-  "preco": 100,
+  "preco": 97,
   "precoEm": "2026-12-04",
   "categoria": "interface",
   "historico": [
@@ -44,14 +44,19 @@
     {
       "data": "2026-11-28",
       "preco": 100
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 97
     }
   ],
   "imagemAlt": "Joyo MOMIX CAB",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 186,
-    "off": 46,
+    "antes": 197,
+    "off": 51,
+    "parcelas": "3x R$ 32,21 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-joyo-momix-cab-celularpc-preto-p-gravacao-e-streaming/p/MLB36626675"
   },
