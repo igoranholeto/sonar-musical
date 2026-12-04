@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha Pacifica 012",
   "meli": "https://meli.la/17iAf1U",
-  "preco": 1808,
-  "precoEm": "2026-12-03",
+  "preco": 1967,
+  "precoEm": "2026-12-04",
   "categoria": "guitarra",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-03",
       "preco": 1808
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1967
     }
   ],
   "nota": 5,
@@ -85,7 +89,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 173,84",
+    "parcelas": "10x R$ 196,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-pacifica-yamaha-pac012100-series-branca-eletrica-cor-white-orientacao-da-mao-destro/p/MLB32088934"
   },

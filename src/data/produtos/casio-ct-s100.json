@@ -1,8 +1,8 @@
 {
   "nome": "Casio Casiotone CT-S100",
   "meli": "https://meli.la/2rdoX1N",
-  "preco": 710,
-  "precoEm": "2026-12-03",
+  "preco": 702,
+  "precoEm": "2026-12-04",
   "categoria": "teclado",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-02",
       "preco": 710
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 702
     }
   ],
   "nota": 4.9,
@@ -86,7 +90,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 950,
-    "off": 25,
+    "off": 26,
     "pix": true,
     "cartao": 789,
     "parcelas": "10x R$ 78,89 sem juros",

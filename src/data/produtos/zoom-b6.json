@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Zoom B6 (baixo)",
   "meli": "https://meli.la/2SS9V4U",
-  "preco": 3895,
-  "precoEm": "2026-12-03",
+  "preco": 3685,
+  "precoEm": "2026-12-04",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-03",
       "preco": 3895
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 3685
     }
   ],
   "nota": 5,
@@ -49,7 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "10x R$ 389,50 sem juros",
+    "parcelas": "12x R$ 354,19",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/zoom-b6-pedaleira-para-baixo-cor-preto/p/MLB20297302"
   },

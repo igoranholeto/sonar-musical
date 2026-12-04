@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha C40MII",
   "meli": "https://meli.la/1zqj8zZ",
-  "preco": 998,
-  "precoEm": "2026-12-03",
+  "preco": 985,
+  "precoEm": "2026-12-04",
   "categoria": "violao",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-03",
       "preco": 998
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 985
     }
   ],
   "imagemAlt": "Yamaha C40MII",
@@ -95,7 +99,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 99,80 sem juros",
+    "parcelas": "10x R$ 98,45 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-yamaha-c40mii-44-nailon-natural-fosco/p/MLB16062884"
   },

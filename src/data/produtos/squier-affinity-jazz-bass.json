@@ -1,8 +1,8 @@
 {
   "nome": "Squier Affinity Jazz Bass",
   "meli": "https://meli.la/1J96m3f",
-  "preco": 3266,
-  "precoEm": "2026-12-03",
+  "preco": 3166,
+  "precoEm": "2026-12-04",
   "categoria": "baixo",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-03",
       "preco": 3266
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 3166
     }
   ],
   "imagem": "/images/produtos/squier-affinity-jazz-bass.webp",
@@ -63,9 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3799,
-    "off": 14,
-    "parcelas": "10x R$ 326,60 sem juros",
+    "parcelas": "12x R$ 304,33",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-squier-affinity-jazz-bass-4-cordas-sunburst-destro-marrom-poliuretano-brilhante-4/p/MLB22814045"
   },

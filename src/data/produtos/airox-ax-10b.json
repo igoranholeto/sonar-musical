@@ -2,7 +2,7 @@
   "nome": "Airox AX-10B (10 W, baixo)",
   "meli": "https://meli.la/2hmK4b7",
   "preco": 288,
-  "precoEm": "2026-12-03",
+  "precoEm": "2026-12-04",
   "categoria": "amplificador",
   "historico": [
     {
@@ -55,6 +55,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB67588470"
+    "antes": 430,
+    "off": 33,
+    "parcelas": "12x R$ 28,15",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/amplificador-airox-ax-10b-transistor-para-baixo-de-10w-cor-branco/p/MLB67588470"
   }
 }

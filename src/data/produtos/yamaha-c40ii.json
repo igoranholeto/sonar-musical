@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha C40II",
   "meli": "https://meli.la/1NqR7Cd",
-  "preco": 983,
-  "precoEm": "2026-12-03",
+  "preco": 889,
+  "precoEm": "2026-12-04",
   "categoria": "violao",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-03",
       "preco": 983
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 889
     }
   ],
   "imagemAlt": "Yamaha C40II",
@@ -39,7 +43,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 98,28 sem juros",
+    "parcelas": "12x R$ 85,97",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-yamaha-c40ii-c40-para-destros-natural/p/MLB16068101"
   },

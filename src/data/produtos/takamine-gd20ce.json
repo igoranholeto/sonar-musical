@@ -1,8 +1,8 @@
 {
   "nome": "Takamine GD20CE",
   "meli": "https://meli.la/2gyD5HG",
-  "preco": 3927,
-  "precoEm": "2026-12-03",
+  "preco": 3647,
+  "precoEm": "2026-12-04",
   "categoria": "violao",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-03",
       "preco": 3927
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 3647
     }
   ],
   "nota": 4.8,
@@ -65,7 +69,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 392,79 sem juros",
+    "antes": 5011,
+    "off": 27,
+    "parcelas": "12x R$ 350,57",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-takamine-g-series-gd20ce-ns-gd20ce-ns-para-destros-natural-ovangkol/p/MLB15097909"
   },

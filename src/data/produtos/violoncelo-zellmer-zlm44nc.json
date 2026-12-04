@@ -1,13 +1,17 @@
 {
   "nome": "Violoncelo Zellmer ZLM44NC 4/4",
   "meli": "https://meli.la/1V256z8",
-  "preco": 2059,
-  "precoEm": "2026-12-03",
+  "preco": 2080,
+  "precoEm": "2026-12-04",
   "categoria": "violino",
   "historico": [
     {
       "data": "2026-11-29",
       "preco": 2059
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 2080
     }
   ],
   "ficha": [
@@ -31,9 +35,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "antes": 2659,
-    "off": 22,
-    "parcelas": "12x R$ 197,90",
+    "parcelas": "12x R$ 199,92",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-44-acustico-zellmer-zlm44nc-natural-com-estojo/p/MLB28847325"
   },

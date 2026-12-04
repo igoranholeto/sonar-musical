@@ -1,8 +1,8 @@
 {
   "nome": "Fuhrmann AD20 Analog Delay",
   "meli": "https://meli.la/1we7uv1",
-  "preco": 291,
-  "precoEm": "2026-12-03",
+  "preco": 281,
+  "precoEm": "2026-12-04",
   "categoria": "pedal",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-03",
       "preco": 291
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 281
     }
   ],
   "imagem": "/images/produtos/fuhrmann-ad20-analog-delay.webp",
@@ -48,7 +52,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 384,
-    "off": 24,
+    "off": 26,
     "pix": true,
     "cartao": 326,
     "parcelas": "6x R$ 54,33 sem juros",

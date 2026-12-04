@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha Revstar RSS20",
   "meli": "https://meli.la/28fDHnU",
-  "preco": 6951,
-  "precoEm": "2026-12-03",
+  "preco": 5999,
+  "precoEm": "2026-12-04",
   "categoria": "guitarra",
   "historico": [
     {
@@ -60,15 +60,17 @@
     {
       "data": "2026-12-03",
       "preco": 6951
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 5999
     }
   ],
   "imagemAlt": "Yamaha Revstar RSS20",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 7998,
-    "off": 13,
-    "parcelas": "10x R$ 695,20 sem juros",
+    "parcelas": "12x R$ 576,60",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-yamaha-revstar-standard-rss20vw-de-bordomogno-de-camara-2022-vintage-white-poliuretano-brilhante-com-diapasao-de-pau-rosa/p/MLB21286311"
   },

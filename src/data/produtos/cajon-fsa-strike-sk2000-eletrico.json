@@ -1,8 +1,8 @@
 {
   "nome": "Cajon FSA Strike SK2000 elétrico",
   "meli": "https://meli.la/2tnRDGc",
-  "preco": 450,
-  "precoEm": "2026-12-03",
+  "preco": 403,
+  "precoEm": "2026-12-04",
   "categoria": "percussao",
   "historico": [
     {
@@ -32,13 +32,19 @@
     {
       "data": "2026-12-03",
       "preco": 450
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 403
     }
   ],
   "imagemAlt": "Cajon FSA Strike SK2000 elétrico",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "8x R$ 56,24 sem juros",
+    "antes": 800,
+    "off": 49,
+    "parcelas": "12x R$ 38,97",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cajon-fsa-strike-sk-2000-eletrico/p/MLB26416383"
   },

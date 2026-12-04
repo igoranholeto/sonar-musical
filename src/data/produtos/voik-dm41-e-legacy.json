@@ -1,8 +1,8 @@
 {
   "nome": "Voik DM41-E Legacy",
   "meli": "https://meli.la/27N4tsA",
-  "preco": 569,
-  "precoEm": "2026-12-03",
+  "preco": 700,
+  "precoEm": "2026-12-04",
   "categoria": "violao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-02",
       "preco": 569
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 700
     }
   ],
   "imagemAlt": "Voik DM41-E Legacy",
@@ -23,8 +27,8 @@
     "status": "ativo",
     "desde": "2026-11-13",
     "antes": 1228,
-    "off": 53,
-    "parcelas": "12x R$ 55,06",
+    "off": 43,
+    "parcelas": "12x R$ 67,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-voik-dm41-e-legacy-cor-mahogany-fosco-folk-cutaway-cordas-de-aco-captador-teq-5-com-afinador-origin-series-p-destros/p/MLB65417654"
   },

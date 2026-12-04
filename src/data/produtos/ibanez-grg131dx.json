@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez GRG131DX",
   "meli": "https://meli.la/1zQ7dkQ",
-  "preco": 2905,
-  "precoEm": "2026-12-03",
+  "preco": 2303,
+  "precoEm": "2026-12-04",
   "categoria": "guitarra",
   "historico": [
     {
@@ -32,13 +32,18 @@
     {
       "data": "2026-12-03",
       "preco": 2905
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 2303
     }
   ],
   "imagemAlt": "Ibanez GRG131DX",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 279,27",
+    "antes": 4499,
+    "off": 48,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-ibanez-rg-gio-grg131dx-de-choupo-black-flat-com-diapasao-de-amaranto/p/MLB17469489"
   },

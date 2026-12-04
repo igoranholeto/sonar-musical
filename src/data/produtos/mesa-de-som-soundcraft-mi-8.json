@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som Soundcraft Mi-8",
   "meli": "https://meli.la/2S6XhU1",
-  "preco": 998,
-  "precoEm": "2026-12-03",
+  "preco": 1078,
+  "precoEm": "2026-12-04",
   "categoria": "estudio",
   "historico": [
     {
@@ -56,15 +56,17 @@
     {
       "data": "2026-12-02",
       "preco": 998
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1078
     }
   ],
   "imagemAlt": "Mesa de som Soundcraft Mi-8",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 1405,
-    "off": 29,
-    "parcelas": "12x R$ 96,84",
+    "parcelas": "10x R$ 107,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-soundcraft-mi-8-analogico-com-8-canais/p/MLB44642558"
   },

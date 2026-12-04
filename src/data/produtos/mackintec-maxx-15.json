@@ -1,8 +1,8 @@
 {
   "nome": "Mackintec Maxx 15",
   "meli": "https://meli.la/2hc3vcv",
-  "preco": 420,
-  "precoEm": "2026-12-03",
+  "preco": 365,
+  "precoEm": "2026-12-04",
   "categoria": "amplificador",
   "historico": [
     {
@@ -24,13 +24,17 @@
     {
       "data": "2026-12-03",
       "preco": 420
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 365
     }
   ],
   "imagemAlt": "Mackintec Maxx 15",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 40,61",
+    "parcelas": "12x R$ 35,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-combo-transistor-mackintec-maxx-15w-guitarra-preto-p10/p/MLB15141874"
   },

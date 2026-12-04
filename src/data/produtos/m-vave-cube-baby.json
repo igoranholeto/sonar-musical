@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Cube Baby",
   "meli": "https://meli.la/2ErWC9c",
-  "preco": 196,
-  "precoEm": "2026-12-03",
+  "preco": 231,
+  "precoEm": "2026-12-04",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-02",
       "preco": 196
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 231
     }
   ],
   "imagemAlt": "M-Vave Cube Baby",
@@ -27,9 +31,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 259,
-    "off": 24,
-    "pix": true,
-    "cartao": 231,
+    "off": 11,
     "parcelas": "6x R$ 38,42 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-m-vave-cube-baby-preto-multifuncional-guitarra-eletrica/p/MLB19464828"

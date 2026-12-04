@@ -1,8 +1,8 @@
 {
   "nome": "Ernie Ball Super Slinky para baixo",
   "meli": "https://meli.la/2vJinaE",
-  "preco": 232,
-  "precoEm": "2026-12-03",
+  "preco": 200,
+  "precoEm": "2026-12-04",
   "categoria": "cordas",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-03",
       "preco": 232
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 200
     }
   ],
   "imagem": "/images/produtos/ernie-ball-super-slinky-para-baixo.webp",
@@ -44,8 +48,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 258,
-    "off": 10,
-    "parcelas": "12x R$ 22,97",
+    "off": 22,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-ernie-ball-baixo-4-cordas-super-slink-045/up/MLBU1405596607"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez PS60 Iceman",
   "meli": "https://meli.la/2TetjDm",
-  "preco": 3149,
-  "precoEm": "2026-12-03",
+  "preco": 3020,
+  "precoEm": "2026-12-04",
   "categoria": "guitarra",
   "historico": [
     {
@@ -36,15 +36,19 @@
     {
       "data": "2026-12-03",
       "preco": 3149
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 3020
     }
   ],
   "imagemAlt": "Ibanez PS60 Iceman",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3937,
-    "off": 20,
-    "parcelas": "10x R$ 315 sem juros",
+    "antes": 4194,
+    "off": 28,
+    "parcelas": "12x R$ 290,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-ibanez-ps-series-ps60-iceman-de-choupo-2018-black-com-diapasao-de-amaranto/p/MLB17774400"
   },

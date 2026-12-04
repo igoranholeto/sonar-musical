@@ -1,8 +1,8 @@
 {
   "nome": "Giannini G-102",
   "meli": "https://meli.la/1f2DJWp",
-  "preco": 730,
-  "precoEm": "2026-12-03",
+  "preco": 748,
+  "precoEm": "2026-12-04",
   "categoria": "guitarra",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-03",
       "preco": 730
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 748
     }
   ],
   "imagemAlt": "Giannini G-102",
@@ -67,8 +71,8 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 930,
-    "off": 21,
-    "pix": true,
+    "off": 19,
+    "parcelas": "12x R$ 72,34",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-giannini-g-102-e-gita-cor-vermelho-material-do-diapasao-madeira-tecnica-orientacao-da-mao-destro/p/MLB69058041"
   },

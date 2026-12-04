@@ -1,8 +1,8 @@
 {
   "nome": "Fonte isolada Landscape Isopower 10S",
   "meli": "https://meli.la/2rHkiyB",
-  "preco": 2089,
-  "precoEm": "2026-12-03",
+  "preco": 1984,
+  "precoEm": "2026-12-04",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -33,7 +33,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "12x R$ 200,79",
+    "antes": 2089,
+    "off": 5,
+    "parcelas": "12x R$ 190,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fonte-isolada-isopower-10s-landscape-pedais-9-12-18-volts/up/MLBU3857925808"
   },
@@ -45,6 +47,10 @@
     {
       "data": "2026-12-02",
       "preco": 2089
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1984
     }
   ],
   "imagem": "/images/produtos/fonte-landscape-isopower-10s.webp",

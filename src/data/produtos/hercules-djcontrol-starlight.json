@@ -1,13 +1,17 @@
 {
   "nome": "Hercules DJControl Starlight",
   "meli": "https://meli.la/2WJd4iS",
-  "preco": 969,
-  "precoEm": "2026-12-03",
+  "preco": 997,
+  "precoEm": "2026-12-04",
   "categoria": "controlador",
   "historico": [
     {
       "data": "2026-12-03",
       "preco": 969
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 997
     }
   ],
   "nota": 4.8,
@@ -63,6 +67,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB15543833"
+    "parcelas": "10x R$ 99,70 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/controlador-dj-hercules-djcontrol-starlight-preto-da-2-canais/p/MLB15543833"
   }
 }

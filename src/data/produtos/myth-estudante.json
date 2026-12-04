@@ -1,8 +1,8 @@
 {
   "nome": "Cavaquinho Myth Estudante",
   "meli": "https://meli.la/2TBioxZ",
-  "preco": 269,
-  "precoEm": "2026-12-03",
+  "preco": 260,
+  "precoEm": "2026-12-04",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-03",
       "preco": 269
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 260
     }
   ],
   "imagemAlt": "Cavaquinho Myth Estudante",
@@ -59,7 +63,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 299,
-    "off": 10,
+    "off": 13,
     "pix": true,
     "cartao": 299,
     "parcelas": "6x R$ 49,83 sem juros",

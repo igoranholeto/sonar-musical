@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg Galaxy SD301",
   "meli": "https://meli.la/1gDmwoc",
-  "preco": 1679,
-  "precoEm": "2026-12-03",
+  "preco": 1683,
+  "precoEm": "2026-12-04",
   "categoria": "violao",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-03",
       "preco": 1679
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1683
     }
   ],
   "imagem": "/images/produtos/strinberg-sd301-galaxy.webp",
@@ -79,9 +83,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2289,
-    "off": 26,
-    "parcelas": "12x R$ 161,38",
+    "antes": 2321,
+    "off": 27,
+    "parcelas": "12x R$ 161,76",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-strinberg-galaxy-sd301-mgs-eletroacustico-6-cordas-mahogany-satin/p/MLB23844807"
   },

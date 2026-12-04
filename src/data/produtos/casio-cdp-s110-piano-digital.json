@@ -1,8 +1,8 @@
 {
   "nome": "Casio CDP-S110 (piano digital)",
   "meli": "https://meli.la/19fjPPH",
-  "preco": 2146,
-  "precoEm": "2026-12-03",
+  "preco": 2032,
+  "precoEm": "2026-12-04",
   "categoria": "piano",
   "historico": [
     {
@@ -68,15 +68,19 @@
     {
       "data": "2026-12-03",
       "preco": 2146
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 2032
     }
   ],
   "imagemAlt": "Casio CDP-S110 (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2259,
-    "off": 5,
-    "pix": true,
+    "antes": 3746,
+    "off": 45,
+    "parcelas": "12x R$ 195,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-casio-cdp-s110-88-teclas-com-pedal-e-fonte-voltagem-pilha/p/MLB23883267"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Gretsch Electromatic",
   "meli": "https://meli.la/2xQHFvK",
-  "preco": 7017,
-  "precoEm": "2026-12-03",
+  "preco": 7312,
+  "precoEm": "2026-12-04",
   "categoria": "guitarra",
   "imagem": "/images/produtos/gretsch-electromatic.webp",
   "imagemAlt": "Gretsch Electromatic hollowbody",
@@ -38,14 +38,18 @@
     {
       "data": "2026-11-27",
       "preco": 7017
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 7312
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 7881,
-    "off": 10,
-    "parcelas": "12x R$ 674,52",
+    "antes": 8275,
+    "off": 11,
+    "parcelas": "10x R$ 731,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-gretsch-electromatic-g5622t-center-block-de-bordo-orange-stain-brilhante-com-diapasao-de-laurel/p/MLB18029645"
   },

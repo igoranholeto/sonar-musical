@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg GSS400 (SG)",
   "meli": "https://meli.la/1hsoTYC",
-  "preco": 1128,
-  "precoEm": "2026-12-03",
+  "preco": 1195,
+  "precoEm": "2026-12-04",
   "categoria": "guitarra",
   "historico": [
     {
@@ -68,17 +68,19 @@
     {
       "data": "2026-12-03",
       "preco": 1128
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 1195
     }
   ],
   "imagemAlt": "Strinberg GSS400 (SG)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1297,
-    "off": 13,
-    "pix": true,
-    "cartao": 1297,
-    "parcelas": "10x R$ 129,70 sem juros",
+    "antes": 1359,
+    "off": 12,
+    "parcelas": "10x R$ 119,59 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-strinberg-gss400-bk-sg-double-cut-hh-preta-corpo-em-poplar-braco-okoume-escala-purple-heart-ponte-tune-o-matic-22-trastes/p/MLB67576429"
   },
