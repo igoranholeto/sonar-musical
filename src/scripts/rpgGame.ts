@@ -120,7 +120,7 @@ export function initRpgGame() {
   const nameInput = qs<HTMLInputElement>('rsq-name-input');
   const lookGrid = qs<HTMLDivElement>('rsq-look-grid');
   const startBtn = qs<HTMLButtonElement>('rsq-start-btn');
-  const creationError = qs<HTMLParagraphElement>('rsq-creation-error');
+  const creationError = qs<HTMLElement>('rsq-creation-error');
 
   const walkPlayerCanvas = qs<HTMLCanvasElement>('rsq-walk-player-canvas');
   const walkEnemyCanvas = qs<HTMLCanvasElement>('rsq-walk-enemy-canvas');
@@ -218,11 +218,34 @@ export function initRpgGame() {
   muteBtn.addEventListener('click', toggleMute);
   muteBtnCover.addEventListener('click', toggleMute);
 
+  // ── Palco com a altura da tela ──
+  // O CSS faz a altura do jogo = 100dvh - --rsq-offset. Aqui mede quanto da
+  // página fica acima do palco (cabeçalho do site + link de voltar) para o
+  // jogo inteiro caber na tela sem rolar, no PC e no celular.
+  const root = qs<HTMLDivElement>('rsq-root');
+  const STAGE_BOTTOM_GAP = 12;
+  function measureStage() {
+    const top = root.getBoundingClientRect().top + window.scrollY;
+    root.style.setProperty('--rsq-offset', `${Math.round(top + STAGE_BOTTOM_GAP)}px`);
+  }
+  measureStage();
+  let lastStageWidth = window.innerWidth;
+  window.addEventListener('resize', () => {
+    // Só a largura muda o cabeçalho do site; mudança de altura (teclado do
+    // celular, barra do navegador) já é tratada pelo dvh.
+    if (window.innerWidth === lastStageWidth) return;
+    lastStageWidth = window.innerWidth;
+    measureStage();
+  });
+  function alignStage() {
+    if (window.scrollY > 2) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   // ── Navegação entre telas ──
   let screenName: Screen = 'cover';
   function showScreen(name: Screen) {
     screenName = name;
-    header.classList.toggle('hidden', name === 'cover');
+    header.classList.toggle('is-cover', name === 'cover');
     coverScreen.classList.toggle('hidden', name !== 'cover');
     creationScreen.classList.toggle('hidden', name !== 'creation');
     walkScreen.classList.toggle('hidden', name !== 'walk');
@@ -231,10 +254,20 @@ export function initRpgGame() {
   }
 
   // ── Sprites: preload + redraw quando as imagens terminarem de carregar ──
+  // Cada imagem que termina de carregar dispara o listener; junta tudo num
+  // redesenho por frame. A grade de visuais é redesenhada sempre (mesmo com a
+  // tela oculta), senão os sprites que chegam enquanto o jogador está na capa
+  // nunca aparecem e os estilos ficam em branco.
+  let spriteRedrawQueued = false;
   onSpritesLoaded(() => {
-    if (screenName === 'creation') renderLookGrid();
-    if (screenName === 'walk') drawWalkCards();
-    drawProfessorPortrait(professorCtx, professorCanvas.width, professorCanvas.height);
+    if (spriteRedrawQueued) return;
+    spriteRedrawQueued = true;
+    requestAnimationFrame(() => {
+      spriteRedrawQueued = false;
+      renderLookGrid();
+      if (screenName === 'walk') drawWalkCards();
+      drawProfessorPortrait(professorCtx, professorCanvas.width, professorCanvas.height);
+    });
   });
   preloadAllSprites();
   drawProfessorPortrait(professorCtx, professorCanvas.width, professorCanvas.height);
@@ -255,8 +288,7 @@ export function initRpgGame() {
       const canvas = document.createElement('canvas');
       canvas.width = 60;
       canvas.height = 76;
-      canvas.style.width = '44px';
-      canvas.style.height = '55px';
+      canvas.className = 'rsq-look-canvas';
       const ctx = canvas.getContext('2d')!;
       ctx.imageSmoothingEnabled = false;
       drawSprite(ctx, {
@@ -347,8 +379,8 @@ export function initRpgGame() {
     previewCtx.imageSmoothingEnabled = false;
     drawSprite(previewCtx, {
       x: 80,
-      groundY: 150,
-      scale: 1.85,
+      groundY: 162,
+      scale: 2.4,
       skin: character.skin,
       hair: character.hair,
       hairStyle: character.hairStyle,
@@ -371,6 +403,8 @@ export function initRpgGame() {
   playBtn.addEventListener('click', () => {
     SoundEngine.startMusic();
     showScreen('creation');
+    renderLookGrid();
+    alignStage();
   });
 
   startBtn.addEventListener('click', () => {
@@ -380,7 +414,9 @@ export function initRpgGame() {
       return;
     }
     creationError.classList.add('hidden');
+    nameInput.blur();
     saveCharacter();
+    alignStage();
     cancelAnimationFrame(previewRaf);
     SoundEngine.setBattleMode(false, true);
     startRun();
@@ -690,8 +726,8 @@ export function initRpgGame() {
       const canvas = document.createElement('canvas');
       canvas.width = 32;
       canvas.height = 32;
-      canvas.style.width = '26px';
-      canvas.style.height = '26px';
+      canvas.style.width = '22px';
+      canvas.style.height = '22px';
       drawHeartIcon(canvas.getContext('2d')!, 32, 32, i < hearts);
       heartsEl.appendChild(canvas);
     }
@@ -702,9 +738,9 @@ export function initRpgGame() {
     if (!enemy) return;
     for (let i = 0; i < enemy.maxHp; i++) {
       const dot = document.createElement('div');
-      dot.style.width = '14px';
-      dot.style.height = '14px';
-      dot.style.borderRadius = '4px';
+      dot.style.width = '10px';
+      dot.style.height = '10px';
+      dot.style.borderRadius = '3px';
       dot.style.background = i < enemy!.hp ? '#ffd23f' : 'rgba(255,255,255,0.12)';
       enemyHpEl.appendChild(dot);
     }
