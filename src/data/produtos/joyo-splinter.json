@@ -1,7 +1,7 @@
 {
   "nome": "Pedal Joyo Splinter (fuzz e distorção)",
   "meli": "https://meli.la/1ZyM8Pc",
-  "preco": 257,
+  "preco": 323,
   "precoEm": "2026-12-04",
   "categoria": "pedal",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-29",
       "preco": 257
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 323
     }
   ],
   "ficha": [
@@ -43,9 +47,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 400,
-    "off": 35,
-    "parcelas": "12x R$ 25,14",
+    "antes": 340,
+    "off": 5,
+    "parcelas": "12x R$ 31,60",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-joyo-splinter-fuzz-e-distortion-guitarra-cinza-escuro/p/MLB21831650"
   },

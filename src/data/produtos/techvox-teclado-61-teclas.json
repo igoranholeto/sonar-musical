@@ -1,7 +1,7 @@
 {
   "nome": "Teclado TechVox 61 teclas",
   "meli": "https://meli.la/17nYJS7",
-  "preco": 480,
+  "preco": 429,
   "precoEm": "2026-12-04",
   "categoria": "teclado",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 480
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 429
     }
   ],
   "nota": 4.6,
@@ -42,8 +46,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 552,
-    "off": 13,
-    "parcelas": "9x R$ 53,38 sem juros",
+    "off": 22,
+    "parcelas": "8x R$ 53,62 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-profissional-piano-eletronico-61-teclas/up/MLBU1977996926"
   },

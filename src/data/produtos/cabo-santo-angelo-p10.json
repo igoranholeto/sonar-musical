@@ -1,7 +1,7 @@
 {
   "nome": "Cabo Santo Angelo Ninja P10 (3 m)",
   "meli": "https://meli.la/2RMQYWF",
-  "preco": 65,
+  "preco": 61,
   "precoEm": "2026-12-04",
   "categoria": "acessorio",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-10",
       "preco": 65
+    },
+    {
+      "data": "2026-12-04",
+      "preco": 61
     }
   ],
   "nota": 4.9,
@@ -25,6 +29,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 65,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cabo-santo-angelo-ninja-textil-p10p10-l-305m10ft-azul-escuro/p/MLB59824179"
   },
