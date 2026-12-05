@@ -1,7 +1,7 @@
 {
   "nome": "Violão Marquês 7-VN145 (7 cordas, Fishman)",
   "meli": "https://meli.la/2yrPcMG",
-  "preco": 2966,
+  "preco": 2976,
   "precoEm": "2026-12-05",
   "categoria": "violao",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-04",
       "preco": 2966
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 2976
     }
   ],
   "nota": 4.8,
@@ -58,7 +62,7 @@
     "status": "ativo",
     "desde": "2026-11-28",
     "antes": 3166,
-    "off": 6,
+    "off": 5,
     "pix": true,
     "cartao": 3166,
     "parcelas": "10x R$ 316,64 sem juros",

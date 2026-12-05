@@ -1,7 +1,7 @@
 {
   "nome": "Giannini Performance GSF-1D CEQ",
   "meli": "https://meli.la/1uXeLXQ",
-  "preco": 632,
+  "preco": 675,
   "precoEm": "2026-12-05",
   "categoria": "violao",
   "historico": [
@@ -63,7 +63,7 @@
     },
     {
       "data": "2026-12-05",
-      "preco": 632
+      "preco": 675
     }
   ],
   "imagem": "/images/produtos/giannini-performance-gsf-1d-ceq.webp",
@@ -74,7 +74,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 710,
-    "off": 11,
+    "off": 5,
     "pix": true,
     "cartao": 710,
     "parcelas": "10x R$ 71 sem juros",

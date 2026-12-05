@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha PSR-SX720",
   "meli": "https://meli.la/1v5B6om",
-  "preco": 10682,
+  "preco": 10649,
   "precoEm": "2026-12-05",
   "categoria": "teclado",
   "historico": [
@@ -20,15 +20,19 @@
     {
       "data": "2026-12-02",
       "preco": 10682
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 10649
     }
   ],
   "imagemAlt": "Yamaha PSR-SX720",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "antes": 12590,
-    "off": 15,
-    "parcelas": "12x R$ 1.026",
+    "antes": 16999,
+    "off": 37,
+    "parcelas": "12x R$ 1.023",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/yamaha-psr-sx720-100240-pa-300c-5060hz/p/MLB41166613"
   },

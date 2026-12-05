@@ -1,7 +1,7 @@
 {
   "nome": "Akai MPK Mini MK3",
   "meli": "https://meli.la/16Gd8oe",
-  "preco": 531,
+  "preco": 502,
   "precoEm": "2026-12-05",
   "categoria": "controlador",
   "historico": [
@@ -71,16 +71,18 @@
     },
     {
       "data": "2026-12-05",
-      "preco": 531
+      "preco": 502
     }
   ],
   "imagemAlt": "Akai MPK Mini MK3",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 983,
-    "off": 46,
+    "antes": 750,
+    "off": 33,
     "pix": true,
+    "cartao": 577,
+    "parcelas": "10x R$ 57,74 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controlador-midi-akai-mpk-mini-mk3-25-teclas-8-pads-preto/p/MLB22305134"
   },

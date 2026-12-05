@@ -1,7 +1,7 @@
 {
   "nome": "Seizi Katana Musashi Fun HSS",
   "meli": "https://meli.la/1VVfLKF",
-  "preco": 1169,
+  "preco": 1234,
   "precoEm": "2026-12-05",
   "categoria": "guitarra",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-04",
       "preco": 1169
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 1234
     }
   ],
   "imagemAlt": "Seizi Katana Musashi Fun HSS",
@@ -55,7 +59,7 @@
     "status": "ativo",
     "desde": "2026-11-13",
     "antes": 1299,
-    "off": 10,
+    "off": 5,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-seizi-katana-musashi-fun-hss-cor-light-silver-sparkle-material-do-diapasao-madeira-de-bordo-orientacao-da-mao-destro/p/MLB66312589"

@@ -1,7 +1,7 @@
 {
   "nome": "D'Addario EJ27N",
   "meli": "https://meli.la/2GTDLjH",
-  "preco": 51,
+  "preco": 47,
   "precoEm": "2026-12-05",
   "categoria": "cordas",
   "historico": [
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-04",
       "preco": 51
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 47
     }
   ],
   "imagem": "/images/produtos/daddario-ej27n.webp",
@@ -75,6 +79,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 51,
+    "off": 8,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-violao-classico-daddario-ej27n-de-nailon-importado/p/MLB21868235"
   },

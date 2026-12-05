@@ -1,7 +1,7 @@
 {
   "nome": "Vogga VCA104N (38\", nylon)",
   "meli": "https://meli.la/1dbiFr6",
-  "preco": 283,
+  "preco": 255,
   "precoEm": "2026-12-05",
   "categoria": "violao",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-04",
       "preco": 283
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 255
     }
   ],
   "nota": 4.7,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 372,
-    "off": 23,
-    "parcelas": "12x R$ 27,68",
+    "off": 31,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-vogga-vca104n-38-nylon-preto-78-envernizado/p/MLB22331445"
   },

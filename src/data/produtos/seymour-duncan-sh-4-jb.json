@@ -2,7 +2,7 @@
   "nome": "Seymour Duncan SH-4 JB",
   "meli": "https://meli.la/1Z9W7Xw",
   "preco": 1495,
-  "precoEm": "2026-12-04",
+  "precoEm": "2026-12-05",
   "categoria": "acessorio",
   "historico": [
     {
@@ -37,8 +37,10 @@
   "imagem": "/images/produtos/seymour-duncan-sh-4-jb.webp",
   "imagemAlt": "Seymour Duncan SH-4 JB",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-05",
+    "parcelas": "12x R$ 145,13",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/seymour-duncan-sh-4-jb-model-std-spaced-nickel-made-in-usa/up/MLBU2201703864"
   },
   "ficha": [

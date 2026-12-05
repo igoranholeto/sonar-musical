@@ -1,7 +1,7 @@
 {
   "nome": "Ibanez GRGR131EX",
   "meli": "https://meli.la/2drHQFX",
-  "preco": 2225,
+  "preco": 2257,
   "precoEm": "2026-12-05",
   "categoria": "guitarra",
   "historico": [
@@ -52,15 +52,21 @@
     {
       "data": "2026-12-04",
       "preco": 2225
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 2257
     }
   ],
   "imagemAlt": "Ibanez GRGR131EX",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2618,
-    "off": 15,
-    "parcelas": "12x R$ 213,86",
+    "antes": 3126,
+    "off": 27,
+    "pix": true,
+    "cartao": 2375,
+    "parcelas": "10x R$ 237,58 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-ibanez-rg-gio-grgr131ex-de-choupo-2021-black-flat-fosco-com-diapasao-de-amaranto/p/MLB17829413"
   },

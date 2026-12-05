@@ -1,7 +1,7 @@
 {
   "nome": "Eagle CH800 Nylon Eletroacústico",
   "meli": "https://meli.la/1f2xTbr",
-  "preco": 1434,
+  "preco": 1368,
   "precoEm": "2026-12-05",
   "categoria": "violao",
   "historico": [
@@ -47,7 +47,7 @@
     },
     {
       "data": "2026-12-05",
-      "preco": 1434
+      "preco": 1368
     }
   ],
   "nota": 4.8,
@@ -57,9 +57,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1616,
-    "off": 11,
+    "antes": 1678,
+    "off": 18,
     "pix": true,
+    "cartao": 1568,
+    "parcelas": "10x R$ 156,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-eagle-ch800-stvg-nylon/p/MLB51243536"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Viola caipira Giannini VS-14 EQ (elétrica)",
   "meli": "https://meli.la/2MExMow",
-  "preco": 570,
+  "preco": 620,
   "precoEm": "2026-12-05",
   "categoria": "viola",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-03",
       "preco": 570
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 620
     }
   ],
   "nota": 4.7,
@@ -69,10 +73,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "antes": 620,
-    "off": 8,
-    "pix": true,
-    "cartao": 620,
     "parcelas": "10x R$ 61,97 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/viola-eletroacustico-giannini-vs-14-eq-natural-satinado-destros/p/MLB19647293"

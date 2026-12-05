@@ -1,7 +1,7 @@
 {
   "nome": "Rozini Estudante RX201 (nylon)",
   "meli": "https://meli.la/1ChAjmR",
-  "preco": 808,
+  "preco": 824,
   "precoEm": "2026-12-05",
   "categoria": "violao",
   "historico": [
@@ -35,7 +35,7 @@
     },
     {
       "data": "2026-12-05",
-      "preco": 808
+      "preco": 824
     }
   ],
   "nota": 4.6,
@@ -45,11 +45,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1314,
-    "off": 38,
+    "antes": 1126,
+    "off": 26,
     "pix": true,
-    "cartao": 929,
-    "parcelas": "10x R$ 92,89 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-rozini-estudante-classico-acustico-fosco/p/MLB16068617"
   },

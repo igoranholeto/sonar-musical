@@ -1,7 +1,7 @@
 {
   "nome": "Flauta doce contralto Yamaha YRA-28BIII",
   "meli": "https://meli.la/1VpGLD9",
-  "preco": 190,
+  "preco": 223,
   "precoEm": "2026-12-05",
   "categoria": "sopro",
   "historico": [
@@ -20,15 +20,19 @@
     {
       "data": "2026-12-04",
       "preco": 190
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 223
     }
   ],
   "imagemAlt": "Flauta doce contralto Yamaha YRA-28BIII",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 232,
-    "off": 18,
-    "pix": true,
+    "antes": 235,
+    "off": 5,
+    "parcelas": "12x R$ 22,07",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-doce-contralto-barroca-yamaha-yra-28biii-em-fa-de-resina-abs/p/MLB77178699"
   },

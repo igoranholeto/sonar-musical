@@ -1,7 +1,7 @@
 {
   "nome": "AKG K240 MKII",
   "meli": "https://meli.la/2D3kif5",
-  "preco": 444,
+  "preco": 439,
   "precoEm": "2026-12-05",
   "categoria": "fone",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-04",
       "preco": 444
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 439
     }
   ],
   "imagemAlt": "AKG K240 MKII",
@@ -55,7 +59,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 899,
-    "off": 50,
+    "off": 51,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-over-ear-akg-k240-mkii-preto/p/MLB6370537"

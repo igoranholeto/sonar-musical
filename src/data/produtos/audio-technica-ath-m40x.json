@@ -1,7 +1,7 @@
 {
   "nome": "Fone Audio-Technica ATH-M40x",
   "meli": "https://meli.la/2KyGXCn",
-  "preco": 1141,
+  "preco": 998,
   "precoEm": "2026-12-05",
   "categoria": "fone",
   "historico": [
@@ -60,13 +60,17 @@
     {
       "data": "2026-12-04",
       "preco": 1141
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 998
     }
   ],
   "imagemAlt": "Fone Audio-Technica ATH-M40x",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "10x R$ 114,12 sem juros",
+    "parcelas": "12x R$ 96,90",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-audio-technica-ath-m40x-envio-24h/up/MLBU1966188966"
   },
