@@ -127,7 +127,7 @@ const itens = DUVIDAS.filter(([slug]) => publicados.has(slug)).map(([slug, pergu
               {d.lados.map((l, li) => (
                 <span class:list={['duelo__lado', li ? 'duelo__lado--b' : 'duelo__lado--a', { 'duelo__lado--texto': !l.img }]}>
                   {l.img ? (
-                    <img data-src={l.img} alt="" width="256" height="256" loading="lazy" decoding="async" />
+                    <img data-src={l.img} alt={l.rotulo} width="256" height="256" loading="lazy" decoding="async" />
                   ) : (
                     <span class="duelo__grande">{l.rotulo}</span>
                   )}

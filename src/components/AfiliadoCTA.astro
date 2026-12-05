@@ -165,7 +165,7 @@ const produtoSchema: Record<string, unknown> | null =
         (o BaseLayout conta a posição pelo botão; a foto sai do Tab e do leitor de tela). */}
     {imagem && (
       <a class="afi__media afi__link" href={url} target="_blank" rel="noopener noreferrer sponsored nofollow" tabindex="-1" aria-hidden="true" data-produto={produto} data-bloco="cta-foto" data-valor={valor} data-espelho>
-        <img class="afi__img" src={imagem} alt="" width="84" height="84" loading="lazy" decoding="async" />
+        <img class="afi__img" src={imagem} alt={produto} width="84" height="84" loading="lazy" decoding="async" />
         <div class="afi__shadow" aria-hidden="true"></div>
       </a>
     )}

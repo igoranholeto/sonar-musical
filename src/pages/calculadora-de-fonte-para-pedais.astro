@@ -584,7 +584,7 @@ const schema = {
       const mapa = [...usados, ...livres.slice(0, 2)].map(linhaSaida).join('') + (livres.length > 2 ? `<li><span></span><span class="fp__livre">+ ${livres.length - 2} ${livres.length - 2 > 1 ? 'saídas livres' : 'saída livre'}</span></li>` : '');
       return `<div class="fp__card${selos.length ? ' fp__card--top' : ''}">
         <div class="fp__card-topo">
-          ${f.imagem ? `<img src="${f.imagem}" alt="" width="76" height="76" loading="lazy" decoding="async" />` : ''}
+          ${f.imagem ? `<img src="${f.imagem}" alt="${esc(f.nome)}" width="76" height="76" loading="lazy" decoding="async" />` : ''}
           <div class="fp__card-info">
             <div class="fp__selos">${selos.map((t) => `<span class="fp__selo fp__selo--top">${t}</span>`).join('')}${f.isolada ? '<span class="fp__selo fp__selo--ok">isolada</span>' : '<span class="fp__selo">daisy chain</span>'}${e.livres ? `<span class="fp__selo">sobra${e.livres > 1 ? 'm' : ''} ${e.livres} saída${e.livres > 1 ? 's' : ''}</span>` : ''}</div>
             <h3>${esc(f.nome)}</h3>

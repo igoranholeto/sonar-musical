@@ -587,7 +587,7 @@ const schema = {
 
     function card(p: Peca, nivel: Nivel, motivo: string) {
       const o = ofertas[p.id];
-      const img = o.imagem ? `<img src="${esc(o.imagem)}" alt="" width="64" height="64" loading="lazy" />` : '';
+      const img = o.imagem ? `<img src="${esc(o.imagem)}" alt="${esc(p.curto)}" width="64" height="64" loading="lazy" />` : '';
       return `<div class="ug__card">
         <div class="ug__card-topo">${img}<div>
           <span class="ug__selo ug__selo--${nivel}">${SELO[nivel]}</span>

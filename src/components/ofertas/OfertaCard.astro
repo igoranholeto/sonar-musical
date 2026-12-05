@@ -50,7 +50,7 @@ const mais = (...k: string[]) => (vantagem && k.includes(vantagem) ? '' : 'of__m
 >
   <a class="of__foto" href={href} tabindex="-1" aria-hidden="true">
     {o.imagem ? (
-      <img src={o.imagem} alt="" width="200" height="180" loading={prioridade ? 'eager' : 'lazy'} decoding="async" />
+      <img src={o.imagem} alt={o.nome} width="200" height="180" loading={prioridade ? 'eager' : 'lazy'} decoding="async" />
     ) : (
       <span class="of__semfoto">{o.categoriaNome}</span>
     )}
