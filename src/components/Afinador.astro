@@ -25,14 +25,24 @@ const ROTULOS: Record<string, string> = {
   </div>
 )}
 
-<!-- Seleção de afinação -->
+<!-- Seleção de afinação e diapasão (Lá de referência) -->
 <div class="tuning-row">
-  <label for="tuning-select" class="tuning-label">Afinação</label>
-  <select id="tuning-select" class="tuning-select"></select>
+  <div class="tuning-field">
+    <label for="tuning-select" class="tuning-label">Afinação</label>
+    <select id="tuning-select" class="tuning-select"></select>
+  </div>
+  <div class="a4-field">
+    <span id="a4-rotulo" class="tuning-label">Lá (A4)</span>
+    <div class="a4-ctrl" role="group" aria-labelledby="a4-rotulo">
+      <button type="button" id="a4-menos" class="a4-btn" aria-label="Baixar o Lá de referência em 1 Hz">−</button>
+      <button type="button" id="a4-valor" class="a4-valor" title="Frequência do Lá de referência. Toque para voltar a 440 Hz.">440 Hz</button>
+      <button type="button" id="a4-mais" class="a4-btn" aria-label="Subir o Lá de referência em 1 Hz">+</button>
+    </div>
+  </div>
 </div>
 
 <!-- Visor do afinador -->
-<div id="tuner-display" class="tuner-display">
+<div id="tuner-display" class="tuner-display tuner-display--parado">
 
   <!-- Nota detectada -->
   <div class="note-block">
@@ -77,7 +87,7 @@ const ROTULOS: Record<string, string> = {
   </div>
 
   <!-- Hint de direção (dentro do visor, perto da agulha) -->
-  <div id="direction-hint" class="direction-hint direction-hint--hidden" aria-live="polite"></div>
+  <div id="direction-hint" class="direction-hint direction-hint--hidden"></div>
 
   <!-- Frequência e nível do microfone -->
   <div class="freq-row">
@@ -97,8 +107,9 @@ const ROTULOS: Record<string, string> = {
     </svg>
     <span id="mic-label">Ativar microfone</span>
   </button>
-  <p id="mic-status" class="mic-status"></p>
+  <p id="mic-status" class="mic-status" role="status"></p>
 </div>
+<p id="tuner-anuncio" class="sr-only" aria-live="polite"></p>
 
 <!-- Cordas: tocar numa toca a nota de referência e trava o afinador nela -->
 <div id="strings-display" class="strings-grid" role="group" aria-label="Cordas"></div>
@@ -170,7 +181,42 @@ const ROTULOS: Record<string, string> = {
   /* ── Afinação select ─────────────────────────────────────── */
   .tuning-row {
     margin-bottom: 1.5rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.6rem;
+    align-items: end;
   }
+
+  /* Diapasão: Lá de referência (430 a 450 Hz) */
+  .a4-ctrl {
+    display: flex;
+    align-items: stretch;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    height: calc(0.95rem * 1.5 + 1.5rem + 2px);
+  }
+  .a4-btn, .a4-valor {
+    border: none;
+    background: transparent;
+    color: var(--color-foreground);
+    font-family: inherit;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .a4-btn { width: 2.1rem; font-size: 1.1rem; font-weight: 700; color: var(--color-muted); }
+  .a4-btn:hover { color: var(--color-foreground); background: rgba(255,255,255,0.04); }
+  .a4-valor {
+    min-width: 4.3rem;
+    font-size: 0.88rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    border-left: 1px solid var(--color-border);
+    border-right: 1px solid var(--color-border);
+    padding: 0 0.35rem;
+  }
+  .a4-valor--mudado { color: var(--color-brand); }
 
   .tuning-label {
     display: block;
@@ -231,6 +277,9 @@ const ROTULOS: Record<string, string> = {
     opacity: 0.82;
   }
 
+  /* Parado, o visor inteiro liga o microfone (muita gente tocava nele) */
+  .tuner-display--parado { cursor: pointer; }
+
   /* ── Nota ────────────────────────────────────────────────── */
   .note-block {
     display: flex;
@@ -246,8 +295,14 @@ const ROTULOS: Record<string, string> = {
     gap: 2px;
     line-height: 1;
   }
+  /* Contrapeso da oitava (1,2rem) para a nota ficar no centro */
+  .note-row::before { content: ''; width: 1.2rem; }
 
+  /* Larguras fixas: a nota e os Hz mudam de largura a cada leitura e, centrados,
+     empurravam os vizinhos (contava como CLS). */
   .note-name {
+    min-width: 1.6em;
+    text-align: center;
     font-size: 5rem;
     font-weight: 900;
     letter-spacing: -0.04em;
@@ -256,6 +311,8 @@ const ROTULOS: Record<string, string> = {
   }
 
   .note-octave {
+    display: inline-block;
+    width: 0.8em;
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--color-subtle);
@@ -319,6 +376,9 @@ const ROTULOS: Record<string, string> = {
   }
 
   .freq-display {
+    display: inline-block;
+    min-width: 7.5ch;
+    text-align: right;
     font-size: 0.75rem;
     font-family: ui-monospace, monospace;
     color: var(--color-subtle);
@@ -363,13 +423,15 @@ const ROTULOS: Record<string, string> = {
 
   .strings-hint {
     font-size: 0.75rem; color: var(--color-subtle); text-align: center;
-    margin: -0.75rem 0 2.5rem; min-height: 1.2em;
+    margin: -0.75rem 0 2.5rem; min-height: 2.6em; line-height: 1.3;
   }
 
-  /* Corda/par alvo, acima da nota */
+  /* Corda/par alvo, acima da nota. Reserva duas linhas: o texto muda com o
+     som (sem toque do usuário) e, ao quebrar linha, empurrava o visor (CLS). */
   .target-line {
     font-size: 0.78rem; font-weight: 600; color: var(--color-muted);
-    margin: 0 0 0.35rem; min-height: 1.2em; text-align: center;
+    margin: 0 0 0.35rem; min-height: 2.6em; line-height: 1.3; text-align: center;
+    display: flex; align-items: flex-end; justify-content: center; width: 100%;
   }
   .target-line strong { color: var(--color-foreground); }
 
@@ -424,8 +486,16 @@ const ROTULOS: Record<string, string> = {
     font-size: 0.78rem;
     color: var(--color-subtle);
     margin: 0;
-    min-height: 1.1em;
+    min-height: 2.6em;
+    line-height: 1.3;
     text-align: center;
+    max-width: 30rem;
+  }
+  .mic-status--erro { color: #f87171; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mic-btn.active { animation: none; }
+    .in-tune-badge, .direction-hint, .level__bar { transition: none; }
   }
 
   /* ── Direction hint ─────────────────────────────────────── */
@@ -440,6 +510,12 @@ const ROTULOS: Record<string, string> = {
     font-weight: 700;
     letter-spacing: 0.01em;
     margin: 0 0 0.75rem;
+    /* Altura fixa de uma linha: vazia ela encolhia e, ao aparecer, empurrava o
+       resto do visor (era a maior fonte de CLS no celular). */
+    min-height: calc(0.88rem * 1.25 + 1.4rem + 2px);
+    line-height: 1.25;
+    white-space: nowrap;
+    border: 1px solid transparent;
     transition: opacity 0.2s, transform 0.2s;
   }
 
@@ -665,6 +741,8 @@ const ROTULOS: Record<string, string> = {
 </style>
 
 <script>
+import { Detector, Suavizador, escolherAlvo, DetectorAtaque, type Alvo } from '../lib/afinador/detector';
+
 // O loop roda a cada quadro (~60/s). Só escreve no DOM quando o valor muda:
 // poupa bateria no celular e evita que o replay do Clarity, que perde remoções
 // quando há mutação demais, empilhe notas e dicas antigas na gravação.
@@ -681,19 +759,16 @@ function html(el: Element, v: string) {
 }
 let ultimaFreq = 0, ultimaCorNota = '';
 
-// Afinador reescrito em nov/2026. O que mudou e por quê:
-// - Detecção (McLeod/NSDF) em duas etapas: busca grossa num sinal reduzido a
-//   ~11 kHz e refino na taxa cheia só em volta do período achado. A versão
-//   anterior fazia a conta inteira a 44 kHz em todo quadro (pesado no celular)
-//   e deixava o lóbulo do atraso zero virar "pico" (leituras agudas falsas).
-// - Uma suavização só (mediana de 3 + média móvel rápida). Antes eram três em
-//   série, e a cor, os cents e o "Afinado" vinham da agulha atrasada.
-// - Os cents são medidos contra a CORDA da afinação, não contra o semitom mais
-//   perto: uma 3ª da viola em Sol no Cebolão (Fá#) agora aparece 1 semitom
-//   acima, e não "afinada em Sol".
-// - Pares oitavados da viola: a corda fina do 5º, 4º e 3º par é reconhecida
-//   como parte do mesmo par (antes ia para o 2º par).
-// - Tocar numa corda toca a nota de referência e trava o afinador nela.
+// Histórico:
+// nov/2026: detecção McLeod em duas etapas, uma suavização só, cents medidos
+//   contra a corda da afinação, pares oitavados da viola, nota de referência.
+// dez/2026 (pesquisa de afinadores + Clarity): motor em src/lib/afinador
+//   (testes em scripts/teste-afinador.mjs); correção de oitava no automático
+//   e nos agudos; suavização por tempo, não por quadro; ataque da corda não
+//   conta para "Afinado"; Lá de referência ajustável (430 a 450 Hz); a cauda
+//   da nota de referência não é mais lida pelo microfone; microfone para com a
+//   aba escondida e trata interrupção, erro e navegador dentro de app; dica de
+//   sinal fraco; visor parado liga o microfone (era o toque morto mais comum).
 
 type Afinacao = { label: string; strings: string[]; oitavas?: boolean[] };
 // Viola: nos 3 pares graves (5º, 4º, 3º) uma das cordas é uma oitava acima.
@@ -752,7 +827,15 @@ function noteToMidi(note: string): number {
   const n = ENHARMONICS[letra(note)] ?? letra(note);
   return (parseInt(note.replace(/\D/g, ''), 10) + 1) * 12 + NOTE_NAMES.indexOf(n);
 }
-const midiToFreq = (m: number) => 440 * Math.pow(2, (m - 69) / 12);
+
+// ─── Lá de referência (diapasão) ─────────────────────────────────────────────
+const A4_MIN = 430, A4_MAX = 450, A4_CHAVE = 'afinador-a4';
+let a4 = 440;
+try {
+  const salvo = Number(localStorage.getItem(A4_CHAVE));
+  if (salvo >= A4_MIN && salvo <= A4_MAX) a4 = Math.round(salvo);
+} catch (_) {}
+const midiToFreq = (m: number) => a4 * Math.pow(2, (m - 69) / 12);
 
 // ─── DOM ──────────────────────────────────────────────────────────────────────
 const $ = (id: string) => document.getElementById(id)!;
@@ -763,6 +846,8 @@ const arcGreen = $('arc-green'), tunerDisplay = $('tuner-display'), inTuneBadge 
 const directionHint = $('direction-hint'), stringsDisplay = $('strings-display');
 const stringsHint = $('strings-hint'), targetLine = $('target-line'), levelBar = $('level-bar');
 const tuningSelect = $('tuning-select') as HTMLSelectElement;
+const a4Valor = $('a4-valor'), a4Menos = $('a4-menos') as HTMLButtonElement, a4Mais = $('a4-mais') as HTMLButtonElement;
+const anuncio = $('tuner-anuncio');
 
 // ─── Estado ───────────────────────────────────────────────────────────────────
 let instrument = ($('tuner-root') as HTMLElement).dataset.instrument ?? 'guitarra';
@@ -772,17 +857,29 @@ const feitas = new Set<number>(); // cordas que já chegaram ao centro
 let cards: HTMLButtonElement[] = [];
 
 let isListening = false;
+let iniciando = false;
 let audioCtx: AudioContext | null = null;
 let outCtx: AudioContext | null = null;  // só para a nota de referência sem microfone
 let analyser: AnalyserNode | null = null;
 let micStream: MediaStream | null = null;
 let rafId: number | null = null;
 let buf: Float32Array = new Float32Array(0);
-let dec: Float32Array = new Float32Array(0);
 let wakeLock: any = null;
+let retomarAoVoltar = false;
+
+let detector = new Detector(4096);
+const suav = new Suavizador();
+const ataque = new DetectorAtaque();
 
 const afinacao = () => TUNINGS[instrument][tuningIdx];
 const pares = () => COM_PARES.has(instrument);
+const cordasMidi = () => {
+  const t = afinacao();
+  return t.strings.map((s, i) => ({ midi: noteToMidi(s), oitavada: !!t.oitavas?.[i] }));
+};
+
+const gtag = (acao: string, extra: Record<string, unknown> = {}) =>
+  (window as any).gtag?.('event', 'tool_use', { ferramenta: 'afinador', acao, instrumento: instrument, ...extra });
 
 // ─── Afinações e cordas ───────────────────────────────────────────────────────
 function renderTunings() {
@@ -816,16 +913,16 @@ function renderStrings() {
     stringsDisplay.appendChild(b);
     return b;
   });
-  atualizarCards(-1, false);
+  atualizarCards(-1, false, true);
 }
 
 let cardsAtivo = -2, cardsAfinado = false;
-function atualizarCards(ativo: number, afinado: boolean, forcar = false) {
-  if (!forcar && ativo === cardsAtivo && afinado === cardsAfinado) return;
-  cardsAtivo = ativo; cardsAfinado = afinado;
+function atualizarCards(ativo: number, afinadoAgora: boolean, forcar = false) {
+  if (!forcar && ativo === cardsAtivo && afinadoAgora === cardsAfinado) return;
+  cardsAtivo = ativo; cardsAfinado = afinadoAgora;
   cards.forEach((c, i) => {
-    c.classList.toggle('active', i === ativo && !afinado);
-    c.classList.toggle('in-tune', i === ativo && afinado);
+    c.classList.toggle('active', i === ativo && !afinadoAgora);
+    c.classList.toggle('in-tune', i === ativo && afinadoAgora);
     c.classList.toggle('locked', i === travada);
     c.classList.toggle('done', feitas.has(i));
     c.setAttribute('aria-pressed', i === travada ? 'true' : 'false');
@@ -837,7 +934,7 @@ function textoAlvoParado() {
     const s = afinacao().strings[travada];
     return `Travado no <strong>${nomeCorda(travada)}</strong> (${SOLFEJO[letra(s)]}). Toque essa corda.`;
   }
-  return isListening ? 'Toque uma corda' : 'Ative o microfone e toque uma corda';
+  return isListening ? 'Toque uma corda' : 'Toque aqui ou em Ativar microfone e depois numa corda';
 }
 
 function reiniciarAfinacao() {
@@ -864,32 +961,63 @@ document.querySelectorAll<HTMLElement>('.tab-btn').forEach((btn) => {
   });
 });
 
+// ─── Lá de referência: controle ──────────────────────────────────────────────
+function renderA4() {
+  a4Valor.textContent = `${a4} Hz`;
+  a4Valor.classList.toggle('a4-valor--mudado', a4 !== 440);
+  a4Valor.setAttribute('aria-label', a4 === 440 ? 'Lá de referência em 440 Hz, o padrão' : `Lá de referência em ${a4} Hz. Toque para voltar a 440 Hz`);
+  a4Menos.disabled = a4 <= A4_MIN;
+  a4Mais.disabled = a4 >= A4_MAX;
+}
+function mudarA4(v: number) {
+  const novo = Math.max(A4_MIN, Math.min(A4_MAX, Math.round(v)));
+  if (novo === a4) return;
+  a4 = novo;
+  try { a4 === 440 ? localStorage.removeItem(A4_CHAVE) : localStorage.setItem(A4_CHAVE, String(a4)); } catch (_) {}
+  renderA4();
+  suav.limpar();
+  gtag('diapasao', { valor: a4 });
+}
+a4Menos.addEventListener('click', () => mudarA4(a4 - 1));
+a4Mais.addEventListener('click', () => mudarA4(a4 + 1));
+a4Valor.addEventListener('click', () => mudarA4(440));
+
 // ─── Nota de referência (síntese aditiva: altura exata, timbre de corda) ─────
+// Senoides e decaimento por recorrência (sem sin/exp por amostra): gerar a
+// nota no toque custava dezenas de ms no celular e pesava no INP.
 const cacheRef = new Map<string, AudioBuffer>();
 let ignorarAte = 0;
-function bufferReferencia(ctx: AudioContext, midi: number): AudioBuffer {
-  const chave = `${ctx.sampleRate}:${midi}`;
+function bufferReferencia(ctx: AudioContext, freq: number, dur: number): AudioBuffer {
+  const chave = `${ctx.sampleRate}:${freq.toFixed(3)}:${dur}`;
   const pronto = cacheRef.get(chave);
   if (pronto) return pronto;
-  const sr = ctx.sampleRate, dur = 2, len = Math.floor(sr * dur);
+  const sr = ctx.sampleRate, len = Math.floor(sr * dur);
   const b = ctx.createBuffer(1, len, sr);
   const d = b.getChannelData(0);
-  const f = midiToFreq(midi);
-  const H = Math.max(1, Math.min(10, Math.floor(5000 / f)));
+  const H = Math.max(1, Math.min(10, Math.floor(5000 / freq)));
   for (let h = 1; h <= H; h++) {
     const amp = 1 / Math.pow(h, 1.1);
     const tau = 0.9 / (1 + 0.45 * (h - 1));   // harmônicos agudos somem antes
-    const w = 2 * Math.PI * f * h / sr;
-    for (let n = 0; n < len; n++) d[n] += amp * Math.exp(-n / (sr * tau)) * Math.sin(w * n);
+    const w = 2 * Math.PI * freq * h / sr;
+    const k2 = 2 * Math.cos(w), r = Math.exp(-1 / (sr * tau));
+    let s1 = 0, s2 = -Math.sin(w), env = amp;   // s[n] = sin(w n)
+    for (let n = 0; n < len; n++) {
+      const s0 = k2 * s1 - s2; s2 = s1; s1 = s0;
+      d[n] += env * s2; env *= r;
+    }
   }
   let pico = 0;
-  for (let n = 0; n < len; n++) pico = Math.max(pico, Math.abs(d[n]));
-  const ataque = Math.floor(sr * 0.004);
-  for (let n = 0; n < len; n++) d[n] = (d[n] / pico) * 0.5 * (n < ataque ? n / ataque : 1);
+  for (let n = 0; n < len; n++) { const v = Math.abs(d[n]); if (v > pico) pico = v; }
+  const ataqueN = Math.floor(sr * 0.004), fade = Math.floor(sr * 0.25);
+  for (let n = 0; n < len; n++) {
+    const g = n < ataqueN ? n / ataqueN : n > len - fade ? (len - n) / fade : 1;
+    d[n] = (d[n] / pico) * 0.5 * g;
+  }
   cacheRef.set(chave, b);
   return b;
 }
 
+let refTocando: AudioBufferSourceNode | null = null;
 function tocarReferencia(midi: number) {
   try {
     let ctx = audioCtx;
@@ -899,11 +1027,23 @@ function tocarReferencia(midi: number) {
       ctx = outCtx;
     }
     if (ctx.state === 'suspended') ctx.resume();
+    try { refTocando?.stop(); } catch (_) {}
+    // Com o microfone ligado a nota é curta e o microfone só volta depois que
+    // ela acaba (antes voltava em 1,3 s com a nota ainda soando, e o afinador
+    // podia ler a própria referência como "Afinado"). Sem microfone, dura mais
+    // para quem afina de ouvido.
+    const dur = isListening ? 1.4 : 3;
     const src = ctx.createBufferSource();
-    src.buffer = bufferReferencia(ctx, midi);
+    src.buffer = bufferReferencia(ctx, midiToFreq(midi), dur);
     src.connect(ctx.destination);
     src.start();
-    ignorarAte = performance.now() + 1300; // o microfone ouviria a própria referência
+    refTocando = src;
+    if (isListening) {
+      ignorarAte = performance.now() + dur * 1000 + 150;
+      semLeituraDesde = 0;
+      afinadoDesde = 0;
+      resetDisplay();
+    }
   } catch (_) { /* sem áudio: segue só com o travamento */ }
 }
 
@@ -915,158 +1055,20 @@ function clicarCorda(i: number) {
     travada = i;
     alvoAtual = null;
     tocarReferencia(noteToMidi(afinacao().strings[i]));
-    (window as any).gtag?.('event', 'tool_use', { ferramenta: 'afinador', acao: 'referencia', instrumento: instrument });
+    gtag('referencia');
     stringsHint.textContent = `Travado no ${nomeCorda(i)}. Toque de novo para ouvir; toque no destacado para voltar ao automático.`;
   }
   atualizarCards(cardsAtivo, cardsAfinado, true);
-  if (!temLeitura) html(targetLine, textoAlvoParado());
-}
-
-// ─── Detecção: McLeod (NSDF) em duas etapas ──────────────────────────────────
-function nsdf(x: Float32Array, W: number, tau: number, o = 0): number {
-  let r = 0, e = 0;
-  for (let i = o; i < o + W; i++) {
-    const a = x[i], b = x[i + tau];
-    r += a * b; e += a * a + b * b;
-  }
-  return e > 0 ? (2 * r) / e : 0;
-}
-
-let pisoRuido = 0.002;
-function detectar(sr: number): { f: number; clareza: number; rms: number } {
-  const N = buf.length;
-  let media = 0;
-  for (let i = 0; i < N; i++) media += buf[i];
-  media /= N;
-  let rms = 0;
-  for (let i = 0; i < N; i++) { buf[i] -= media; rms += buf[i] * buf[i]; }
-  rms = Math.sqrt(rms / N);
-  const portao = Math.max(0.0035, pisoRuido * 2.5);
-  if (rms < portao) {
-    pisoRuido = pisoRuido * 0.97 + rms * 0.03;
-    return { f: -1, clareza: 0, rms };
-  }
-
-  // 1) Reduz para ~11 kHz (média de D amostras + suavização 1-2-1).
-  const D = Math.max(1, Math.floor(sr / 11000));
-  const M = Math.floor(N / D);
-  for (let i = 0; i < M; i++) {
-    let s = 0;
-    for (let k = 0; k < D; k++) s += buf[i * D + k];
-    dec[i] = s / D;
-  }
-  for (let i = M - 2; i >= 1; i--) dec[i] = 0.25 * dec[i - 1] + 0.5 * dec[i] + 0.25 * dec[i + 1];
-  const srD = sr / D;
-  const W = Math.floor(M / 2);
-  const tMin = Math.max(2, Math.floor(srD / 1400));
-  const tMax = Math.min(M - W - 2, Math.ceil(srD / 50));
-
-  // 2) Picos dos lóbulos positivos DEPOIS do primeiro cruzamento negativo
-  //    (o lóbulo do atraso zero não é período).
-  let cruzou = false;
-  let lobMax = -1, lobLag = -1;
-  const picos: Array<[number, number]> = [];
-  for (let t = 1; t <= tMax; t++) {
-    const v = nsdf(dec, W, t);
-    if (!cruzou) { if (v <= 0) cruzou = true; continue; }
-    if (v > 0) {
-      if (v > lobMax) { lobMax = v; lobLag = t; }
-    } else if (lobLag > 0) {
-      picos.push([lobLag, lobMax]);
-      lobMax = -1; lobLag = -1;
-    }
-  }
-  if (lobLag > 0) picos.push([lobLag, lobMax]);
-  const validos = picos.filter(([t]) => t >= tMin);
-  if (!validos.length) return { f: -1, clareza: 0, rms };
-  const maior = validos.reduce((m, p) => Math.max(m, p[1]), 0);
-  const escolhido = validos.find((p) => p[1] >= 0.9 * maior)!;
-  if (escolhido[1] < 0.6) return { f: -1, clareza: escolhido[1], rms };
-
-  // 3) Refino na taxa cheia, só em volta do período achado. Antes, um
-  //    passa-baixa de 2 polos em ~2,5x a fundamental: os harmônicos agudos de
-  //    corda real são um pouco "esticados" (inarmonicidade) e puxariam a
-  //    leitura alguns cents para cima.
-  const fc = Math.min(sr / 4, 2.5 * (srD / escolhido[0]));
-  const k = 1 - Math.exp((-2 * Math.PI * fc) / sr);
-  let y1 = 0, y2 = 0;
-  for (let i = 0; i < N; i++) { y1 += k * (buf[i] - y1); y2 += k * (y1 - y2); buf[i] = y2; }
-  // O começo do sinal filtrado tem o transiente do filtro: fica de fora.
-  const O = Math.min(Math.ceil((3 * sr) / fc), Math.floor(N / 8));
-  const WF = Math.floor(N / 2);
-  const c = escolhido[0] * D;
-  let melhor = c, vMelhor = -2;
-  const ini = Math.max(2, c - D - 1), fim = Math.min(N - O - WF - 2, c + D + 1);
-  for (let t = ini; t <= fim; t++) {
-    const v = nsdf(buf, WF, t, O);
-    if (v > vMelhor) { vMelhor = v; melhor = t; }
-  }
-  const a = nsdf(buf, WF, melhor - 1, O), b = nsdf(buf, WF, melhor + 1, O);
-  const den = a - 2 * vMelhor + b;
-  const ajuste = den !== 0 ? (0.5 * (a - b)) / den : 0;
-  const periodo = melhor + Math.max(-0.5, Math.min(0.5, ajuste));
-  return { f: sr / periodo, clareza: vMelhor, rms };
-}
-
-// ─── Leitura suavizada (em semitons MIDI) ────────────────────────────────────
-const ultimas: number[] = [];
-let suave = 0;
-let temLeitura = false;
-let saltos = 0;
-let ultimaValida = 0;
-
-function registrar(m: number, agora: number) {
-  if (agora - ultimaValida > 250) ultimas.length = 0;
-  ultimaValida = agora;
-  ultimas.push(m);
-  if (ultimas.length > 3) ultimas.shift();
-  const med = ultimas.slice().sort((x, y) => x - y)[Math.floor(ultimas.length / 2)];
-  if (!temLeitura) { suave = med; temLeitura = true; saltos = 0; return; }
-  if (Math.abs(med - suave) > 0.6) {
-    // Nota nova: confirma em 2 quadros para não piscar com o ataque da palheta.
-    if (++saltos >= 2) { suave = med; saltos = 0; ultimas.length = 0; ultimas.push(med); }
-    return;
-  }
-  saltos = 0;
-  suave += (med - suave) * 0.3;
+  if (!suav.tem) html(targetLine, textoAlvoParado());
 }
 
 // ─── Corda alvo ──────────────────────────────────────────────────────────────
-type Alvo = { idx: number; midi: number; oitava: boolean; tambem?: number };
 let alvoAtual: Alvo | null = null;
-function escolherAlvo(m: number): Alvo | null {
-  const t = afinacao();
-  if (travada >= 0) {
-    const base = noteToMidi(t.strings[travada]);
-    const k = Math.round((m - base) / 12);
-    return { idx: travada, midi: base + 12 * k, oitava: k !== 0 };
-  }
-  const cands: Alvo[] = [];
-  t.strings.forEach((s, i) => {
-    const base = noteToMidi(s);
-    cands.push({ idx: i, midi: base, oitava: false });
-    if (t.oitavas?.[i]) cands.push({ idx: i, midi: base + 12, oitava: true });
-  });
-  // Empate de nota (ex.: Lá3 é o 2º par e também a corda fina do 5º no
-  // Cebolão em Ré): prefere o par principal e avisa da outra corda.
-  const dist = (c: Alvo) => Math.abs(m - c.midi) + (c.oitava ? 0.01 : 0);
-  let melhor = cands[0];
-  for (const c of cands) if (dist(c) < dist(melhor)) melhor = c;
-  const gemea = cands.find((c) => c !== melhor && c.midi === melhor.midi);
-  if (gemea) melhor = { ...melhor, tambem: gemea.idx };
-  if (Math.abs(m - melhor.midi) > 2.6) return null;
-  // Histerese: não troca de corda por pouco (evita pular entre pares vizinhos).
-  if (alvoAtual && alvoAtual.midi !== melhor.midi && Math.abs(m - alvoAtual.midi) <= Math.abs(m - melhor.midi) + 0.35 && Math.abs(m - alvoAtual.midi) <= 2.6) {
-    return alvoAtual;
-  }
-  return melhor;
-}
 
 // ─── Visor ───────────────────────────────────────────────────────────────────
-
 let anguloAtual = 0, anguloAlvo = 0, anguloEscrito = '';
-function desenharAgulha() {
-  anguloAtual += (anguloAlvo - anguloAtual) * 0.35;
+function desenharAgulha(dt: number) {
+  anguloAtual += (anguloAlvo - anguloAtual) * (1 - Math.exp(-dt / 40));
   const a = anguloAtual.toFixed(1);
   if (a === anguloEscrito) return;
   anguloEscrito = a;
@@ -1095,24 +1097,24 @@ function setPill(c: number | null) {
   centsPill.className = `cents-pill cents-pill--${cls}`;
 }
 
-function setDica(c: number | null, afinado: boolean) {
-  let cls = 'hidden', html = '';
+function setDica(c: number | null, afinadoAgora: boolean) {
+  let cls = 'hidden', conteudo = '';
   if (c !== null) {
     const abs = Math.abs(c);
-    if (afinado) { cls = 'ok'; html = '✓ Afinado. Pode ir para a próxima corda.'; }
+    if (afinadoAgora) { cls = 'ok'; conteudo = '✓ Afinado! Próxima corda.'; }
     else if (abs > 5) {
       const leve = abs <= 20;
       cls = c < 0 ? (leve ? 'low' : 'red-low') : (leve ? 'high' : 'red-high');
-      html = c < 0
+      conteudo = c < 0
         ? `<span>↑</span> ${leve ? 'Quase: aperte de leve' : 'Grave: aperte a cravelha'}`
         : `<span>↓</span> ${leve ? 'Quase: afrouxe de leve' : 'Aguda: afrouxe a cravelha'}`;
     }
   }
-  const chave = cls + html;
+  const chave = cls + conteudo;
   if (chave === ultimaDica) return;
   ultimaDica = chave;
   directionHint.className = `direction-hint direction-hint--${cls}`;
-  directionHint.innerHTML = html;
+  directionHint.innerHTML = conteudo;
 }
 
 function setCor(cor: string) {
@@ -1122,7 +1124,7 @@ function setCor(cor: string) {
   needlePivot.setAttribute('fill', cor);
 }
 
-let afinadoDesde = 0, afinado = false;
+let afinadoDesde = 0, afinado = false, afinadoIdx = -1;
 function setInTune(on: boolean) {
   if (on === afinado) return;
   afinado = on;
@@ -1140,12 +1142,14 @@ function playTuneSound(ctx: AudioContext) {
     gain.gain.linearRampToValueAtTime(0.08, ctx.currentTime + 0.02);
     gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.4);
     osc.start(ctx.currentTime); osc.stop(ctx.currentTime + 0.4);
-    ignorarAte = performance.now() + 450;
+    ignorarAte = Math.max(ignorarAte, performance.now() + 450);
   } catch (_) {}
+  // Vibração curta onde existe (Android); no iPhone fica o bipe.
+  try { navigator.vibrate?.(30); } catch (_) {}
 }
 
 function resetDisplay() {
-  temLeitura = false; ultimas.length = 0; saltos = 0;
+  suav.limpar();
   texto(noteName, '–');
   ultimaCorNota = '';
   noteName.style.color = '';
@@ -1158,30 +1162,73 @@ function resetDisplay() {
   atualizarCards(-1, false, true);
 }
 
+// ─── Status e dicas de sinal ─────────────────────────────────────────────────
+const MSG_OUVINDO = 'Ouvindo. Toque uma corda de cada vez, perto do microfone.';
+function status(msg: string, erro = false) {
+  texto(micStatus, msg);
+  micStatus.classList.toggle('mic-status--erro', erro);
+}
+let semLeituraDesde = 0, rmsMaxSemLeitura = 0, dicaSinal = '';
+function avaliarSinal(rms: number, leu: boolean, agora: number) {
+  if (leu || !semLeituraDesde) { semLeituraDesde = agora; rmsMaxSemLeitura = 0; if (leu && dicaSinal) { dicaSinal = ''; status(MSG_OUVINDO); } return; }
+  rmsMaxSemLeitura = Math.max(rmsMaxSemLeitura, rms);
+  if (agora - semLeituraDesde < 6000) return;
+  const nova = rmsMaxSemLeitura < detector.portao
+    ? 'Não estou ouvindo nada. Aproxime o celular do instrumento e veja se o microfone não está tampado.'
+    : 'Ouço som, mas não uma nota clara. Toque uma corda solta por vez e deixe soar.';
+  if (nova !== dicaSinal) { dicaSinal = nova; status(nova); gtag(rmsMaxSemLeitura < detector.portao ? 'sinal_mudo' : 'sinal_confuso'); }
+  semLeituraDesde = agora; rmsMaxSemLeitura = 0;
+}
+
 // ─── Loop ────────────────────────────────────────────────────────────────────
+let ultimoQuadro = 0, ultimaAnalise = 0, suspensoDesde = 0, ultimoResume = 0;
+let primeiraLeitura = false, todasAvisado = false;
 function loop() {
   if (!analyser || !audioCtx) return;
   rafId = requestAnimationFrame(loop);
-  if (audioCtx.state === 'suspended') { audioCtx.resume().catch(() => {}); return; }
+  const agora = performance.now();
+  const dt = ultimoQuadro ? Math.min(100, agora - ultimoQuadro) : 16;
+  ultimoQuadro = agora;
+
+  if (audioCtx.state !== 'running') {
+    // iOS: ligação ou outro app de áudio deixa o contexto "interrupted".
+    if (!suspensoDesde) suspensoDesde = agora;
+    if (agora - ultimoResume > 1000) { ultimoResume = agora; audioCtx.resume().catch(() => {}); }
+    if (agora - suspensoDesde > 2000) status('O áudio foi pausado pelo aparelho. Toque no visor para continuar.', true);
+    return;
+  }
+  if (suspensoDesde) { suspensoDesde = 0; status(MSG_OUVINDO); }
+
+  // Telas de 90/120 Hz: a análise não precisa passar de ~60 por segundo.
+  if (agora - ultimaAnalise < 14) { desenharAgulha(dt); return; }
+  const dtA = Math.min(100, agora - ultimaAnalise);
+  ultimaAnalise = agora;
 
   analyser.getFloatTimeDomainData(buf);
-  const agora = performance.now();
-  const { f, clareza, rms } = detectar(audioCtx.sampleRate);
+  const { f, clareza, rms } = detector.detectar(buf, audioCtx.sampleRate);
   const nivel = `scaleX(${Math.min(1, Math.sqrt(rms / 0.08)).toFixed(2)})`;
   if (levelBar.style.transform !== nivel) levelBar.style.transform = nivel;
 
-  let ok = f > 50 && f < 1400 && agora > ignorarAte;
-  if (ok) {
-    const m = 69 + 12 * Math.log2(f / 440);
-    // Clareza média só vale se confirma a leitura atual (nota decaindo).
-    if (clareza < 0.8 && !(temLeitura && Math.abs(m - suave) < 0.3)) ok = false;
-    else registrar(m, agora);
+  const ouvindo = agora > ignorarAte;
+  if (ouvindo && ataque.registrar(rms, detector.portao, agora, dtA)) {
+    suav.novoAtaque();
+    afinadoDesde = 0;
   }
 
-  if (temLeitura && agora - ultimaValida < 120) {
+  let ok = ouvindo && f > detector.fMin && f < detector.fMax;
+  if (ok) {
+    const m = 69 + 12 * Math.log2(f / a4);
+    // Clareza média só vale se confirma a leitura atual (nota decaindo).
+    if (clareza < 0.8 && !(suav.tem && Math.abs(m - suav.valor) < 0.3)) ok = false;
+    else suav.registrar(m, agora);
+  }
+  if (ouvindo) avaliarSinal(rms, ok, agora);
+
+  if (suav.tem && agora - suav.ultimaEm() < 120) {
+    if (!primeiraLeitura) { primeiraLeitura = true; gtag('leitura'); }
     tunerDisplay.classList.remove('holding-state');
-    const m = suave;
-    const alvo = escolherAlvo(m);
+    const m = suav.valor;
+    const alvo = escolherAlvo(m, cordasMidi(), travada, alvoAtual);
     alvoAtual = alvo;
     const ref = alvo ? alvo.midi : Math.round(m);
     const c = (m - ref) * 100;
@@ -1194,16 +1241,34 @@ function loop() {
     texto(noteOctave, String(Math.floor(arred / 12) - 1));
     // Hz com uma casa muda todo quadro; 10 leituras por segundo bastam para o olho.
     if (agora - ultimaFreq > 100) { ultimaFreq = agora; texto(freqDisplay, `${midiToFreq(m).toFixed(1)} Hz`); }
+    let extra = '';
+    if (alvo && travada < 0) {
+      if (alvo.harmonico) extra = ' (uma oitava acima ou abaixo)';
+      else if (alvo.oitava) extra = ' (corda da oitava)';
+      if (alvo.tambem !== undefined) extra += `, serve também para a corda fina do ${nomeCorda(alvo.tambem)}`;
+    }
     html(targetLine, alvo
-      ? `<strong>${nomeCorda(alvo.idx)}</strong> · ${SOLFEJO[letra(t.strings[alvo.idx])]}${alvo.oitava && travada < 0 ? ' (corda da oitava)' : ''}${alvo.tambem !== undefined && travada < 0 ? `, serve também para a corda fina do ${nomeCorda(alvo.tambem)}` : ''}`
+      ? `<strong>${nomeCorda(alvo.idx)}</strong> · ${SOLFEJO[letra(t.strings[alvo.idx])]}${extra}`
       : 'Fora das cordas desta afinação. Toque no card da corda para travar nela.');
 
-    // Afinado com histerese: entra com ≤4¢ por 250 ms, sai acima de 7¢.
-    if (alvo && (afinado ? abs <= 7 : abs <= 4)) {
+    // Afinado com histerese: entra com ≤4¢ por 250 ms, sai acima de 7¢. Logo
+    // depois do ataque a corda soa aguda: esse trecho não conta.
+    const depoisDoAtaque = agora - ataque.ultimo > 200;
+    // Trocou de corda sem silêncio no meio: o "Afinado" anterior não vale.
+    if (afinado && alvo && alvo.idx !== afinadoIdx) { setInTune(false); afinadoDesde = 0; }
+    if (alvo && (afinado ? abs <= 7 : abs <= 4 && depoisDoAtaque)) {
       if (!afinadoDesde) afinadoDesde = agora;
       if (!afinado && agora - afinadoDesde > 250) {
         setInTune(true);
-        if (!feitas.has(alvo.idx)) { feitas.add(alvo.idx); playTuneSound(audioCtx); }
+        afinadoIdx = alvo.idx;
+        const nomeNota = SOLFEJO[letra(t.strings[alvo.idx])] ?? letra(t.strings[alvo.idx]);
+        texto(anuncio, `${nomeCorda(alvo.idx)}, ${nomeNota}, afinada`);
+        if (!feitas.has(alvo.idx)) {
+          feitas.add(alvo.idx);
+          playTuneSound(audioCtx);
+          if (feitas.size === 1) gtag('afinado');
+          if (feitas.size === t.strings.length && !todasAvisado) { todasAvisado = true; gtag('afinou_tudo'); }
+        }
       }
     } else {
       afinadoDesde = 0;
@@ -1218,72 +1283,112 @@ function loop() {
     setPill(alvo || abs < 50 ? c : null);
     setDica(alvo ? c : null, afinado);
     atualizarCards(alvo ? alvo.idx : -1, afinado);
-  } else if (temLeitura && agora - ultimaValida < 1500) {
+  } else if (suav.tem && agora - suav.ultimaEm() < 1500) {
     // Corda soltou: segura a última leitura (sem a agulha voltar ao centro e
     // fingir que está afinado).
     tunerDisplay.classList.add('holding-state');
-  } else if (temLeitura) {
+  } else if (suav.tem) {
     alvoAtual = null;
     afinadoDesde = 0;
     resetDisplay();
   }
-  desenharAgulha();
+  desenharAgulha(dt);
 }
 
 // ─── Microfone ───────────────────────────────────────────────────────────────
 async function manterTela() {
   try { wakeLock = await (navigator as any).wakeLock?.request('screen'); } catch (_) { wakeLock = null; }
 }
-document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && isListening && !wakeLock) manterTela();
-});
 
-micBtn.addEventListener('click', async () => {
-  if (isListening) { stopListening(); return; }
-  (window as any).gtag?.('event', 'tool_use', { ferramenta: 'afinador', acao: 'microfone', instrumento: instrument });
+const UA = navigator.userAgent;
+const IOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const ANDROID = /Android/.test(UA);
+// Navegador embutido de outro app (app do Google, Instagram, Facebook...).
+const DENTRO_DE_APP = /\bGSA\/|FBAN|FBAV|Instagram|Line\/|; wv\)|TikTok|musical_ly/.test(UA);
+
+function mensagemErro(err: any): string {
+  const nome = err?.name ?? '';
+  if (nome === 'NotAllowedError' || nome === 'PermissionDeniedError') {
+    if (DENTRO_DE_APP) return 'O microfone foi bloqueado dentro deste app. Abra a página no Chrome ou no Safari (menu ⋮ ou compartilhar, "Abrir no navegador").';
+    if (IOS) return 'Microfone bloqueado. Toque em "aA" na barra de endereço, Ajustes do site, Microfone: Permitir. Depois toque de novo aqui.';
+    if (ANDROID) return 'Microfone bloqueado. Toque no ícone ao lado do endereço, Permissões, Microfone: Permitir. Depois recarregue a página.';
+    return 'Microfone bloqueado. Clique no ícone ao lado do endereço, libere o microfone para este site e toque de novo.';
+  }
+  if (nome === 'NotFoundError' || nome === 'DevicesNotFoundError') return 'Nenhum microfone encontrado neste aparelho.';
+  if (nome === 'NotReadableError' || nome === 'TrackStartError' || nome === 'AbortError')
+    return 'O microfone está ocupado por outro app (ligação, gravador, vídeo). Feche o outro app e toque de novo.';
+  if (nome === 'SecurityError' || nome === 'TypeError')
+    return 'Este navegador não liberou o microfone. Abra a página no Chrome ou no Safari.';
+  return `Não deu para abrir o microfone: ${err?.message ?? 'erro desconhecido'}`;
+}
+
+async function abrirMicrofone(): Promise<MediaStream> {
+  const audio: MediaTrackConstraints = { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 };
   try {
-    micStatus.textContent = 'Pedindo acesso ao microfone…';
+    return await navigator.mediaDevices.getUserMedia({ audio });
+  } catch (err: any) {
+    if (err?.name === 'OverconstrainedError') return navigator.mediaDevices.getUserMedia({ audio: true });
+    throw err;
+  }
+}
+
+async function startListening(auto = false) {
+  if (isListening || iniciando) return;
+  iniciando = true;
+  if (!auto) gtag('microfone');
+  try {
+    if (!navigator.mediaDevices?.getUserMedia) throw Object.assign(new Error('sem getUserMedia'), { name: 'SecurityError' });
+    status('Pedindo acesso ao microfone…');
     try { if ((navigator as any).audioSession) (navigator as any).audioSession.type = 'play-and-record'; } catch (_) {}
-    micStream = await navigator.mediaDevices.getUserMedia({
-      audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 },
-    });
+    micStream = await abrirMicrofone();
     const Ctx = (window.AudioContext || (window as any).webkitAudioContext) as typeof AudioContext;
     audioCtx = new Ctx();
-    if (audioCtx.state === 'suspended') await audioCtx.resume();
+    if (audioCtx.state === 'suspended') await audioCtx.resume().catch(() => {});
     analyser = audioCtx.createAnalyser();
     analyser.fftSize = audioCtx.sampleRate > 50000 ? 8192 : 4096;
     analyser.smoothingTimeConstant = 0;
     audioCtx.createMediaStreamSource(micStream).connect(analyser);
     buf = new Float32Array(analyser.fftSize);
-    dec = new Float32Array(analyser.fftSize);
-    pisoRuido = 0.002;
+    detector = new Detector(analyser.fftSize);
+    micStream.getAudioTracks()[0]?.addEventListener('ended', () => {
+      if (!isListening) return;
+      stopListening();
+      status('O microfone foi desconectado. Toque em Ativar microfone de novo.', true);
+    });
 
     isListening = true;
     micBtn.classList.add('active');
+    tunerDisplay.classList.remove('tuner-display--parado');
     micLabel.textContent = 'Parar';
-    micStatus.textContent = 'Ouvindo. Toque uma corda de cada vez, perto do microfone.';
+    status(MSG_OUVINDO);
+    semLeituraDesde = 0; dicaSinal = ''; ultimoQuadro = 0; ultimaAnalise = 0; suspensoDesde = 0;
     resetDisplay();
     manterTela();
     loop();
   } catch (err: any) {
-    micStatus.textContent = err?.name === 'NotAllowedError'
-      ? 'Acesso ao microfone negado. Libere o microfone para este site nas configurações do navegador e toque de novo.'
-      : err?.name === 'NotFoundError'
-      ? 'Nenhum microfone encontrado neste aparelho.'
-      : `Não deu para abrir o microfone: ${err?.message ?? 'erro desconhecido'}`;
+    micStream?.getTracks().forEach((t) => t.stop());
+    micStream = null;
+    status(mensagemErro(err), true);
+    gtag(`erro_${err?.name || 'desconhecido'}`);
+  } finally {
+    iniciando = false;
   }
-});
+}
 
 function stopListening() {
   if (rafId) cancelAnimationFrame(rafId);
+  rafId = null;
+  try { refTocando?.stop(); } catch (_) {}
   micStream?.getTracks().forEach((t) => t.stop());
-  audioCtx?.close();
+  audioCtx?.close().catch(() => {});
   wakeLock?.release?.().catch(() => {}); wakeLock = null;
   audioCtx = null; analyser = null; micStream = null;
   isListening = false;
+  ignorarAte = 0;
   micBtn.classList.remove('active');
+  tunerDisplay.classList.add('tuner-display--parado');
   micLabel.textContent = 'Ativar microfone';
-  micStatus.textContent = '';
+  status('');
   levelBar.style.transform = 'scaleX(0)';
   anguloAtual = 0;
   anguloEscrito = '0.0';
@@ -1291,6 +1396,29 @@ function stopListening() {
   resetDisplay();
 }
 
+micBtn.addEventListener('click', () => { if (isListening) stopListening(); else startListening(); });
+
+// Visor parado liga o microfone; com o áudio pausado pelo sistema, retoma.
+tunerDisplay.addEventListener('click', () => {
+  if (!isListening) { startListening(); return; }
+  if (audioCtx && audioCtx.state !== 'running') audioCtx.resume().catch(() => {});
+});
+
+// Aba escondida: solta o microfone (o indicador de gravação some e poupa
+// bateria). Ao voltar, tenta religar; se o navegador exigir um toque, o visor
+// e o botão continuam ali.
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    if (isListening) { retomarAoVoltar = true; stopListening(); }
+  } else if (retomarAoVoltar) {
+    retomarAoVoltar = false;
+    startListening(true);
+  }
+});
+
+if (import.meta.env.DEV) (window as any).__afin = { ataque, suav, get detector() { return detector; }, get afinadoDesde() { return afinadoDesde; }, get ignorarAte() { return ignorarAte; } };
+
+renderA4();
 renderTunings();
 renderStrings();
 resetDisplay();
