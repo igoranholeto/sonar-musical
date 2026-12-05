@@ -1,7 +1,7 @@
 {
   "nome": "Capa simples Via Som para guitarra (nylon)",
   "meli": "https://meli.la/1YucFjF",
-  "preco": 52,
+  "preco": 51,
   "precoEm": "2026-12-05",
   "categoria": "acessorio",
   "historico": [
@@ -15,7 +15,7 @@
     },
     {
       "data": "2026-12-05",
-      "preco": 52
+      "preco": 51
     }
   ],
   "nota": 4.7,
@@ -53,6 +53,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
+    "antes": 64,
+    "off": 20,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/capa-de-guitarra-simples-via-som-nylon-com-alca-de-costas/p/MLB27414384"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Monitor JBL 104-BT (par, com Bluetooth)",
   "meli": "https://meli.la/2QY9BK9",
-  "preco": 1092,
+  "preco": 1065,
   "precoEm": "2026-12-05",
   "categoria": "estudio",
   "historico": [
@@ -35,7 +35,7 @@
     },
     {
       "data": "2026-12-05",
-      "preco": 1092
+      "preco": 1065
     }
   ],
   "nota": 4.7,
@@ -73,7 +73,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "10x R$ 109,20 sem juros",
+    "antes": 3399,
+    "off": 68,
+    "parcelas": "10x R$ 106,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/par-monitor-de-referencia-jbl-104-bt-bluetooth-60w-104bt/p/MLB24546369"
   },

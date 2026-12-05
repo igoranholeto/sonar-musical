@@ -1,7 +1,7 @@
 {
   "nome": "Capa bag AVS Extra Luxo para guitarra (acolchoada)",
   "meli": "https://meli.la/2Wmo8oS",
-  "preco": 188,
+  "preco": 180,
   "precoEm": "2026-12-05",
   "categoria": "acessorio",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-04",
       "preco": 188
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 180
     }
   ],
   "nota": 4.9,
@@ -54,8 +58,8 @@
     "status": "ativo",
     "desde": "2026-11-30",
     "antes": 211,
-    "off": 11,
-    "parcelas": "12x R$ 18,60",
+    "off": 14,
+    "parcelas": "12x R$ 17,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bag-capa-guitarra-avs-extra-luxo-tagima-giannini-acolchoada/up/MLBU3868940026"
   },
