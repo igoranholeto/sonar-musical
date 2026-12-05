@@ -1,8 +1,8 @@
 {
   "nome": "D'Addario EZ900 .010",
   "meli": "https://meli.la/2eKzWZy",
-  "preco": 56,
-  "precoEm": "2026-12-04",
+  "preco": 53,
+  "precoEm": "2026-12-05",
   "categoria": "cordas",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-11-30",
       "preco": 56
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 53
     }
   ],
   "imagem": "/images/produtos/daddario-ez900-010.webp",
@@ -32,7 +36,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 66,
-    "off": 15,
+    "off": 19,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-violao-aco-010-daddario-ez900-b-mizinha-extra/up/MLBU1472063865"
   },

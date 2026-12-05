@@ -1,8 +1,8 @@
 {
   "nome": "Audio-Technica ATH-M50x",
   "meli": "https://meli.la/1Fw8KnS",
-  "preco": 1399,
-  "precoEm": "2026-12-04",
+  "preco": 1099,
+  "precoEm": "2026-12-05",
   "categoria": "fone",
   "historico": [
     {
@@ -40,13 +40,17 @@
     {
       "data": "2026-12-04",
       "preco": 1399
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 1099
     }
   ],
   "imagemAlt": "Audio-Technica ATH-M50x",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 139,90 sem juros",
+    "parcelas": "12x R$ 106,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/audifonos-profesionales-dinamicos-ath-m50x-audiotechnica-color-black/p/MLB24560880"
   },

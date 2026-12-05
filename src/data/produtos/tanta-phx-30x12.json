@@ -1,8 +1,8 @@
 {
   "nome": "Tantã de mão PHX Samba Music 30 cm x 12\"",
   "meli": "https://meli.la/24pKicy",
-  "preco": 256,
-  "precoEm": "2026-12-04",
+  "preco": 259,
+  "precoEm": "2026-12-05",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 256
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 259
     }
   ],
   "imagemAlt": "Tantã de mão PHX Samba Music 30 cm x 12\"",
@@ -46,7 +50,7 @@
     "status": "ativo",
     "desde": "2026-11-21",
     "antes": 302,
-    "off": 15,
+    "off": 14,
     "pix": true,
     "cartao": 302,
     "parcelas": "6x R$ 50,25 sem juros",

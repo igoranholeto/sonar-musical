@@ -1,8 +1,8 @@
 {
   "nome": "Kokko KMF1",
   "meli": "https://meli.la/349EJ1o",
-  "preco": 336,
-  "precoEm": "2026-12-04",
+  "preco": 364,
+  "precoEm": "2026-12-05",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-04",
       "preco": 336
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 364
     }
   ],
   "imagemAlt": "Kokko KMF1",
@@ -55,8 +59,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 540,
-    "off": 37,
-    "parcelas": "12x R$ 32,87",
+    "off": 32,
+    "parcelas": "12x R$ 35,63",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-guitarra-kokko-kmf1-multiefeitos-59-efeitos-lcd-preto/p/MLB39387844"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Kokko KG-10 (Bluetooth)",
   "meli": "https://meli.la/1vZdghH",
-  "preco": 166,
-  "precoEm": "2026-12-04",
+  "preco": 180,
+  "precoEm": "2026-12-05",
   "categoria": "amplificador",
   "historico": [
     {
@@ -32,15 +32,19 @@
     {
       "data": "2026-12-02",
       "preco": 166
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 180
     }
   ],
   "imagemAlt": "Kokko KG-10 (Bluetooth)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 230,
-    "off": 27,
-    "pix": true,
+    "antes": 231,
+    "off": 22,
+    "parcelas": "12x R$ 17,84",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mini-amplificador-guitarra-bluetooth-kokko-kg-10-10w-portatil/p/MLB53276548"
   },

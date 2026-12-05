@@ -1,8 +1,8 @@
 {
   "nome": "Hercules DJControl Mix Ultra",
   "meli": "https://meli.la/1WjRNjq",
-  "preco": 1773,
-  "precoEm": "2026-12-04",
+  "preco": 1999,
+  "precoEm": "2026-12-05",
   "categoria": "controlador",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-04",
       "preco": 1773
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 1999
     }
   ],
   "nota": 5,
@@ -59,9 +63,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "antes": 2489,
-    "off": 28,
-    "parcelas": "10x R$ 177,32 sem juros",
+    "parcelas": "10x R$ 199,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controlador-bluetooth-hercules-djcontrol-mix-ultra-mobile-cor-branca/p/MLB54482118"
   }

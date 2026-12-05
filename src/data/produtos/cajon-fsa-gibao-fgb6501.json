@@ -1,8 +1,8 @@
 {
   "nome": "Cajón FSA Gibão FGB6501",
   "meli": "https://meli.la/1GJkGKb",
-  "preco": 919,
-  "precoEm": "2026-12-04",
+  "preco": 870,
+  "precoEm": "2026-12-05",
   "categoria": "percussao",
   "historico": [
     {
@@ -40,13 +40,19 @@
     {
       "data": "2026-12-03",
       "preco": 919
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 870
     }
   ],
   "imagemAlt": "Cajón FSA Gibão FGB6501",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "10x R$ 91,90 sem juros",
+    "antes": 1450,
+    "off": 40,
+    "parcelas": "10x R$ 87 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cajon-fsa-fgb6501-gibao-preto/p/MLB52058099"
   },
