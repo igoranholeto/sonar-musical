@@ -122,7 +122,7 @@ export function lastmodSerializer() {
     let date;
     if (secao === 'produto' && slug) date = dates.get(`src/data/produtos/${slug}.json`);
     else if (secao === 'black-friday') date = maisRecente(dates, categorias, slug);
-    else if (secao === 'presentes') date = maisRecenteDe(dates, presentes);
+    else if (secao === 'presentes') date = slug ? maisRecente(dates, categorias, slug) : maisRecenteDe(dates, presentes);
     else date = dates.get(sourceFor(pathname));
     if (date) item.lastmod = date;
     return item;

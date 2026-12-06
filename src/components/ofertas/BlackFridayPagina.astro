@@ -9,7 +9,8 @@ import BfPlacar from './BfPlacar.astro';
 import { ORG_ID, WEBSITE_ID, absUrl, breadcrumb, collectionPage } from '../../utils/schema';
 import { CSV_HISTORICO, CSV_RESUMO } from '../../utils/ofertas-csv';
 import { balancoBlackFriday, fraseBalanco } from '../../utils/ofertas-paginas';
-import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday } from '../../utils/temporada';
+import { emBlackFriday, proximaBlackFriday, temporadaPresentes, ultimaBlackFriday } from '../../utils/temporada';
+import { PRESENTE_POR_CATEGORIA } from '../../data/presentes-categorias';
 import {
   NOMES_CATEGORIA,
   ORDEM_CATEGORIAS,
@@ -57,6 +58,8 @@ const mostraBalanco = !!balanco && balanco.n >= 5;
 // Logo depois da Black Friday, as quedas dos últimos 7 dias repetem o balanço: a lista volta
 // quando a janela de 7 dias já não pega a semana da Black Friday.
 const mostraQuedas = quedas.length >= 3 && (!mostraBalanco || conferidoEm.valueOf() - ultimaBlackFriday.fim.valueOf() >= JANELA);
+// Nas datas comemorativas, a página da categoria aponta para a versão "de presente".
+const presente = categoria && temporadaPresentes.id !== 'ano' ? PRESENTE_POR_CATEGORIA.get(categoria) : undefined;
 const oQue = categoria ? NOMES_CATEGORIA[categoria].plural.toLowerCase() : 'produtos';
 
 const path = categoria ? `/black-friday/${categoria}/` : '/black-friday/';
@@ -160,6 +163,12 @@ const schema = [
         <a class="bf__estudo" href="/blog/black-friday-2026-instrumentos-desconto-real/">
           <strong>Levantamento:</strong> na Black Friday 2026, o desconto exibido nos anúncios tinha mediana de 23%; o real foi de 3,2%.
           <span>Ver o estudo e os dados →</span>
+        </a>
+      )}
+      {presente && (
+        <a class="bf__estudo bf__presente" href={`/presentes/${categoria}/`}>
+          <strong>Vai dar de presente{temporadaPresentes.ocasiao ? ` ${temporadaPresentes.ocasiao}` : ''}?</strong> Veja qual {presente.nome.charAt(0).toLowerCase() + presente.nome.slice(1)} dar para cada perfil de quem vai ganhar, com o preço de hoje e os cuidados para acertar.
+          <span>Ver {presente.nome.charAt(0).toLowerCase() + presente.nome.slice(1)} de presente →</span>
         </a>
       )}
       <p class="bf__data">
@@ -293,6 +302,8 @@ const schema = [
   .bf__estudo { display: block; margin: 1rem 0 0.5rem; padding: 0.85rem 1rem; border: 1px solid var(--color-brand); border-radius: 12px; color: var(--color-foreground); text-decoration: none; font-size: 15px; line-height: 1.5; }
   .bf__estudo span { display: block; margin-top: 0.2rem; color: var(--color-brand); font-weight: 700; }
   .bf__estudo:hover span { text-decoration: underline; }
+  .bf__presente { border-color: #16a34a; }
+  .bf__presente span { color: #16a34a; }
   .bf__data { font-size: 12px; color: var(--color-subtle); }
 
   .bf__aviso {

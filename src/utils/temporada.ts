@@ -86,6 +86,8 @@ export interface TemporadaPresente {
   destaque: string[];
   /** Nome curto para a home e a caixa dos posts ("Presentes de Natal"). */
   nome: string;
+  /** Complemento de "de presente" nas páginas por instrumento ("de Natal"); vazio fora das datas. */
+  ocasiao: string;
 }
 
 const diaBR = (ano: number, mes: number, dia: number) =>
@@ -111,6 +113,7 @@ function temporadaPresente(): TemporadaPresente {
       descricao: 'Presentes de Natal para músicos por instrumento, pessoa e orçamento',
       destaque: ['presente-de-natal-para-musico', 'amigo-secreto-musico', 'presente-de-natal-para-guitarrista'],
       nome: 'Presentes de Natal',
+      ocasiao: 'de Natal',
     };
   if (entre(diaBR(a, 5, 15), diaBR(a, 6, 12)))
     return {
@@ -122,6 +125,7 @@ function temporadaPresente(): TemporadaPresente {
       descricao: 'Presente de Dia dos Namorados para músico pelo que a pessoa toca',
       destaque: ['presente-para-namorado-musico', 'presente-para-musico'],
       nome: 'Presentes de Dia dos Namorados',
+      ocasiao: 'de Dia dos Namorados',
     };
   if (entre(diaBR(a, 7, 15), diaBR(a, 8, domingoPais)))
     return {
@@ -133,6 +137,7 @@ function temporadaPresente(): TemporadaPresente {
       descricao: 'Presente de Dia dos Pais para pai músico por instrumento e orçamento',
       destaque: ['presente-para-pai-musico', 'presente-para-quem-toca-violao'],
       nome: 'Presentes de Dia dos Pais',
+      ocasiao: 'de Dia dos Pais',
     };
   if (entre(diaBR(a, 9, 15), diaBR(a, 10, 12)))
     return {
@@ -144,6 +149,7 @@ function temporadaPresente(): TemporadaPresente {
       descricao: 'Presente de Dia das Crianças para quem gosta de música: primeiro instrumento e acessórios',
       destaque: ['instrumento-musical-para-crianca', 'melhor-teclado-infantil', 'melhor-violao-infantil'],
       nome: 'Presentes de Dia das Crianças',
+      ocasiao: 'de Dia das Crianças',
     };
   return {
     id: 'ano',
@@ -154,6 +160,7 @@ function temporadaPresente(): TemporadaPresente {
     descricao: 'Presentes para músicos por instrumento, pessoa e orçamento',
     destaque: ['presente-para-musico'],
     nome: 'Presentes para músicos',
+    ocasiao: '',
   };
 }
 

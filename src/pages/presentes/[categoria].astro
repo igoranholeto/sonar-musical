@@ -1,0 +1,399 @@
+---
+// /presentes/<categoria>/: o instrumento como presente. Não repete a vitrine de
+// /black-friday/<categoria>/ (que lista todos os produtos com filtros): aqui só entram
+// as escolhas por perfil de quem vai ganhar, um kit pronto com o preço somado, o preço de
+// hoje contra o da última Black Friday e os cuidados para acertar no presente.
+// Os acessórios para quem já toca ficam nos guias de presente do blog, linkados no fim.
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FAQ from '../../components/FAQ.astro';
+import OfertaCard from '../../components/ofertas/OfertaCard.astro';
+import { isPublished } from '../../utils/posts';
+import { carregarOfertas, fichaIndexavel, fmtData, fmtDataAno, reais, type Oferta } from '../../utils/ofertas';
+import { categoriasComPagina } from '../../utils/ofertas-paginas';
+import { absUrl, breadcrumb, collectionPage } from '../../utils/schema';
+import { HOJE, temporadaPresentes as t, ultimaBlackFriday } from '../../utils/temporada';
+import { PRESENTES_CATEGORIAS, PRESENTE_POR_CATEGORIA } from '../../data/presentes-categorias';
+
+export async function getStaticPaths() {
+  const todas = await carregarOfertas();
+  const comPagina = new Set(categoriasComPagina(todas));
+  return PRESENTES_CATEGORIAS.filter((p) => comPagina.has(p.cat)).map((p) => ({ params: { categoria: p.cat } }));
+}
+
+const { categoria } = Astro.params as { categoria: string };
+const pc = PRESENTE_POR_CATEGORIA.get(categoria)!;
+const todas = await carregarOfertas();
+const daCategoria = [...todas.values()].filter((o) => o.categoria === categoria);
+const ativos = daCategoria.filter((o) => o.status === 'ativo' && o.imagem);
+const conferidoEm = new Date(Math.max(...daCategoria.map((o) => o.precoEm.valueOf())));
+const ano = new Date(HOJE.valueOf() - 3 * 3600000).getUTCFullYear();
+const nomeMin = pc.nome.charAt(0).toLowerCase() + pc.nome.slice(1);
+// Concordância: guitarra e bateria são femininas.
+const g = pc.fem
+  ? { o: 'a', O: 'A', um: 'uma', os: 'as', Os: 'Outras', Dos: 'Das', s: 'a', ele: 'ela' }
+  : { o: 'o', O: 'O', um: 'um', os: 'os', Os: 'Outros', Dos: 'Dos', s: 'o', ele: 'ele' };
+const oc = t.ocasiao ? ` ${t.ocasiao}` : '';
+
+// ---------------------------------------------------------------------------------------
+// Escolhas por perfil de quem vai ganhar. O perfil vem dos guias que citam o produto
+// (guia de iniciante, infantil, profissional) e, na falta deles, do preço e da nota.
+const bemAvaliado = (o: Oferta) => (o.nota ?? 0) >= 4.5 && (o.avaliacoes ?? 0) >= 10;
+// Guia "até R$ X" só conta se o preço de hoje ainda cabe na faixa (com 10% de folga).
+const coerente = (o: Oferta, slug: string) => {
+  const m = slug.match(/-ate-(\d+)-reais/);
+  return !m || o.preco <= Number(m[1]) * 1.1;
+};
+// Guias de compra ("melhor-...") antes dos de técnica (acordes, como tocar), que também citam produtos.
+const citadoEm = (o: Oferta, re: RegExp) =>
+  o.posts
+    .filter((p) => re.test(p.slug) && coerente(o, p.slug))
+    .sort((a, b) => Number(b.slug.startsWith('melhor-')) - Number(a.slug.startsWith('melhor-')));
+const RE_INICIANTE = /iniciante|comecando|barat|-ate-\d{3}-reais/;
+const RE_CRIANCA = /infantil|crianca/;
+const RE_JA_TOCA = /profissional|intermediari|-ate-\d{4,}-reais/;
+const porAvaliacoes = (a: Oferta, b: Oferta) => (b.avaliacoes ?? 0) - (a.avaliacoes ?? 0);
+const precos = ativos.map((o) => o.preco).sort((a, b) => a - b);
+const tercil = (q: number) => precos[Math.min(precos.length - 1, Math.floor(precos.length * q))] ?? 0;
+const usados = new Set<string>();
+const escolher = (lista: Oferta[]) => {
+  const o = lista.find((x) => !usados.has(x.id));
+  if (o) usados.add(o.id);
+  return o;
+};
+
+interface Escolha {
+  perfil: string;
+  o: Oferta;
+  motivo: string;
+}
+const motivoGuia = (o: Oferta, re: RegExp, fallback: string) => {
+  const p = citadoEm(o, re)[0] ?? o.posts.find((x) => coerente(o, x.slug));
+  return p ? `Indicado no guia “${p.titulo}”${p.badge ? ` como ${p.badge.charAt(0).toLowerCase()}${p.badge.slice(1)}` : ''}.` : fallback;
+};
+const notaTxt = (o: Oferta) =>
+  o.nota && o.avaliacoes ? `Nota ${o.nota.toLocaleString('pt-BR')} em ${o.avaliacoes.toLocaleString('pt-BR')} avaliações no Mercado Livre.` : '';
+
+const escolhas: Escolha[] = [];
+{
+  const comeca = escolher(
+    ativos
+      .filter((o) => bemAvaliado(o) && citadoEm(o, RE_INICIANTE).length && !citadoEm(o, RE_CRIANCA).length)
+      .sort((a, b) => citadoEm(b, RE_INICIANTE).length - citadoEm(a, RE_INICIANTE).length || porAvaliacoes(a, b)),
+  ) ?? escolher(ativos.filter((o) => bemAvaliado(o) && o.preco <= tercil(0.5)).sort(porAvaliacoes));
+  if (comeca) escolhas.push({ perfil: 'Para quem vai começar', o: comeca, motivo: motivoGuia(comeca, RE_INICIANTE, notaTxt(comeca)) });
+
+  const crianca = escolher(ativos.filter((o) => citadoEm(o, RE_CRIANCA).length && (o.nota ?? 0) >= 4.3).sort(porAvaliacoes));
+  if (crianca) escolhas.push({ perfil: 'Para criança', o: crianca, motivo: motivoGuia(crianca, RE_CRIANCA, notaTxt(crianca)) });
+
+  const jaToca =
+    escolher(ativos.filter((o) => bemAvaliado(o) && citadoEm(o, RE_JA_TOCA).length && o.preco >= tercil(0.5)).sort(porAvaliacoes)) ??
+    escolher(ativos.filter((o) => bemAvaliado(o) && o.preco >= tercil(0.66)).sort(porAvaliacoes));
+  if (jaToca) escolhas.push({ perfil: 'Para quem já toca', o: jaToca, motivo: motivoGuia(jaToca, RE_JA_TOCA, notaTxt(jaToca)) });
+
+  const barato = escolher(ativos.filter((o) => (o.nota ?? 0) >= 4.5 && (o.avaliacoes ?? 0) >= 20).sort((a, b) => a.preco - b.preco));
+  if (barato) escolhas.push({ perfil: 'O mais em conta bem avaliado', o: barato, motivo: notaTxt(barato) });
+}
+
+// ---------------------------------------------------------------------------------------
+// Kit pronto: o instrumento de quem vai começar + os acessórios do kit, com o total.
+const baseKit = escolhas[0]?.o;
+const itensKit = (pc.kit ?? []).map((id) => todas.get(id)).filter((o): o is Oferta => !!o && o.status === 'ativo');
+const mostraKit = !!baseKit && itensKit.length >= 2;
+const totalKit = mostraKit ? baseKit!.preco + itensKit.reduce((s, o) => s + o.preco, 0) : 0;
+
+// ---------------------------------------------------------------------------------------
+// Hoje x sexta da última Black Friday (só nas semanas seguintes, enquanto a comparação ajuda).
+const DIA = 86400000;
+const isoDia = (d: Date) => d.toISOString().slice(0, 10);
+const precoNoDia = (o: Oferta, dia: string) => {
+  let p: number | undefined;
+  for (const h of o.historico) if (isoDia(h.data) <= dia) p = h.preco;
+  return p;
+};
+const bf = ultimaBlackFriday;
+const comparaBf = HOJE.valueOf() - bf.fim.valueOf() <= 45 * DIA;
+const vsBf = comparaBf
+  ? ativos.flatMap((o) => {
+      const naBf = precoNoDia(o, bf.sextaIso);
+      return naBf ? [{ o, naBf, pct: Math.round(((o.preco - naBf) / naBf) * 100) }] : [];
+    })
+  : [];
+const maisBaratos = vsBf.filter((x) => x.pct <= -2).sort((a, b) => a.pct - b.pct);
+const maisCaros = vsBf.filter((x) => x.pct >= 2);
+const iguais = vsBf.length - maisBaratos.length - maisCaros.length;
+const mostraBf = vsBf.length >= 5;
+const qtd = (n: number) => (n === 0 ? (pc.fem ? 'nenhuma está' : 'nenhum está') : n === 1 ? '1 está' : `${n} estão`);
+const fraseBf = mostraBf
+  ? `${g.Dos} ${vsBf.length} ${pc.plural} que já acompanhávamos na sexta da Black Friday (${fmtData(new Date(`${bf.sextaIso}T12:00:00Z`))}), ${qtd(maisBaratos.length)} hoje pelo menos 2% mais barat${g.s}s do que naquele dia, ${qtd(maisCaros.length)} mais car${g.s}s e ${qtd(iguais)} praticamente no mesmo preço.`
+  : '';
+
+// ---------------------------------------------------------------------------------------
+// Mais bem avaliados (sem repetir as escolhas), até completar 8 cards no total.
+const outros = ativos.filter((o) => !usados.has(o.id) && bemAvaliado(o)).sort(porAvaliacoes).slice(0, Math.max(0, 8 - escolhas.length));
+
+// Guias do blog para quem já toca (acessórios) e para escolher o modelo.
+const posts = await getCollection('blog', isPublished);
+const titulos = new Map(posts.map((p) => [p.id, p.data.title]));
+const guias = pc.guias.filter((s) => titulos.has(s)).map((s) => ({ slug: s, titulo: titulos.get(s)! }));
+const outrasPaginas = PRESENTES_CATEGORIAS.filter((p) => p.cat !== categoria && categoriasComPagina(todas).includes(p.cat));
+
+// Dias até o Natal (só na temporada de Natal; a página é reconstruída todo dia).
+const natal = new Date(`${ano}-12-25T00:00:00-03:00`);
+const diasNatal = t.id === 'natal' ? Math.ceil((natal.valueOf() - HOJE.valueOf()) / DIA) : 0;
+
+// ---------------------------------------------------------------------------------------
+const opcoesTitulo = [
+  `${pc.nome} de Presente${oc}${oc ? ` ${ano}` : ''}: Qual Dar e Preço de Hoje`,
+  `${pc.nome} de Presente${oc}${oc ? ` ${ano}` : ''}: Preço de Hoje`,
+  `${pc.nome} de Presente${oc}`,
+];
+const titulo = opcoesTitulo.find((x) => x.length <= 70) ?? opcoesTitulo.at(-1)!;
+const h1 = `${pc.nome} de presente${oc}: qual dar e o preço de hoje`;
+const pluralCap = pc.plural.charAt(0).toUpperCase() + pc.plural.slice(1);
+const opcoesDesc = [
+  `${pluralCap} para dar de presente${oc}: a escolha para quem vai começar${escolhas.some((e) => e.perfil === 'Para criança') ? ', para criança' : ''} e para quem já toca${mostraKit ? ', kit pronto com preço somado' : ', os cuidados para acertar'} e preço de hoje.`,
+  `${pluralCap} para dar de presente${oc}: escolhas por perfil${mostraKit ? ', kit pronto com preço somado' : ''} e preço de hoje no Mercado Livre.`,
+];
+const descricao = opcoesDesc.find((x) => x.length <= 160) ?? opcoesDesc.at(-1)!;
+const intro = `Vai dar ${g.um} ${nomeMin} de presente para ${pc.quem}? Separamos a escolha para cada perfil de quem vai ganhar${mostraKit ? ', um kit pronto com o preço somado' : ''} e os cuidados para acertar, com o preço de hoje no Mercado Livre. As escolhas saem dos nossos guias e das avaliações dos compradores, sem teste próprio dos produtos.`;
+
+const lista = (itens: string[]) => (itens.length <= 1 ? itens.join('') : `${itens.slice(0, -1).join(', ')} e ${itens.at(-1)}`);
+const faq = [
+  escolhas[0] && {
+    question: `Qual ${nomeMin} dar de presente para quem está começando?`,
+    answer: `Na checagem de ${fmtDataAno(conferidoEm)}, a nossa escolha era ${escolhas[0].o.nome}, por ${reais(escolhas[0].o.preco)} no Mercado Livre. ${escolhas[0].motivo} Antes de comprar, veja os cuidados desta página: ${lista(pc.dicas.map((d) => d.titulo.toLowerCase()))}.`,
+  },
+  escolhas.find((e) => e.perfil.startsWith('O mais em conta')) && {
+    question: `Qual ${g.o} ${nomeMin} mais barat${g.s} e bem avaliad${g.s} para presente?`,
+    answer: (() => {
+      const e = escolhas.find((x) => x.perfil.startsWith('O mais em conta'))!;
+      return `Entre ${g.os} ${pc.plural} com nota 4,5 ou mais e pelo menos 20 avaliações, ${g.o} mais barat${g.s} era ${e.o.nome}, por ${reais(e.o.preco)}. ${e.motivo}`;
+    })(),
+  },
+  mostraKit && {
+    question: `Quanto custa dar ${g.um} ${nomeMin} de presente com os acessórios?`,
+    answer: `O kit desta página (${baseKit!.nome} com ${lista(itensKit.map((o) => o.nome))}) somava ${reais(totalKit)} no Mercado Livre em ${fmtDataAno(conferidoEm)}, com os produtos comprados separadamente.`,
+  },
+  mostraBf && {
+    question: `${g.O} ${nomeMin} está mais barat${g.s} agora ou na Black Friday?`,
+    answer: `${fraseBf} O histórico de preço de cada produto fica na ficha dele, e o alerta de preço avisa por e-mail quando baixar.`,
+  },
+  {
+    question: t.id === 'natal' ? 'O presente chega antes do Natal?' : 'O presente chega a tempo?',
+    answer:
+      'Depende do vendedor e do seu CEP. O Mercado Livre mostra a data prevista de entrega no anúncio depois que você informa o CEP: confira antes de fechar a compra e, para instrumento, compre com folga.',
+  },
+  {
+    question: `Dá para trocar ${g.o} ${nomeMin} se a pessoa não gostar?`,
+    answer:
+      'Em compra pela internet, quem comprou tem 7 dias a partir do recebimento para desistir (direito de arrependimento do artigo 49 do Código de Defesa do Consumidor). Troca depois desse prazo depende da política do vendedor. Por isso, para instrumento, vale combinar o modelo com quem vai ganhar.',
+  },
+].filter(Boolean) as { question: string; answer: string }[];
+
+const path = `/presentes/${categoria}/`;
+const migalhas = [
+  { name: 'Início', path: '/' },
+  { name: 'Presentes para músicos', path: '/presentes/' },
+  { name: pc.nome, path },
+];
+const destaqueImg = escolhas[0]?.o.imagem;
+const schema = [
+  collectionPage({
+    path,
+    name: h1,
+    description: descricao,
+    items: [...escolhas.map((e) => e.o), ...outros].filter(fichaIndexavel).map((o) => ({ name: o.nome, path: `/produto/${o.id}/` })),
+    extra: {
+      about: [{ '@type': 'Thing', name: `${pc.nome} de presente` }],
+      dateModified: conferidoEm.toISOString(),
+      isPartOf: [{ '@id': `${absUrl('/presentes/')}#webpage` }],
+      ...(destaqueImg ? { primaryImageOfPage: { '@type': 'ImageObject', url: absUrl(destaqueImg) } } : {}),
+    },
+  }),
+  breadcrumb(migalhas),
+];
+---
+
+<BaseLayout title={titulo} description={descricao} schema={schema} image={destaqueImg}>
+  <div class="pc">
+    <nav class="pc__migalhas" aria-label="Você está em">
+      <a href="/">Início</a><span aria-hidden="true">/</span><a href="/presentes/">Presentes para músicos</a><span aria-hidden="true">/</span><span>{pc.nome}</span>
+    </nav>
+
+    <header class="pc__topo">
+      <p class="pc__sobre">{t.nome}{diasNatal > 0 && ` · faltam ${diasNatal} dias para o Natal`}</p>
+      <h1>{h1}</h1>
+      <p class="pc__intro">{intro}</p>
+      <p class="pc__data">Preços conferidos no Mercado Livre em {fmtDataAno(conferidoEm)}.</p>
+    </header>
+
+    {escolhas.length > 0 && (
+      <section class="pc__secao" aria-labelledby="perfil">
+        <h2 id="perfil">Qual {nomeMin} dar, por perfil de quem vai ganhar</h2>
+        <div class="pc__tabela-wrap">
+          <table class="pc__tabela">
+            <thead>
+              <tr><th scope="col">Para quem</th><th scope="col">Escolha</th><th scope="col">Preço hoje</th><th scope="col">Por quê</th></tr>
+            </thead>
+            <tbody>
+              {escolhas.map((e) => (
+                <tr>
+                  <th scope="row">{e.perfil}</th>
+                  <td><a href={`/produto/${e.o.id}/`}>{e.o.nome}</a></td>
+                  <td class="pc__preco">{reais(e.o.preco)}</td>
+                  <td>{e.motivo}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div class="pc__grade">
+          {escolhas.map((e, i) => <OfertaCard oferta={e.o} prioridade={i < 2} bloco="presentes" />)}
+        </div>
+      </section>
+    )}
+
+    {mostraKit && (
+      <section class="pc__secao pc__kit" aria-labelledby="kit">
+        <h2 id="kit">Kit pronto para dar de presente: {reais(totalKit)} no total</h2>
+        <p class="pc__nota">
+          {g.O} {nomeMin} para quem vai começar e o que {g.ele} precisa para tocar desde o primeiro dia, comprados separadamente
+          no Mercado Livre. Preços de {fmtDataAno(conferidoEm)}.
+        </p>
+        <ol class="pc__kit-lista">
+          {[baseKit!, ...itensKit].map((o, i) => (
+            <li>
+              <span class="pc__kit-n" aria-hidden="true">{i + 1}</span>
+              <a href={`/produto/${o.id}/`} class="pc__kit-nome">{o.nome}</a>
+              <span class="pc__kit-preco">{reais(o.preco)}</span>
+              <a class="pc__kit-btn" href={o.meli} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={o.nome} data-bloco="presentes-kit" data-valor={o.valorClique}>Ver no ML</a>
+            </li>
+          ))}
+          <li class="pc__kit-total"><span>Total</span><strong>{reais(totalKit)}</strong></li>
+        </ol>
+      </section>
+    )}
+
+    <section class="pc__secao" aria-labelledby="cuidados">
+      <h2 id="cuidados">3 cuidados antes de dar {g.um} {nomeMin} de presente</h2>
+      <ol class="pc__dicas">
+        {pc.dicas.map((d) => (
+          <li><strong>{d.titulo}.</strong> {d.texto}</li>
+        ))}
+      </ol>
+    </section>
+
+    {mostraBf && (
+      <section class="pc__secao" aria-labelledby="vs-bf">
+        <h2 id="vs-bf">Hoje ou na Black Friday: quando {g.o} {nomeMin} estava mais barat{g.s}?</h2>
+        <p class="pc__nota">{fraseBf}</p>
+        {maisBaratos.length > 0 && (
+          <ul class="pc__bf">
+            {maisBaratos.slice(0, 5).map((x) => (
+              <li>
+                <a href={`/produto/${x.o.id}/`}>{x.o.nome}</a>
+                <span>{reais(x.naBf)} na Black Friday, {reais(x.o.preco)} hoje ({x.pct}%)</span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    )}
+
+    {outros.length > 0 && (
+      <section class="pc__secao" aria-labelledby="avaliados">
+        <h2 id="avaliados">{g.Os} {pc.plural} bem avaliad{g.s}s para presente</h2>
+        <div class="pc__grade">
+          {outros.map((o) => <OfertaCard oferta={o} bloco="presentes" />)}
+        </div>
+        <p class="pc__todos">
+          <a href={`/black-friday/${categoria}/`}>Ver {g.os} {daCategoria.length} {pc.plural} que acompanhamos, com filtros e histórico de preço</a>
+        </p>
+      </section>
+    )}
+
+    {guias.length > 0 && (
+      <section class="pc__secao" aria-labelledby="guias">
+        <h2 id="guias">Guias para escolher (e presentes para quem já tem {g.um} {nomeMin})</h2>
+        <ul class="pc__guias">
+          {guias.map((g) => (
+            <li><a href={`/blog/${g.slug}/`}>{g.titulo}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <nav class="pc__secao" aria-labelledby="outros-inst">
+      <h2 id="outros-inst">Outros instrumentos para dar de presente</h2>
+      <ul class="pc__chips">
+        {outrasPaginas.map((p) => (
+          <li><a href={`/presentes/${p.cat}/`}>{p.nome}</a></li>
+        ))}
+        <li><a href="/presentes/">Todas as ideias de presente</a></li>
+      </ul>
+    </nav>
+
+    <p class="pc__nota">
+      Os botões levam ao Mercado Livre por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão, sem custo
+      extra para você. Preço, estoque, frete e prazo de entrega podem mudar; o que vale é o que aparece no anúncio.
+    </p>
+
+    <FAQ items={faq} />
+  </div>
+</BaseLayout>
+
+<style>
+  .pc { max-width: 1180px; margin: 0 auto; padding: 20px 16px 64px; }
+  .pc__migalhas { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--color-subtle); }
+  .pc__migalhas a { color: var(--color-muted); text-decoration: none; }
+  .pc__migalhas a:hover { color: var(--color-brand); }
+  .pc__topo { margin: 18px 0 24px; }
+  .pc__sobre { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-brand); }
+  .pc__topo h1 { margin: 8px 0 10px; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.08; font-weight: 900; letter-spacing: -0.02em; max-width: 24ch; }
+  .pc__intro { max-width: 70ch; color: var(--color-muted); font-size: 16px; line-height: 1.6; }
+  .pc__data { margin-top: 8px; font-size: 12px; color: var(--color-subtle); }
+  .pc__secao { margin: 32px 0; }
+  .pc__secao h2 { font-size: 20px; font-weight: 800; margin-bottom: 12px; scroll-margin-top: 84px; }
+  .pc__nota { max-width: 72ch; margin: 0 0 12px; font-size: 14px; line-height: 1.6; color: var(--color-muted); }
+
+  .pc__tabela-wrap { overflow-x: auto; margin-bottom: 16px; border: 1px solid var(--color-border); border-radius: 12px; }
+  .pc__tabela { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+  .pc__tabela th, .pc__tabela td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+  .pc__tabela tbody tr:last-child > * { border-bottom: 0; }
+  .pc__tabela thead th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-subtle); }
+  .pc__tabela tbody th { font-weight: 800; white-space: nowrap; }
+  .pc__tabela a { color: var(--color-foreground); font-weight: 700; }
+  .pc__tabela a:hover { color: var(--color-brand); }
+  .pc__preco { font-weight: 800; white-space: nowrap; }
+  @media (max-width: 640px) { .pc__tabela td:last-child, .pc__tabela thead th:last-child { display: none; } }
+
+  .pc__grade { display: grid; gap: 14px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 900px) { .pc__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
+
+  .pc__kit-lista { display: flex; flex-direction: column; gap: 0; max-width: 760px; padding: 0; list-style: none; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-card); }
+  .pc__kit-lista li { display: grid; grid-template-columns: 28px 1fr auto auto; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--color-border); }
+  .pc__kit-lista li:last-child { border-bottom: 0; }
+  .pc__kit-n { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 999px; background: var(--color-brand-fill); color: #fff; font-size: 12px; font-weight: 800; }
+  .pc__kit-nome { color: var(--color-foreground); font-size: 14px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+  .pc__kit-nome:hover { color: var(--color-brand); }
+  .pc__kit-preco { font-weight: 800; white-space: nowrap; }
+  .pc__kit-btn { padding: 6px 12px; border-radius: 999px; background: var(--color-brand-fill); color: #fff; font-size: 13px; font-weight: 800; text-decoration: none; white-space: nowrap; }
+  .pc__kit-total { grid-template-columns: 1fr auto !important; font-size: 16px; }
+  .pc__kit-total strong { font-size: 18px; }
+  @media (max-width: 520px) { .pc__kit-lista li { grid-template-columns: 24px 1fr auto; } .pc__kit-btn { grid-column: 2 / -1; justify-self: start; } }
+
+  .pc__dicas { max-width: 72ch; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.6; }
+  .pc__bf { max-width: 760px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .pc__bf li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 8px 12px; border: 1px solid var(--color-border); border-radius: 10px; font-size: 14px; }
+  .pc__bf a { color: var(--color-foreground); font-weight: 700; }
+  .pc__bf span { color: var(--color-muted); }
+  .pc__todos { margin-top: 14px; }
+  .pc__todos a { font-weight: 800; color: var(--color-brand); }
+  .pc__guias { display: flex; flex-direction: column; gap: 6px; padding-left: 1.2rem; }
+  .pc__guias a { color: var(--color-foreground); }
+  .pc__guias a:hover { color: var(--color-brand); }
+  .pc__chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .pc__chips a { display: inline-block; padding: 6px 14px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-foreground); font-size: 14px; text-decoration: none; }
+  .pc__chips a:hover { border-color: var(--color-brand); }
+</style>

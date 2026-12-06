@@ -7,6 +7,7 @@ import { getCollection } from 'astro:content';
 import { isPublished } from '../../utils/posts';
 import { GRUPOS_PRESENTE, RE_PRESENTE } from '../../data/presentes';
 import { temporadaPresentes as t } from '../../utils/temporada';
+import { PRESENTES_CATEGORIAS } from '../../data/presentes-categorias';
 
 interface Props {
   variante?: 'post' | 'home';
@@ -31,6 +32,9 @@ const irmaos = [...new Set([...t.destaque, ...(grupoDoPost?.itens.map((i) => i.s
   .slice(0, 3);
 
 // Seção da home: todos os guias do mapa, pelo rótulo curto.
+// Páginas do instrumento como presente que citam este guia (ex.: violão para o guia de quem toca violão).
+const instrumentoDoPost = PRESENTES_CATEGORIAS.filter((p) => slug && p.guias.includes(slug)).slice(0, 2);
+
 const chips = GRUPOS_PRESENTE.flatMap((g) => g.itens).filter((i) => publicados.has(i.slug));
 const tituloHome = t.h1.split(':')[0];
 ---
@@ -46,6 +50,7 @@ const tituloHome = t.h1.split(':')[0];
       {irmaos.map((s) => (
         <li><a href={`/blog/${s}/`}>{titulo.get(s)}</a></li>
       ))}
+      {instrumentoDoPost.map((p) => (<li><a href={`/presentes/${p.cat}/`}>{p.nome} de presente: qual dar e o preço de hoje</a></li>))}
       <li><a href="/presentes/">Todas as ideias de presente para músicos</a></li>
     </ul>
   </aside>

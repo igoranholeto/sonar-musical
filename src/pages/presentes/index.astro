@@ -13,6 +13,7 @@ import { categoriasComPagina } from '../../utils/ofertas-paginas';
 import { absUrl, breadcrumb, collectionPage } from '../../utils/schema';
 import { cardImg } from '../../utils/image';
 import { GRUPOS_PRESENTE, RE_PRESENTE } from '../../data/presentes';
+import { PRESENTES_CATEGORIAS } from '../../data/presentes-categorias';
 import { temporadaPresentes as t } from '../../utils/temporada';
 
 type Post = CollectionEntry<'blog'>;
@@ -121,6 +122,8 @@ const FAIXAS = [
   { valor: '500-', rotulo: 'Acima de R$ 500' },
 ];
 const tile = (p: Post) => cardImg(p.data.image);
+const comPaginaCat = new Set(categoriasComPagina(todas));
+const instrumentos = PRESENTES_CATEGORIAS.filter((p) => comPaginaCat.has(p.cat));
 
 // Campeões no topo: quem chega para comprar vê produto já na primeira tela, e os guias (que
 // fazem a página ranquear e passam força para os posts) vêm logo depois. Os mais avaliados
@@ -177,6 +180,16 @@ for (const banda of BANDAS_CAMPEOES) {
         <p class="pr__faixas">
           <span>Ver por preço:</span>
           {FAIXAS.map((f) => <a href={`?preco=${f.valor}#produtos`}>{f.rotulo}</a>)}
+        </p>
+      </section>
+    )}
+
+    {instrumentos.length > 0 && (
+      <section class="pr__secao" aria-labelledby="instrumentos">
+        <h2 id="instrumentos">Vai dar um instrumento de presente?</h2>
+        <p class="pr__nota">Qual dar para cada perfil (quem vai começar, criança, quem já toca), com o preço de hoje, os cuidados para acertar e, para os principais instrumentos, um kit pronto com o preço somado.</p>
+        <p class="pr__faixas">
+          {instrumentos.map((p) => <a href={`/presentes/${p.cat}/`}>{p.nome}</a>)}
         </p>
       </section>
     )}

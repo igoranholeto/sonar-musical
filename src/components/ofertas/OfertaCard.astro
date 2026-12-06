@@ -7,11 +7,13 @@ import { fmtData, reais, type Oferta } from '../../utils/ofertas';
 interface Props {
   oferta: Oferta;
   alternativa?: Oferta;
+  /** Nome do bloco no evento affiliate_click (padrão: black-friday). */
+  bloco?: string;
   /** Primeiros cards da página: imagem sem lazy-load. */
   prioridade?: boolean;
 }
 
-const { oferta: o, alternativa: alt, prioridade = false } = Astro.props;
+const { oferta: o, alternativa: alt, prioridade = false, bloco = 'black-friday' } = Astro.props;
 const href = `/produto/${o.id}/`;
 const disponivel = o.status === 'ativo';
 const rotuloStatus = o.status === 'pausado' ? 'Esgotado' : 'Anúncio encerrado';
@@ -104,7 +106,7 @@ const mais = (...k: string[]) => (vantagem && k.includes(vantagem) ? '' : 'of__m
           target="_blank"
           rel="noopener noreferrer sponsored nofollow"
           data-produto={o.nome}
-          data-bloco="black-friday"
+          data-bloco={bloco}
           data-valor={o.valorClique}
         >
           Ver no Mercado Livre
