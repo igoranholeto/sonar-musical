@@ -336,6 +336,9 @@ const MAP = {
   'melhor-guitarra-ate-10000-reais': { kicker: 'GUITARRA · GUIA 2026', l1: 'GUITARRA', l2: 'ATÉ R$ 10.000', q: 'Fender Stratocaster guitar body', prefer: /stratocaster|les paul|guitar body|strat/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|festival|crowd|playing|player|guitarist|bass|amp|surfboard/i },
   // Lote 2026-12-05
   'melhor-zabumba': { kicker: 'PERCUSSÃO · GUIA 2026', l1: 'ZABUMBA', l2: 'QUAL COMPRAR', q: 'Zabumba do Boi de Guimarães', prefer: /A Zabumba do Boi/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|festival|crowd|playing|player|drum kit|drumset/i },
+  // Lote 2026-12-06
+  'melhor-berimbau': { kicker: 'PERCUSSÃO · GUIA 2026', l1: 'BERIMBAU', l2: 'QUAL COMPRAR', q: 'Berimbau 2010 4331674127', prefer: /Berimbau 2010/i, avoid: /logo|stamp|painting|museum/i },
+  'melhor-triangulo': { kicker: 'PERCUSSÃO · FORRÓ', l1: 'TRIÂNGULO', l2: 'QUAL COMPRAR', q: 'Triangle 001', prefer: /Triangle 001/i, avoid: /logo|stamp|painting|museum|church|kirche/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

@@ -2880,4 +2880,18 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/162061312",
   },
+  {
+    descricao: "Berimbau 2010 - 4331674127  (post: melhor-berimbau)",
+    autor: "Jean Marconi from Brasil",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/45428317",
+  },
+  {
+    descricao: "Triangle 001 (post: melhor-triangulo)",
+    autor: "Autor desconhecido",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/4077892",
+  },
 ];
