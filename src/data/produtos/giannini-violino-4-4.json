@@ -1,22 +1,28 @@
 {
   "nome": "Giannini Violino Acústico 4/4",
-  "meli": "https://meli.la/1jZ9wxz",
-  "preco": 513,
-  "precoEm": "2026-12-04",
+  "meli": "https://meli.la/2mY3Nab",
+  "preco": 759,
+  "precoEm": "2026-12-05",
   "categoria": "violino",
   "historico": [
     {
       "data": "2026-11-10",
       "preco": 513
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 759
     }
   ],
   "nota": 4.8,
-  "avaliacoes": 72,
+  "avaliacoes": 82,
   "imagemAlt": "Giannini Violino Acústico 4/4",
   "imagem": "/images/produtos/giannini-violino-4-4.webp",
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-04",
+    "status": "ativo",
+    "desde": "2026-12-05",
+    "parcelas": "10x R$ 75,90 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-giannini-acustico-44-natural-verniz-brilhante-com-estojo/p/MLB51859191"
   },
   "ficha": [

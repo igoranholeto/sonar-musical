@@ -1,7 +1,7 @@
 {
   "nome": "Atabaque O Acústico ATQ100 de 1 m com suporte",
   "meli": "https://meli.la/24sgWsT",
-  "preco": 1205,
+  "preco": 1205.9,
   "precoEm": "2026-12-05",
   "categoria": "percussao",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-04",
       "preco": 1205
+    },
+    {
+      "data": "2026-12-05",
+      "preco": 1205.9
     }
   ],
   "nota": 5,
