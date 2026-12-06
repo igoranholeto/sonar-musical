@@ -2873,4 +2873,11 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by/2.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/39987161",
   },
+  {
+    descricao: "02. Bumba meu Boi de Zabumba Sotaque de Guimarães no Mourão- Durante ao Ritual de Matança Ensaio Retratos de Pai Francisco, fotografias de Tairo Lisboa) (post: melhor-zabumba)",
+    autor: "EXUBERANTES",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/162061312",
+  },
 ];

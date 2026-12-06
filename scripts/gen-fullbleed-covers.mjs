@@ -334,6 +334,8 @@ const MAP = {
   'melhor-pedaleira-ate-500-reais': { kicker: 'PEDAIS · 2026', l1: 'PEDALEIRA', l2: 'ATÉ R$ 500', q: 'guitar effects pedal board', prefer: /pedal|effect|multi/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|festival|crowd|car|bicycle|piano|organ|sewing/i },
   'melhor-amplificador-de-guitarra-ate-3000-reais': { kicker: 'AMPLIFICADORES · 2026', l1: 'AMPLIFICADOR', l2: 'ATÉ R$ 3.000', q: 'guitar amplifier combo stage', prefer: /amp|combo|amplifier/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|festival|crowd|bass|car|stereo|hifi|radio/i },
   'melhor-guitarra-ate-10000-reais': { kicker: 'GUITARRA · GUIA 2026', l1: 'GUITARRA', l2: 'ATÉ R$ 10.000', q: 'Fender Stratocaster guitar body', prefer: /stratocaster|les paul|guitar body|strat/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|festival|crowd|playing|player|guitarist|bass|amp|surfboard/i },
+  // Lote 2026-12-05
+  'melhor-zabumba': { kicker: 'PERCUSSÃO · GUIA 2026', l1: 'ZABUMBA', l2: 'QUAL COMPRAR', q: 'Zabumba do Boi de Guimarães', prefer: /A Zabumba do Boi/i, avoid: /logo|person|people|man|woman|girl|boy|band|concert|painting|stamp|museum|festival|crowd|playing|player|drum kit|drumset/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).
