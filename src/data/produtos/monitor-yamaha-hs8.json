@@ -1,8 +1,8 @@
 {
   "nome": "Monitor Yamaha HS8",
   "meli": "https://meli.la/2Buu8ui",
-  "preco": 2849,
-  "precoEm": "2026-12-05",
+  "preco": 2999,
+  "precoEm": "2026-12-06",
   "categoria": "estudio",
   "historico": [
     {
@@ -36,15 +36,19 @@
     {
       "data": "2026-12-05",
       "preco": 2849
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 2999
     }
   ],
   "imagemAlt": "Monitor Yamaha HS8",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 4089,
-    "off": 30,
-    "parcelas": "12x R$ 273,93",
+    "antes": 4099,
+    "off": 26,
+    "parcelas": "10x R$ 299,99 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/yamaha-hs-hs8-monitor-de-referencia-para-estudio-cor-preto/p/MLB22641288"
   },

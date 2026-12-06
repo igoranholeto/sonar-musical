@@ -1,8 +1,8 @@
 {
   "nome": "Meteoro Space Junior 35GS",
   "meli": "https://meli.la/2RqXrTp",
-  "preco": 478,
-  "precoEm": "2026-12-05",
+  "preco": 489,
+  "precoEm": "2026-12-06",
   "categoria": "amplificador",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-05",
       "preco": 478
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 489
     }
   ],
   "imagem": "/images/produtos/meteoro-space-junior-35gs.webp",
@@ -48,7 +52,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 563,
-    "off": 15,
+    "off": 13,
     "pix": true,
     "cartao": 563,
     "parcelas": "10x R$ 56,26 sem juros",

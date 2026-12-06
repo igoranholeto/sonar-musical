@@ -1,8 +1,8 @@
 {
   "nome": "Escaleta Hohner Superforce 37",
   "meli": "https://meli.la/13XJBEE",
-  "preco": 927,
-  "precoEm": "2026-12-05",
+  "preco": 992,
+  "precoEm": "2026-12-06",
   "categoria": "sopro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-05",
       "preco": 927
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 992
     }
   ],
   "nota": 4.7,
@@ -41,7 +45,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "parcelas": "10x R$ 92,70 sem juros",
+    "antes": 1102,
+    "off": 9,
+    "parcelas": "10x R$ 99,22 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/escaleta-hohner-melodica-superforce-37-black-piano/p/MLB25161249"
   },

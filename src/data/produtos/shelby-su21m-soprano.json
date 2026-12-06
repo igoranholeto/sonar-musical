@@ -1,8 +1,8 @@
 {
   "nome": "Shelby SU21M Soprano",
   "meli": "https://meli.la/1wRrT5M",
-  "preco": 230,
-  "precoEm": "2026-12-05",
+  "preco": 219,
+  "precoEm": "2026-12-06",
   "categoria": "ukulele",
   "historico": [
     {
@@ -36,13 +36,19 @@
     {
       "data": "2026-12-05",
       "preco": 230
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 219
     }
   ],
   "imagemAlt": "Shelby SU21M Soprano",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 22,76",
+    "antes": 230,
+    "off": 4,
+    "parcelas": "12x R$ 21,64",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-shelby-soprano-su21m-natural-fosco-by-eagle-cor-marrom/p/MLB27975348"
   },

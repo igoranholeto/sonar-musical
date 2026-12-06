@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de sustain Yamaha FC5",
   "meli": "https://meli.la/2UHmWab",
-  "preco": 203,
-  "precoEm": "2026-12-05",
+  "preco": 295,
+  "precoEm": "2026-12-06",
   "categoria": "acessorio",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-05",
       "preco": 203
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 295
     }
   ],
   "nota": 4.9,
@@ -53,9 +57,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 267,
-    "off": 24,
-    "parcelas": "12x R$ 20,12",
+    "parcelas": "6x R$ 49,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-sustain-para-teclado-yamaha-fc5/p/MLB42804651"
   },

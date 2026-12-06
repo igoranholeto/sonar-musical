@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Cube Baby Bass",
   "meli": "https://meli.la/2dyHCzh",
-  "preco": 171,
-  "precoEm": "2026-12-05",
+  "preco": 180,
+  "precoEm": "2026-12-06",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-05",
       "preco": 171
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 180
     }
   ],
   "imagemAlt": "M-Vave Cube Baby Bass",
@@ -95,8 +99,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 210,
-    "off": 18,
-    "pix": true,
+    "off": 14,
+    "parcelas": "12x R$ 17,82",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-m-vave-cube-baby-bass-multi-efeitos-azul-para-baixo-eletrico/p/MLB19553722"
   },
