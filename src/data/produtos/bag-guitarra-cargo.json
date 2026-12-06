@@ -1,7 +1,7 @@
 {
   "nome": "Capa bag DPaF acolchoada com 2 bolsos cargo",
   "meli": "https://meli.la/2mR5ZNE",
-  "preco": 194,
+  "preco": 178,
   "precoEm": "2026-12-06",
   "categoria": "acessorio",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-03",
       "preco": 194
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 178
     }
   ],
   "nota": 5,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-11-30",
     "antes": 227,
-    "off": 14,
-    "parcelas": "12x R$ 19,20",
+    "off": 21,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/capa-bag-guitarra-acolchoada-luxo-2-bolso-cargo-marrom/up/MLBU3360618160"
   },

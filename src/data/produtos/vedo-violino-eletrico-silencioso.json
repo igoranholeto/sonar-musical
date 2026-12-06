@@ -1,7 +1,7 @@
 {
   "nome": "Kit violino elétrico silencioso Vedo 4/4",
   "meli": "https://meli.la/2yvwVSs",
-  "preco": 676,
+  "preco": 661,
   "precoEm": "2026-12-06",
   "categoria": "violino",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-05",
       "preco": 676
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 661
     }
   ],
   "nota": 4,
@@ -54,7 +58,7 @@
     "status": "ativo",
     "desde": "2026-11-26",
     "antes": 998,
-    "off": 32,
+    "off": 33,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-de-violino-eletrico-silencioso-vedo-para-iniciantes/up/MLBU4936457039"

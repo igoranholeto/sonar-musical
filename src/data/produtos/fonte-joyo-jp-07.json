@@ -1,7 +1,7 @@
 {
   "nome": "Fonte isolada Joyo JP-07 (8 saídas + 3 tomadas)",
   "meli": "https://meli.la/31SAHcS",
-  "preco": 1419,
+  "preco": 1372,
   "precoEm": "2026-12-06",
   "categoria": "acessorio",
   "ficha": [
@@ -34,8 +34,8 @@
     "status": "ativo",
     "desde": "2026-11-26",
     "antes": 1494,
-    "off": 5,
-    "parcelas": "12x R$ 137,84",
+    "off": 8,
+    "parcelas": "12x R$ 133,28",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fonte-isolada-joyo-power-supply-7-para-9-pedais-com-saidas-usb-e-voltagens/p/MLB41444849"
   },
@@ -47,6 +47,10 @@
     {
       "data": "2026-11-30",
       "preco": 1419
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 1372
     }
   ],
   "imagem": "/images/produtos/fonte-joyo-jp-07.webp",

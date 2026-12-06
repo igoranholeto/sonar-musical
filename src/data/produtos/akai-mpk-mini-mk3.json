@@ -1,7 +1,7 @@
 {
   "nome": "Akai MPK Mini MK3",
   "meli": "https://meli.la/16Gd8oe",
-  "preco": 502,
+  "preco": 531,
   "precoEm": "2026-12-06",
   "categoria": "controlador",
   "historico": [
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-05",
       "preco": 502
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 531
     }
   ],
   "imagemAlt": "Akai MPK Mini MK3",
@@ -79,7 +83,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 750,
-    "off": 33,
+    "off": 29,
     "pix": true,
     "cartao": 577,
     "parcelas": "10x R$ 57,74 sem juros",

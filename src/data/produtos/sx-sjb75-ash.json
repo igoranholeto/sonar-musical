@@ -1,7 +1,7 @@
 {
   "nome": "Baixo SX SJB75 Ash (4 cordas)",
   "meli": "https://meli.la/1sReN4x",
-  "preco": 2023,
+  "preco": 2045,
   "precoEm": "2026-12-06",
   "categoria": "baixo",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-03",
       "preco": 2023
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 2045
     }
   ],
   "nota": 4.3,
@@ -62,7 +66,7 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 2499,
-    "off": 19,
+    "off": 18,
     "pix": true,
     "cartao": 2199,
     "parcelas": "10x R$ 219,91 sem juros",

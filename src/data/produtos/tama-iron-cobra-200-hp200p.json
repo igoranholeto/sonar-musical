@@ -1,7 +1,7 @@
 {
   "nome": "Pedal de Bumbo Tama Iron Cobra 200 (HP200P)",
   "meli": "https://meli.la/1gJjBie",
-  "preco": 816,
+  "preco": 812,
   "precoEm": "2026-12-06",
   "categoria": "acessorio",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-05",
       "preco": 816
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 812
     }
   ],
   "imagem": "/images/produtos/tama-iron-cobra-200-hp200p.webp",
@@ -53,7 +57,7 @@
     "desde": "2026-11-16",
     "antes": 859,
     "off": 5,
-    "parcelas": "10x R$ 81,59 sem juros",
+    "parcelas": "10x R$ 81,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-tama-iron-cobra-hp200p-single/p/MLB34261804"
   }

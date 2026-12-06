@@ -1,7 +1,7 @@
 {
   "nome": "Behringer UMC22",
   "meli": "https://meli.la/1KmfpdD",
-  "preco": 432,
+  "preco": 500,
   "precoEm": "2026-12-06",
   "categoria": "interface",
   "historico": [
@@ -44,13 +44,19 @@
     {
       "data": "2026-12-05",
       "preco": 432
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 500
     }
   ],
   "imagemAlt": "Behringer UMC22",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 41,77",
+    "antes": 950,
+    "off": 47,
+    "parcelas": "12x R$ 48,35",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-behringer-u-phoria-umc22-midas-usb/p/MLB21805119"
   },

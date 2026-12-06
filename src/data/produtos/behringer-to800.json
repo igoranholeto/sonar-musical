@@ -1,7 +1,7 @@
 {
   "nome": "Behringer TO800 Vintage Tube Overdrive",
   "meli": "https://meli.la/1YNzAFR",
-  "preco": 296,
+  "preco": 302,
   "precoEm": "2026-12-06",
   "categoria": "pedal",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-04",
       "preco": 296
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 302
     }
   ],
   "imagem": "/images/produtos/behringer-to800.webp",
@@ -23,9 +27,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "antes": 356,
-    "off": 17,
-    "parcelas": "12x R$ 28,92",
+    "parcelas": "6x R$ 50,26 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-behringer-to800-guita-vintage-tube-overdrive/p/MLB24425006"
   },

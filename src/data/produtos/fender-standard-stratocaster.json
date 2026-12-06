@@ -1,7 +1,7 @@
 {
   "nome": "Fender Standard Stratocaster",
   "meli": "https://meli.la/2uopBty",
-  "preco": 5325,
+  "preco": 5741,
   "precoEm": "2026-12-06",
   "categoria": "guitarra",
   "historico": [
@@ -84,15 +84,17 @@
     {
       "data": "2026-12-05",
       "preco": 5325
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 5741
     }
   ],
   "imagemAlt": "Fender Standard Stratocaster",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 8000,
-    "off": 33,
-    "parcelas": "10x R$ 532,53 sem juros",
+    "parcelas": "10x R$ 574,14 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-fender-stratocaster-standard-sunburst-de-6-cordas/p/MLB47079290"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Ibanez AZES40 (HSS)",
   "meli": "https://meli.la/1vKhkKj",
-  "preco": 3274,
+  "preco": 3446,
   "precoEm": "2026-12-06",
   "categoria": "guitarra",
   "historico": [
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-05",
       "preco": 3274
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 3446
     }
   ],
   "imagemAlt": "Ibanez AZES40 (HSS)",
@@ -67,9 +71,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 4308,
-    "off": 24,
-    "pix": true,
-    "cartao": 3446,
+    "off": 20,
     "parcelas": "10x R$ 344,65 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-ibanez-azes-hss-de-6-cordas-purist-blue/p/MLB24133372"
