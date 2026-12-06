@@ -1,7 +1,7 @@
 {
   "nome": "Memphis AC-39 Nylon",
   "meli": "https://meli.la/2R7MGku",
-  "preco": 473,
+  "preco": 509,
   "precoEm": "2026-12-06",
   "categoria": "violao",
   "historico": [
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-03",
       "preco": 473
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 509
     }
   ],
   "nota": 4.7,
@@ -61,9 +65,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-18",
-    "antes": 624,
+    "antes": 672,
     "off": 24,
-    "parcelas": "12x R$ 45,73",
+    "parcelas": "10x R$ 50,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-memphis-ac-39-classico-6-cordas-nylon-rosa-verniz-brilhante/p/MLB16103534"
   },

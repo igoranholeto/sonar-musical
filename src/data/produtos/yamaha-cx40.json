@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha CX40 (nylon eletroacústico)",
   "meli": "https://meli.la/2cwQGU4",
-  "preco": 1029,
+  "preco": 1039,
   "precoEm": "2026-12-06",
   "categoria": "violao",
   "historico": [
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-04",
       "preco": 1029
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 1039
     }
   ],
   "nota": 4.8,
@@ -81,7 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 102,90 sem juros",
+    "parcelas": "10x R$ 104 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-yamaha-cx40-para-destros-natural-pau-rosa/p/MLB16046655"
   },

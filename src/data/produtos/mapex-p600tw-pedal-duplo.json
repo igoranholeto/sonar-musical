@@ -1,7 +1,7 @@
 {
   "nome": "Pedal Duplo de Bumbo Mapex Mars P600TW",
   "meli": "https://meli.la/2TuCCsM",
-  "preco": 1404,
+  "preco": 1343,
   "precoEm": "2026-12-06",
   "categoria": "acessorio",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-04",
       "preco": 1404
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 1343
     }
   ],
   "imagem": "/images/produtos/mapex-p600tw-pedal-duplo.webp",
@@ -71,9 +75,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
-    "antes": 1809,
-    "off": 22,
-    "parcelas": "12x R$ 136,30",
+    "antes": 1747,
+    "off": 23,
+    "parcelas": "10x R$ 134,36 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-bumbo-duplo-mapex-p600tw-mars-corrente-dupla/p/MLB36683349"
   }
