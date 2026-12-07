@@ -1,8 +1,8 @@
 {
   "nome": "Valeton GP-200LT",
   "meli": "https://meli.la/1Q9MB2D",
-  "preco": 1537,
-  "precoEm": "2026-12-06",
+  "preco": 1599,
+  "precoEm": "2026-12-07",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-03",
       "preco": 1537
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 1599
     }
   ],
   "imagem": "/images/produtos/valeton-gp-200lt.webp",
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 147,73",
+    "parcelas": "12x R$ 153,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-valeton-gp-200lt-multi-efeitos-usb-c-portatil-preta-240-efeitos/p/MLB54207131"
   },

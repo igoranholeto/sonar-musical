@@ -1,8 +1,8 @@
 {
   "nome": "Elixir Optiweb 10–46",
   "meli": "https://meli.la/1Xh7s6X",
-  "preco": 137,
-  "precoEm": "2026-12-06",
+  "preco": 135,
+  "precoEm": "2026-12-07",
   "categoria": "cordas",
   "imagem": "/images/produtos/elixir-optiweb-10-46.webp",
   "imagemAlt": "Elixir Optiweb 10–46",
@@ -86,12 +86,18 @@
     {
       "data": "2026-12-06",
       "preco": 137
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 135
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
-    "parcelas": "4x R$ 34,25 sem juros",
+    "antes": 199,
+    "off": 31,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-guitarra-elixir-cordas-010-light-optiweb/p/MLB21350709"
   },

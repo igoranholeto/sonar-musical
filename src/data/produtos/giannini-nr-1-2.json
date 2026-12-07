@@ -1,8 +1,8 @@
 {
   "nome": "Giannini NR 1/2",
   "meli": "https://meli.la/1e38Ga4",
-  "preco": 389,
-  "precoEm": "2026-12-06",
+  "preco": 650,
+  "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-28",
       "preco": 389
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 650
     }
   ],
   "imagem": "/images/produtos/giannini-nr-1-2.webp",
@@ -35,9 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 650,
-    "off": 40,
-    "parcelas": "12x R$ 38,05",
+    "parcelas": "10x R$ 64,99 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-30-nylon-giannini-start-nr-n-natural/up/MLBU5296486099"
   },

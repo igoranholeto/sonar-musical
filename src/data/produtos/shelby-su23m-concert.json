@@ -1,8 +1,8 @@
 {
   "nome": "Shelby SU23M Concert",
   "meli": "https://meli.la/2NEMgJj",
-  "preco": 212,
-  "precoEm": "2026-12-06",
+  "preco": 246,
+  "precoEm": "2026-12-07",
   "categoria": "ukulele",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-05",
       "preco": 212
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 246
     }
   ],
   "imagem": "/images/produtos/shelby-su23m-concert.webp",
@@ -69,9 +73,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 236,
-    "off": 10,
-    "pix": true,
+    "antes": 259,
+    "off": 5,
+    "parcelas": "12x R$ 24,36",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-shelby-su23m-concert-cor-marrom/p/MLB27938267"
   },

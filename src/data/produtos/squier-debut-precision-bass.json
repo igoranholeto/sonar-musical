@@ -1,8 +1,8 @@
 {
   "nome": "Squier Debut Precision Bass",
   "meli": "https://meli.la/2MydWZD",
-  "preco": 1626,
-  "precoEm": "2026-12-06",
+  "preco": 1454,
+  "precoEm": "2026-12-07",
   "categoria": "baixo",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-02",
       "preco": 1626
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 1454
     }
   ],
   "nota": 4.9,
@@ -45,7 +49,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 162,60 sem juros",
+    "antes": 1973,
+    "off": 26,
+    "parcelas": "12x R$ 141,24",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-fender-squier-debut-precision-bass-lrl-wpg-03/p/MLB37919974"
   },

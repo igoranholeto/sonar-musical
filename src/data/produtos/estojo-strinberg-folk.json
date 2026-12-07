@@ -1,8 +1,8 @@
 {
   "nome": "Estojo rígido Strinberg (folk)",
   "meli": "https://meli.la/17KtCN3",
-  "preco": 700,
-  "precoEm": "2026-12-06",
+  "preco": 649,
+  "precoEm": "2026-12-07",
   "categoria": "acessorio",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-06",
       "preco": 700
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 649
     }
   ],
   "nota": 5,
@@ -69,7 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 69,97 sem juros",
+    "parcelas": "12x R$ 62,76",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/estojo-rigido-strinberg-aveludado-para-violao-folk-takamine-gd30-gd71-gd93/p/MLB27557014"
   },

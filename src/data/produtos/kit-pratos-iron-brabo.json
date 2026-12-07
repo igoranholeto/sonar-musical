@@ -1,8 +1,8 @@
 {
   "nome": "Kit de pratos Iron Brabo Cymbals 14/16/18/20 (aço dourado, com bag)",
   "meli": "https://meli.la/2weExjH",
-  "preco": 727,
-  "precoEm": "2026-12-06",
+  "preco": 684,
+  "precoEm": "2026-12-07",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 727
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 684
     }
   ],
   "nota": 4.8,
@@ -45,7 +49,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "parcelas": "10x R$ 72,70 sem juros",
+    "antes": 727,
+    "off": 5,
+    "parcelas": "10x R$ 68,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-de-pratos-p-bateria-iron-brabo-cymbals-aco-dourado-bag/up/MLBU4229113543"
   },

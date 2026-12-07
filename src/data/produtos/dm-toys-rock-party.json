@@ -1,8 +1,8 @@
 {
   "nome": "Bateria infantil DM Toys Rock Party",
   "meli": "https://meli.la/1QcvZqE",
-  "preco": 178,
-  "precoEm": "2026-12-06",
+  "preco": 165,
+  "precoEm": "2026-12-07",
   "categoria": "bateria",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-06",
       "preco": 178
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 165
     }
   ],
   "nota": 4.1,
@@ -57,8 +61,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 193,
-    "off": 8,
+    "antes": 300,
+    "off": 45,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-infantil-instrumento-musical-rock-party-dm-toys-azul-dmt6066az/p/MLB23553462"

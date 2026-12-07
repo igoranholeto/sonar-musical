@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Elemental Delay",
   "meli": "https://meli.la/1a6gmzC",
-  "preco": 149,
-  "precoEm": "2026-12-06",
+  "preco": 168,
+  "precoEm": "2026-12-07",
   "categoria": "pedal",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-06",
       "preco": 149
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 168
     }
   ],
   "imagem": "/images/produtos/m-vave-elemental-delay.webp",
@@ -36,7 +40,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 200,
-    "off": 25,
+    "off": 16,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-delay-m-vave-elemental-9-tipos-true-bypass-violeta-escuro/p/MLB51448738"
   },

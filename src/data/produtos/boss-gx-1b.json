@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Boss GX-1B (baixo, Bluetooth)",
   "meli": "https://meli.la/1Pcwp5Q",
-  "preco": 2562,
-  "precoEm": "2026-12-06",
+  "preco": 2361,
+  "precoEm": "2026-12-07",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-06",
       "preco": 2562
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 2361
     }
   ],
   "nota": 4.8,
@@ -61,7 +65,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "12x R$ 246,29",
+    "antes": 2998,
+    "off": 21,
+    "parcelas": "10x R$ 236,10 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-boss-digital-gx-1b-multi-efeitos-para-baixo-com-bluetooth/p/MLB65589698"
   },

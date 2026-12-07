@@ -1,8 +1,8 @@
 {
   "nome": "Casio Casiotone CT-S200",
   "meli": "https://meli.la/27grj6r",
-  "preco": 674,
-  "precoEm": "2026-12-06",
+  "preco": 594,
+  "precoEm": "2026-12-07",
   "categoria": "teclado",
   "historico": [
     {
@@ -60,13 +60,19 @@
     {
       "data": "2026-12-03",
       "preco": 674
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 594
     }
   ],
   "imagemAlt": "Casio Casiotone CT-S200",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "10x R$ 67,40 sem juros",
+    "antes": 1099,
+    "off": 45,
+    "parcelas": "10x R$ 59,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-casio-casiotone-ct-s200-61-teclas-vermelho/p/MLB16107364"
   },

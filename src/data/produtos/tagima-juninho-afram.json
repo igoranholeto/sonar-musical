@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Juninho Afram",
   "meli": "https://meli.la/1GbbMc9",
-  "preco": 1099,
-  "precoEm": "2026-12-06",
+  "preco": 834,
+  "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-06",
       "preco": 1099
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 834
     }
   ],
   "imagem": "/images/produtos/tagima-juninho-afram.webp",
@@ -95,9 +99,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1990,
-    "off": 44,
-    "parcelas": "10x R$ 109,90 sem juros",
+    "antes": 1199,
+    "off": 30,
+    "pix": true,
+    "cartao": 948,
+    "parcelas": "10x R$ 94,79 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-tagima-juninho-afram-fosco-folk-cutaway-eq-acustica-aco/p/MLB44281318"
   },

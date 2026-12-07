@@ -1,8 +1,8 @@
 {
   "nome": "Cavaquinho Giannini Start CS-14 EP",
   "meli": "https://meli.la/18jKQST",
-  "preco": 432,
-  "precoEm": "2026-12-06",
+  "preco": 401,
+  "precoEm": "2026-12-07",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -60,17 +60,21 @@
     {
       "data": "2026-12-06",
       "preco": 432
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 401
     }
   ],
   "imagemAlt": "Cavaquinho Giannini Start CS-14 EP",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 470,
-    "off": 8,
+    "antes": 699,
+    "off": 42,
     "pix": true,
-    "cartao": 470,
-    "parcelas": "9x R$ 52,20 sem juros",
+    "cartao": 451,
+    "parcelas": "9x R$ 50,12 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-giannini-eletrico-start-cs-14-ep-black/p/MLB24776613"
   },

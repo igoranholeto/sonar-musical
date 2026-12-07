@@ -1,8 +1,8 @@
 {
   "nome": "Takamine GD30CE-12",
   "meli": "https://meli.la/2uErbs5",
-  "preco": 4374,
-  "precoEm": "2026-12-06",
+  "preco": 4604,
+  "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-06",
       "preco": 4374
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 4604
     }
   ],
   "nota": 4.9,
@@ -81,7 +85,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 437,40 sem juros",
+    "antes": 5107,
+    "off": 9,
+    "parcelas": "10x R$ 460,49 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-takamine-gd30ce-12-cordas-natural-tp4td/p/MLB41812927"
   },

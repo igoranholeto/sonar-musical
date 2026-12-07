@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Performance GD-1 EQ",
   "meli": "https://meli.la/2kjJ4qk",
-  "preco": 617,
-  "precoEm": "2026-12-06",
+  "preco": 629,
+  "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-04",
       "preco": 617
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 629
     }
   ],
   "imagem": "/images/produtos/giannini-performance-gd-1-eq.webp",
@@ -67,11 +71,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 849,
-    "off": 27,
+    "antes": 896,
+    "off": 29,
     "pix": true,
-    "cartao": 649,
-    "parcelas": "10x R$ 64,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-giannini-performance-gd-1-eq-tipo-folk-6-cordas-aco/p/MLB15234376"
   },

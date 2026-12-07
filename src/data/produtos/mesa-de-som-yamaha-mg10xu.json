@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som Yamaha MG10XU",
   "meli": "https://meli.la/1SgZLSH",
-  "preco": 1726,
-  "precoEm": "2026-12-06",
+  "preco": 1619,
+  "precoEm": "2026-12-07",
   "categoria": "estudio",
   "historico": [
     {
@@ -68,15 +68,21 @@
     {
       "data": "2026-12-06",
       "preco": 1726
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 1619
     }
   ],
   "imagemAlt": "Mesa de som Yamaha MG10XU",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 2496,
-    "off": 30,
-    "parcelas": "10x R$ 172,63 sem juros",
+    "antes": 1978,
+    "off": 18,
+    "pix": true,
+    "cartao": 1760,
+    "parcelas": "10x R$ 176,04 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-yamaha-mg10xu-10-canais-usb-com-efeitos/p/MLB15954993"
   },
