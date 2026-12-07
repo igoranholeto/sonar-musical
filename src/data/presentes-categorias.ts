@@ -246,7 +246,7 @@ export const PRESENTES_CATEGORIAS: PresenteCategoria[] = [
     nome: 'Instrumento de Percussão',
     plural: 'instrumentos de percussão',
     quem: 'quem gosta de ritmo',
-    guias: ['melhor-cajon', 'melhor-kalimba', 'presente-para-musico'],
+    guias: ['melhor-cajon', 'melhor-kalimba', 'melhor-xilofone-infantil', 'presente-para-musico'],
     dicas: [
       {
         titulo: 'Cajón para tocar em casa',

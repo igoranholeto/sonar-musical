@@ -2894,4 +2894,11 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/4077892",
   },
+  {
+    descricao: "Toy xylophone (post: melhor-xilofone-infantil)",
+    autor: "Frédérique Voisin-Demery from Grenoble, France",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/44882481",
+  },
 ];
