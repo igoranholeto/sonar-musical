@@ -53,8 +53,9 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-08",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/escola-moderna-do-cavaquinho-cazes-henrique-irmaos-vitale-capa-mole/p/MLB19408227"
   }
 }

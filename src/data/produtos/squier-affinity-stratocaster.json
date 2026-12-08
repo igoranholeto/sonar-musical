@@ -1,7 +1,7 @@
 {
   "nome": "Squier Affinity Stratocaster",
   "meli": "https://meli.la/1ReKSCc",
-  "preco": 2237,
+  "preco": 2279,
   "precoEm": "2026-12-08",
   "categoria": "guitarra",
   "historico": [
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-07",
       "preco": 2237
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 2279
     }
   ],
   "imagem": "/images/produtos/squier-affinity-stratocaster.webp",
@@ -95,7 +99,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "parcelas": "12x R$ 215,01",
+    "parcelas": "12x R$ 219,12",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-affinity-series-stratocaster-de-choupo-lake-placid-blue-brilhante-com-diapasao-de-bordo/p/MLB18905279"
   },
