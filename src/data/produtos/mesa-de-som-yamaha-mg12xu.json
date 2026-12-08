@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som Yamaha MG12XU",
   "meli": "https://meli.la/1FkHGyW",
-  "preco": 2520,
-  "precoEm": "2026-12-07",
+  "preco": 2592,
+  "precoEm": "2026-12-08",
   "categoria": "estudio",
   "historico": [
     {
@@ -52,15 +52,19 @@
     {
       "data": "2026-12-07",
       "preco": 2520
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 2592
     }
   ],
   "imagemAlt": "Mesa de som Yamaha MG12XU",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "antes": 3737,
-    "off": 32,
     "pix": true,
+    "cartao": 2729,
+    "parcelas": "10x R$ 272,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/console-yamaha-mg12xu-de-mistura/p/MLB15954985"
   },

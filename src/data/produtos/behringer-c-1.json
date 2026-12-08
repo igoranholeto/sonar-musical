@@ -1,8 +1,8 @@
 {
   "nome": "Microfone Behringer C-1",
   "meli": "https://meli.la/17nZZ35",
-  "preco": 510,
-  "precoEm": "2026-12-07",
+  "preco": 537,
+  "precoEm": "2026-12-08",
   "categoria": "microfone",
   "historico": [
     {
@@ -88,15 +88,17 @@
     {
       "data": "2026-12-06",
       "preco": 510
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 537
     }
   ],
   "imagemAlt": "Microfone Behringer C-1",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 1029,
-    "off": 50,
-    "pix": true,
+    "parcelas": "12x R$ 51,93",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-behringer-c-1-condensador-cardioide-cor-dourado/p/MLB15155447"
   },

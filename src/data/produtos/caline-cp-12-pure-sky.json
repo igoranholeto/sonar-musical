@@ -1,8 +1,8 @@
 {
   "nome": "Caline CP-12 Pure Sky",
   "meli": "https://meli.la/2Jrpy5Q",
-  "preco": 164,
-  "precoEm": "2026-12-07",
+  "preco": 156,
+  "precoEm": "2026-12-08",
   "categoria": "pedal",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-05",
       "preco": 164
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 156
     }
   ],
   "imagem": "/images/produtos/caline-cp-12-pure-sky.webp",
@@ -19,8 +23,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "antes": 210,
-    "off": 22,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-caline-pure-sky-over-drive-clean-efeitos-guitarra-eletrica-cp-12-cor-azul/p/MLB27276963"
   },

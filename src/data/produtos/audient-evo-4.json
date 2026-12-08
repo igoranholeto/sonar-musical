@@ -1,8 +1,8 @@
 {
   "nome": "Audient EVO 4",
   "meli": "https://meli.la/211of7Z",
-  "preco": 1272,
-  "precoEm": "2026-12-07",
+  "preco": 1269,
+  "precoEm": "2026-12-08",
   "categoria": "interface",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-07",
       "preco": 1272
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 1269
     }
   ],
   "imagem": "/images/produtos/audient-evo-4.webp",
@@ -19,9 +23,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "antes": 1339,
-    "off": 5,
-    "parcelas": "10x R$ 127,20 sem juros",
+    "parcelas": "12x R$ 123,19",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-usb-audient-evo-4-2x2-com-pre-amplificadores-e-conectividade-usb-c-preto/p/MLB24593838"
   }

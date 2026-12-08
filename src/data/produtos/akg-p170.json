@@ -1,8 +1,8 @@
 {
   "nome": "Microfone condensador AKG P170 (instrumentos)",
   "meli": "https://meli.la/2GHcAHa",
-  "preco": 645,
-  "precoEm": "2026-12-07",
+  "preco": 679,
+  "precoEm": "2026-12-08",
   "categoria": "microfone",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-07",
       "preco": 645
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 679
     }
   ],
   "nota": 4.9,
@@ -65,7 +69,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "parcelas": "12x R$ 62,37",
+    "parcelas": "12x R$ 65,66",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-akg-p170-condensador-cardioide-cor-preto/p/MLB15800484"
   },
