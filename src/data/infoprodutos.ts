@@ -26,6 +26,8 @@ export interface Infoproduto {
   destaques: string[];
   /** Ano em que o produtor entrou na Hotmart. */
   desde?: number;
+  /** Canais oficiais do autor, conferidos (site da página de venda ou canal com o mesmo nome e tema). */
+  canais?: { site?: string; youtube?: string; inscritos?: string; instagram?: string };
 }
 
 export const INFOPRODUTOS_CONFERIDOS_EM = new Date('2026-12-08T12:00:00-03:00');
@@ -49,6 +51,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'O curso de guitarra com mais avaliações de alunos entre os da Hotmart que acompanhamos. Vai do primeiro contato com o instrumento a técnica, solos e conteúdo avançado, em ordem, com acesso vitalício.',
     destaques: ['Acesso vitalício', 'Do absoluto zero ao avançado', 'Professor com mais de 20 anos de palco e ensino, segundo a página do curso'],
     desde: 2016,
+    canais: { site: 'https://guitarraintensiva.com.br/', youtube: 'https://www.youtube.com/rodrigoferrarezi', instagram: 'https://www.instagram.com/rodrigoferrarezi' },
   },
   {
     id: 'metodo-violao-100',
@@ -65,6 +68,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Método de violão dividido em 100 níveis progressivos, com um desafio e uma revisão a cada 10 níveis e apostilas de exercícios para organizar o estudo.',
     destaques: ['Acesso vitalício', '100 níveis com revisão a cada 10', 'Apostilas de exercícios'],
     desde: 2019,
+    canais: { youtube: 'https://www.youtube.com/@ArthurEndo', inscritos: '37 mil' },
   },
   {
     id: 'pilares-do-canto',
@@ -81,6 +85,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Formação de técnica vocal em 12 módulos, da respiração e do apoio vocal à expressão, pensada para cantores e professores de canto, com resposta a dúvidas.',
     destaques: ['Acesso vitalício', '12 módulos liberados por semana', 'Para cantor e professor de canto'],
     desde: 2013,
+    canais: { site: 'https://studiomarciomarkkx.com.br/' },
   },
   {
     id: 'metodo-triade-piano',
@@ -97,6 +102,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Piano e teclado popular para tocar de ouvido e com harmonia, sem depender só da cifra. Heitor Castro é dono da rede de escolas Mais Que Música e estudou no GIT, em Hollywood.',
     destaques: ['Piano e teclado popular', 'Harmonia e acompanhamento', 'Mesmo método do Tríade de violão'],
     desde: 2015,
+    canais: { site: 'https://heitorcastro.com/' },
   },
   {
     id: 'guitarra-rock-academy',
@@ -113,6 +119,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Para quem já toca e travou: escalas, pentatônicas, velocidade, modos gregos, arpejos, tapping, licks e improvisação, com cronograma de estudo pronto.',
     destaques: ['Foco em solo e técnica', 'Cronograma de estudo', 'Pentatônica, modos e arpejos'],
     desde: 2014,
+    canais: { site: 'https://ozielzinho.com.br/', youtube: 'https://www.youtube.com/@ozielzinhofficial', inscritos: '728 mil' },
   },
   {
     id: 'curso-de-guitarra-completa',
@@ -129,6 +136,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Método completo de guitarra de um professor que ensina desde 2002, com formação em guitarra fusion e jazz. Tem uma oferta só com acesso vitalício e outra com suporte do professor por um ano.',
     destaques: ['Acesso vitalício', 'Opção com suporte do professor', 'Professor desde 2002'],
     desde: 2016,
+    canais: { youtube: 'https://www.youtube.com/@DanielChermont', inscritos: '45 mil' },
   },
   {
     id: 'curso-basico-de-cavaco',
@@ -145,6 +153,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Cavaquinho do zero, barato: 55 videoaulas, apostila de 62 páginas, 40 músicas cifradas com desenho dos acordes e 8 batidas, mais grupo no Telegram para dúvidas.',
     destaques: ['55 videoaulas', 'Apostila em PDF', '40 músicas cifradas'],
     desde: 2020,
+    canais: { site: 'https://robertobalduino.com/', youtube: 'https://www.youtube.com/@RobertoBalduino', inscritos: '31 mil' },
   },
   {
     id: 'pandeiro-online',
@@ -161,6 +170,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Pandeiro de nylon (samba, pagode, partido alto) e de couro (choro e samba tradicional), que são tocados de jeitos diferentes, do iniciante ao avançado.',
     destaques: ['Nylon e couro', 'Samba, pagode e choro', 'Do zero ao avançado'],
     desde: 2018,
+    canais: { site: 'https://aprendendopercussao.com.br/', youtube: 'https://www.youtube.com/@AprendendoPercussao', inscritos: '90 mil' },
   },
   {
     id: 'partitura-facil-percussao',
@@ -177,6 +187,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Leitura de partitura para percussionista, tocando ao mesmo tempo: figuras rítmicas, compasso e notação de surdo, tantã, tamborim e pandeiro.',
     destaques: ['Leitura rítmica aplicada', 'Samba e pagode', 'Do básico ao profissional'],
     desde: 2018,
+    canais: { site: 'https://aprendendopercussao.com.br/', youtube: 'https://www.youtube.com/@AprendendoPercussao', inscritos: '90 mil' },
   },
   {
     id: 'dominando-as-notas-musicais',
@@ -193,22 +204,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Teoria musical e arranjo aplicados à produção: estrutura, ritmo, harmonia, melodia e como organizar os instrumentos para a música soar mais profissional.',
     destaques: ['Teoria aplicada à produção', 'Harmonia e arranjo', 'Para quem produz em DAW'],
     desde: 2019,
-  },
-  {
-    id: 'grave-voce-mesmo-sua-musica',
-    hotmartId: 1617622,
-    tipo: 'curso',
-    nome: 'Grave Você Mesmo a Sua Música 2.0',
-    produtor: 'Romullo Carvalho',
-    tema: 'Produção musical',
-    nivel: 'Iniciante em gravação',
-    link: 'https://go.hotmart.com/R108849702F',
-    preco: 100,
-    nota: 4.9,
-    avaliacoes: 38,
-    resumo: 'Gravação caseira do começo ao fim: escolha de equipamento barato, configuração, gravação, edição, mixagem, masterização e distribuição nas plataformas de streaming.',
-    destaques: ['Home studio barato', 'Da gravação ao streaming', 'Mixagem e masterização'],
-    desde: 2020,
+    canais: { site: 'https://dominandoasnotasmusicais.com.br/', youtube: 'https://www.youtube.com/@emmanuelschmidt.musica', inscritos: '1,7 mil' },
   },
   {
     id: 'fl-studio-absoluto',
@@ -225,6 +221,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Curso de FL Studio, uma das DAWs mais populares entre beatmakers, dividido em módulos que vão do básico ao domínio do programa.',
     destaques: ['FL Studio do zero', 'Vários módulos', 'Para beatmaker e produtor'],
     desde: 2015,
+    canais: { site: 'https://www.sombinario.com/', youtube: 'https://www.youtube.com/@JorgeSomBinario', inscritos: '40 mil', instagram: 'https://www.instagram.com/jorgebinario' },
   },
   // ------------------------------------------------------------------ e-books
   {
@@ -242,6 +239,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: '350 cifras simplificadas para quem está começando no cavaquinho, em dois modelos: cifra com letra e desenho dos acordes.',
     destaques: ['350 músicas', 'Cifra simplificada', 'Dois modelos de cifra'],
     desde: 2015,
+    canais: { site: 'https://cavaquinhoparainiciantes.com.br/' },
   },
   {
     id: 'ebook-355-musicas-cavaquinho',
@@ -264,7 +262,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     hotmartId: 320349,
     tipo: 'ebook',
     nome: 'Caminhos da Improvisação',
-    produtor: 'JK Produções Musicais',
+    produtor: 'Ademir Junior (JK Produções Musicais)',
     tema: 'Teoria e leitura',
     nivel: 'Quem já toca',
     link: 'https://go.hotmart.com/A108849714M',
@@ -274,6 +272,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     resumo: 'Livro digital sobre improvisação: aplicação de escalas em harmonias diferentes, construção de fraseado e direcionamento de estudo.',
     destaques: ['Escalas e fraseado', 'Pensamento criativo', 'Livro digital'],
     desde: 2016,
+    canais: { site: 'https://www.ademirjunior.com/', youtube: 'https://www.youtube.com/@AdemirJuniorJazz', inscritos: '14 mil' },
   },
   {
     id: 'ebook-70-cifras-gospel',
@@ -281,15 +280,16 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tipo: 'ebook',
     nome: '70 Cifras Gospel com Aulas em Vídeo',
     produtor: 'Alex Junior (Música Sem Limites)',
-    tema: 'Violão',
+    tema: 'Piano e teclado',
     nivel: 'Iniciante',
     link: 'https://go.hotmart.com/E108849715R',
     preco: 50,
     nota: 4.7,
     avaliacoes: 27,
-    resumo: '70 cifras gospel simplificadas e revisadas, cada uma com link para a aula em vídeo da música no canal do autor.',
+    resumo: '70 cifras gospel simplificadas e revisadas, cada uma com link para a aula em vídeo da música no canal do autor, que ensina teclado.',
     destaques: ['70 cifras', 'Link para aula em vídeo', 'Louvor e gospel'],
     desde: 2015,
+    canais: { site: 'https://alexjunior.com.br/', youtube: 'https://www.youtube.com/@maestroalexjunior', inscritos: '190 mil' },
   },
   {
     id: 'ebook-manual-do-batera',

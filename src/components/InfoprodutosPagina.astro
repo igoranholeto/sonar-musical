@@ -90,7 +90,10 @@ const schema = [
         '@type': curso ? 'Course' : 'Book',
         name: p.nome,
         description: p.resumo,
-        ...(curso ? { provider: { '@type': 'Person', name: p.produtor } } : { author: { '@type': 'Person', name: p.produtor }, bookFormat: 'https://schema.org/EBook' }),
+        ...(() => {
+          const pessoa = { '@type': 'Person', name: p.produtor, ...(p.canais ? { sameAs: [p.canais.site, p.canais.youtube, p.canais.instagram].filter(Boolean) } : {}) };
+          return curso ? { provider: pessoa } : { author: pessoa, bookFormat: 'https://schema.org/EBook' };
+        })(),
         inLanguage: 'pt-BR',
         image: absUrl(`/images/cursos/${p.id}.webp`),
       },
@@ -110,7 +113,7 @@ const schema = [
       <p class="ip__sobre">{curso ? 'Cursos online' : 'E-books'}</p>
       <h1>{h1}</h1>
       <p class="ip__intro">{intro}</p>
-      <p class="ip__data">Nota, avaliações e preço conferidos na Hotmart em {data}.</p>
+      <p class="ip__data">Nota, avaliações e preço conferidos na Hotmart em {data}; inscritos no YouTube na mesma data. Os links de site, YouTube e Instagram levam aos canais oficiais de cada autor.</p>
       {temas.length > 1 && (
         <nav aria-label="Temas da página">
           <ul class="ip__chips">
@@ -153,6 +156,13 @@ const schema = [
               <div class="ip__corpo">
                 <h3>{p.nome}</h3>
                 <p class="ip__autor">por {p.produtor}{p.desde ? ` · na Hotmart desde ${p.desde}` : ''}</p>
+                {p.canais && (
+                  <ul class="ip__canais" aria-label={`Canais oficiais de ${p.produtor}`}>
+                    {p.canais.site && <li><a href={p.canais.site} target="_blank" rel="noopener noreferrer">Site oficial</a></li>}
+                    {p.canais.youtube && <li><a href={p.canais.youtube} target="_blank" rel="noopener noreferrer">YouTube{p.canais.inscritos ? ` · ${p.canais.inscritos} inscritos` : ''}</a></li>}
+                    {p.canais.instagram && <li><a href={p.canais.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>}
+                  </ul>
+                )}
                 <p class="ip__meta"><span class="ip__estrela" aria-hidden="true">★</span> {nota(p.nota)} <span>({p.avaliacoes.toLocaleString('pt-BR')} avaliações)</span> · {p.nivel}</p>
                 <p class="ip__resumo">{p.resumo}</p>
                 <ul class="ip__destaques">
@@ -226,6 +236,9 @@ const schema = [
   .ip__corpo { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; flex: 1; }
   .ip__corpo h3 { font-size: 18px; font-weight: 800; line-height: 1.25; }
   .ip__autor { font-size: 13px; color: var(--color-subtle); }
+  .ip__canais { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+  .ip__canais a { display: inline-block; padding: 3px 10px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-foreground); font-size: 12px; font-weight: 600; text-decoration: none; }
+  .ip__canais a:hover { border-color: var(--color-brand); color: var(--color-brand); }
   .ip__meta { font-size: 13px; font-weight: 700; }
   .ip__meta span { font-weight: 400; color: var(--color-subtle); }
   .ip__estrela { color: #f5a524; }
