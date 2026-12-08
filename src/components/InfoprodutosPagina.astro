@@ -1,0 +1,239 @@
+---
+// Página de cursos online (/cursos/) ou de e-books (/ebooks/) de música da Hotmart.
+// Dados em src/data/infoprodutos.ts. Sem Product/Offer no schema (o site não vende).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FAQ from './FAQ.astro';
+import { INFOPRODUTOS, INFOPRODUTOS_CONFERIDOS_EM, TEMAS_ORDEM, type TipoInfoproduto } from '../data/infoprodutos';
+import { fmtDataAno, reais } from '../utils/ofertas';
+import { absUrl, breadcrumb, collectionPage } from '../utils/schema';
+
+interface Props {
+  tipo: TipoInfoproduto;
+}
+const { tipo } = Astro.props;
+const curso = tipo === 'curso';
+const itens = INFOPRODUTOS.filter((p) => p.tipo === tipo).sort((a, b) => b.avaliacoes - a.avaliacoes);
+const temas = [...new Set(itens.map((p) => p.tema))].sort((a, b) => TEMAS_ORDEM.indexOf(a) - TEMAS_ORDEM.indexOf(b));
+const nota = (n: number) => n.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const data = fmtDataAno(INFOPRODUTOS_CONFERIDOS_EM);
+const outro = curso ? { path: '/ebooks/', nome: 'E-books de música' } : { path: '/cursos/', nome: 'Cursos de música online' };
+const src = curso ? 'sonar-cursos' : 'sonar-ebooks';
+const comSrc = (link: string) => `${link}${link.includes('?') ? '&' : '?'}src=${src}`;
+
+const path = curso ? '/cursos/' : '/ebooks/';
+const nomeMigalha = curso ? 'Cursos de música online' : 'E-books de música';
+const titulo = curso ? 'Cursos de Música Online: os Mais Bem Avaliados pelos Alunos' : 'E-books de Música: Cifras, Métodos e Apostilas em PDF';
+const h1 = curso ? 'Cursos de música online mais bem avaliados pelos alunos' : 'E-books de música: cifras, métodos e apostilas em PDF';
+const descricao = curso
+  ? `${itens.length} cursos de música online com nota 4,5 ou mais na Hotmart: violão, guitarra, piano, canto, cavaquinho, pandeiro e produção musical, com preço e para quem é cada um.`
+  : `${itens.length} e-books de música bem avaliados na Hotmart: cifras simplificadas de cavaquinho e gospel, método de bateria e improvisação, com preço e para quem é cada um.`;
+const intro = curso
+  ? `Separamos ${itens.length} cursos de música online com nota 4,5 ou mais e avaliações de alunos na Hotmart, uma das maiores plataformas de cursos digitais do Brasil. Para cada um, dizemos para quem serve, o que a página do curso promete e o preço de tabela. Não fizemos os cursos: a seleção vem da nota e do volume de avaliações dos alunos, da experiência do professor e do que cada curso entrega.`
+  : `Separamos ${itens.length} e-books e apostilas de música com nota 4,5 ou mais e avaliações de compradores na Hotmart. Para cada um, dizemos para quem serve, o que vem no material e o preço de tabela. Não lemos todos os materiais: a seleção vem da nota e do volume de avaliações e do que cada página de venda descreve.`;
+
+const top = itens[0];
+const maisBarato = [...itens].sort((a, b) => a.preco - b.preco)[0];
+const faq = [
+  curso && {
+    question: 'Qual o melhor curso de música online?',
+    answer: `Depende do instrumento. O curso com mais avaliações desta lista é ${top.nome}, de ${top.produtor}: nota ${nota(top.nota)} em ${top.avaliacoes.toLocaleString('pt-BR')} avaliações de alunos na Hotmart, em ${data}. Para violão, o Método Violão 100; para piano e teclado, o Método Tríade Piano; para canto, Os Pilares do Canto.`,
+  },
+  {
+    question: curso ? 'Curso de música online funciona?' : 'Vale a pena comprar e-book de música?',
+    answer: curso
+      ? 'Funciona para quem estuda com regularidade: o curso dá a ordem do que estudar e mostra a mão e o som, o que o livro não mostra. O que mais pesa é a constância. Vinte minutos por dia com metrônomo rendem mais que três horas no fim de semana.'
+      : 'Vale quando o material poupa trabalho: cifras simplificadas e revisadas, exercícios em ordem e partitura pronta para imprimir. Para teoria e técnica de longo prazo, um livro impresso de editora (veja a página de livros de música) costuma ser mais completo.',
+  },
+  {
+    question: `Qual ${curso ? 'curso' : 'e-book'} de música mais barato desta lista?`,
+    answer: `${maisBarato.nome}, de ${maisBarato.produtor}, com preço de tabela de ${reais(maisBarato.preco)} na Hotmart em ${data}. ${maisBarato.resumo}`,
+  },
+  {
+    question: 'Dá para pedir reembolso na Hotmart?',
+    answer: 'Sim. Todo produto da Hotmart tem garantia de pelo menos 7 dias: dentro do prazo, você pede o reembolso pela própria Hotmart. O prazo de cada produto aparece na página de compra.',
+  },
+  {
+    question: 'Como funciona o acesso depois da compra?',
+    answer: curso
+      ? 'O acesso chega no e-mail da compra e as aulas ficam na área de membros da Hotmart (pelo site ou pelo app). Se o acesso é vitalício ou por tempo limitado, a página de venda de cada curso informa.'
+      : 'O arquivo (geralmente PDF) chega no e-mail da compra ou fica disponível na área de membros da Hotmart, e pode ser lido no celular, no computador ou impresso.',
+  },
+].filter(Boolean) as { question: string; answer: string }[];
+
+const migalhas = [
+  { name: 'Início', path: '/' },
+  { name: nomeMigalha, path },
+];
+const destaqueImg = `/images/cursos/${top.id}.webp`;
+const schema = [
+  collectionPage({
+    path,
+    name: h1,
+    description: descricao,
+    items: itens.map((p) => ({ name: p.nome, path: `${path}#${p.id}` })),
+    extra: {
+      about: [{ '@type': 'Thing', name: curso ? 'Cursos de música online' : 'E-books de música' }],
+      dateModified: INFOPRODUTOS_CONFERIDOS_EM.toISOString(),
+      primaryImageOfPage: { '@type': 'ImageObject', url: absUrl(destaqueImg) },
+    },
+  }),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    '@id': `${absUrl(path)}#lista`,
+    name: h1,
+    numberOfItems: itens.length,
+    itemListElement: itens.map((p, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: {
+        '@type': curso ? 'Course' : 'Book',
+        name: p.nome,
+        description: p.resumo,
+        ...(curso ? { provider: { '@type': 'Person', name: p.produtor } } : { author: { '@type': 'Person', name: p.produtor }, bookFormat: 'https://schema.org/EBook' }),
+        inLanguage: 'pt-BR',
+        image: absUrl(`/images/cursos/${p.id}.webp`),
+      },
+    })),
+  },
+  breadcrumb(migalhas),
+];
+---
+
+<BaseLayout title={titulo} description={descricao} schema={schema} image={destaqueImg}>
+  <div class="ip">
+    <nav class="ip__migalhas" aria-label="Você está em">
+      <a href="/">Início</a><span aria-hidden="true">/</span><span>{nomeMigalha}</span>
+    </nav>
+
+    <header class="ip__topo">
+      <p class="ip__sobre">{curso ? 'Cursos online' : 'E-books'}</p>
+      <h1>{h1}</h1>
+      <p class="ip__intro">{intro}</p>
+      <p class="ip__data">Nota, avaliações e preço conferidos na Hotmart em {data}.</p>
+      {temas.length > 1 && (
+        <nav aria-label="Temas da página">
+          <ul class="ip__chips">
+            {temas.map((t) => (
+              <li><a href={`#${t.toLowerCase().replace(/\s+e\s+/g, '-').replace(/[^a-zà-ú0-9]+/g, '-')}`}>{t} <span>{itens.filter((p) => p.tema === t).length}</span></a></li>
+            ))}
+          </ul>
+        </nav>
+      )}
+    </header>
+
+    <section class="ip__secao" aria-labelledby="resumo">
+      <h2 id="resumo">{curso ? 'Os cursos em uma tabela' : 'Os e-books em uma tabela'}</h2>
+      <div class="ip__tabela-wrap">
+        <table class="ip__tabela">
+          <thead>
+            <tr><th scope="col">{curso ? 'Curso' : 'E-book'}</th><th scope="col">Para quem</th><th scope="col">Nota dos {curso ? 'alunos' : 'compradores'}</th><th scope="col">Preço de tabela</th></tr>
+          </thead>
+          <tbody>
+            {itens.map((p) => (
+              <tr>
+                <th scope="row"><a href={`#${p.id}`}>{p.nome}</a><span class="ip__autor">{p.produtor}</span></th>
+                <td>{p.tema}: {p.nivel.charAt(0).toLowerCase() + p.nivel.slice(1)}</td>
+                <td class="ip__num">{nota(p.nota)} ({p.avaliacoes.toLocaleString('pt-BR')})</td>
+                <td class="ip__num">{reais(p.preco)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {temas.map((t) => (
+      <section class="ip__secao" aria-labelledby={t.toLowerCase().replace(/\s+e\s+/g, '-').replace(/[^a-zà-ú0-9]+/g, '-')}>
+        <h2 id={t.toLowerCase().replace(/\s+e\s+/g, '-').replace(/[^a-zà-ú0-9]+/g, '-')}>{curso ? 'Cursos de' : 'E-books de'} {t.toLowerCase()}</h2>
+        <div class="ip__grade">
+          {itens.filter((p) => p.tema === t).map((p) => (
+            <article class="ip__card" id={p.id}>
+              <img src={`/images/cursos/${p.id}.webp`} alt={`Capa de ${p.nome}`} width="480" height="480" loading="lazy" decoding="async" />
+              <div class="ip__corpo">
+                <h3>{p.nome}</h3>
+                <p class="ip__autor">por {p.produtor}{p.desde ? ` · na Hotmart desde ${p.desde}` : ''}</p>
+                <p class="ip__meta"><span class="ip__estrela" aria-hidden="true">★</span> {nota(p.nota)} <span>({p.avaliacoes.toLocaleString('pt-BR')} avaliações)</span> · {p.nivel}</p>
+                <p class="ip__resumo">{p.resumo}</p>
+                <ul class="ip__destaques">
+                  {p.destaques.map((d) => <li>{d}</li>)}
+                </ul>
+                <div class="ip__compra">
+                  <span class="ip__preco">até {reais(p.preco)}</span>
+                  <a class="ip__btn" href={comSrc(p.link)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={p.nome} data-bloco={curso ? 'cursos' : 'ebooks'}>Ver {curso ? 'o curso' : 'o e-book'} na Hotmart</a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <section class="ip__secao" aria-labelledby="mais">
+      <h2 id="mais">Para estudar junto</h2>
+      <ul class="ip__chips">
+        <li><a href={outro.path}>{outro.nome}</a></li>
+        <li><a href="/livros/">Livros de música</a></li>
+        <li><a href="/metronomo/">Metrônomo online</a></li>
+        <li><a href="/afinador/">Afinador online</a></li>
+        <li><a href="/acordes/">Dicionário de acordes</a></li>
+      </ul>
+    </section>
+
+    <p class="ip__nota">
+      Os botões levam à Hotmart por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão, sem custo extra
+      para você. O preço mostrado é o de tabela do produto na Hotmart; a página de venda pode ter desconto, parcelamento ou
+      outras ofertas, e o que vale é o que aparece lá.
+    </p>
+
+    <FAQ items={faq} />
+  </div>
+</BaseLayout>
+
+<style>
+  .ip { max-width: 1180px; margin: 0 auto; padding: 20px 16px 64px; }
+  .ip__migalhas { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--color-subtle); }
+  .ip__migalhas a { color: var(--color-muted); text-decoration: none; }
+  .ip__migalhas a:hover { color: var(--color-brand); }
+  .ip__topo { margin: 18px 0 24px; }
+  .ip__sobre { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-brand); }
+  .ip__topo h1 { margin: 8px 0 10px; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.08; font-weight: 900; letter-spacing: -0.02em; max-width: 24ch; }
+  .ip__intro { max-width: 70ch; color: var(--color-muted); font-size: 16px; line-height: 1.6; }
+  .ip__data { margin: 8px 0 16px; font-size: 12px; color: var(--color-subtle); }
+  .ip__secao { margin: 36px 0; }
+  .ip__secao h2 { font-size: 22px; font-weight: 800; margin-bottom: 12px; scroll-margin-top: 84px; }
+  .ip__nota { max-width: 72ch; margin: 0 0 14px; font-size: 14px; line-height: 1.6; color: var(--color-muted); }
+
+  .ip__chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .ip__chips a { display: inline-flex; gap: 6px; align-items: center; padding: 6px 14px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-foreground); font-size: 14px; text-decoration: none; }
+  .ip__chips a span { color: var(--color-subtle); font-size: 12px; font-weight: 700; }
+  .ip__chips a:hover { border-color: var(--color-brand); }
+
+  .ip__tabela-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: 12px; }
+  .ip__tabela { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+  .ip__tabela th, .ip__tabela td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+  .ip__tabela tbody tr:last-child > * { border-bottom: 0; }
+  .ip__tabela thead th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-subtle); }
+  .ip__tabela tbody th a { color: var(--color-foreground); font-weight: 800; }
+  .ip__tabela tbody th a:hover { color: var(--color-brand); }
+  .ip__tabela .ip__autor { display: block; font-weight: 400; }
+  .ip__num { white-space: nowrap; font-weight: 700; }
+  @media (max-width: 640px) { .ip__tabela td:nth-child(2), .ip__tabela thead th:nth-child(2) { display: none; } }
+
+  .ip__grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .ip__card { display: flex; flex-direction: column; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-card); overflow: hidden; scroll-margin-top: 84px; }
+  .ip__card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--color-border); }
+  .ip__corpo { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; flex: 1; }
+  .ip__corpo h3 { font-size: 18px; font-weight: 800; line-height: 1.25; }
+  .ip__autor { font-size: 13px; color: var(--color-subtle); }
+  .ip__meta { font-size: 13px; font-weight: 700; }
+  .ip__meta span { font-weight: 400; color: var(--color-subtle); }
+  .ip__estrela { color: #f5a524; }
+  .ip__resumo { font-size: 14px; line-height: 1.55; color: var(--color-muted); }
+  .ip__destaques { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+  .ip__destaques li { padding: 3px 10px; border-radius: 999px; background: var(--color-border); font-size: 12px; }
+  .ip__compra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 8px; }
+  .ip__preco { font-size: 18px; font-weight: 900; }
+  .ip__btn { padding: 9px 16px; border-radius: 999px; background: var(--color-brand-fill); color: #fff; font-size: 14px; font-weight: 800; text-decoration: none; }
+  .ip__btn:hover { filter: brightness(1.08); }
+</style>
