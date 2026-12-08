@@ -340,6 +340,9 @@ const MAP = {
   'melhor-berimbau': { kicker: 'PERCUSSÃO · GUIA 2026', l1: 'BERIMBAU', l2: 'QUAL COMPRAR', q: 'Berimbau 2010 4331674127', prefer: /Berimbau 2010/i, avoid: /logo|stamp|painting|museum/i },
   'melhor-triangulo': { kicker: 'PERCUSSÃO · FORRÓ', l1: 'TRIÂNGULO', l2: 'QUAL COMPRAR', q: 'Triangle 001', prefer: /Triangle 001/i, avoid: /logo|stamp|painting|museum|church|kirche/i },
   'melhor-xilofone-infantil': { kicker: 'PERCUSSÃO · INFANTIL', l1: 'XILOFONE', l2: 'INFANTIL', q: 'Toy xylophone', prefer: /Toy xylophone/i, avoid: /logo|stamp|painting|museum/i },
+  'notas-do-violao': { kicker: 'TÉCNICA E TEORIA', l1: 'NOTAS DO', l2: 'VIOLÃO', q: 'classical guitar neck', prefer: /neck|fret|classical/i, avoid: /logo|stamp|painting|museum|electric/i },
+  'escala-pentatonica-maior': { kicker: 'TÉCNICA E TEORIA', l1: 'PENTATÔNICA', l2: 'MAIOR', q: 'electric guitar playing close-up', prefer: /playing|solo|hand|fret/i, avoid: /logo|stamp|painting|museum|bass|workshop|acoustic/i },
+  'melhor-microfone-de-lapela': { kicker: 'MICROFONES · GUIA 2026', l1: 'MICROFONE', l2: 'DE LAPELA', q: 'lavalier microphone', prefer: /lavalier|lapel|clip/i, avoid: /logo|stamp|painting|museum|diagram/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

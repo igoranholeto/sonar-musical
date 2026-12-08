@@ -2901,4 +2901,25 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by/2.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/44882481",
   },
+  {
+    descricao: "Silent Guitar and Musician (post: notas-do-violao)",
+    autor: "metatron1",
+    licenca: "CC BY-SA 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/8690483",
+  },
+  {
+    descricao: "Guitar playing in a sunny outdoor setting (post: escala-pentatonica-maior)",
+    autor: "Shixart1985",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/191896746",
+  },
+  {
+    descricao: "Mini Tie-Clip Mono Microphone L48AA (post: melhor-microfone-de-lapela)",
+    autor: "Katie Chan",
+    licenca: "CC BY-SA 3.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/27507993",
+  },
 ];
