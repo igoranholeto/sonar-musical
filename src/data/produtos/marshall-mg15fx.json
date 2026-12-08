@@ -1,0 +1,63 @@
+{
+  "nome": "Marshall MG15FX",
+  "meli": "https://meli.la/24ab4h5",
+  "preco": 2599,
+  "precoEm": "2026-12-08",
+  "categoria": "amplificador",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 2599
+    }
+  ],
+  "ficha": [
+    [
+      "Marca",
+      "Marshall"
+    ],
+    [
+      "Linha",
+      "MG"
+    ],
+    [
+      "Modelo",
+      "MG15FX"
+    ],
+    [
+      "Cor",
+      "Preto"
+    ],
+    [
+      "Tipo de amplificador",
+      "Combo"
+    ],
+    [
+      "Tecnologia do amplificador",
+      "Transistor"
+    ],
+    [
+      "Potência",
+      "15 W"
+    ],
+    [
+      "Quantidade de canais",
+      "2"
+    ],
+    [
+      "Com reverb",
+      "Sim"
+    ],
+    [
+      "Conectores de entrada",
+      "Jack"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/p/MLB39933385"
+  },
+  "imagem": "/images/produtos/marshall-mg15fx.webp",
+  "imagemAlt": "Marshall MG15FX"
+}
