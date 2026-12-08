@@ -1,8 +1,8 @@
 {
   "nome": "Squier Bullet Stratocaster",
-  "meli": "https://meli.la/1FbjijB",
-  "preco": 2232,
-  "precoEm": "2026-12-05",
+  "meli": "https://meli.la/1igRGX7",
+  "preco": 1479,
+  "precoEm": "2026-12-08",
   "categoria": "guitarra",
   "imagem": "/images/produtos/squier-bullet-stratocaster.webp",
   "imagemAlt": "Squier Bullet Stratocaster",
@@ -22,12 +22,18 @@
     {
       "data": "2026-11-10",
       "preco": 2232
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 1479
     }
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-05",
-    "catalogo": "https://www.mercadolivre.com.br/guitarra-squier-bullet-stratocaster-ht-sunburst/up/MLBU1969142949"
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "parcelas": "10x R$ 147,90 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-stratocaster-bullet-lrl/p/MLB21559816"
   },
   "ficha": [
     [

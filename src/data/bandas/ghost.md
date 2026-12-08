@@ -78,7 +78,7 @@ integrantes:
           nome: Boss Katana 100 MkII
           preco: ~R$ 5.490
           obs: Aproxima a saturação britânica escura sem custo de valvulado.
-          urlAfiliado: https://meli.la/1rW4Xdf
+          urlAfiliado: https://meli.la/2uGkJSa
   - nome: Nameless Ghoul, Baixo
     funcao: Baixo / Teclado
     anos: 2008 – hoje (função rotativa)

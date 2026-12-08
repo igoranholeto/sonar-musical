@@ -1,8 +1,8 @@
 {
   "nome": "Taylor Academy 10e",
-  "meli": "https://meli.la/1pQHs9H",
-  "preco": 6000,
-  "precoEm": "2026-11-27",
+  "meli": "https://meli.la/1KCRiSV",
+  "preco": 6052,
+  "precoEm": "2026-12-08",
   "categoria": "violao",
   "historico": [
     {
@@ -16,14 +16,20 @@
     {
       "data": "2026-11-13",
       "preco": 6000
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 6052
     }
   ],
   "imagem": "/images/produtos/taylor-academy-10.webp",
   "imagemAlt": "Violão Taylor Academy 10e com a bag",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-11-28",
-    "catalogo": "https://www.mercadolivre.com.br/violao-taylor-academy-10-e-eletroacustico-cbag-cor-natural-orientacao-da-mao-destro/p/MLB41179928"
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "parcelas": "12x R$ 581,70",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violao-eletrico-taylor-academy-10e-compact-c-bag-outlet/up/MLBU1993896010"
   },
   "ficha": [
     [

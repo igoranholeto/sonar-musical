@@ -126,7 +126,7 @@ integrantes:
           nome: Boss Katana 100 MkII
           preco: ~R$ 5.490
           obs: Ganho British apertado.
-          urlAfiliado: https://meli.la/1rW4Xdf
+          urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/adrian-smith-iron-maiden-sonar.webp
     fotoAlt: Adrian Smith Guitarrista
     pontos:
@@ -164,7 +164,7 @@ integrantes:
           nome: Boss Katana 100 MkII
           preco: ~R$ 5.490
           obs: Crunch clássico.
-          urlAfiliado: https://meli.la/1rW4Xdf
+          urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/janick-gers-iron-maiden-sonar.webp
     fotoAlt: Janick Gers Kick Pose
     pontos:

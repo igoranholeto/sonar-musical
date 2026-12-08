@@ -48,7 +48,7 @@ integrantes:
           nome: Boss Katana 100 MkII
           preco: ~R$ 5.490
           obs: Canais de alto ganho versáteis pro peso do thrash.
-          urlAfiliado: https://meli.la/1rW4Xdf
+          urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/kirk-hammett-integrante-sonar.webp
     fotoAlt: kirk metallica
     pontos:

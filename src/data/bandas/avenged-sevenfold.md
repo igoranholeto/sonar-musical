@@ -92,7 +92,7 @@ integrantes:
           nome: Boss Katana 100 MkII
           preco: ~R$ 5.490
           obs: Canais de alto ganho versáteis pros solos mais técnicos.
-          urlAfiliado: https://meli.la/1rW4Xdf
+          urlAfiliado: https://meli.la/2uGkJSa
   - nome: Zacky Vengeance
     funcao: Guitarra base
     foto: /images/zacky-vengeance-sonar.jpg
@@ -133,7 +133,7 @@ integrantes:
           nome: Boss Katana 100 MkII
           preco: ~R$ 5.490
           obs: Ganho encorpado à meia potência, como Zacky usa ao vivo.
-          urlAfiliado: https://meli.la/1rW4Xdf
+          urlAfiliado: https://meli.la/2uGkJSa
   - nome: Johnny Christ
     funcao: Baixo
     foto: /images/johnny-christ-sonar.jpg
