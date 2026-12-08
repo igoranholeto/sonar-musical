@@ -1,13 +1,17 @@
 {
   "nome": "Berimbau de biriba Bahia 159 cm (com baqueta e caxixi)",
   "meli": "https://meli.la/2YSGZu3",
-  "preco": 249.9,
+  "preco": 263,
   "precoEm": "2026-12-07",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-06",
       "preco": 249.9
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 263
     }
   ],
   "nota": 4.4,
@@ -35,7 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
-    "parcelas": "12x R$ 24,74",
+    "parcelas": "12x R$ 25,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/berimbau-em-biriba-original-com-baqueta-e-caxixi-artesanal/up/MLBU1730290029"
   }

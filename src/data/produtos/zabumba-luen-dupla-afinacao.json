@@ -1,13 +1,17 @@
 {
   "nome": "Zabumba Luen 20x18 afinação dupla (com maçaneta e bacalhau)",
   "meli": "https://meli.la/166YgmL",
-  "preco": 659.9,
+  "preco": 620,
   "precoEm": "2026-12-07",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-05",
       "preco": 659.9
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 620
     }
   ],
   "nota": 4.9,
@@ -43,7 +47,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-05",
-    "parcelas": "12x R$ 63,81",
+    "antes": 640,
+    "off": 3,
+    "parcelas": "10x R$ 62 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/zabumba-vermelha-20x18-dupla-afi-c-macaneta-bacalhau-luen/p/MLB28862717"
   }

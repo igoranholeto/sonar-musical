@@ -1,7 +1,7 @@
 {
   "nome": "Strinberg LPS230",
   "meli": "https://meli.la/32TCNFG",
-  "preco": 1266,
+  "preco": 1189,
   "precoEm": "2026-12-07",
   "categoria": "guitarra",
   "historico": [
@@ -67,16 +67,16 @@
     },
     {
       "data": "2026-12-07",
-      "preco": 1266
+      "preco": 1189
     }
   ],
   "imagemAlt": "Strinberg LPS230",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1332,
-    "off": 5,
-    "pix": true,
+    "antes": 1361,
+    "off": 12,
+    "parcelas": "12x R$ 115,50",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-strinberg-lps230-les-paul-tilia-sunburst-pau-rosa-22-trastes/p/MLB17460874"
   },

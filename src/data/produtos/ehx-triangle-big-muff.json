@@ -1,7 +1,7 @@
 {
   "nome": "Pedal Electro-Harmonix Triangle Big Muff Pi",
   "meli": "https://meli.la/2RkraRK",
-  "preco": 899,
+  "preco": 752,
   "precoEm": "2026-12-07",
   "categoria": "pedal",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-30",
       "preco": 899
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 752
     }
   ],
   "nota": 4.5,
@@ -41,7 +45,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "12x R$ 86,93",
+    "antes": 885,
+    "off": 15,
+    "parcelas": "12x R$ 72,74",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-fuzz-electro-harmonix-triangle-big-muff-pi-guitarra-9v/p/MLB27260480"
   },

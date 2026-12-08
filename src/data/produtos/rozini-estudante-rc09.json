@@ -1,7 +1,7 @@
 {
   "nome": "Rozini Estudante RC09",
   "meli": "https://meli.la/265d9Hv",
-  "preco": 794,
+  "preco": 812,
   "precoEm": "2026-12-07",
   "categoria": "cavaquinho",
   "historico": [
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-02",
       "preco": 794
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 812
     }
   ],
   "imagem": "/images/produtos/rozini-estudante-rc09.webp",
@@ -59,11 +63,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1148,
-    "off": 30,
-    "pix": true,
-    "cartao": 836,
-    "parcelas": "10x R$ 83,57 sem juros",
+    "antes": 1083,
+    "off": 25,
+    "parcelas": "10x R$ 81,23 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-rozini-estudante-acustico-imbuia-com-escala-roxinho-rc09/p/MLB27878567"
   },

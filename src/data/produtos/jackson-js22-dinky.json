@@ -1,7 +1,7 @@
 {
   "nome": "Jackson JS22 Dinky",
   "meli": "https://meli.la/2HQ7JPQ",
-  "preco": 1938,
+  "preco": 1978,
   "precoEm": "2026-12-07",
   "categoria": "guitarra",
   "historico": [
@@ -96,6 +96,10 @@
     {
       "data": "2026-12-06",
       "preco": 1938
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 1978
     }
   ],
   "imagem": "/images/produtos/jackson-js22-dinky.webp",
@@ -104,8 +108,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 2137,
-    "off": 9,
-    "parcelas": "12x R$ 186,36",
+    "off": 7,
+    "parcelas": "12x R$ 190,12",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-jackson-js-series-js22-dinky-de-choupo-2018-blue-brilhante-com-diapasao-de-amaranto/p/MLB17829408"
   },

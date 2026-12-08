@@ -1,7 +1,7 @@
 {
   "nome": "Monitor JBL 305P MkII",
   "meli": "https://meli.la/13tJWXG",
-  "preco": 1629,
+  "preco": 1699,
   "precoEm": "2026-12-07",
   "categoria": "estudio",
   "historico": [
@@ -27,14 +27,16 @@
     },
     {
       "data": "2026-12-07",
-      "preco": 1629
+      "preco": 1699
     }
   ],
   "imagemAlt": "Monitor JBL 305P MkII",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 156,64",
+    "antes": 1999,
+    "off": 15,
+    "parcelas": "10x R$ 169,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/monitor-de-referencia-jbl-305p-mkii-ativo-41w-110/p/MLB27557416"
   },

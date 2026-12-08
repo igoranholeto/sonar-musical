@@ -2,7 +2,7 @@
   "nome": "Taylor 114ce",
   "meli": "https://meli.la/1gUCNec",
   "preco": 10270,
-  "precoEm": "2026-11-29",
+  "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
     {
@@ -19,8 +19,10 @@
   "imagemAlt": "Taylor 114ce",
   "imagem": "/images/produtos/taylor-114ce.webp",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-11-30",
+    "status": "ativo",
+    "desde": "2026-12-07",
+    "parcelas": "10x R$ 1.027 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-taylor-114ce-verniz-forma-grand-auditorium-cordas-aco/p/MLB15109449"
   },
   "ficha": [

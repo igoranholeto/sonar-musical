@@ -1,7 +1,7 @@
 {
   "nome": "Tagima Azteca XII 12 cordas",
   "meli": "https://meli.la/1SmE3ac",
-  "preco": 891,
+  "preco": 901,
   "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-03",
       "preco": 891
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 901
     }
   ],
   "nota": 4.5,
@@ -26,7 +30,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 969,
-    "off": 8,
+    "off": 7,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-12c-non-cutaway-eq-aco-azteca-xii-nc-bks-tagima/p/MLB76047838"

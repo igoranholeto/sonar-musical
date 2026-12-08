@@ -1,7 +1,7 @@
 {
   "nome": "Eagle CH 889 Dreadnought",
   "meli": "https://meli.la/2iwiSrK",
-  "preco": 1645,
+  "preco": 1669,
   "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-06",
       "preco": 1645
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 1669
     }
   ],
   "nota": 5,
@@ -74,8 +78,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1833,
-    "off": 10,
-    "parcelas": "12x R$ 158,16",
+    "off": 8,
+    "parcelas": "12x R$ 160,47",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-eagle-classic-ch-889-para-destros-natural-bordo/p/MLB15305243"
   },

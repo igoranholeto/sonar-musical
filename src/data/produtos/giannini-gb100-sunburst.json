@@ -1,7 +1,7 @@
 {
   "nome": "Giannini GB100 Jazz Bass Sunburst",
   "meli": "https://meli.la/32i35yN",
-  "preco": 925,
+  "preco": 974,
   "precoEm": "2026-12-07",
   "categoria": "baixo",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-03",
       "preco": 925
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 974
     }
   ],
   "nota": 4.8,
@@ -84,8 +88,8 @@
     "status": "ativo",
     "desde": "2026-11-18",
     "antes": 1523,
-    "off": 39,
-    "pix": true,
+    "off": 36,
+    "parcelas": "12x R$ 94,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-4-cordas-giannini-gb100-3tstt-sunburst-turtle/p/MLB24335881"
   }

@@ -1,7 +1,7 @@
 {
   "nome": "Michael VMF400 (kit eletroacústico folk)",
   "meli": "https://meli.la/1BWf3cM",
-  "preco": 854,
+  "preco": 804,
   "precoEm": "2026-12-07",
   "categoria": "violao",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-21",
       "preco": 854
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 804
     }
   ],
   "nota": 5,
@@ -37,9 +41,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1067,
-    "off": 20,
-    "parcelas": "10x R$ 85,39 sem juros",
+    "antes": 1036,
+    "off": 22,
+    "parcelas": "12x R$ 77,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletroacustico-folk-michael-vmf400-completo-sitka/p/MLB75040469"
   },

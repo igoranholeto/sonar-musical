@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha Piaggero NP-35 (76 teclas)",
   "meli": "https://meli.la/1pEPz6n",
-  "preco": 3770,
+  "preco": 3695,
   "precoEm": "2026-12-07",
   "categoria": "piano",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 3770
+    },
+    {
+      "data": "2026-12-07",
+      "preco": 3695
     }
   ],
   "nota": 4.9,
@@ -78,7 +82,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "12x R$ 362,45",
+    "antes": 4269,
+    "off": 13,
+    "parcelas": "12x R$ 355,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-np-35b-piaggero-preto-76-teclas-c-fonte-yamaha-100-240v/p/MLB27514778"
   },
