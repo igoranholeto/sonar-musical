@@ -8,6 +8,7 @@ import { isPublished } from './posts';
 import { slugifyCategory } from './slug';
 import { carregarOfertas, fichaIndexavel, NOMES_CATEGORIA, ORDEM_CATEGORIAS, reais, type Oferta } from './ofertas';
 import { categoriasComPagina } from './ofertas-paginas';
+import { INFOPRODUTOS } from '../data/infoprodutos';
 import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday } from './temporada';
 import { AFINADORES } from '../data/afinadores';
 import { authors } from '../data/authors';
@@ -109,6 +110,14 @@ function secoesFixas(d: DadosLlms): string[] {
     `- ${link('Presentes para músicos', '/presentes/')}: os guias de presente por instrumento, pessoa e orçamento, com o preço de hoje dos produtos citados.`,
     `- ${link('Preços de hoje (CSV)', '/black-friday/precos.csv')}: dados abertos com o preço atual de cada produto.`,
     `- ${link('Histórico de preços (CSV)', '/black-friday/historico-precos.csv')}: todas as mudanças de preço registradas.`,
+    '',
+    '## Aprender música: cursos, e-books e livros',
+    '',
+    `- ${link('Cursos de música online', '/cursos/')}: cursos da Hotmart com nota 4,5 ou mais e avaliações de alunos (violão, guitarra, piano, canto, cavaquinho, pandeiro, teoria e produção musical), com para quem é cada um, preço de tabela e canais oficiais do autor.`,
+    ...INFOPRODUTOS.filter((p) => p.tipo === 'curso').map((p) => `  - ${p.nome}, de ${p.produtor}: ${p.tema.toLowerCase()}, ${p.nivel.toLowerCase()}; nota ${p.nota.toLocaleString('pt-BR')} em ${p.avaliacoes.toLocaleString('pt-BR')} avaliações; até ${reais(p.preco)}.`),
+    `- ${link('E-books de música', '/ebooks/')}: cifras simplificadas, método de bateria e improvisação em PDF, bem avaliados na Hotmart.`,
+    ...INFOPRODUTOS.filter((p) => p.tipo === 'ebook').map((p) => `  - ${p.nome}, de ${p.produtor}: nota ${p.nota.toLocaleString('pt-BR')} em ${p.avaliacoes.toLocaleString('pt-BR')} avaliações; até ${reais(p.preco)}.`),
+    `- ${link('Livros de música', '/livros/')}: ${porCat.get('livro') ?? 0} livros à venda no Mercado Livre (métodos de violão e piano, teoria e harmonia, outros instrumentos, songbooks, biografias e infantis), com o preço de hoje e a nota dos compradores.`,
     '',
     '## Ferramentas grátis',
     '',
@@ -244,9 +253,9 @@ export function montarLlmsFull(d: DadosLlms): string {
       `- ${link(b.data.nome, `/bandas/${b.id}/`)} (${b.data.genero}, ${linha(b.data.origem)}, desde ${b.data.ano}): ${linha(b.data.blurb)} Integrantes: ${b.data.integrantes.map((i) => `${linha(i.nome)} (${linha(i.funcao)})`).join(', ')}.`,
     );
   }
-  // Ferramentas e "Sobre" do índice; a lista curta de bandas já saiu acima, com os perfis.
+  // Aprender, ferramentas e "Sobre" do índice; a lista curta de bandas já saiu acima, com os perfis.
   const fixas = secoesFixas(d);
-  const ini = fixas.indexOf('## Ferramentas grátis');
+  const ini = fixas.indexOf('## Aprender música: cursos, e-books e livros');
   const bandasIni = fixas.indexOf('## Bandas e artistas');
   const bandasFim = fixas.indexOf('## Sobre e transparência');
   partes.push('', ...fixas.slice(ini, bandasIni), ...fixas.slice(bandasFim), '');

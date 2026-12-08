@@ -5,7 +5,6 @@ import { NOME_VITRINE, emBlackFriday, menuPresentes } from '../utils/temporada';
 const navLinks = [
   { href: '/', label: 'Início' },
   { href: '/bandas/', label: 'Bandas' },
-  { href: '/aprender/', label: 'Aprender' },
   { href: '/about/', label: 'Sobre' },
   { href: '/contact/', label: 'Contato' },
 ];
@@ -23,6 +22,14 @@ const ferramentas = [
   { href: '/tablaturas/', label: 'Tablaturas' },
 ];
 
+// Aprender: cursos e e-books (Hotmart), livros (ML) e o jogo de teoria.
+const aprender = [
+  { href: '/cursos/', label: 'Cursos de Música Online' },
+  { href: '/ebooks/', label: 'E-books de Música' },
+  { href: '/livros/', label: 'Livros de Música' },
+  { href: '/aprender/', label: 'Jogo: Rock Star Quest' },
+];
+
 // Subcategorias com maior potencial de SEO (volume de busca real, via keyword research)
 const analiseCategorias = [
   'Guitarras',
@@ -37,6 +44,7 @@ const analiseCategorias = [
 const currentPath = Astro.url.pathname;
 const isAnalisesActive = currentPath.startsWith('/blog') || currentPath.startsWith('/categoria');
 const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWith(href));
+const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href));
 ---
 
 <header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-border">
@@ -165,6 +173,41 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
           role="menu"
         >
           {ferramentas.map(({ href, label }) => (
+            <a
+              href={href}
+              role="menuitem"
+              aria-current={currentPath.startsWith(href) ? 'page' : undefined}
+              class="block px-4 py-2 text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
+            >
+              {label}
+            </a>
+          ))}
+        </div>
+      </li>
+
+      <!-- Aprender com dropdown -->
+      <li class="relative" id="aprender-menu-item">
+        <button
+          id="aprender-dropdown-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="aprender-dropdown"
+          class={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
+            isAprenderActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
+          }`}
+        >
+          Aprender
+          <svg id="aprender-dropdown-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </button>
+
+        <div
+          id="aprender-dropdown"
+          class="hidden absolute left-0 top-full mt-1 w-56 rounded-xl border border-border bg-card shadow-lg py-2 z-50"
+          role="menu"
+        >
+          {aprender.map(({ href, label }) => (
             <a
               href={href}
               role="menuitem"
@@ -430,6 +473,41 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
         </ul>
       </li>
 
+      <li>
+        <div
+          class={`flex items-center rounded-lg transition-colors ${
+            isAprenderActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
+          }`}
+        >
+          <span class="flex-1 pl-4 pr-2 py-2.5 text-sm font-medium">Aprender</span>
+          <button
+            id="mobile-aprender-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-aprender-submenu"
+            aria-label="Ver cursos, e-books e livros"
+            class="pr-3 py-2.5"
+          >
+            <svg id="mobile-aprender-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+        </div>
+        <ul id="mobile-aprender-submenu" class="hidden mt-1 ml-3 flex flex-col gap-0.5 border-l border-border pl-3" role="list">
+          {aprender.map(({ href, label }) => (
+            <li>
+              <a
+                href={href}
+                aria-current={currentPath.startsWith(href) ? 'page' : undefined}
+                class="block px-3 py-1.5 rounded-lg text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
+              >
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </li>
+
       {navLinks.filter(({ href }) => href !== '/').map(({ href, label }) => {
         const isActive = currentPath.startsWith(href);
         return (
@@ -619,6 +697,7 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
 
   wireDropdown('analises-menu-item', 'analises-dropdown-btn', 'analises-dropdown', 'analises-dropdown-icon');
   wireDropdown('ferramentas-menu-item', 'ferramentas-dropdown-btn', 'ferramentas-dropdown', 'ferramentas-dropdown-icon');
+  wireDropdown('aprender-menu-item', 'aprender-dropdown-btn', 'aprender-dropdown', 'aprender-dropdown-icon');
 
   // Accordions do menu mobile ("Análises" e "Ferramentas")
   function wireAccordion(btnId: string, submenuId: string, iconId: string) {
@@ -635,6 +714,7 @@ const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWit
 
   wireAccordion('mobile-analises-btn', 'mobile-analises-submenu', 'mobile-analises-icon');
   wireAccordion('mobile-ferramentas-btn', 'mobile-ferramentas-submenu', 'mobile-ferramentas-icon');
+  wireAccordion('mobile-aprender-btn', 'mobile-aprender-submenu', 'mobile-aprender-icon');
 </script>
 
 <script>
