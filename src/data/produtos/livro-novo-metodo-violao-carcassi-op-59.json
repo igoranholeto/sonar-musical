@@ -1,0 +1,65 @@
+{
+  "nome": "Livro Novo Método de Violão Op. 59, de Matteo Carcassi",
+  "meli": "https://meli.la/1PAt127",
+  "preco": 64,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 64
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 11,
+  "imagem": "/images/produtos/livro-novo-metodo-violao-carcassi-op-59.webp",
+  "imagemAlt": "Capa do livro Novo Método de Violão Op. 59, de Matteo Carcassi",
+  "ficha": [
+    [
+      "Título",
+      "Novo método de violão - Op. 59"
+    ],
+    [
+      "Subtítulo",
+      "Incluindo 10 estudos Op. 60 e 5 músicas famosas"
+    ],
+    [
+      "Autor",
+      "Carcassi, Matteo"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1947"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "124"
+    ],
+    [
+      "Altura",
+      "31 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/novo-metodo-de-violao-op-59-carcassi-matteo-irmaos-vitale-capa-mole/p/MLB19408105"
+  }
+}

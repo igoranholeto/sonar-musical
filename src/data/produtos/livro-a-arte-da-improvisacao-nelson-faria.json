@@ -1,0 +1,61 @@
+{
+  "nome": "Livro A Arte da Improvisação, de Nelson Faria",
+  "meli": "https://meli.la/1DTQfZi",
+  "preco": 103,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 103
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 38,
+  "imagem": "/images/produtos/livro-a-arte-da-improvisacao-nelson-faria.webp",
+  "imagemAlt": "Capa do livro A Arte da Improvisação, de Nelson Faria",
+  "ficha": [
+    [
+      "Título",
+      "A arte da improvisação"
+    ],
+    [
+      "Autor",
+      "Faria, Nelson"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale"
+    ],
+    [
+      "Ano de publicação",
+      "2009"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "100"
+    ],
+    [
+      "Altura",
+      "29 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/a-arte-da-improvisacao-faria-nelson-irmaos-vitale-capa-mole/p/MLB26175842"
+  }
+}

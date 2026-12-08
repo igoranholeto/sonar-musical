@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Eu Queria Ser Cássia Eller, de Tom Cardoso",
+  "meli": "https://meli.la/21ztjPB",
+  "preco": 43,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 43
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 66,
+  "imagem": "/images/produtos/livro-eu-queria-ser-cassia-eller.webp",
+  "imagemAlt": "Capa do livro Eu Queria Ser Cássia Eller, de Tom Cardoso",
+  "ficha": [
+    [
+      "Título",
+      "Eu queria ser Cássia Eller: Uma biografia"
+    ],
+    [
+      "Autor",
+      "Cardoso, Tom"
+    ],
+    [
+      "Editora",
+      "HarperCollins"
+    ],
+    [
+      "Ano de publicação",
+      "2025"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "312"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "15,5 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/eu-queria-ser-cassia-eller-uma-biografia-cardoso-tom-harpercollins-capa-mole/p/MLB59316989"
+  }
+}

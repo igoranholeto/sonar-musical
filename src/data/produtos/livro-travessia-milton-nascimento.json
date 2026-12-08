@@ -1,0 +1,65 @@
+{
+  "nome": "Livro Travessia: A Vida de Milton Nascimento, de Maria Dolores",
+  "meli": "https://meli.la/1ptNFwK",
+  "preco": 52,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 52
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 60,
+  "imagem": "/images/produtos/livro-travessia-milton-nascimento.webp",
+  "imagemAlt": "Capa do livro Travessia: A Vida de Milton Nascimento, de Maria Dolores",
+  "ficha": [
+    [
+      "Título",
+      "Travessia: A vida de Milton Nascimento"
+    ],
+    [
+      "Autor",
+      "Dolores, Maria"
+    ],
+    [
+      "Editora",
+      "Record"
+    ],
+    [
+      "Edição",
+      "1era"
+    ],
+    [
+      "Ano de publicação",
+      "2022"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "420"
+    ],
+    [
+      "Altura",
+      "22,5 cm"
+    ],
+    [
+      "Largura",
+      "15,5 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/travessia-a-vida-de-milton-nascimento-dolores-maria-grupo-editorial-record-capa-mole/p/MLB25310396"
+  }
+}

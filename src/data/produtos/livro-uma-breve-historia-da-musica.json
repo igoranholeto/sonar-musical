@@ -1,0 +1,69 @@
+{
+  "nome": "Livro Uma Breve História da Música, de Roy Bennett",
+  "meli": "https://meli.la/2vj5j84",
+  "preco": 61,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 61
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 68,
+  "imagem": "/images/produtos/livro-uma-breve-historia-da-musica.webp",
+  "imagemAlt": "Capa do livro Uma Breve História da Música, de Roy Bennett",
+  "ficha": [
+    [
+      "Título",
+      "Uma breve história da música"
+    ],
+    [
+      "Autor",
+      "Bennett, Roy"
+    ],
+    [
+      "Editora",
+      "Editora Zahar"
+    ],
+    [
+      "Coleção",
+      "Cadernos de Música da Universidade de Cambridge"
+    ],
+    [
+      "Edição",
+      "1era"
+    ],
+    [
+      "Ano de publicação",
+      "1986"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "80"
+    ],
+    [
+      "Altura",
+      "28 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/uma-breve-historia-da-musica-bennett-roy-companhia-das-letras-capa-mole/p/MLB19297142"
+  }
+}

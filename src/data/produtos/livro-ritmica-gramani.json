@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Rítmica, de José Eduardo Gramani",
+  "meli": "https://meli.la/1byuXMJ",
+  "preco": 102,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 102
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 15,
+  "imagem": "/images/produtos/livro-ritmica-gramani.webp",
+  "imagemAlt": "Capa do livro Rítmica, de José Eduardo Gramani",
+  "ficha": [
+    [
+      "Título",
+      "Rítmica"
+    ],
+    [
+      "Autor",
+      "Gramani, José Eduardo"
+    ],
+    [
+      "Editora",
+      "Perspectiva"
+    ],
+    [
+      "Ano de publicação",
+      "2020"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "208"
+    ],
+    [
+      "Altura",
+      "28 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/ritmica-gramani-jose-eduardo-perspectiva-capa-mole/p/MLB25701605"
+  }
+}

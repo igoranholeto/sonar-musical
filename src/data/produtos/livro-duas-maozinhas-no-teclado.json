@@ -1,0 +1,65 @@
+{
+  "nome": "Livro Duas Mãozinhas no Teclado, de Mário Mascarenhas",
+  "meli": "https://meli.la/1DaGftV",
+  "preco": 59,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 59
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 364,
+  "imagem": "/images/produtos/livro-duas-maozinhas-no-teclado.webp",
+  "imagemAlt": "Capa do livro Duas Mãozinhas no Teclado, de Mário Mascarenhas",
+  "ficha": [
+    [
+      "Título",
+      "Duas mãozinhas no teclado"
+    ],
+    [
+      "Subtítulo",
+      "Método de Piano para crianças desde 4 anos"
+    ],
+    [
+      "Autor",
+      "Mascarenhas, Mário"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1970"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "80"
+    ],
+    [
+      "Altura",
+      "31 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/duas-maozinhas-no-teclado-mascarenhas-mario-irmaos-vitale-capa-mole/p/MLB19404857"
+  }
+}

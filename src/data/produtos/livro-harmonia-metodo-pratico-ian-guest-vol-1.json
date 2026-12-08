@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Harmonia: Método Prático vol. 1, de Ian Guest",
+  "meli": "https://meli.la/2tb8Zzx",
+  "preco": 123,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 123
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 32,
+  "imagem": "/images/produtos/livro-harmonia-metodo-pratico-ian-guest-vol-1.webp",
+  "imagemAlt": "Capa do livro Harmonia: Método Prático vol. 1, de Ian Guest",
+  "ficha": [
+    [
+      "Título",
+      "Harmonia - Método prático - Volume 1"
+    ],
+    [
+      "Autor",
+      "Guest, Ian"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "2009"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "168"
+    ],
+    [
+      "Altura",
+      "29 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/harmonia-metodo-pratico-volume-1-guest-ian-irmaos-vitale-capa-mole/p/MLB19392629"
+  }
+}

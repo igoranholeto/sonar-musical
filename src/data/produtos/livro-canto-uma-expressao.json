@@ -1,0 +1,65 @@
+{
+  "nome": "Livro Canto, uma Expressão, de Mônica Marsola e Tutti Baê",
+  "meli": "https://meli.la/21eEN47",
+  "preco": 64,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 64
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 34,
+  "imagem": "/images/produtos/livro-canto-uma-expressao.webp",
+  "imagemAlt": "Capa do livro Canto, uma Expressão, de Mônica Marsola e Tutti Baê",
+  "ficha": [
+    [
+      "Título",
+      "Livro Canto uma expressão: Princípios básicos de técnica vocal"
+    ],
+    [
+      "Subtítulo",
+      "Princípios básicos de técnica vocal"
+    ],
+    [
+      "Autor",
+      "Marsola, Mônica; Baê, Tutti"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale"
+    ],
+    [
+      "Ano de publicação",
+      "2000"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "112"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "15 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/canto-uma-expressao-marsola-monica-irmaos-vitale-capa-mole/p/MLB24039863"
+  }
+}

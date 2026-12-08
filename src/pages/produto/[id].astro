@@ -20,7 +20,7 @@ import {
   reais,
   type Oferta,
 } from '../../utils/ofertas';
-import { categoriasComPagina } from '../../utils/ofertas-paginas';
+import { categoriasComPagina, PAGINA_PROPRIA } from '../../utils/ofertas-paginas';
 
 export async function getStaticPaths() {
   const todas = await carregarOfertas();
@@ -105,10 +105,12 @@ const faq = [
   },
 ].filter(Boolean) as { question: string; answer: string }[];
 
+// Página da categoria: a própria (livros) ou a vitrine /black-friday/<cat>/.
+const paginaCat = o.categoria ? (PAGINA_PROPRIA[o.categoria] ?? (comPagina.includes(o.categoria) ? `/black-friday/${o.categoria}/` : undefined)) : undefined;
 const migalhas = [
   { name: 'Início', path: '/' },
-  { name: 'Black Friday', path: '/black-friday/' },
-  ...(o.categoria && comPagina.includes(o.categoria) ? [{ name: catNome!.plural, path: `/black-friday/${o.categoria}/` }] : []),
+  ...(o.categoria && PAGINA_PROPRIA[o.categoria] ? [] : [{ name: 'Black Friday', path: '/black-friday/' }]),
+  ...(paginaCat ? [{ name: catNome!.plural, path: paginaCat }] : []),
   { name: o.nome, path: `/produto/${o.id}/` },
 ];
 // Sem Product/Offer: o site não vende (regra do schema do Sonar) e a nota é do ML.
@@ -293,8 +295,8 @@ const schema = [
         <div class="pr__grade">
           {parecidos.map((p) => <OfertaCard oferta={p} />)}
         </div>
-        {o.categoria && comPagina.includes(o.categoria) && (
-          <a class="pr__todas" href={`/black-friday/${o.categoria}/`}>Ver todas as ofertas de {catNome!.plural.toLowerCase()} →</a>
+        {paginaCat && (
+          <a class="pr__todas" href={paginaCat}>Ver todas as ofertas de {catNome!.plural.toLowerCase()} →</a>
         )}
       </section>
     )}

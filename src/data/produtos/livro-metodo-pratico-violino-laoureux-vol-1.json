@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Método Prático para Violino vol. 1, de Nicolas Laoureux",
+  "meli": "https://meli.la/1vPoBNr",
+  "preco": 60,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 60
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 371,
+  "imagem": "/images/produtos/livro-metodo-pratico-violino-laoureux-vol-1.webp",
+  "imagemAlt": "Capa do livro Método Prático para Violino vol. 1, de Nicolas Laoureux",
+  "ficha": [
+    [
+      "Título",
+      "Método Prático para violino"
+    ],
+    [
+      "Subtítulo",
+      "Princípios fundamentais de técnica"
+    ],
+    [
+      "Autor",
+      "Nicolas Laoureux"
+    ],
+    [
+      "Editora",
+      "CN Editora"
+    ],
+    [
+      "Volume",
+      "I"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Quantidade de páginas",
+      "68"
+    ],
+    [
+      "Altura",
+      "30 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/metodo-n-laoureux-metodo-pratico-violino-vol-i/p/MLB19731360"
+  }
+}

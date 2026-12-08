@@ -1,0 +1,69 @@
+{
+  "nome": "Livro Método Paulinho Nogueira para Violão",
+  "meli": "https://meli.la/2ifLefe",
+  "preco": 55,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 55
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 101,
+  "imagem": "/images/produtos/livro-metodo-paulinho-nogueira-violao.webp",
+  "imagemAlt": "Capa do livro Método Paulinho Nogueira para Violão",
+  "ficha": [
+    [
+      "Título",
+      "Método Paulinho Nogueira para Violão"
+    ],
+    [
+      "Subtítulo",
+      "e outros Instrumentos de Harmonia"
+    ],
+    [
+      "Autor",
+      "Paulinho Nogueira"
+    ],
+    [
+      "Editora",
+      "Ricordi do Brasil"
+    ],
+    [
+      "Ano de publicação",
+      "2011"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "78"
+    ],
+    [
+      "Tamanho",
+      "Médio"
+    ],
+    [
+      "Altura",
+      "26 cm"
+    ],
+    [
+      "Largura",
+      "20 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/metodo-paulinho-nogueira-para-violao/p/MLB20896444"
+  }
+}

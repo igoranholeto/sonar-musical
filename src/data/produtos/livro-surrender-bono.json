@@ -1,0 +1,69 @@
+{
+  "nome": "Livro Surrender, de Bono",
+  "meli": "https://meli.la/1XreqtM",
+  "preco": 50,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 50
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 174,
+  "imagem": "/images/produtos/livro-surrender-bono.webp",
+  "imagemAlt": "Capa do livro Surrender, de Bono",
+  "ficha": [
+    [
+      "Título",
+      "Surrender"
+    ],
+    [
+      "Subtítulo",
+      "40 músicas, uma história"
+    ],
+    [
+      "Autor",
+      "Bono"
+    ],
+    [
+      "Tradutores",
+      "Rogério W. Galindo"
+    ],
+    [
+      "Editora",
+      "Intrinseca"
+    ],
+    [
+      "Ano de publicação",
+      "2022"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "640"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "16 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/surrender-bono-intrinseca-capa-mole/p/MLB20626432"
+  }
+}

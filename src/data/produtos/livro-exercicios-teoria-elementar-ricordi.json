@@ -1,0 +1,45 @@
+{
+  "nome": "Livro Exercícios de Teoria Elementar da Música, de Osvaldo Lacerda",
+  "meli": "https://meli.la/2FVDgMo",
+  "preco": 79,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 79
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 87,
+  "imagem": "/images/produtos/livro-exercicios-teoria-elementar-ricordi.webp",
+  "imagemAlt": "Capa do livro Exercícios de Teoria Elementar da Música, de Osvaldo Lacerda",
+  "ficha": [
+    [
+      "Título",
+      "Exercicios de Teoria Elementar da Musica"
+    ],
+    [
+      "Autor",
+      "Osvaldo Lacerda"
+    ],
+    [
+      "Editora",
+      "Ricordi"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Tipo",
+      "Manual"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/exercicios-de-teoria-elementar-da-musica-ricordi/p/MLB21571171"
+  }
+}

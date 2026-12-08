@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Método Prático para Flauta, de Galli",
+  "meli": "https://meli.la/1mj8mN7",
+  "preco": 64,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 64
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 75,
+  "imagem": "/images/produtos/livro-metodo-pratico-flauta-transversal-galli.webp",
+  "imagemAlt": "Capa do livro Método Prático para Flauta, de Galli",
+  "ficha": [
+    [
+      "Título",
+      "Método Prático Para Flauta - Galli"
+    ],
+    [
+      "Autor",
+      "Galli"
+    ],
+    [
+      "Editora",
+      "Ricordi"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "71"
+    ],
+    [
+      "Tamanho",
+      "Grande"
+    ],
+    [
+      "Altura",
+      "21 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/metodo-pratico-para-flauta-transversal-galli/p/MLB22381497"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "nome": "Songbook Caetano Veloso vol. 1, de Almir Chediak",
+  "meli": "https://meli.la/2hfYgbS",
+  "preco": 102,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 102
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 6,
+  "imagem": "/images/produtos/livro-songbook-caetano-veloso-vol-1.webp",
+  "imagemAlt": "Capa do Songbook Caetano Veloso vol. 1, de Almir Chediak",
+  "ficha": [
+    [
+      "Título",
+      "Songbook Caetano Veloso - Volume 1"
+    ],
+    [
+      "Autor",
+      "Almir Chediak"
+    ],
+    [
+      "Editora",
+      "Irmaos Vitale Editores"
+    ],
+    [
+      "Coleção",
+      "Cancioneiro"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Gênero",
+      "Arte e design"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/songbook-caetano-veloso-volume-1/p/MLB22160566"
+  }
+}

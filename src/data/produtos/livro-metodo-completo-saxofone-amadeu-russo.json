@@ -1,0 +1,57 @@
+{
+  "nome": "Livro Método Completo de Saxofone, de Amadeu Russo",
+  "meli": "https://meli.la/2w7hRub",
+  "preco": 45,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 45
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 561,
+  "imagem": "/images/produtos/livro-metodo-completo-saxofone-amadeu-russo.webp",
+  "imagemAlt": "Capa do livro Método Completo de Saxofone, de Amadeu Russo",
+  "ficha": [
+    [
+      "Título",
+      "Método completo de Saxofone"
+    ],
+    [
+      "Autor",
+      "Russo, Amadeu"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1953"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Quantidade de páginas",
+      "106"
+    ],
+    [
+      "Altura",
+      "31 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/metodo-completo-de-saxofone-russo-amadeu-irmaos-vitale/p/MLB19392589"
+  }
+}

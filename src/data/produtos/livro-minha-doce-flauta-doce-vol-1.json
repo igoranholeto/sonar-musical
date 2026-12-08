@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Minha Doce Flauta Doce vol. 1, de Mário Mascarenhas",
+  "meli": "https://meli.la/1CuNZqw",
+  "preco": 79,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 79
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 8,
+  "imagem": "/images/produtos/livro-minha-doce-flauta-doce-vol-1.webp",
+  "imagemAlt": "Capa do livro Minha Doce Flauta Doce vol. 1, de Mário Mascarenhas",
+  "ficha": [
+    [
+      "Título",
+      "Minha doce Flauta doce - 1º Volume"
+    ],
+    [
+      "Autor",
+      "Mascarenhas, Mário"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1977"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "84"
+    ],
+    [
+      "Altura",
+      "20,5 cm"
+    ],
+    [
+      "Largura",
+      "27,5 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/minha-doce-flauta-doce-1-volume-mascarenhas-mario-irmaos-vitale-capa-mole/p/MLB19438955"
+  }
+}

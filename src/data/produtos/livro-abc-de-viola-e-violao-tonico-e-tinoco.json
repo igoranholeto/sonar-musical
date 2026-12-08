@@ -1,0 +1,65 @@
+{
+  "nome": "Livro ABC de Viola e Violão, de Tonico e Tinoco",
+  "meli": "https://meli.la/1SMZjMg",
+  "preco": 48,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 48
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 11,
+  "imagem": "/images/produtos/livro-abc-de-viola-e-violao-tonico-e-tinoco.webp",
+  "imagemAlt": "Capa do livro ABC de Viola e Violão, de Tonico e Tinoco",
+  "ficha": [
+    [
+      "Título",
+      "ABC de viola e violão"
+    ],
+    [
+      "Subtítulo",
+      "Método prático"
+    ],
+    [
+      "Autor",
+      "Tonico e Tinoco"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1975"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "44"
+    ],
+    [
+      "Altura",
+      "31 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/abc-de-viola-e-violao-tonico-e-tinoco-irmaos-vitale-capa-mole/p/MLB19408196"
+  }
+}

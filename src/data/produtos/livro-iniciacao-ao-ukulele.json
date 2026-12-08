@@ -1,0 +1,49 @@
+{
+  "nome": "Livro Iniciação ao Ukulele, de Vinicius Vivas",
+  "meli": "https://meli.la/2YG5RyP",
+  "preco": 68,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 68
+    }
+  ],
+  "nota": 4.6,
+  "avaliacoes": 19,
+  "imagem": "/images/produtos/livro-iniciacao-ao-ukulele.webp",
+  "imagemAlt": "Capa do livro Iniciação ao Ukulele, de Vinicius Vivas",
+  "ficha": [
+    [
+      "Título",
+      "Iniciação ao Ukulele"
+    ],
+    [
+      "Autor",
+      "Vinicius Vivas"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Gênero",
+      "Música"
+    ],
+    [
+      "Tipo",
+      "Manual"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/iniciacao-ao-ukulele-de-vinicius-vivas-editora-irmaos-vitale-em-portugues/p/MLB23609537"
+  }
+}

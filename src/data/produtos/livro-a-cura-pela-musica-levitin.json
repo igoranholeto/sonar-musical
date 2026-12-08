@@ -1,0 +1,73 @@
+{
+  "nome": "Livro A Cura pela Música, de Daniel J. Levitin",
+  "meli": "https://meli.la/1bokWrW",
+  "preco": 62,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 62
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 33,
+  "imagem": "/images/produtos/livro-a-cura-pela-musica-levitin.webp",
+  "imagemAlt": "Capa do livro A Cura pela Música, de Daniel J. Levitin",
+  "ficha": [
+    [
+      "Título",
+      "A cura pela música"
+    ],
+    [
+      "Subtítulo",
+      "O poder terapêutico dos sons para cuidar do corpo e da mente"
+    ],
+    [
+      "Autor",
+      "Levitin, Daniel J."
+    ],
+    [
+      "Tradutores",
+      "Marques, Renato"
+    ],
+    [
+      "Editora",
+      "Objetiva"
+    ],
+    [
+      "Edição",
+      "1era"
+    ],
+    [
+      "Ano de publicação",
+      "2025"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "408"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "16 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/a-cura-pela-musica-levitin-daniel-j-objetiva-capa-mole/p/MLB60118558"
+  }
+}

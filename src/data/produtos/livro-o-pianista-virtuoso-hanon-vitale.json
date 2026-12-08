@@ -1,0 +1,61 @@
+{
+  "nome": "Livro O Pianista Virtuoso, de Hanon (Irmãos Vitale)",
+  "meli": "https://meli.la/1K5JKSa",
+  "preco": 71,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 71
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 36,
+  "imagem": "/images/produtos/livro-o-pianista-virtuoso-hanon-vitale.webp",
+  "imagemAlt": "Capa do livro O Pianista Virtuoso, de Hanon (Irmãos Vitale)",
+  "ficha": [
+    [
+      "Título",
+      "O pianista virtuoso"
+    ],
+    [
+      "Subtítulo",
+      "Escalas e exercícios técnicos"
+    ],
+    [
+      "Autor",
+      "Hanon"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1983"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Quantidade de páginas",
+      "140"
+    ],
+    [
+      "Altura",
+      "31 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/o-pianista-virtuoso-hanon-irmaos-vitale/p/MLB19404948"
+  }
+}

@@ -6,10 +6,13 @@ import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday, type EdicaoBlackF
 /** Categoria só ganha página própria com produtos suficientes para uma vitrine. */
 export const MIN_PRODUTOS_CATEGORIA = 5;
 
+/** Categorias com página própria fora de /black-friday/ (não ganham /black-friday/<cat>/). */
+export const PAGINA_PROPRIA: Record<string, string> = { livro: '/livros/' };
+
 export function categoriasComPagina(todas: Map<string, Oferta>): string[] {
   const n = new Map<string, number>();
   for (const o of todas.values()) if (o.categoria) n.set(o.categoria, (n.get(o.categoria) ?? 0) + 1);
-  return ORDEM_CATEGORIAS.filter((c) => (n.get(c) ?? 0) >= MIN_PRODUTOS_CATEGORIA);
+  return ORDEM_CATEGORIAS.filter((c) => !PAGINA_PROPRIA[c] && (n.get(c) ?? 0) >= MIN_PRODUTOS_CATEGORIA);
 }
 
 /** Guias que mais citam produtos do grupo (para "leia o guia antes de comprar"). */

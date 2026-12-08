@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Curso de Piano vol. 1, de Leila Fletcher",
+  "meli": "https://meli.la/1M8cp1W",
+  "preco": 59,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 59
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 472,
+  "imagem": "/images/produtos/livro-curso-de-piano-leila-fletcher-vol-1.webp",
+  "imagemAlt": "Capa do livro Curso de Piano vol. 1, de Leila Fletcher",
+  "ficha": [
+    [
+      "Título",
+      "Piano Course Volume 1"
+    ],
+    [
+      "Autor",
+      "Leila Fletcher"
+    ],
+    [
+      "Tradutores",
+      "Iván, legato, paschoito"
+    ],
+    [
+      "Editora",
+      "Ricordi"
+    ],
+    [
+      "Volume",
+      "Volume 1"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "63"
+    ],
+    [
+      "Altura",
+      "30 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/metodo-curso-de-piano-1o-vol-leila-fletcher-cn-028/p/MLB22153237"
+  }
+}

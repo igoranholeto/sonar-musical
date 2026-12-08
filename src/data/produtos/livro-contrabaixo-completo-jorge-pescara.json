@@ -1,0 +1,65 @@
+{
+  "nome": "Livro Contrabaixo Completo, de Jorge Pescara",
+  "meli": "https://meli.la/1wzknJo",
+  "preco": 98,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 98
+    }
+  ],
+  "nota": 4.5,
+  "avaliacoes": 20,
+  "imagem": "/images/produtos/livro-contrabaixo-completo-jorge-pescara.webp",
+  "imagemAlt": "Capa do livro Contrabaixo Completo, de Jorge Pescara",
+  "ficha": [
+    [
+      "Título",
+      "Contrabaixo completo"
+    ],
+    [
+      "Subtítulo",
+      "Para iniciantes"
+    ],
+    [
+      "Autor",
+      "Pescara, Jorge"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "2004"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "68"
+    ],
+    [
+      "Altura",
+      "29 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/contrabaixo-completo-pescara-jorge-irmaos-vitale-capa-mole/p/MLB19393248"
+  }
+}

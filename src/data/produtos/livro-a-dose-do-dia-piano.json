@@ -1,0 +1,49 @@
+{
+  "nome": "Livro A Dose do Dia (piano, 4º livro), de Edna Mae Burnam",
+  "meli": "https://meli.la/2fDAraV",
+  "preco": 55,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 55
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 8,
+  "imagem": "/images/produtos/livro-a-dose-do-dia-piano.webp",
+  "imagemAlt": "Capa do livro A Dose do Dia (piano, 4º livro), de Edna Mae Burnam",
+  "ficha": [
+    [
+      "Subtítulo",
+      "Exercícios Técnicos PARA PIANO a serem executados todos os dias ANTES da aula - 4º livro (Intermediário)"
+    ],
+    [
+      "Autor",
+      "Burnam, Edna-Mae"
+    ],
+    [
+      "Tradutores",
+      "Bruno Quaino"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale"
+    ],
+    [
+      "Série",
+      "A dose do dia"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/a-dose-do-dia-exercicios-tecnicos-para-piano-a-serem-executados-todos-os-dias-antes-da-aula-4-livro-intermediario-de-edna-mae-burnam-editora-irmaos-vitale-em-portugues/p/MLB30049589"
+  }
+}

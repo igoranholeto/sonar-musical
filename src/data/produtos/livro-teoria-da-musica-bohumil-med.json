@@ -1,0 +1,53 @@
+{
+  "nome": "Livro Teoria da Música, de Bohumil Med",
+  "meli": "https://meli.la/2zHFHyx",
+  "preco": 105,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 105
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 83,
+  "imagem": "/images/produtos/livro-teoria-da-musica-bohumil-med.webp",
+  "imagemAlt": "Capa do livro Teoria da Música, de Bohumil Med",
+  "ficha": [
+    [
+      "Título",
+      "Teoria da Música"
+    ],
+    [
+      "Subtítulo",
+      "Bohumil Med"
+    ],
+    [
+      "Editora",
+      "Musimed"
+    ],
+    [
+      "Coleção",
+      "Teoria Da Musica"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "422"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/livro-teoria-da-musica-bohumil-med-nova-edicao/up/MLBU1091353667"
+  }
+}

@@ -91,6 +91,7 @@ export const NOMES_CATEGORIA: Record<string, { singular: string; plural: string 
   controlador: { singular: 'Controlador MIDI ou de DJ', plural: 'Controladores MIDI e de DJ' },
   cordas: { singular: 'Encordoamento', plural: 'Encordoamentos' },
   acessorio: { singular: 'Acessório', plural: 'Acessórios' },
+  livro: { singular: 'Livro de música', plural: 'Livros de música' },
 };
 
 export const ORDEM_CATEGORIAS = Object.keys(NOMES_CATEGORIA);
@@ -225,7 +226,7 @@ function montarOferta(p: CollectionEntry<'produtos'>, posts: PostQueRecomenda[])
   return {
     id: p.id,
     nome: d.nome,
-    marca: detectMarca(d.nome),
+    marca: categoria === 'livro' ? null : detectMarca(d.nome),
     categoria,
     categoriaNome: categoria ? NOMES_CATEGORIA[categoria]?.singular ?? categoria : 'Equipamento',
     imagem: d.imagem,
@@ -273,6 +274,8 @@ export function linhasDaFicha(o: Oferta): [string, string][] {
     if (v && !tem(re)) linhas.push([k, v]);
   };
   const n = o.nome;
+  // Livro: a ficha do ML (título, autor, editora, páginas) já basta; marca e modelo não se aplicam.
+  if (o.categoria === 'livro') return [['Tipo', 'Livro de música'], ...o.ficha];
   const marcaFicha = o.ficha.find(([k]) => /^marca$/i.test(k))?.[1];
   const marca = marcaFicha ?? o.marca;
   if (marca) linhas.push(['Marca', marca]);

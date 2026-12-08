@@ -1,0 +1,66 @@
+{
+  "nome": "Livro The Beatles: A Biografia, de Bob Spitz",
+  "meli": "https://meli.la/1npjrsv",
+  "preco": 270,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 270
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 2,
+  "imagem": "/images/produtos/livro-the-beatles-a-biografia-bob-spitz.webp",
+  "imagemAlt": "Capa do livro The Beatles: A Biografia, de Bob Spitz",
+  "ficha": [
+    [
+      "Título",
+      "The Beatles a biografia"
+    ],
+    [
+      "Autor",
+      "Spitz, Bob"
+    ],
+    [
+      "Editora",
+      "Editora Lafonte Ltda"
+    ],
+    [
+      "Edição",
+      "1"
+    ],
+    [
+      "Ano de publicação",
+      "2015"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Dura"
+    ],
+    [
+      "Quantidade de páginas",
+      "1000"
+    ],
+    [
+      "Altura",
+      "23,5 cm"
+    ],
+    [
+      "Largura",
+      "17 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "parcelas": "12x R$ 26,40",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/the-beatles-a-biografia-spitz-bob-editora-lafonte-capa-dura/p/MLB19278582"
+  }
+}

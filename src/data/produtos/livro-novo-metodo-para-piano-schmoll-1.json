@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Novo Método para Piano 1ª parte, de A. Schmoll",
+  "meli": "https://meli.la/2CajHzH",
+  "preco": 48,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 48
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 43,
+  "imagem": "/images/produtos/livro-novo-metodo-para-piano-schmoll-1.webp",
+  "imagemAlt": "Capa do livro Novo Método para Piano 1ª parte, de A. Schmoll",
+  "ficha": [
+    [
+      "Título",
+      "Novo método para Piano - 1ª parte"
+    ],
+    [
+      "Subtítulo",
+      "Teórico prático e recreativo"
+    ],
+    [
+      "Autor",
+      "Schmoll, A."
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1996"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Quantidade de páginas",
+      "48"
+    ],
+    [
+      "Altura",
+      "31 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/novo-metodo-para-piano-1-parte-schmoll-a-irmaos-vitale/p/MLB19404994"
+  }
+}

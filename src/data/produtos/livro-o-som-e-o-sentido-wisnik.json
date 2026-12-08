@@ -1,0 +1,61 @@
+{
+  "nome": "Livro O Som e o Sentido, de José Miguel Wisnik",
+  "meli": "https://meli.la/28e56zz",
+  "preco": 63,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 63
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 23,
+  "imagem": "/images/produtos/livro-o-som-e-o-sentido-wisnik.webp",
+  "imagemAlt": "Capa do livro O Som e o Sentido, de José Miguel Wisnik",
+  "ficha": [
+    [
+      "Título",
+      "O som e o sentido - Uma outra história das músicas"
+    ],
+    [
+      "Autor",
+      "Wisnik, José Miguel"
+    ],
+    [
+      "Editora",
+      "Companhia das Letras"
+    ],
+    [
+      "Ano de publicação",
+      "2017"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "288"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "16 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/o-som-e-o-sentido-uma-outra-historia-das-musicas-wisnik-jose-miguel-companhia-das-letras-capa-mole/p/MLB19277278"
+  }
+}

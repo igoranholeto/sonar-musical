@@ -1,0 +1,206 @@
+---
+// /livros/: livros de música vendidos no Mercado Livre (métodos, teoria, songbooks e
+// biografias). Os livros são produtos do catálogo com categoria 'livro'; a curadoria (seções,
+// ordem e "por onde começar") fica em src/data/livros.ts.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FAQ from '../../components/FAQ.astro';
+import OfertaCard from '../../components/ofertas/OfertaCard.astro';
+import { carregarOfertas, fichaIndexavel, fmtDataAno, reais, type Oferta } from '../../utils/ofertas';
+import { absUrl, breadcrumb, collectionPage } from '../../utils/schema';
+import { SECOES_LIVROS } from '../../data/livros';
+
+const todas = await carregarOfertas();
+const livros = [...todas.values()].filter((o) => o.categoria === 'livro');
+const pega = (id: string) => {
+  const o = todas.get(id);
+  return o && o.categoria === 'livro' ? o : undefined;
+};
+const ativo = (o: Oferta | undefined): o is Oferta => !!o && o.status === 'ativo';
+
+const secoes = SECOES_LIVROS.map((s) => ({
+  ...s,
+  escolhas: s.escolhas.map((e) => ({ ...e, o: pega(e.id) })).filter((e) => ativo(e.o)) as (typeof s.escolhas[number] & { o: Oferta })[],
+  livros: s.ids.map(pega).filter(ativo),
+})).filter((s) => s.livros.length > 0);
+
+// Livros do catálogo que ainda não entraram em nenhuma seção também aparecem (no fim).
+const naPagina = new Set(secoes.flatMap((s) => s.livros.map((o) => o.id)));
+const soltos = livros.filter((o) => ativo(o) && !naPagina.has(o.id));
+const ativos = livros.filter(ativo);
+const conferidoEm = new Date(Math.max(...livros.map((o) => o.precoEm.valueOf())));
+const precos = ativos.map((o) => o.preco).sort((a, b) => a - b);
+const maisAvaliado = [...ativos].sort((a, b) => (b.avaliacoes ?? 0) - (a.avaliacoes ?? 0))[0];
+const nota = (o: Oferta) => o.nota?.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+const titulo = 'Livros de Música: Métodos, Teoria, Songbooks e Biografias';
+const h1 = 'Livros de música: métodos, teoria, songbooks e biografias';
+const descricao = `${ativos.length} livros de música com preço de hoje no Mercado Livre: métodos de violão e piano, teoria musical, harmonia, songbooks e biografias, com nota dos compradores.`;
+const intro = `Separamos ${ativos.length} livros de música bem avaliados à venda no Mercado Livre, de métodos para começar um instrumento a teoria, harmonia, songbooks e biografias. Cada seção abre com por onde começar e o motivo; o preço é o de hoje e a nota é a dos compradores. As escolhas vêm da nota, do volume de avaliações e de quão conhecido o livro é entre quem estuda música, sem leitura própria de cada título.`;
+
+const busca = (re: RegExp) => ativos.find((o) => re.test(o.id));
+const violao = secoes.find((s) => s.id === 'violao-e-guitarra')?.escolhas[0];
+const piano = secoes.find((s) => s.id === 'piano-e-teclado')?.escolhas[0];
+const teoria = secoes.find((s) => s.id === 'teoria-e-harmonia')?.escolhas[0];
+const bona = busca(/bona-metodo/);
+const faq = [
+  violao && {
+    question: 'Qual o melhor livro para aprender violão sozinho?',
+    answer: `Para começar do zero, a nossa escolha é ${violao.o.nome} (${reais(violao.o.preco)} em ${fmtDataAno(conferidoEm)}, nota ${nota(violao.o)} com ${violao.o.avaliacoes} avaliações no Mercado Livre). ${violao.motivo} Quem quer tocar música popular com cifra sem ler partitura pode começar pelo Método Paulinho Nogueira.`,
+  },
+  piano && {
+    question: 'Qual livro de piano comprar para iniciante?',
+    answer: `${piano.o.nome}, por ${reais(piano.o.preco)}. ${piano.motivo} Para adulto, a versão Curso de Piano para Adultos, da mesma autora, segue o mesmo caminho com outro repertório.`,
+  },
+  teoria && {
+    question: 'Qual o melhor livro de teoria musical?',
+    answer: `O mais conhecido em português é ${teoria.o.nome} (${reais(teoria.o.preco)}). ${teoria.motivo}${bona ? ` Para treinar leitura rítmica, o ${bona.nome} custa ${reais(bona.preco)}.` : ''}`,
+  },
+  maisAvaliado && {
+    question: 'Qual o livro de música mais bem avaliado no Mercado Livre?',
+    answer: `Entre os livros desta página, o com mais avaliações é ${maisAvaliado.nome}: nota ${nota(maisAvaliado)} em ${maisAvaliado.avaliacoes?.toLocaleString('pt-BR')} avaliações, na checagem de ${fmtDataAno(conferidoEm)}.`,
+  },
+  {
+    question: 'Quanto custa um livro de música?',
+    answer: `Nesta página, os preços vão de ${reais(precos[0])} a ${reais(precos.at(-1)!)}; metade dos livros custa até ${reais(precos[Math.floor(precos.length / 2)])}. Métodos de editora nacional (Irmãos Vitale, Ricordi) costumam ficar entre R$ 30 e R$ 130; edições traduzidas e capa dura passam disso.`,
+  },
+  {
+    question: 'Livro ou curso online: qual é melhor para aprender música?',
+    answer:
+      'Os dois se completam. O livro dá a sequência de exercícios e serve de consulta por anos; o curso em vídeo mostra a postura e o som, o que o papel não mostra. Para quem estuda sozinho, um método com exercícios em ordem e um metrônomo já permitem começar.',
+  },
+].filter(Boolean) as { question: string; answer: string }[];
+
+const path = '/livros/';
+const migalhas = [
+  { name: 'Início', path: '/' },
+  { name: 'Livros de música', path },
+];
+const destaqueImg = secoes[0]?.escolhas[0]?.o.imagem;
+const schema = [
+  collectionPage({
+    path,
+    name: h1,
+    description: descricao,
+    items: [...secoes.flatMap((s) => s.livros), ...soltos].filter(fichaIndexavel).map((o) => ({ name: o.nome, path: `/produto/${o.id}/` })),
+    extra: {
+      about: [{ '@type': 'Thing', name: 'Livros de música' }],
+      dateModified: conferidoEm.toISOString(),
+      ...(destaqueImg ? { primaryImageOfPage: { '@type': 'ImageObject', url: absUrl(destaqueImg) } } : {}),
+    },
+  }),
+  breadcrumb(migalhas),
+];
+---
+
+<BaseLayout title={titulo} description={descricao} schema={schema} image={destaqueImg}>
+  <div class="lv">
+    <nav class="lv__migalhas" aria-label="Você está em">
+      <a href="/">Início</a><span aria-hidden="true">/</span><span>Livros de música</span>
+    </nav>
+
+    <header class="lv__topo">
+      <p class="lv__sobre">Livros de música</p>
+      <h1>{h1}</h1>
+      <p class="lv__intro">{intro}</p>
+      <p class="lv__data">Preços conferidos no Mercado Livre em {fmtDataAno(conferidoEm)}.</p>
+      <nav aria-label="Seções da página">
+        <ul class="lv__chips">
+          {secoes.map((s) => (
+            <li><a href={`#${s.id}`}>{s.curto} <span>{s.livros.length}</span></a></li>
+          ))}
+        </ul>
+      </nav>
+    </header>
+
+    {secoes.map((s, si) => (
+      <section class="lv__secao" aria-labelledby={s.id}>
+        <h2 id={s.id}>{s.titulo}</h2>
+        <p class="lv__nota">{s.intro}</p>
+        {s.escolhas.length > 0 && (
+          <div class="lv__tabela-wrap">
+            <table class="lv__tabela">
+              <caption class="sr-only">Por onde começar: {s.curto.toLowerCase()}</caption>
+              <thead>
+                <tr><th scope="col">Para quem</th><th scope="col">Livro</th><th scope="col">Preço hoje</th><th scope="col">Por quê</th></tr>
+              </thead>
+              <tbody>
+                {s.escolhas.map((e) => (
+                  <tr>
+                    <th scope="row">{e.perfil}</th>
+                    <td><a href={`/produto/${e.o.id}/`}>{e.o.nome}</a>{e.o.nota && <span class="lv__nota-ml"> · nota {nota(e.o)} ({e.o.avaliacoes})</span>}</td>
+                    <td class="lv__preco">{reais(e.o.preco)}</td>
+                    <td>{e.motivo}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        <div class="lv__grade">
+          {s.livros.map((o, i) => <OfertaCard oferta={o} prioridade={si === 0 && i < 2} bloco="livros" />)}
+        </div>
+      </section>
+    ))}
+
+    {soltos.length > 0 && (
+      <section class="lv__secao" aria-labelledby="outros-livros">
+        <h2 id="outros-livros">Outros livros de música</h2>
+        <div class="lv__grade">
+          {soltos.map((o) => <OfertaCard oferta={o} bloco="livros" />)}
+        </div>
+      </section>
+    )}
+
+    <section class="lv__secao" aria-labelledby="ferramentas">
+      <h2 id="ferramentas">Para estudar junto com o livro</h2>
+      <ul class="lv__chips">
+        <li><a href="/metronomo/">Metrônomo online</a></li>
+        <li><a href="/afinador/">Afinador online</a></li>
+        <li><a href="/acordes/">Dicionário de acordes</a></li>
+        <li><a href="/gerador-de-escalas/">Gerador de escalas</a></li>
+      </ul>
+    </section>
+
+    <p class="lv__nota">
+      Os botões levam ao Mercado Livre por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão, sem custo
+      extra para você. Preço, estoque, frete e edição podem mudar; o que vale é o que aparece no anúncio.
+    </p>
+
+    <FAQ items={faq} />
+  </div>
+</BaseLayout>
+
+<style>
+  .lv { max-width: 1180px; margin: 0 auto; padding: 20px 16px 64px; }
+  .lv__migalhas { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--color-subtle); }
+  .lv__migalhas a { color: var(--color-muted); text-decoration: none; }
+  .lv__migalhas a:hover { color: var(--color-brand); }
+  .lv__topo { margin: 18px 0 24px; }
+  .lv__sobre { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-brand); }
+  .lv__topo h1 { margin: 8px 0 10px; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.08; font-weight: 900; letter-spacing: -0.02em; max-width: 24ch; }
+  .lv__intro { max-width: 70ch; color: var(--color-muted); font-size: 16px; line-height: 1.6; }
+  .lv__data { margin: 8px 0 16px; font-size: 12px; color: var(--color-subtle); }
+  .lv__secao { margin: 36px 0; }
+  .lv__secao h2 { font-size: 22px; font-weight: 800; margin-bottom: 10px; scroll-margin-top: 84px; }
+  .lv__nota { max-width: 72ch; margin: 0 0 14px; font-size: 15px; line-height: 1.6; color: var(--color-muted); }
+
+  .lv__chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .lv__chips a { display: inline-flex; gap: 6px; align-items: center; padding: 6px 14px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-foreground); font-size: 14px; text-decoration: none; }
+  .lv__chips a span { color: var(--color-subtle); font-size: 12px; font-weight: 700; }
+  .lv__chips a:hover { border-color: var(--color-brand); }
+
+  .lv__tabela-wrap { overflow-x: auto; margin-bottom: 16px; border: 1px solid var(--color-border); border-radius: 12px; }
+  .lv__tabela { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+  .lv__tabela th, .lv__tabela td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+  .lv__tabela tbody tr:last-child > * { border-bottom: 0; }
+  .lv__tabela thead th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-subtle); }
+  .lv__tabela tbody th { font-weight: 800; white-space: nowrap; }
+  .lv__tabela a { color: var(--color-foreground); font-weight: 700; }
+  .lv__tabela a:hover { color: var(--color-brand); }
+  .lv__nota-ml { color: var(--color-subtle); font-size: 12px; white-space: nowrap; }
+  .lv__preco { font-weight: 800; white-space: nowrap; }
+  @media (max-width: 640px) { .lv__tabela td:last-child, .lv__tabela thead th:last-child { display: none; } .lv__tabela tbody th { white-space: normal; } }
+
+  .lv__grade { display: grid; gap: 14px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 900px) { .lv__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
+</style>

@@ -1,0 +1,69 @@
+{
+  "nome": "Livro Harmonia, de Arnold Schoenberg",
+  "meli": "https://meli.la/1xXhNbC",
+  "preco": 120,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 120
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 23,
+  "imagem": "/images/produtos/livro-harmonia-schoenberg.webp",
+  "imagemAlt": "Capa do livro Harmonia, de Arnold Schoenberg",
+  "ficha": [
+    [
+      "Título",
+      "Harmonia - 2ª edição"
+    ],
+    [
+      "Autor",
+      "Schoenberg, Arnold"
+    ],
+    [
+      "Tradutores",
+      "Maluf, Marden"
+    ],
+    [
+      "Editora",
+      "Editora Unesp"
+    ],
+    [
+      "Edição",
+      "2da"
+    ],
+    [
+      "Ano de publicação",
+      "2012"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Dura"
+    ],
+    [
+      "Quantidade de páginas",
+      "584"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "16 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/harmonia-2-edicao-schoenberg-arnold-editora-unesp-capa-dura/p/MLB22639678"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "nome": "Livro Iniciação ao Cavaquinho, de Ariovaldo de Mattos",
+  "meli": "https://meli.la/2q6u9wL",
+  "preco": 43,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 43
+    }
+  ],
+  "nota": 4.7,
+  "avaliacoes": 19,
+  "imagem": "/images/produtos/livro-iniciacao-ao-cavaquinho.webp",
+  "imagemAlt": "Capa do livro Iniciação ao Cavaquinho, de Ariovaldo de Mattos",
+  "ficha": [
+    [
+      "Título",
+      "Iniciação Ao Cavaquinho"
+    ],
+    [
+      "Subtítulo",
+      "Método rápido e fácil"
+    ],
+    [
+      "Autor",
+      "Ariovaldo De Mattos"
+    ],
+    [
+      "Editora",
+      "Ricordi"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Gênero",
+      "Música"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/iniciacao-ao-cavaquinho-de-ariovaldo-de-mattos-editorial-ricordi-em-portuguesa/p/MLB44012288"
+  }
+}

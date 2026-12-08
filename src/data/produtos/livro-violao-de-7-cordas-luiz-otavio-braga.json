@@ -1,0 +1,61 @@
+{
+  "nome": "Livro O Violão de 7 Cordas, de Luiz Otávio Braga",
+  "meli": "https://meli.la/2B5shCw",
+  "preco": 140,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 140
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 9,
+  "imagem": "/images/produtos/livro-violao-de-7-cordas-luiz-otavio-braga.webp",
+  "imagemAlt": "Capa do livro O Violão de 7 Cordas, de Luiz Otávio Braga",
+  "ficha": [
+    [
+      "Título",
+      "O violão de 7 cordas ( Teoria e prática )"
+    ],
+    [
+      "Autor",
+      "Braga, Luiz Otávio"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "2009"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "144"
+    ],
+    [
+      "Altura",
+      "29 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/o-violao-de-7-cordas-teoria-e-pratica-braga-luiz-otavio-irmaos-vitale-capa-mole/p/MLB19408221"
+  }
+}

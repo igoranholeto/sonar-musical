@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Harmonia Funcional, de Carlos Almada",
+  "meli": "https://meli.la/1t5nWpT",
+  "preco": 105,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 105
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 43,
+  "imagem": "/images/produtos/livro-harmonia-funcional-carlos-almada.webp",
+  "imagemAlt": "Capa do livro Harmonia Funcional, de Carlos Almada",
+  "ficha": [
+    [
+      "Título",
+      "Harmonia Funcional"
+    ],
+    [
+      "Autor",
+      "Almada, Carlos"
+    ],
+    [
+      "Editora",
+      "Editora da Unicamp"
+    ],
+    [
+      "Ano de publicação",
+      "2012"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "288"
+    ],
+    [
+      "Altura",
+      "28 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/harmonia-funcional-almada-carlos-editora-da-unicamp-capa-mole/p/MLB20685771"
+  }
+}

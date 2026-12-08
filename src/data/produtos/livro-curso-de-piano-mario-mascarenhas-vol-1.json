@@ -1,0 +1,57 @@
+{
+  "nome": "Livro Curso de Piano vol. 1, de Mário Mascarenhas",
+  "meli": "https://meli.la/2Ah1HKG",
+  "preco": 77,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 77
+    }
+  ],
+  "nota": 4.8,
+  "avaliacoes": 159,
+  "imagem": "/images/produtos/livro-curso-de-piano-mario-mascarenhas-vol-1.webp",
+  "imagemAlt": "Capa do livro Curso de Piano vol. 1, de Mário Mascarenhas",
+  "ficha": [
+    [
+      "Título",
+      "Curso de piano - 1º volume"
+    ],
+    [
+      "Autor",
+      "Mascarenhas, Mário"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "1973"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Quantidade de páginas",
+      "72"
+    ],
+    [
+      "Altura",
+      "31 cm"
+    ],
+    [
+      "Largura",
+      "23 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/curso-de-piano-1-volume-mascarenhas-mario-irmaos-vitale/p/MLB19404879"
+  }
+}

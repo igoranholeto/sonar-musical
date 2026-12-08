@@ -1,0 +1,65 @@
+{
+  "nome": "Livro Roberto Carlos Outra Vez vol. 1, de Paulo Cesar de Araújo",
+  "meli": "https://meli.la/2aCowuJ",
+  "preco": 49,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 49
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 99,
+  "imagem": "/images/produtos/livro-roberto-carlos-outra-vez.webp",
+  "imagemAlt": "Capa do livro Roberto Carlos Outra Vez vol. 1, de Paulo Cesar de Araújo",
+  "ficha": [
+    [
+      "Título",
+      "Roberto Carlos outra vez: 1941-1970 (Vol. 1)"
+    ],
+    [
+      "Autor",
+      "Araújo, Paulo Cesar de"
+    ],
+    [
+      "Editora",
+      "Editora Record Ltda."
+    ],
+    [
+      "Edição",
+      "1era"
+    ],
+    [
+      "Ano de publicação",
+      "2021"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "700"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "15,5 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/roberto-carlos-outra-vez-1941-1970-vol-1-araujo-paulo-cesar-de-grupo-editorial-record-capa-mole/p/MLB19278278"
+  }
+}

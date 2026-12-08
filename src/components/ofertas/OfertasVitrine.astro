@@ -39,6 +39,7 @@ const GRUPOS: [string, string[]][] = [
   ['Bateria, percussão e sopro', ['bateria', 'percussao', 'sopro']],
   ['Gravação e áudio', ['interface', 'microfone', 'fone', 'estudio']],
   ['Acessórios', ['cordas', 'acessorio']],
+  ['Livros', ['livro']],
 ];
 const disponiveis = categoriaFixa ? ORDEM_CATEGORIAS.filter((c) => comPagina.includes(c)) : categorias;
 const nGrupo = (c: string) => (categoriaFixa ? contagemGeral.get(c) : contagem.get(c)) ?? 0;

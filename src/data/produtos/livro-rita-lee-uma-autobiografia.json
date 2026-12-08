@@ -1,0 +1,73 @@
+{
+  "nome": "Livro Rita Lee: Uma Autobiografia",
+  "meli": "https://meli.la/1boeUHb",
+  "preco": 52,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 52
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 382,
+  "imagem": "/images/produtos/livro-rita-lee-uma-autobiografia.webp",
+  "imagemAlt": "Capa do livro Rita Lee: Uma Autobiografia",
+  "ficha": [
+    [
+      "Título",
+      "Rita Lee"
+    ],
+    [
+      "Subtítulo",
+      "outra autobiografia"
+    ],
+    [
+      "Autor",
+      "Lee, Rita"
+    ],
+    [
+      "Editora",
+      "Globo Livros"
+    ],
+    [
+      "Volume",
+      "1"
+    ],
+    [
+      "Edição",
+      "1era"
+    ],
+    [
+      "Ano de publicação",
+      "2023"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "192"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "16 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/rita-lee-lee-rita-globo-livros-capa-mole/p/MLB24046111"
+  }
+}

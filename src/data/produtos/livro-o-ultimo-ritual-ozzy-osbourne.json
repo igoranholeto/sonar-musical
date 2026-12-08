@@ -1,0 +1,73 @@
+{
+  "nome": "Livro O Último Ritual, de Ozzy Osbourne",
+  "meli": "https://meli.la/2XPxnMg",
+  "preco": 131,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 131
+    }
+  ],
+  "nota": 5,
+  "avaliacoes": 18,
+  "imagem": "/images/produtos/livro-o-ultimo-ritual-ozzy-osbourne.webp",
+  "imagemAlt": "Capa do livro O Último Ritual, de Ozzy Osbourne",
+  "ficha": [
+    [
+      "Título",
+      "O Último Ritual"
+    ],
+    [
+      "Subtítulo",
+      "As memórias finais de Ozzy Osbourne"
+    ],
+    [
+      "Autor",
+      "Osbourne, Ozzy"
+    ],
+    [
+      "Tradutores",
+      "BARBÃO, Marcelo"
+    ],
+    [
+      "Editora",
+      "Belas-Letras"
+    ],
+    [
+      "Edição",
+      "1era"
+    ],
+    [
+      "Ano de publicação",
+      "2026"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Dura"
+    ],
+    [
+      "Quantidade de páginas",
+      "400"
+    ],
+    [
+      "Altura",
+      "22,5 cm"
+    ],
+    [
+      "Largura",
+      "15,5 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/o-ultimo-ritual-osbourne-ozzy-editora-belas-letras-capa-dura/p/MLB53665711"
+  }
+}

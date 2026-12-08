@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Escola Moderna do Cavaquinho, de Henrique Cazes",
+  "meli": "https://meli.la/2bMKuVt",
+  "preco": 78,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 78
+    }
+  ],
+  "nota": 4.7,
+  "avaliacoes": 30,
+  "imagem": "/images/produtos/livro-escola-moderna-do-cavaquinho-henrique-cazes.webp",
+  "imagemAlt": "Capa do livro Escola Moderna do Cavaquinho, de Henrique Cazes",
+  "ficha": [
+    [
+      "Título",
+      "Escola moderna do Cavaquinho"
+    ],
+    [
+      "Autor",
+      "Cazes, Henrique"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "2009"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "68"
+    ],
+    [
+      "Altura",
+      "29 cm"
+    ],
+    [
+      "Largura",
+      "21 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/escola-moderna-do-cavaquinho-cazes-henrique-irmaos-vitale-capa-mole/p/MLB19408227"
+  }
+}

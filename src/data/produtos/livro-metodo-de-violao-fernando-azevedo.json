@@ -1,0 +1,61 @@
+{
+  "nome": "Livro Método de Violão, de Fernando Azevedo",
+  "meli": "https://meli.la/1CT7yNy",
+  "preco": 79,
+  "precoEm": "2026-12-08",
+  "categoria": "livro",
+  "historico": [
+    {
+      "data": "2026-12-08",
+      "preco": 79
+    }
+  ],
+  "nota": 4.9,
+  "avaliacoes": 20,
+  "imagem": "/images/produtos/livro-metodo-de-violao-fernando-azevedo.webp",
+  "imagemAlt": "Capa do livro Método de Violão, de Fernando Azevedo",
+  "ficha": [
+    [
+      "Título",
+      "Método de Violão"
+    ],
+    [
+      "Autor",
+      "Azevedo, Fernando"
+    ],
+    [
+      "Editora",
+      "Irmãos Vitale Editores Ltda"
+    ],
+    [
+      "Ano de publicação",
+      "2013"
+    ],
+    [
+      "Idioma",
+      "Português"
+    ],
+    [
+      "Capa",
+      "Mole"
+    ],
+    [
+      "Quantidade de páginas",
+      "48"
+    ],
+    [
+      "Altura",
+      "23 cm"
+    ],
+    [
+      "Largura",
+      "15 cm"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/metodo-de-violao-azevedo-fernando-irmaos-vitale-capa-mole/p/MLB19408451"
+  }
+}
