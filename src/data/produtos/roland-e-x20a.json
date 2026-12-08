@@ -1,13 +1,13 @@
 {
   "nome": "Teclado arranjador Roland E-X20A",
   "meli": "https://meli.la/1R8w65A",
-  "preco": 1625,
+  "preco": 1543,
   "precoEm": "2026-12-08",
   "categoria": "teclado",
   "historico": [
     {
       "data": "2026-12-08",
-      "preco": 1625
+      "preco": 1543
     }
   ],
   "nota": 4.8,
@@ -79,7 +79,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 156,19",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-roland-e-x20a-arranjador-digital-58-e-x20a/p/MLB20012173"
   }

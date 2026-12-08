@@ -1,13 +1,17 @@
 {
   "nome": "Capa bag Log Bags Super Luxo para guitarra (alças de mochila)",
   "meli": "https://meli.la/2RzUeCm",
-  "preco": 176,
-  "precoEm": "2026-12-07",
+  "preco": 167,
+  "precoEm": "2026-12-08",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-30",
       "preco": 176
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 167
     }
   ],
   "nota": 4.9,
@@ -43,8 +47,12 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-07",
+    "status": "ativo",
+    "desde": "2026-12-08",
+    "pix": true,
+    "cartao": 176,
+    "parcelas": "5x R$ 35,24 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/capa-bag-para-guitarra-superluxo-acolchoada-alcas-mochila/up/MLBU5360318857"
   },
   "imagemAlt": "Capa bag Log Bags Super Luxo para guitarra (alças de mochila)",

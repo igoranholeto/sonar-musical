@@ -1,7 +1,7 @@
 {
   "nome": "Mesa de som Voik VMX-04",
   "meli": "https://meli.la/15yb8ZA",
-  "preco": 222,
+  "preco": 214,
   "precoEm": "2026-12-08",
   "categoria": "estudio",
   "historico": [
@@ -20,13 +20,17 @@
     {
       "data": "2026-12-07",
       "preco": 222
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 214
     }
   ],
   "imagemAlt": "Mesa de som Voik VMX-04",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 21,99",
+    "parcelas": "6x R$ 35,71 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-4-canais-voik-vmx-04-usb-bluetooth-efeitos-delay-e-repeat-interface-de-audio-live-streaming-48v-phantom-power-hi-z-processamento-digital-bivolt-110v220v/p/MLB63509372"
   },

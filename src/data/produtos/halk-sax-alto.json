@@ -1,13 +1,17 @@
 {
   "nome": "Saxofone Alto Halk HAL1100G",
   "meli": "https://meli.la/1xqojc2",
-  "preco": 2158,
+  "preco": 1798,
   "precoEm": "2026-12-08",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-11-21",
       "preco": 2158
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 1798
     }
   ],
   "nota": 4.9,
@@ -55,7 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "10x R$ 215,86 sem juros",
+    "parcelas": "10x R$ 179,88 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-halk-eb-mib-dourado-novo-com-garantia/up/MLBU727264011"
   }

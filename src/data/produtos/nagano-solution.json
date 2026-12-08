@@ -1,7 +1,7 @@
 {
   "nome": "Bateria Nagano Solution (ultracompacta)",
   "meli": "https://meli.la/2Vg4CDR",
-  "preco": 3279,
+  "preco": 3496,
   "precoEm": "2026-12-08",
   "categoria": "bateria",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-07",
       "preco": 3279
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 3496
     }
   ],
   "imagemAlt": "Bateria Nagano Solution (ultracompacta)",
@@ -85,7 +89,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "12x R$ 315,25",
+    "parcelas": "10x R$ 349,68 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-nagano-solution-black-oyster-blc/up/MLBU5566861024"
   }
