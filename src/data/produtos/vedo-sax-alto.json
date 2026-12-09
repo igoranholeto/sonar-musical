@@ -1,8 +1,8 @@
 {
-  "nome": "Saxofone Alto Vedo VD-SKS",
-  "meli": "https://meli.la/2ieq7sh",
-  "preco": 1499,
-  "precoEm": "2026-12-08",
+  "nome": "Saxofone Alto Vedo (laqueado, com case)",
+  "meli": "https://meli.la/22Vp1W8",
+  "preco": 1572,
+  "precoEm": "2026-12-09",
   "categoria": "sopro",
   "historico": [
     {
@@ -24,11 +24,13 @@
     {
       "data": "2026-12-05",
       "preco": 1499
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 1572
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 34,
-  "imagemAlt": "Saxofone Alto Vedo VD-SKS",
+  "imagemAlt": "Saxofone Alto Vedo (laqueado, com case)",
   "imagem": "/images/produtos/vedo-sax-alto.webp",
   "ficha": [
     [
@@ -36,20 +38,16 @@
       "Vedo"
     ],
     [
-      "Modelo",
-      "VD-SKS"
-    ],
-    [
       "Tipo",
       "Saxofone alto em Mi bemol"
     ],
     [
       "Material",
-      "Latão (cobre H68)"
+      "Latão"
     ],
     [
       "Acabamento",
-      "Laqueado"
+      "Verniz"
     ],
     [
       "Tudel",
@@ -57,16 +55,18 @@
     ],
     [
       "Comprimento",
-      "67 cm"
+      "65,5 cm"
     ],
     [
-      "Estojo",
-      "Incluso, com kit de limpeza"
+      "Acompanha",
+      "Case"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-08",
-    "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-em-mi-bemol-vedo-com-estojo-e-limpeza-laqueado/up/MLBU4297363225"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "12x R$ 151,10",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-profissional-vedo-laqueado-sax-com-case-estojo/up/MLBU5836067505"
   }
 }

@@ -1,8 +1,8 @@
 {
-  "nome": "Rebolo cônico PHX Samba Music (alumínio)",
-  "meli": "https://meli.la/2rVBnui",
-  "preco": 400,
-  "precoEm": "2026-12-04",
+  "nome": "Rebolo PHX Samba Music 920AL (alumínio liso, 50 x 12)",
+  "meli": "https://meli.la/2DrFbgT",
+  "preco": 331.54,
+  "precoEm": "2026-12-09",
   "categoria": "percussao",
   "historico": [
     {
@@ -20,45 +20,49 @@
     {
       "data": "2026-11-28",
       "preco": 400
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 331.54
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 14,
-  "imagemAlt": "Rebolo cônico PHX Samba Music (alumínio)",
+  "imagemAlt": "Rebolo PHX Samba Music 920AL (alumínio liso, 50 x 12)",
   "imagem": "/images/produtos/rebolo-phx-conico.webp",
   "ficha": [
     [
       "Marca",
-      "Samba Music PHX"
+      "PHX (Samba Music)"
+    ],
+    [
+      "Modelo",
+      "920AL"
     ],
     [
       "Formato",
-      "Cônico"
+      "Cilíndrico"
+    ],
+    [
+      "Medida",
+      "50 cm x 12\""
     ],
     [
       "Corpo",
-      "Alumínio"
+      "Alumínio liso"
     ],
     [
       "Pele",
-      "Couro"
+      "Napa/nylon dupla com respiro"
     ],
     [
-      "Afinação",
-      "Por parafusos"
-    ],
-    [
-      "Peso",
-      "2 kg"
-    ],
-    [
-      "Suporte",
-      "Não incluso"
+      "Afinadores",
+      "6, aro preto"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-04",
-    "catalogo": "https://www.mercadolivre.com.br/rebolo-pagode-samba-music-phx-aluminio-cor-vermelho-cor-e-acabamento-prateado/p/MLB65539966"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "pix": true,
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/rebolo-samba-music-phx-920al-aluminio-liso-50x12-oferta/up/MLBU5805777717"
   }
 }

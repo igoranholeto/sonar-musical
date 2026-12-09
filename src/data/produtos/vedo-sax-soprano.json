@@ -1,8 +1,8 @@
 {
-  "nome": "Saxofone Soprano Vedo (Si bemol)",
-  "meli": "https://meli.la/21cT4BP",
-  "preco": 1483,
-  "precoEm": "2026-12-08",
+  "nome": "Saxofone Soprano Vedo VDSZG02H (reto, Si bemol)",
+  "meli": "https://meli.la/2k9sZf1",
+  "preco": 969.03,
+  "precoEm": "2026-12-09",
   "categoria": "sopro",
   "historico": [
     {
@@ -20,11 +20,15 @@
     {
       "data": "2026-12-08",
       "preco": 1483
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 969.03
     }
   ],
-  "nota": 4.4,
-  "avaliacoes": 33,
-  "imagemAlt": "Saxofone Soprano Vedo (Si bemol)",
+  "nota": 4.5,
+  "avaliacoes": 26,
+  "imagemAlt": "Saxofone Soprano Vedo VDSZG02H (reto, Si bemol)",
   "imagem": "/images/produtos/vedo-sax-soprano.webp",
   "ficha": [
     [
@@ -32,8 +36,12 @@
       "Vedo"
     ],
     [
+      "Modelo",
+      "VDSZG02H"
+    ],
+    [
       "Tipo",
-      "Saxofone soprano em Si bemol"
+      "Saxofone soprano reto em Si bemol"
     ],
     [
       "Material",
@@ -41,20 +49,18 @@
     ],
     [
       "Acabamento",
-      "Laca dourada"
+      "Laqueado"
     ],
     [
-      "Tudel",
-      "Curvo"
-    ],
-    [
-      "Estojo",
-      "Incluso"
+      "Acompanha",
+      "Estojo rígido e bocal"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-08",
-    "catalogo": "https://www.mercadolivre.com.br/saxofone-soprano-profissional-vedo-em-si-bemol-com-estojo/up/MLBU4316890094"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "12x R$ 94,07",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/saxofone-soprano-vedo-si-bemol-com-estojo-e-boquilha/up/MLBU5297178124"
   }
 }

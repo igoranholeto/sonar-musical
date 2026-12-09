@@ -1,0 +1,45 @@
+{
+  "nome": "Korg microKORG S",
+  "meli": "https://meli.la/2eq14Fz",
+  "preco": 4061,
+  "precoEm": "2026-12-09",
+  "categoria": "teclado",
+  "historico": [
+    {
+      "data": "2026-12-09",
+      "preco": 4061
+    }
+  ],
+  "ficha": [
+    [
+      "Marca",
+      "Korg"
+    ],
+    [
+      "Modelo",
+      "microKORG S (MK-1S)"
+    ],
+    [
+      "Teclas",
+      "37 (mini)"
+    ],
+    [
+      "Síntese",
+      "Modelagem analógica (DSP da linha MS2000)"
+    ],
+    [
+      "Extras",
+      "Vocoder, arpejador e alto-falantes embutidos"
+    ],
+    [
+      "Alimentação",
+      "Fonte 9 V ou 6 pilhas"
+    ],
+    [
+      "Peso",
+      "2,2 kg"
+    ]
+  ],
+  "imagemAlt": "Korg microKORG S",
+  "imagem": "/images/produtos/korg-microkorg-s.webp"
+}

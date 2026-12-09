@@ -1,8 +1,8 @@
 {
   "nome": "Flauta transversal Vedo em Dó (cuproníquel)",
-  "meli": "https://meli.la/2FRbUcq",
-  "preco": 550,
-  "precoEm": "2026-12-08",
+  "meli": "https://meli.la/2tKGB1S",
+  "preco": 439,
+  "precoEm": "2026-12-09",
   "categoria": "sopro",
   "historico": [
     {
@@ -20,10 +20,14 @@
     {
       "data": "2026-12-03",
       "preco": 550
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 439
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 217,
+  "nota": 5,
+  "avaliacoes": 1,
   "ficha": [
     [
       "Marca",
@@ -39,7 +43,7 @@
     ],
     [
       "Material",
-      "Cuproníquel prateado"
+      "Cuproníquel, acabamento azul"
     ],
     [
       "Acompanha",
@@ -47,9 +51,11 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-08",
-    "catalogo": "https://www.mercadolivre.com.br/flauta-transversal-16-furos-vedo-cuproniquel-prateada-para-iniciantes-c-do/p/MLB62671001"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "12x R$ 42,45",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/flauta-transversal-vedo-16-furos-profissional-instrumentos/up/MLBU5506884810"
   },
   "imagem": "/images/produtos/vedo-flauta-transversal.webp",
   "imagemAlt": "Flauta transversal Vedo em Dó (cuproníquel)"

@@ -1,8 +1,8 @@
 {
-  "nome": "Repique de mão Luen Batuka 10\" x 30 cm (Alumisteel)",
-  "meli": "https://meli.la/2gymLuF",
-  "preco": 225.24,
-  "precoEm": "2026-12-08",
+  "nome": "Repique de mão Luen 24001 (alumínio, 10 x 30 cm)",
+  "meli": "https://meli.la/2yt4uZ7",
+  "preco": 303.99,
+  "precoEm": "2026-12-09",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,18 +12,20 @@
     {
       "data": "2026-12-02",
       "preco": 225.24
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 303.99
     }
   ],
-  "nota": 5,
-  "avaliacoes": 1,
   "ficha": [
     [
       "Marca",
       "Luen"
     ],
     [
-      "Linha",
-      "Batuka"
+      "Modelo",
+      "24001"
     ],
     [
       "Medida",
@@ -31,22 +33,24 @@
     ],
     [
       "Corpo",
-      "Alumisteel (liga de alumínio e zinco)"
-    ],
-    [
-      "Pele",
-      "Leitosa"
+      "Alumínio"
     ],
     [
       "Afinadores",
       "4"
+    ],
+    [
+      "Ferragens",
+      "Cromadas"
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-08",
-    "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-10-pol-30cm-batuka-60028-by-luen-alumisteel/up/MLBU3093640409"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "12x R$ 29,74",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-luen-30x10-alum-4-afin-fer-cromado-24001/up/MLBU3800220129"
   },
-  "imagemAlt": "Repique de mão Luen Batuka 10\" x 30 cm (Alumisteel)",
+  "imagemAlt": "Repique de mão Luen 24001 (alumínio, 10 x 30 cm)",
   "imagem": "/images/produtos/repique-luen-batuka.webp"
 }

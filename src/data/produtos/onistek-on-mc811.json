@@ -1,8 +1,8 @@
 {
   "nome": "Onistek ON-MC811 (microfone sem fio recarregável)",
-  "meli": "https://meli.la/1kkTcvb",
-  "preco": 70,
-  "precoEm": "2026-12-08",
+  "meli": "https://meli.la/1Wh2fy8",
+  "preco": 78.99,
+  "precoEm": "2026-12-09",
   "categoria": "microfone",
   "historico": [
     {
@@ -12,10 +12,14 @@
     {
       "data": "2026-12-02",
       "preco": 70
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 78.99
     }
   ],
   "nota": 4.7,
-  "avaliacoes": 2254,
+  "avaliacoes": 105,
   "imagemAlt": "Onistek ON-MC811 (microfone sem fio recarregável)",
   "imagem": "/images/produtos/onistek-on-mc811.webp",
   "ficha": [
@@ -25,7 +29,7 @@
     ],
     [
       "Modelo",
-      "ON-MC811"
+      "TE-MC811"
     ],
     [
       "Formato",
@@ -49,8 +53,9 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-08",
-    "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-dinamico-recarregavel-display-digital/up/MLBU1443016845"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-profissional-recarregavel-display-digital/p/MLB51044906"
   }
 }

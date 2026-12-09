@@ -1,8 +1,8 @@
 {
-  "nome": "Retorno in-ear sem fio M-Vave (com fone)",
-  "meli": "https://meli.la/2JHYWhK",
-  "preco": 304.68,
-  "precoEm": "2026-12-05",
+  "nome": "Retorno in-ear sem fio M-Vave WP-10",
+  "meli": "https://meli.la/25KCsbG",
+  "preco": 279.99,
+  "precoEm": "2026-12-09",
   "categoria": "fone",
   "historico": [
     {
@@ -20,33 +20,43 @@
     {
       "data": "2026-12-02",
       "preco": 304.68
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 279.99
     }
   ],
   "nota": 4.8,
-  "avaliacoes": 164,
+  "avaliacoes": 1647,
   "ficha": [
     [
       "Marca",
       "M-Vave"
     ],
     [
+      "Modelo",
+      "WP-10"
+    ],
+    [
       "Tipo",
-      "Sistema de retorno in-ear sem fio (transmissor e receptor)"
+      "Sistema de retorno in-ear sem fio 2,4 GHz (transmissor e receptor)"
     ],
     [
-      "Entradas",
-      "P10 e P3"
+      "Bateria",
+      "Recarregável por USB"
     ],
     [
-      "Acompanha",
-      "1 fone in-ear"
+      "Alcance",
+      "Até 30 m (anúncio)"
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-05",
-    "catalogo": "https://www.mercadolivre.com.br/retorno-de-ouvido-monitor-de-palco-in-ear-m-vave-fone/up/MLBU3363633601"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "12x R$ 27,39",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/sistema-de-monitoramento-in-ear-sem-fio-m-vave-wp-10-preto-24ghz/p/MLB47898762"
   },
   "imagem": "/images/produtos/m-vave-retorno-sem-fio.webp",
-  "imagemAlt": "Retorno in-ear sem fio M-Vave (com fone)"
+  "imagemAlt": "Retorno in-ear sem fio M-Vave WP-10"
 }

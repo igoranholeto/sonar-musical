@@ -1,37 +1,41 @@
 {
-  "nome": "Atabaque 80 cm de couro de boi (aro de aço, 4 afinações)",
-  "meli": "https://meli.la/1a2rPna",
-  "preco": 499,
-  "precoEm": "2026-12-07",
+  "nome": "Atabaque de 80 cm com presilhas (pinus e peroba, couro animal)",
+  "meli": "https://meli.la/23bJgSi",
+  "preco": 785.9,
+  "precoEm": "2026-12-09",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-11-30",
       "preco": 499
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 785.9
     }
   ],
-  "nota": 4.8,
-  "avaliacoes": 110,
+  "nota": 5,
+  "avaliacoes": 1,
   "ficha": [
+    [
+      "Marca",
+      "Tanoaria Paulinho"
+    ],
     [
       "Altura",
       "80 cm"
     ],
     [
-      "Diâmetro",
-      "23 cm"
-    ],
-    [
       "Casco",
-      "Madeira tratada (artesanal)"
+      "Ripas de pinus e peroba, listrado"
     ],
     [
       "Pele",
-      "Couro de boi"
+      "Couro animal"
     ],
     [
       "Afinação",
-      "4 parafusos (chave de 11 mm)"
+      "Presilhas"
     ],
     [
       "Suporte",
@@ -39,10 +43,12 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-07",
-    "catalogo": "https://www.mercadolivre.com.br/atabaque-80cm-couro-boi-aro-aco-4-afinacoes/up/MLBU1407105548"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "12x R$ 76",
+    "freteGratis": false,
+    "catalogo": "https://www.mercadolivre.com.br/atabaque-80-cm-listrado-em-presilhas-couro-animal-atq90/up/MLBU2218876465"
   },
-  "imagemAlt": "Atabaque 80 cm de couro de boi (aro de aço, 4 afinações)",
+  "imagemAlt": "Atabaque de 80 cm com presilhas (pinus e peroba, couro animal)",
   "imagem": "/images/produtos/atabaque-80-couro-boi.webp"
 }

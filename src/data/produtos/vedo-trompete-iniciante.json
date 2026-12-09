@@ -1,8 +1,8 @@
 {
-  "nome": "Trompete Vedo Si bemol para iniciantes",
-  "meli": "https://meli.la/11LupEU",
-  "preco": 644,
-  "precoEm": "2026-12-08",
+  "nome": "Trompete Vedo VDXHJSD (Si bemol)",
+  "meli": "https://meli.la/2gXWqHZ",
+  "preco": 568.08,
+  "precoEm": "2026-12-09",
   "categoria": "sopro",
   "historico": [
     {
@@ -32,37 +32,47 @@
     {
       "data": "2026-12-07",
       "preco": 644
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 568.08
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 100,
+  "nota": 5,
+  "avaliacoes": 5,
   "ficha": [
     [
       "Marca",
       "Vedo"
     ],
     [
+      "Modelo",
+      "VDXHJSD"
+    ],
+    [
       "Afinação",
-      "Si bemol (Bb)"
+      "Si bemol"
     ],
     [
       "Acabamento",
       "Laqueado dourado"
     ],
     [
-      "Bocal",
-      "7C"
+      "Campana",
+      "123 mm"
     ],
     [
       "Acompanha",
-      "Estojo rígido e kit de limpeza"
+      "Bocal 7C, estojo rígido, luvas e kit de limpeza (pela descrição)"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-08",
-    "catalogo": "https://www.mercadolivre.com.br/vedo-trompete-iniciantes-instrumentos-em-si-bemol-com-bocal-cor-dourado/p/MLB75739130"
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "pix": true,
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/trompete-iniciantes-instrumentos-em-si-bemol-com-bocal/up/MLBU5300490521"
   },
   "imagem": "/images/produtos/vedo-trompete-iniciante.webp",
-  "imagemAlt": "Trompete Vedo Si bemol para iniciantes"
+  "imagemAlt": "Trompete Vedo VDXHJSD (Si bemol)"
 }
