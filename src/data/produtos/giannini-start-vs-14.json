@@ -1,7 +1,7 @@
 {
   "nome": "Viola Caipira Giannini Start VS-14",
   "meli": "https://meli.la/15ERjjQ",
-  "preco": 539,
+  "preco": 453,
   "precoEm": "2026-12-08",
   "categoria": "viola",
   "historico": [
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-07",
       "preco": 539
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 453
     }
   ],
   "nota": 4.7,
@@ -101,7 +105,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 53,90 sem juros",
+    "parcelas": "9x R$ 50,32 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/viola-caipira-giannini-start-vs-14-com-10-cordas-preta/p/MLB73442115"
   },

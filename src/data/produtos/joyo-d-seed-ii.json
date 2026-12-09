@@ -1,7 +1,7 @@
 {
   "nome": "Joyo D-Seed II",
   "meli": "https://meli.la/2aot1tA",
-  "preco": 509,
+  "preco": 516,
   "precoEm": "2026-12-08",
   "categoria": "pedal",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-06",
       "preco": 509
+    },
+    {
+      "data": "2026-12-08",
+      "preco": 516
     }
   ],
   "imagem": "/images/produtos/joyo-d-seed-ii.webp",
@@ -47,7 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 49,24",
+    "parcelas": "10x R$ 51,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-delay-looper-joyo-d-seed-ii-branco-para-guitarra-eletrica/p/MLB17460599"
   },
