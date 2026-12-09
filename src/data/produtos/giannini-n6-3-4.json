@@ -1,8 +1,8 @@
 {
   "nome": "Giannini N6 3/4",
   "meli": "https://meli.la/2W7Y5iQ",
-  "preco": 425,
-  "precoEm": "2026-12-08",
+  "preco": 399,
+  "precoEm": "2026-12-09",
   "categoria": "violao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-07",
       "preco": 425
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 399
     }
   ],
   "imagem": "/images/produtos/giannini-n6-3-4.webp",
@@ -55,7 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "12x R$ 41,10",
+    "parcelas": "7x R$ 57 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-infantil-34-giannini-n6-start-tilia-cordas-nailon-destros/p/MLB16043139"
   },

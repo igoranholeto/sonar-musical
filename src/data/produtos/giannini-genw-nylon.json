@@ -1,8 +1,8 @@
 {
   "nome": "Giannini GENW Nylon",
   "meli": "https://meli.la/24Mkbd4",
-  "preco": 24,
-  "precoEm": "2026-12-08",
+  "preco": 21,
+  "precoEm": "2026-12-09",
   "categoria": "cordas",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-07",
       "preco": 24
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 21
     }
   ],
   "imagem": "/images/produtos/giannini-genw-nylon.webp",
@@ -87,6 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-giannini-genw-5921-para-violao-nylon-com-6-cordas/p/MLB53807263"
   },

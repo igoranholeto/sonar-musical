@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha P-225 (piano digital)",
   "meli": "https://meli.la/12ojaqr",
-  "preco": 4565,
-  "precoEm": "2026-12-08",
+  "preco": 4345,
+  "precoEm": "2026-12-09",
   "categoria": "piano",
   "historico": [
     {
@@ -96,13 +96,17 @@
     {
       "data": "2026-12-08",
       "preco": 4565
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 4345
     }
   ],
   "imagemAlt": "Yamaha P-225 (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 456,60 sem juros",
+    "parcelas": "12x R$ 417,63",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-yamaha-p-225b-88-teclas-preto/p/MLB28270257"
   },

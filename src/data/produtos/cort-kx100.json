@@ -1,8 +1,8 @@
 {
   "nome": "Cort KX100",
   "meli": "https://meli.la/1DwtDTf",
-  "preco": 1899,
-  "precoEm": "2026-12-08",
+  "preco": 1979,
+  "precoEm": "2026-12-09",
   "categoria": "guitarra",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-07",
       "preco": 1899
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 1979
     }
   ],
   "nota": 4.8,
@@ -61,7 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "parcelas": "12x R$ 182,53",
+    "parcelas": "12x R$ 190,21",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-cort-kx-series-kx100-iron-oxide-24-trastes/p/MLB18058307"
   },

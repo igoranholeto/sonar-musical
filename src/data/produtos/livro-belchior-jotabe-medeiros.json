@@ -1,13 +1,17 @@
 {
   "nome": "Livro Belchior: Apenas um Rapaz Latino-Americano, de Jotabê Medeiros",
   "meli": "https://meli.la/2tUTZz6",
-  "preco": 74,
-  "precoEm": "2026-12-08",
+  "preco": 72,
+  "precoEm": "2026-12-09",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 74
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 72
     }
   ],
   "nota": 4.9,

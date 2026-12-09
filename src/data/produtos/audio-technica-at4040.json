@@ -1,13 +1,17 @@
 {
   "nome": "Microfone condensador Audio-Technica AT4040",
   "meli": "https://meli.la/2idBhvW",
-  "preco": 3125,
-  "precoEm": "2026-12-08",
+  "preco": 2907,
+  "precoEm": "2026-12-09",
   "categoria": "microfone",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3125
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 2907
     }
   ],
   "nota": 5,
@@ -75,7 +79,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 312,50 sem juros",
+    "parcelas": "12x R$ 279,43",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-cardioide-condensador-audio-technica-at-4040-preto/p/MLB24558273"
   }

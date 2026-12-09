@@ -1,13 +1,17 @@
 {
   "nome": "Pedaleira Valeton GP-200X",
   "meli": "https://meli.la/1WxUdD2",
-  "preco": 2100,
-  "precoEm": "2026-12-08",
+  "preco": 2460,
+  "precoEm": "2026-12-09",
   "categoria": "pedaleira",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2100
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 2460
     }
   ],
   "nota": 4.9,
@@ -75,7 +79,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 201,84",
+    "parcelas": "12x R$ 236,45",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-multiefeitos-valeton-gp-200x-cor-azul-marinho-azul-marinho/p/MLB44609248"
   }
