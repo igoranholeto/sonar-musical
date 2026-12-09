@@ -26,6 +26,7 @@ const links = [
 ];
 
 const year = new Date().getFullYear();
+import { AVISO_AMAZON } from '../utils/amazon';
 ---
 
 <footer class="border-t border-border mt-auto cv-auto">
@@ -134,6 +135,8 @@ const year = new Date().getFullYear();
         </ul>
       </div>
     </div>
+
+    <p class="text-xs text-muted mb-6 leading-relaxed">Os botões de compra são links de afiliado do Mercado Livre e da Amazon: se você comprar por eles, o Sonar recebe uma comissão, sem custo extra. {AVISO_AMAZON}</p>
 
     <!-- Rodapé inferior -->
     <div class="border-t border-border pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted">

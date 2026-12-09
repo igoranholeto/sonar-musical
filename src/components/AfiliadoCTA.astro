@@ -5,6 +5,7 @@ import { formatPreco } from '../utils/preco';
 import { precoDeTexto, valorComissao } from '../utils/comissao';
 import { carregarOfertas, fmtData, reais } from '../utils/ofertas';
 import { emBlackFriday } from '../utils/temporada';
+import { linkAmazon, valorClique as valorCliqueAmazon, AVISO_AMAZON } from '../utils/amazon';
 
 interface Props {
   /** id do produto em src/data/produtos (nome, link, preço e foto saem de lá). */
@@ -37,6 +38,9 @@ const imagemAlt = Astro.props.imagemAlt ?? cat?.imagemAlt;
 if (!produto || !url) {
   throw new Error('AfiliadoCTA: informe id= (catálogo) ou produto= e url=');
 }
+// Link secundário na Amazon: só para produto do catálogo que tem o campo (ou é livro) e
+// quando o post não troca o link principal.
+const amz = cat && !Astro.props.url ? linkAmazon(cat.amazon, cat.nome, cat.categoria) : undefined;
 // Comissão estimada do clique (GA, affiliate_click.value): preço do post ou do catálogo.
 const valor = valorComissao(
   (Astro.props.preco ? precoDeTexto(Astro.props.preco) : undefined) ?? cat?.preco,
@@ -218,6 +222,11 @@ const produtoSchema: Record<string, unknown> | null =
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
 
+    {amz && (
+      <a class="afi__amz" href={amz.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-amazon" data-valor={valorCliqueAmazon(cat?.preco, cat?.categoria)} title={AVISO_AMAZON}>
+        {amz.produto ? 'ou ver na Amazon' : 'ou buscar na Amazon'}
+      </a>
+    )}
     <span class="afi__trust">Compra segura · nova aba</span>
   </div>
 </article>
@@ -349,6 +358,8 @@ const produtoSchema: Record<string, unknown> | null =
   .afi .afi__btn:active { background: var(--afi-brand-active); transform: translateY(1px); }
   .afi .afi__btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
   .afi .afi__btn svg { width: 15px; height: 15px; flex: 0 0 auto; }
+  .afi .afi__amz { font-size: 12px; font-weight: 600; color: rgba(255, 255, 255, 0.85) !important; text-decoration: underline !important; text-underline-offset: 2px; }
+  .afi .afi__amz:hover { color: #fff !important; }
   .afi .afi__trust { font-size: 10px; color: rgba(255, 255, 255, 0.55); }
 
   /* ── Mobile: empilhado ──────────────────────────────────── */
@@ -367,6 +378,8 @@ const produtoSchema: Record<string, unknown> | null =
     .afi .afi__price { font-size: 24px; }
     .afi .afi__btn { padding: 13px 18px; }
     .afi .afi__trust { display: none; }
+    .afi .afi__action { flex-wrap: wrap; }
+    .afi .afi__amz { flex-basis: 100%; text-align: right; }
     /* Celular: um destaque só, nota sem o rótulo e a linha de oferta sem o complemento. */
     .afi .afi__spec-mais,
     .afi .afi__bf-link,

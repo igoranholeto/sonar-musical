@@ -271,12 +271,12 @@ const websiteSchema = {
         return { cid: cid, sid: m ? m[1] || m[2] : '' };
       }
 
-      // Clique em link de afiliado (Mercado Livre e Hotmart): evento affiliate_click com o
+      // Clique em link de afiliado (Mercado Livre, Hotmart e Amazon): evento affiliate_click com o
       // produto, o bloco de onde veio (cta, equipamento-banda, texto) e a posição do
       // link na página, para saber quais páginas e botões geram clique. O value é a
       // comissão estimada do clique (data-valor, gerado no build a partir do preço):
       // aparece no GA como valor do evento, separado da receita de vendas.
-      var AFILIADO = 'a[href*="meli.la"], a[href*="mercadolivre.com"], a[href*="go.hotmart.com"]';
+      var AFILIADO = 'a[href*="meli.la"], a[href*="mercadolivre.com"], a[href*="go.hotmart.com"], a[href*="amazon.com.br"]';
       document.addEventListener('click', function (e) {
         var alvo = e.target instanceof Element ? e.target.closest(AFILIADO) : null;
         if (!(alvo instanceof HTMLAnchorElement)) return;

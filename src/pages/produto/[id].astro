@@ -9,6 +9,7 @@ import OfertaCard from '../../components/ofertas/OfertaCard.astro';
 import GraficoPreco from '../../components/ofertas/GraficoPreco.astro';
 import AlertaPreco from '../../components/AlertaPreco.astro';
 import { breadcrumb, absUrl } from '../../utils/schema';
+import { AVISO_AMAZON } from '../../utils/amazon';
 import {
   NOMES_CATEGORIA,
   carregarOfertas,
@@ -190,7 +191,12 @@ const schema = [
             >
               Ver no Mercado Livre
             </a>
-            <p class="pr__conferido">Preço conferido em {fmtDataAno(o.precoEm)}. Link de afiliado: se você comprar, o Sonar recebe uma comissão, sem custo extra.</p>
+            {o.amazon && (
+              <a class="pr__amz" href={o.amazon.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={o.nome} data-bloco="ficha-produto-amazon" data-valor={o.amazon.valor}>
+                {o.amazon.produto ? 'Ver também na Amazon' : 'Buscar também na Amazon'}
+              </a>
+            )}
+            <p class="pr__conferido">Preço conferido no Mercado Livre em {fmtDataAno(o.precoEm)}. Link de afiliado: se você comprar, o Sonar recebe uma comissão, sem custo extra.{o.amazon && ` ${AVISO_AMAZON}`}</p>
           </div>
         ) : (
           <div class="pr__caixa pr__caixa--off">
@@ -207,6 +213,12 @@ const schema = [
                 <span class="pr__alt-preco">{reais(alt.preco)}{alt.desconto ? ` (-${alt.desconto.pct}%)` : ''}</span>
               </a>
             )}
+            {o.amazon && (
+              <a class="pr__amz" href={o.amazon.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={o.nome} data-bloco="ficha-esgotado-amazon" data-valor={o.amazon.valor}>
+                {o.amazon.produto ? 'Ver também na Amazon' : 'Buscar também na Amazon'}
+              </a>
+            )}
+            {o.amazon && <p class="pr__conferido">{AVISO_AMAZON}</p>}
           </div>
         )}
 
@@ -359,6 +371,19 @@ const schema = [
     text-decoration: none;
   }
   .pr__btn:hover { background: var(--color-brand-dark); color: #fff; }
+  .pr__amz {
+    display: block;
+    margin-top: 8px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+    color: var(--color-foreground);
+    text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+  }
+  .pr__amz:hover { border-color: var(--color-brand-fill); color: var(--color-foreground); }
   .pr__conferido { margin-top: 8px; font-size: 12px; color: var(--color-subtle); }
   .pr__caixa--off { border-style: dashed; }
   .pr__caixa--off p { color: var(--color-muted); font-size: 14px; line-height: 1.55; }

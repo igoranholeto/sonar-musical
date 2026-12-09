@@ -77,6 +77,9 @@ const produtos = defineCollection({
       .optional(),
     // Ficha técnica (pares rótulo/valor) copiada da página do produto no ML.
     ficha: z.array(z.tuple([z.string(), z.string()])).optional(),
+    // Link secundário na Amazon (utils/amazon.ts): ASIN conferido ou texto de busca.
+    // Livros sem o campo ganham busca automática por título e autor.
+    amazon: z.string().optional(),
   }),
 });
 

@@ -6,6 +6,12 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { isPublished } from './posts';
 import { detectMarca } from './schema';
 import { valorComissao } from './comissao';
+import { linkAmazon, valorClique as valorCliqueAmazon, type LinkAmazon } from './amazon';
+
+function amazonDe(campo: string | undefined, nome: string, categoria: string | undefined, preco: number) {
+  const l = linkAmazon(campo, nome, categoria);
+  return l ? { ...l, valor: valorCliqueAmazon(preco, categoria) } : undefined;
+}
 
 export type StatusAnuncio = 'ativo' | 'pausado' | 'encerrado';
 
@@ -63,6 +69,8 @@ export interface Oferta {
   posts: PostQueRecomenda[];
   ficha: [string, string][];
   valorClique?: number;
+  /** Link secundário na Amazon (utils/amazon.ts), sem preço: o programa não deixa exibir. */
+  amazon?: LinkAmazon & { valor?: number };
   /** Para anúncio pausado/encerrado: produto parecido com anúncio ativo. */
   alternativa?: string;
 }
@@ -254,6 +262,7 @@ function montarOferta(p: CollectionEntry<'produtos'>, posts: PostQueRecomenda[])
     posts,
     ficha: d.ficha ?? [],
     valorClique: valorComissao(preco, categoria),
+    amazon: amazonDe(d.amazon, d.nome, categoria, preco),
   };
 }
 
