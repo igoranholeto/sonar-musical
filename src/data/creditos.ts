@@ -2922,4 +2922,18 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/27507993",
   },
+  {
+    descricao: "YAMAHA LS9 with Be-Mix at Rubys Lounge (post: melhor-mesa-de-som-digital)",
+    autor: "Duncan Underwood",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/11781758",
+  },
+  {
+    descricao: "Pedalino, Multi-Effects Device from Vintage-Revolution (post: melhor-pedaleira-profissional)",
+    autor: "Vintage-Rev",
+    licenca: "CC BY-SA 3.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/16130787",
+  },
 ];

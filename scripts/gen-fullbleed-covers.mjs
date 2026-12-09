@@ -343,6 +343,8 @@ const MAP = {
   'notas-do-violao': { kicker: 'TÉCNICA E TEORIA', l1: 'NOTAS DO', l2: 'VIOLÃO', q: 'classical guitar neck', prefer: /neck|fret|classical/i, avoid: /logo|stamp|painting|museum|electric/i },
   'escala-pentatonica-maior': { kicker: 'TÉCNICA E TEORIA', l1: 'PENTATÔNICA', l2: 'MAIOR', q: 'electric guitar playing close-up', prefer: /playing|solo|hand|fret/i, avoid: /logo|stamp|painting|museum|bass|workshop|acoustic/i },
   'melhor-microfone-de-lapela': { kicker: 'MICROFONES · GUIA 2026', l1: 'MICROFONE', l2: 'DE LAPELA', q: 'lavalier microphone', prefer: /lavalier|lapel|clip/i, avoid: /logo|stamp|painting|museum|diagram/i },
+  'melhor-mesa-de-som-digital': { kicker: 'ÁUDIO · GUIA 2026', l1: 'MESA DE SOM', l2: 'DIGITAL', q: 'digital mixing console', prefer: /digital|console|mixer|desk|behringer|soundcraft|yamaha|midas/i, avoid: /logo|person|people|man|woman|girl|boy|painting|stamp|museum|diagram|crowd|festival/i },
+  'melhor-pedaleira-profissional': { kicker: 'PEDALEIRAS · GUIA 2026', l1: 'PEDALEIRA', l2: 'PROFISSIONAL', q: 'guitar multi-effects pedal', prefer: /multi|effects|processor|helix|boss gt|zoom g|pedalboard|line 6/i, avoid: /amp|stack|peavey|logo|person|people|man|woman|girl|boy|painting|stamp|museum|diagram|crowd|festival|synth/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

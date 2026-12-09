@@ -60,11 +60,27 @@ const paineis = LINHAS.map((l) => {
   const min = precos[0];
   const max = precos.at(-1)!;
 
-  // Cards: os mais avaliados em cada orçamento. Se nada cabe, os três mais baratos.
+  // Cards: em cada orçamento, os mais avaliados da faixa dele (até R$ 2.000 = de R$ 1.000 a
+  // R$ 2.000), para a vitrine mudar quando o leitor troca o valor; se a faixa não enche a
+  // vitrine, completa com as faixas de baixo, da mais cara para a mais barata. Em "qualquer
+  // valor", os mais avaliados do catálogo. Se nada cabe, os três mais baratos.
   const onde = new Map<string, Set<number>>();
   const vazio: number[] = [];
+  const faixa: Record<string, number> = {};
+  const melhores = (lista: Oferta[]) => [...lista].sort((a, z) => pontos(z) - pontos(a));
   for (const b of TODOS) {
-    let sel = comFoto.filter((o) => !b || o.preco <= b).sort((a, z) => pontos(z) - pontos(a)).slice(0, POR_ORC);
+    let sel: Oferta[];
+    if (!b) sel = melhores(comFoto).slice(0, POR_ORC);
+    else {
+      const i = ORCAMENTOS.indexOf(b);
+      sel = [];
+      for (let j = i; j >= 0 && sel.length < POR_ORC; j--) {
+        const de = j ? ORCAMENTOS[j - 1] : 0;
+        const naFaixa = melhores(comFoto.filter((o) => o.preco > de && o.preco <= ORCAMENTOS[j]));
+        sel.push(...naFaixa.slice(0, POR_ORC - sel.length));
+        if (j === i && sel.length === POR_ORC && de) faixa[b] = de;
+      }
+    }
     if (!sel.length) {
       vazio.push(b);
       sel = [...comFoto].sort((a, z) => a.preco - z.preco).slice(0, 3);
@@ -99,6 +115,7 @@ const paineis = LINHAS.map((l) => {
     ...l,
     cards: cards.map((o) => ({ o, orc: [...onde.get(o.id)!].join(' ') })),
     vazio,
+    faixa,
     total: precos.length,
     min,
     max,
@@ -159,6 +176,7 @@ const paineis = LINHAS.map((l) => {
           data-guias={JSON.stringify(p.guias)}
           data-cabem={JSON.stringify(p.cabem)}
           data-vazio={p.vazio.join(' ')}
+          data-faixa={JSON.stringify(p.faixa)}
           data-min={p.min}
           data-max={p.max}
           aria-labelledby={`painel-${p.id}-nome`}
@@ -622,6 +640,7 @@ const paineis = LINHAS.map((l) => {
       const cabem = JSON.parse(p.dataset.cabem || '{}') as Record<string, number>;
       const guias = JSON.parse(p.dataset.guias || '{}') as Record<string, [string, string]>;
       const vazio = (p.dataset.vazio || '').split(' ').filter(Boolean).map(Number);
+      const faixa = JSON.parse(p.dataset.faixa || '{}') as Record<string, number>;
 
       // Cards
       let ord = 0;
@@ -642,7 +661,9 @@ const paineis = LINHAS.map((l) => {
       rotulo.textContent = vazio.includes(orc)
         ? `Nada até ${fmt(orc)} no catálogo. Os mais em conta:`
         : orc
-          ? `Os mais bem avaliados até ${fmt(orc)}`
+          ? faixa[orc]
+            ? `Os mais bem avaliados de ${fmt(faixa[orc])} a ${fmt(orc)}`
+            : `Os mais bem avaliados até ${fmt(orc)}`
           : 'Os mais bem avaliados';
 
       // Contagem

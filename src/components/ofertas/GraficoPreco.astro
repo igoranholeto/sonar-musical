@@ -1,6 +1,7 @@
 ---
-// Gráfico de degraus do preço registrado de um produto (SVG puro, sem JS). Cada degrau
-// é um dia em que a checagem encontrou preço diferente; a linha vai até a última checagem.
+// Gráfico de degraus do preço registrado de um produto (SVG). Cada degrau é um dia em que a
+// checagem encontrou preço diferente; a linha vai até a última checagem. Um script pequeno
+// mostra data e preço do ponto mais próximo no hover (desktop) ou no toque (celular).
 import { fmtData, reais } from '../../utils/ofertas';
 
 interface Props {
@@ -44,23 +45,86 @@ const ticks = pMin === pMax ? [pMin] : [pMin, pMax];
     <path d={area} class="gp__area" />
     <path d={d} class="gp__linha" />
     {pontos.map((p) => (
-      <circle cx={x(p.data.valueOf())} cy={y(p.preco)} r="4.5" class:list={['gp__ponto', { 'gp__ponto--min': p.preco === pMin && pMin !== pMax }]}>
-        <title>{`${fmtData(p.data)}: ${reais(p.preco)}`}</title>
-      </circle>
+      <circle cx={x(p.data.valueOf())} cy={y(p.preco)} r="4.5" class:list={['gp__ponto', { 'gp__ponto--min': p.preco === pMin && pMin !== pMax }]} data-rot={`${fmtData(p.data)}: ${reais(p.preco)}`} />
     ))}
     <text x={M.l} y={H - 8} class="gp__rot">{fmtData(pontos[0].data)}</text>
     <text x={W - M.r} y={H - 8} text-anchor="end" class="gp__rot">{fmtData(new Date(t1))}</text>
+    <line class="gp__guia" y1={M.t} y2={H - M.b} x1="0" x2="0" />
   </svg>
+  <span class="gp__dica" aria-hidden="true"></span>
 </figure>
 
 <style>
-  .gp { margin: 0; }
-  .gp svg { display: block; width: 100%; height: auto; }
+  .gp { margin: 0; position: relative; }
+  .gp svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
   .gp__grade { stroke: var(--color-border); stroke-dasharray: 3 4; }
   .gp__rot { fill: var(--color-subtle); font-size: 12px; }
   .gp__area { fill: var(--color-brand); opacity: 0.08; }
   .gp__linha { fill: none; stroke: var(--color-brand); stroke-width: 2.5; stroke-linejoin: round; }
-  .gp__ponto { fill: var(--color-card); stroke: var(--color-brand); stroke-width: 2.5; }
+  .gp__ponto { fill: var(--color-card); stroke: var(--color-brand); stroke-width: 2.5; transition: r 0.12s; }
+  .gp__ponto.is-ativo { r: 6.5; }
+  .gp__guia { stroke: var(--color-subtle); stroke-dasharray: 2 3; opacity: 0; pointer-events: none; }
+  .gp.is-dica .gp__guia { opacity: 0.6; }
+  .gp__dica {
+    position: absolute; left: 0; top: 0; z-index: 2; pointer-events: none;
+    padding: 3px 8px; border-radius: 6px; white-space: nowrap;
+    font-size: 0.78rem; font-weight: 600; font-variant-numeric: tabular-nums;
+    background: var(--color-card); color: var(--color-text);
+    border: 1px solid var(--color-border); box-shadow: 0 2px 8px rgb(0 0 0 / 0.12);
+    opacity: 0; transform: translate(-50%, calc(-100% - 10px)); transition: opacity 0.12s;
+  }
+  .gp.is-dica .gp__dica { opacity: 1; }
   .gp__ponto--min { fill: #15803d; stroke: #15803d; }
   :global(.dark) .gp__ponto--min { fill: #4ade80; stroke: #4ade80; }
 </style>
+
+<script>
+  // Etiqueta de data e preço: segue o ponto mais próximo do cursor no desktop e aparece no
+  // toque no celular (some ao tocar fora). O SVG inteiro é a área de toque, então não há
+  // clique morto nas bolinhas.
+  for (const fig of document.querySelectorAll<HTMLElement>('.gp')) {
+    const svg = fig.querySelector('svg')!;
+    const dica = fig.querySelector<HTMLElement>('.gp__dica')!;
+    const guia = fig.querySelector<SVGLineElement>('.gp__guia')!;
+    const pontos = [...fig.querySelectorAll<SVGCircleElement>('.gp__ponto')];
+    if (!pontos.length) continue;
+    let ativo: SVGCircleElement | null = null;
+
+    const mostrar = (cx: number) => {
+      let perto = pontos[0];
+      for (const p of pontos) if (Math.abs(p.cx.baseVal.value - cx) < Math.abs(perto.cx.baseVal.value - cx)) perto = p;
+      if (perto !== ativo) {
+        ativo?.classList.remove('is-ativo');
+        perto.classList.add('is-ativo');
+        ativo = perto;
+        dica.textContent = perto.dataset.rot ?? '';
+      }
+      const px = perto.cx.baseVal.value;
+      guia.setAttribute('x1', String(px));
+      guia.setAttribute('x2', String(px));
+      const caixa = fig.getBoundingClientRect();
+      const bola = perto.getBoundingClientRect();
+      const meio = bola.left + bola.width / 2 - caixa.left;
+      const larg = dica.offsetWidth / 2 + 4;
+      dica.style.left = `${Math.min(Math.max(meio, larg), caixa.width - larg)}px`;
+      dica.style.top = `${bola.top - caixa.top}px`;
+      fig.classList.add('is-dica');
+    };
+    const esconder = () => {
+      fig.classList.remove('is-dica');
+      ativo?.classList.remove('is-ativo');
+      ativo = null;
+    };
+    const noSvg = (e: PointerEvent) => {
+      const m = svg.getScreenCTM();
+      if (!m) return;
+      const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse());
+      mostrar(pt.x);
+    };
+
+    svg.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') noSvg(e); });
+    svg.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') esconder(); });
+    svg.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') noSvg(e); });
+    document.addEventListener('pointerdown', (e) => { if (!fig.contains(e.target as Node)) esconder(); });
+  }
+</script>
