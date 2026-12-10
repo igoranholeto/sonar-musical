@@ -1,13 +1,17 @@
 {
   "nome": "Octapad Roland SPD-30",
   "meli": "https://meli.la/1yxB7Mg",
-  "preco": 5009,
+  "preco": 5399,
   "precoEm": "2026-12-10",
   "categoria": "bateria",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 5009
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 5399
     }
   ],
   "nota": 4.9,
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 481,45",
+    "parcelas": "10x R$ 540 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pad-de-efeitos-octapad-roland-spd30-preto-percussao-digital/p/MLB26275185"
   }

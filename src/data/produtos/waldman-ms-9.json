@@ -1,7 +1,7 @@
 {
   "nome": "Bateria eletrônica Waldman MS-9 (mesh)",
   "meli": "https://meli.la/2JVfVVA",
-  "preco": 3171,
+  "preco": 3206,
   "precoEm": "2026-12-10",
   "categoria": "bateria",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-09",
       "preco": 3171
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 3206
     }
   ],
   "nota": 4.9,
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 304,79",
+    "parcelas": "12x R$ 308,21",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-waldman-mesh-ms-9-com-peles-mesh-e-3-pads-prato/p/MLB29031915"
   }
