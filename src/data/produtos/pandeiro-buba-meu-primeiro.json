@@ -1,0 +1,54 @@
+{
+  "nome": "Meu Primeiro Pandeiro Buba",
+  "meli": "https://meli.la/1ND4HH9",
+  "preco": 30,
+  "precoEm": "2026-12-10",
+  "categoria": "percussao",
+  "historico": [
+    {
+      "data": "2026-12-10",
+      "preco": 30
+    }
+  ],
+  "imagemAlt": "Meu Primeiro Pandeiro Buba",
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-10",
+    "pix": true,
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/meu-primeiro-pandeiro-multicor-buba/p/MLB34783927"
+  },
+  "ficha": [
+    [
+      "Marca",
+      "Buba"
+    ],
+    [
+      "Modelo",
+      "13607"
+    ],
+    [
+      "Tipo",
+      "Brinquedo musical"
+    ],
+    [
+      "Material",
+      "Plástico"
+    ],
+    [
+      "Idade",
+      "A partir de 6 meses"
+    ],
+    [
+      "Certificação",
+      "INMETRO 0078362021"
+    ],
+    [
+      "Peso",
+      "100 g"
+    ]
+  ],
+  "nota": 4.8,
+  "avaliacoes": 256,
+  "imagem": "/images/produtos/pandeiro-buba-meu-primeiro.webp"
+}
