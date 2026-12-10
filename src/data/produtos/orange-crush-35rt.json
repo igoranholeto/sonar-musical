@@ -1,8 +1,8 @@
 {
   "nome": "Amplificador de guitarra Orange Crush 35RT",
   "meli": "https://meli.la/2pYAxUT",
-  "preco": 2945,
-  "precoEm": "2026-12-09",
+  "preco": 2954,
+  "precoEm": "2026-12-10",
   "categoria": "amplificador",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-09",
       "preco": 2945
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 2954
     }
   ],
   "nota": 4.9,
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "pix": true,
+    "parcelas": "10x R$ 295,43 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-combo-orange-crush-35rt-35w-para-guitarra-classe-d-transistor/p/MLB15038979"
   }

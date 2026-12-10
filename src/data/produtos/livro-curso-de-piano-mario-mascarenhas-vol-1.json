@@ -1,13 +1,17 @@
 {
   "nome": "Livro Curso de Piano vol. 1, de Mário Mascarenhas",
   "meli": "https://meli.la/2Ah1HKG",
-  "preco": 76,
-  "precoEm": "2026-12-09",
+  "preco": 81,
+  "precoEm": "2026-12-10",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 76
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 81
     }
   ],
   "nota": 4.8,

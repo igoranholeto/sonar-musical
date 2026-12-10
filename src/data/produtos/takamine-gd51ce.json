@@ -1,13 +1,17 @@
 {
   "nome": "Violão Takamine GD51CE",
   "meli": "https://meli.la/1txEBgG",
-  "preco": 3297,
-  "precoEm": "2026-12-09",
+  "preco": 3221,
+  "precoEm": "2026-12-10",
   "categoria": "violao",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3297
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 3221
     }
   ],
   "nota": 4.9,
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 316,90",
+    "parcelas": "12x R$ 309,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-takamine-gd51ce-n-tp-4td-g-series-dreadnought-eletroacustico-natural-gloss-tampo-spruce-solido-black-walnut/p/MLB15234523"
   }

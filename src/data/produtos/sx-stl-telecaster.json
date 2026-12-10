@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra SX Telecaster STL de freixo",
   "meli": "https://meli.la/2Q9tBzH",
-  "preco": 1999,
-  "precoEm": "2026-12-09",
+  "preco": 2099,
+  "precoEm": "2026-12-10",
   "categoria": "guitarra",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-09",
       "preco": 1999
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 2099
     }
   ],
   "nota": 4.9,
@@ -107,7 +111,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "10x R$ 199,90 sem juros",
+    "parcelas": "10x R$ 210 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-sx-telecaster-stl-natural-de-freixo/p/MLB24083940"
   }

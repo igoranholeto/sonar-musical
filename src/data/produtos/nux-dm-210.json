@@ -1,8 +1,8 @@
 {
   "nome": "Bateria eletrônica NUX DM-210",
   "meli": "https://meli.la/2SvyXMG",
-  "preco": 3407,
-  "precoEm": "2026-12-09",
+  "preco": 3262,
+  "precoEm": "2026-12-10",
   "categoria": "bateria",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-09",
       "preco": 3407
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 3262
     }
   ],
   "nota": 4.9,
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 327,47",
+    "parcelas": "12x R$ 313,53",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-nux-dm-210/p/MLB24426676"
   }

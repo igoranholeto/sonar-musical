@@ -1,8 +1,8 @@
 {
   "nome": "Potenciômetro CTS A250K (eixo curto)",
   "meli": "https://meli.la/2oG4UQ5",
-  "preco": 72,
-  "precoEm": "2026-12-09",
+  "preco": 66,
+  "precoEm": "2026-12-10",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -25,7 +25,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "3x R$ 24 sem juros",
+    "parcelas": "3x R$ 22,08 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/potenciometro-cts-a250k-eixo-curto-volume-original/up/MLBU2271292377"
   },
@@ -33,6 +33,10 @@
     {
       "data": "2026-11-26",
       "preco": 72
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 66
     }
   ],
   "imagem": "/images/produtos/potenciometro-cts-a250k-curto.webp",

@@ -1,8 +1,8 @@
 {
   "nome": "Tagima T-550 (Telecaster)",
   "meli": "https://meli.la/348CDxF",
-  "preco": 1339,
-  "precoEm": "2026-12-09",
+  "preco": 1298,
+  "precoEm": "2026-12-10",
   "categoria": "guitarra",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-03",
       "preco": 1339
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 1298
     }
   ],
   "nota": 4.8,
@@ -75,7 +79,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-18",
-    "parcelas": "12x R$ 130,08",
+    "parcelas": "12x R$ 126,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-t-550-telecaster-amieiro-sunburst-2022-classic-series/p/MLB19069388"
   }

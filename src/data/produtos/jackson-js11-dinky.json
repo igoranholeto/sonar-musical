@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Jackson JS11 Dinky",
   "meli": "https://meli.la/1a6trqV",
-  "preco": 2049,
-  "precoEm": "2026-12-09",
+  "preco": 2200,
+  "precoEm": "2026-12-10",
   "categoria": "guitarra",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-09",
       "preco": 2049
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 2200
     }
   ],
   "nota": 4.9,
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 204,99 sem juros",
+    "parcelas": "12x R$ 211,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-jackson-js-series-js11-dinky-de-choupo-metallic-blue-metalico-com-diapasao-de-amaranto/p/MLB17488701"
   }

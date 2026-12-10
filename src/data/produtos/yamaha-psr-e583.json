@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha PSR-E583",
   "meli": "https://meli.la/1fGHxN4",
-  "preco": 3144,
-  "precoEm": "2026-12-09",
+  "preco": 3384,
+  "precoEm": "2026-12-10",
   "categoria": "teclado",
   "historico": [
     {
@@ -84,13 +84,17 @@
     {
       "data": "2026-12-09",
       "preco": 3144
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 3384
     }
   ],
   "imagemAlt": "Yamaha PSR-E583",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 302,19",
+    "parcelas": "10x R$ 338,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-yamaha-psr-e583-61-teclas/p/MLB65443649"
   },

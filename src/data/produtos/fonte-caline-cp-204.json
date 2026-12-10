@@ -1,8 +1,8 @@
 {
   "nome": "Fonte isolada Caline CP-204 (8 saídas)",
   "meli": "https://meli.la/13PvYik",
-  "preco": 225,
-  "precoEm": "2026-12-09",
+  "preco": 215,
+  "precoEm": "2026-12-10",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -33,7 +33,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "parcelas": "6x R$ 37,48 sem juros",
+    "parcelas": "6x R$ 35,83 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fonte-isolada-8-pedais-power-supply-caline-cp-204-nf-gtia/up/MLBU3074170400"
   },
@@ -49,6 +49,10 @@
     {
       "data": "2026-12-03",
       "preco": 225
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 215
     }
   ],
   "imagem": "/images/produtos/fonte-caline-cp-204.webp",

@@ -1,8 +1,8 @@
 {
   "nome": "Takamine GC6CE",
   "meli": "https://meli.la/12KrJNw",
-  "preco": 3816,
-  "precoEm": "2026-12-09",
+  "preco": 3686,
+  "precoEm": "2026-12-10",
   "categoria": "violao",
   "historico": [
     {
@@ -84,13 +84,17 @@
     {
       "data": "2026-12-06",
       "preco": 3816
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 3686
     }
   ],
   "imagemAlt": "Takamine GC6CE",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 366,78",
+    "parcelas": "10x R$ 368,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-takamine-g-series-gc6ce-n-gc6ce-n-para-destros-preta-laurel/p/MLB16112056"
   },

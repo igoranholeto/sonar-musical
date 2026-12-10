@@ -1,13 +1,17 @@
 {
   "nome": "Violão clássico Yamaha NCX1 (nylon)",
   "meli": "https://meli.la/2UZhNPK",
-  "preco": 3195,
-  "precoEm": "2026-12-09",
+  "preco": 3215,
+  "precoEm": "2026-12-10",
   "categoria": "violao",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3195
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 3215
     }
   ],
   "nota": 4.8,
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 307,10",
+    "parcelas": "12x R$ 309,08",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-yamaha-nx-ncx1-para-destros-natural-nogueira/p/MLB17955472"
   }

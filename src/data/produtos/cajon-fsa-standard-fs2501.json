@@ -1,8 +1,8 @@
 {
   "nome": "Cajón FSA Standard FS2501 (elétrico)",
   "meli": "https://meli.la/2hKP2xT",
-  "preco": 543,
-  "precoEm": "2026-12-09",
+  "preco": 526,
+  "precoEm": "2026-12-10",
   "categoria": "percussao",
   "historico": [
     {
@@ -60,13 +60,17 @@
     {
       "data": "2026-12-09",
       "preco": 543
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 526
     }
   ],
   "imagemAlt": "Cajón FSA Standard FS2501 (elétrico)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 52,51",
+    "parcelas": "10x R$ 52,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cajon-eletrico-fsa-standard-fs2501-preto/p/MLB26329553"
   },

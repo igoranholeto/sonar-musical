@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de Bumbo Mapex Mars P600",
   "meli": "https://meli.la/16AhRU8",
-  "preco": 674,
-  "precoEm": "2026-12-09",
+  "preco": 625,
+  "precoEm": "2026-12-10",
   "categoria": "acessorio",
   "historico": [
     {
@@ -52,13 +52,17 @@
     {
       "data": "2026-12-09",
       "preco": 674
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 625
     }
   ],
   "imagemAlt": "Pedal de Bumbo Mapex Mars P600",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "10x R$ 67,40 sem juros",
+    "parcelas": "10x R$ 62,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-bumbo-single-bass-corrente-dupla-mars-p600-mapex/p/MLB34212234"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Livro Iniciação ao Cavaquinho, de Ariovaldo de Mattos",
   "meli": "https://meli.la/2q6u9wL",
-  "preco": 41,
-  "precoEm": "2026-12-09",
+  "preco": 39,
+  "precoEm": "2026-12-10",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 41
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 39
     }
   ],
   "nota": 4.7,

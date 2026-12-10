@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Memphis MG30 Kit",
   "meli": "https://meli.la/2a4Vf5n",
-  "preco": 1299,
-  "precoEm": "2026-12-09",
+  "preco": 1298,
+  "precoEm": "2026-12-10",
   "categoria": "guitarra",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-03",
       "preco": 1299
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 1298
     }
   ],
   "imagem": "/images/produtos/tagima-memphis-mg30-kit.webp",
@@ -27,7 +31,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 126,18",
+    "parcelas": "12x R$ 126",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-guitarra-eletrica-tagima-memphis-mg-30-sunburst-p-iniciante-completo-destro-tilia/up/MLBU3840723818"
   },

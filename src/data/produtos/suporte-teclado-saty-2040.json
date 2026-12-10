@@ -1,8 +1,8 @@
 {
   "nome": "Suporte para teclado Saty 2040 (X duplo)",
   "meli": "https://meli.la/1b4AAZ8",
-  "preco": 194,
-  "precoEm": "2026-12-09",
+  "preco": 180,
+  "precoEm": "2026-12-10",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 194
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 180
     }
   ],
   "nota": 4.9,
@@ -41,7 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "12x R$ 19,19",
+    "parcelas": "12x R$ 17,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/suporte-x-saty-2040-com-ferragem-dupla-para-teclado/p/MLB27187845"
   },

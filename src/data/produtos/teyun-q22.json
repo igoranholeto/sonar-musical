@@ -1,8 +1,8 @@
 {
   "nome": "Teyun Q22",
   "meli": "https://meli.la/1sJiUiD",
-  "preco": 449,
-  "precoEm": "2026-12-09",
+  "preco": 229,
+  "precoEm": "2026-12-10",
   "categoria": "interface",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-09",
       "preco": 449
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 229
     }
   ],
   "nota": 4.8,
@@ -66,8 +70,6 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "pix": true,
-    "cartao": 488,
-    "parcelas": "9x R$ 54,22 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-teyun-q22-usb-24bit-192khz-com-phantom-power/p/MLB23808110"
   },
