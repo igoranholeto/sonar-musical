@@ -67,8 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "10x R$ 369,71 sem juros",
-    "freteGratis": true,
+    "freteGratis": false,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-3249094096-bateria-nagano-beat-bumbo-16-com-ferragens-e-banco-baqueta-_JM"
   }
 }

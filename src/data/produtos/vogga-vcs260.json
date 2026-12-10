@@ -1,7 +1,7 @@
 {
   "nome": "Vogga VCS260 Audience (folk aço, eletroacústico)",
   "meli": "https://meli.la/1hMCD3o",
-  "preco": 748,
+  "preco": 683,
   "precoEm": "2026-12-09",
   "categoria": "violao",
   "historico": [
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-08",
       "preco": 748
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 683
     }
   ],
   "nota": 4.5,
@@ -73,7 +77,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 72,36",
+    "parcelas": "12x R$ 66,04",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-vogga-vcs260-audience-folk-aco-vcs260-bk/p/MLB70619597"
   },

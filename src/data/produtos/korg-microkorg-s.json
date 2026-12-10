@@ -41,5 +41,12 @@
     ]
   ],
   "imagemAlt": "Korg microKORG S",
-  "imagem": "/images/produtos/korg-microkorg-s.webp"
+  "imagem": "/images/produtos/korg-microkorg-s.webp",
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "10x R$ 406,17 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/teclado-sintetizador-korg-microkorg-mk-1s/up/MLBU2966728002"
+  }
 }

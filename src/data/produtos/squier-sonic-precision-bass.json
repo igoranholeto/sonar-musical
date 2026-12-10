@@ -1,7 +1,7 @@
 {
   "nome": "Squier Sonic Precision Bass",
   "meli": "https://meli.la/2XRu9au",
-  "preco": 2489,
+  "preco": 2250,
   "precoEm": "2026-12-09",
   "categoria": "baixo",
   "historico": [
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-06",
       "preco": 2489
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 2250
     }
   ],
   "nota": 4.8,
@@ -45,7 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 239,27",
+    "parcelas": "12x R$ 216,26",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-fender-squier-sonic-precision-bass-black-03739/p/MLB26598909"
   },

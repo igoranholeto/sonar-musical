@@ -1,7 +1,7 @@
 {
   "nome": "Clarinete Jahnke JCC001 (17 chaves)",
   "meli": "https://meli.la/2mQLfcr",
-  "preco": 750,
+  "preco": 795,
   "precoEm": "2026-12-09",
   "categoria": "sopro",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 750
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 795
     }
   ],
   "nota": 5,
@@ -41,7 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "10x R$ 75 sem juros",
+    "parcelas": "10x R$ 79,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-17-chaves-com-case-jahnke/up/MLBU1262017303"
   },

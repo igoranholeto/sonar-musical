@@ -1,7 +1,7 @@
 {
   "nome": "D'Addario EJ10-B (aço 10-47)",
   "meli": "https://meli.la/1xhzrsF",
-  "preco": 58,
+  "preco": 53,
   "precoEm": "2026-12-09",
   "categoria": "cordas",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-08",
       "preco": 58
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 53
     }
   ],
   "nota": 4.8,
@@ -61,6 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/daddario-ej10-b-encordoamento-para-violao-aco-10-47-com-corda-extra-pl010-8020-bronze/p/MLB22027433"
   },

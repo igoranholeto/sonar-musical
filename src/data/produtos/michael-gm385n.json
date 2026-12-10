@@ -109,10 +109,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
-    "cartao": 1011,
-    "parcelas": "10x R$ 101,10 sem juros",
-    "freteGratis": true,
+    "freteGratis": false,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-michael-telecaster-gm385n-6-cordas-tilia-preto/p/MLB17488705"
   },
   "ficha": [

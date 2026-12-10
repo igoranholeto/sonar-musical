@@ -1,13 +1,17 @@
 {
   "nome": "Mesa de som digital Duonn Axios 24",
   "meli": "https://meli.la/29J7jc6",
-  "preco": 3299,
+  "preco": 2995,
   "precoEm": "2026-12-09",
   "categoria": "estudio",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3299
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 2995
     }
   ],
   "nota": 4.9,
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 317,18",
+    "parcelas": "12x R$ 287,87",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-digital-duonn-axios-24-canais-wi-fi-com-dsp-e-bluetooth/p/MLB41096475"
   }

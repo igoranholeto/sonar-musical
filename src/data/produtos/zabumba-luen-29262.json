@@ -1,7 +1,7 @@
 {
   "nome": "Zabumba Luen 29262 20x18 de madeira (aro preto)",
   "meli": "https://meli.la/2JedVLh",
-  "preco": 356,
+  "preco": 371,
   "precoEm": "2026-12-09",
   "categoria": "percussao",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-08",
       "preco": 356
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 371
     }
   ],
   "nota": 4.4,
@@ -55,7 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-05",
-    "pix": true,
+    "parcelas": "12x R$ 36,29",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/zabumba-20-x-18-verniz-aro-preto-luen-29262-preto/p/MLB73975869"
   }

@@ -1,13 +1,17 @@
 {
   "nome": "Interface de áudio Universal Audio Volt 476",
   "meli": "https://meli.la/2mF8gG5",
-  "preco": 3572,
+  "preco": 2999,
   "precoEm": "2026-12-09",
   "categoria": "interface",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3572
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 2999
     }
   ],
   "nota": 5,
@@ -71,7 +75,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 357,20 sem juros",
+    "parcelas": "12x R$ 288,30",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-usb-4x4-universal-audio-volt-476-cinza-192khz-24bit/p/MLB19902405"
   }

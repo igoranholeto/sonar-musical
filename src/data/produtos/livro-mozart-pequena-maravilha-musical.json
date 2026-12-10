@@ -1,13 +1,17 @@
 {
   "nome": "Livro Mozart: Pequena Maravilha Musical (Yoyo)",
   "meli": "https://meli.la/1pKn4Qt",
-  "preco": 49,
+  "preco": 33,
   "precoEm": "2026-12-09",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 49
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 33
     }
   ],
   "nota": 4.9,

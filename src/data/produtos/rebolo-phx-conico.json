@@ -1,7 +1,7 @@
 {
   "nome": "Rebolo PHX Samba Music 920AL (alumínio liso, 50 x 12)",
   "meli": "https://meli.la/2DrFbgT",
-  "preco": 331.54,
+  "preco": 349,
   "precoEm": "2026-12-09",
   "categoria": "percussao",
   "historico": [
@@ -23,7 +23,7 @@
     },
     {
       "data": "2026-12-09",
-      "preco": 331.54
+      "preco": 349
     }
   ],
   "imagemAlt": "Rebolo PHX Samba Music 920AL (alumínio liso, 50 x 12)",
@@ -61,7 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-09",
-    "pix": true,
+    "parcelas": "12x R$ 34,14",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/rebolo-samba-music-phx-920al-aluminio-liso-50x12-oferta/up/MLBU5805777717"
   }

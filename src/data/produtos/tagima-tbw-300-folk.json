@@ -1,7 +1,7 @@
 {
   "nome": "Tagima TBW-300 Folk",
   "meli": "https://meli.la/2wLY4WT",
-  "preco": 747,
+  "preco": 800,
   "precoEm": "2026-12-09",
   "categoria": "violao",
   "historico": [
@@ -76,13 +76,17 @@
     {
       "data": "2026-12-08",
       "preco": 747
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 800
     }
   ],
   "imagemAlt": "Tagima TBW-300 Folk",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 72,23",
+    "parcelas": "10x R$ 79,97 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-aco-folk-half-cutaway-eq-okume-op-tbw-300-bk/p/MLB49694257"
   },

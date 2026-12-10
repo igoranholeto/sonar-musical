@@ -1,7 +1,7 @@
 {
   "nome": "Boss BD-2 Blues Driver",
   "meli": "https://meli.la/1fxW6H1",
-  "preco": 970,
+  "preco": 980,
   "precoEm": "2026-12-09",
   "categoria": "pedal",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-02",
       "preco": 970
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 980
     }
   ],
   "imagem": "/images/produtos/boss-bd-2-blues-driver.webp",
@@ -55,7 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 97 sem juros",
+    "parcelas": "10x R$ 97,99 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-blues-driver-bd-2-azul/p/MLB18087447"
   },

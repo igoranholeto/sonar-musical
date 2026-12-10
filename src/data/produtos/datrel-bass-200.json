@@ -1,7 +1,7 @@
 {
   "nome": "Datrel Bass 200",
   "meli": "https://meli.la/2bXTHGU",
-  "preco": 1275,
+  "preco": 1631,
   "precoEm": "2026-12-09",
   "categoria": "amplificador",
   "historico": [
@@ -56,13 +56,17 @@
     {
       "data": "2026-12-08",
       "preco": 1275
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 1631
     }
   ],
   "imagemAlt": "Datrel Bass 200",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 123,86",
+    "parcelas": "12x R$ 156,83",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-contrabaixo-datrel-bass-200-200w-12-pol-cor-preto/p/MLB36760536"
   },

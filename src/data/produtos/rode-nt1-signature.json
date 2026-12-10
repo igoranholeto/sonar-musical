@@ -1,8 +1,8 @@
 {
   "nome": "Microfone Rode NT1 Signature Series",
   "meli": "https://meli.la/2U1UncE",
-  "preco": 1339,
-  "precoEm": "2026-11-24",
+  "preco": 1649,
+  "precoEm": "2026-12-09",
   "categoria": "microfone",
   "historico": [
     {
@@ -24,12 +24,18 @@
     {
       "data": "2026-11-24",
       "preco": 1339
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 1649
     }
   ],
   "imagemAlt": "Microfone Rode NT1 Signature Series",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-11-25",
+    "status": "ativo",
+    "desde": "2026-12-09",
+    "parcelas": "10x R$ 164,90 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-rode-nt1-condensador-signature-series-sjuros-preto/p/MLB35509833"
   },
   "nota": 4.8,

@@ -1,7 +1,7 @@
 {
   "nome": "Banjo Marquês BAJ-143BLEQ (eletroacústico ativo)",
   "meli": "https://meli.la/1wcVfw5",
-  "preco": 1529,
+  "preco": 1298,
   "precoEm": "2026-12-09",
   "categoria": "cavaquinho",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-03",
       "preco": 1529
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 1298
     }
   ],
   "nota": 5,
@@ -53,7 +57,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "parcelas": "10x R$ 152,92 sem juros",
+    "parcelas": "10x R$ 129,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banjo-eletroacustico-ativo-azul-com-aro-cromado-baj-143bleq/up/MLBU5568884768"
   },

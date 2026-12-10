@@ -1,7 +1,7 @@
 {
   "nome": "Banco de bateria Voik B-930",
   "meli": "https://meli.la/1xEe3CY",
-  "preco": 153,
+  "preco": 189,
   "precoEm": "2026-12-09",
   "categoria": "acessorio",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 153
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 189
     }
   ],
   "nota": 4.9,
@@ -45,6 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
+    "parcelas": "12x R$ 18,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banco-de-bateria-voik-b-930-metal-cromado-pernas-duplas-pes-reforcados-regulagem-de-altura-redondo-ate-100kg-cor-preto/p/MLB68022255"
   },

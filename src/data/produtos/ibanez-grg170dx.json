@@ -1,7 +1,7 @@
 {
   "nome": "Ibanez GRG170DX",
   "meli": "https://meli.la/2FahpSp",
-  "preco": 2699,
+  "preco": 2692,
   "precoEm": "2026-12-09",
   "categoria": "guitarra",
   "historico": [
@@ -64,13 +64,17 @@
     {
       "data": "2026-12-08",
       "preco": 2699
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 2692
     }
   ],
   "imagemAlt": "Ibanez GRG170DX",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 259,42",
+    "parcelas": "10x R$ 269,29 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-ibanez-rg-gio-grg170dx-de-choupo-black-night-com-diapasao-de-amaranto/p/MLB17820546"
   },

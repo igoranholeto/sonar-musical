@@ -1,13 +1,17 @@
 {
   "nome": "Pedaleira Zoom G5n",
   "meli": "https://meli.la/1frmNKF",
-  "preco": 2209,
+  "preco": 2060,
   "precoEm": "2026-12-09",
   "categoria": "pedaleira",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2209
+    },
+    {
+      "data": "2026-12-09",
+      "preco": 2060
     }
   ],
   "nota": 4.9,
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 220,90 sem juros",
+    "parcelas": "12x R$ 198",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-zoom-g5n/p/MLB17452122"
   }
