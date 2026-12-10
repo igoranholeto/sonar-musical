@@ -1,8 +1,8 @@
 {
-  "nome": "Kit baquetas Liverpool Nirvana Eco Bio (7A, 5A e 5B)",
-  "meli": "https://meli.la/2JHCm16",
-  "preco": 54.9,
-  "precoEm": "2026-12-09",
+  "nome": "Kit baquetas Liverpool Nirvana (7A, 5A e 5B)",
+  "meli": "https://meli.la/28fKyTw",
+  "preco": 83.33,
+  "precoEm": "2026-12-10",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,10 +12,12 @@
     {
       "data": "2026-11-28",
       "preco": 54.9
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 83.33
     }
   ],
-  "nota": 4.8,
-  "avaliacoes": 2171,
   "ficha": [
     [
       "Marca",
@@ -23,7 +25,7 @@
     ],
     [
       "Linha",
-      "Nirvana Eco Bio"
+      "Nirvana"
     ],
     [
       "Tamanhos",
@@ -35,13 +37,14 @@
     ],
     [
       "Cor",
-      "Marfim"
+      "Maple"
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-09",
-    "catalogo": "https://www.mercadolivre.com.br/kit-3-baquetas-nirvana-7a-5a-5b-ponta-madeira-liverpool/up/MLBU3898114673"
+    "status": "ativo",
+    "desde": "2026-12-10",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/kit-pares-baquetas-nirvana-maple-liverpool-7a-5a-5b/up/MLBU5818822854"
   },
   "imagem": "/images/produtos/kit-baquetas-liverpool-nirvana.webp",
   "imagemAlt": "Kit baquetas Liverpool Nirvana Eco Bio (7A, 5A e 5B)"

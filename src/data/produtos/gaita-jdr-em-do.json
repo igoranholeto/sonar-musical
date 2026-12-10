@@ -1,8 +1,8 @@
 {
-  "nome": "Gaita JDR em Dó",
-  "meli": "https://meli.la/2udqYLY",
-  "preco": 27,
-  "precoEm": "2026-11-29",
+  "nome": "Gaita diatônica dourada em Dó (10 furos)",
+  "meli": "https://meli.la/225MDYJ",
+  "preco": 36.95,
+  "precoEm": "2026-12-10",
   "categoria": "sopro",
   "historico": [
     {
@@ -40,53 +40,44 @@
     {
       "data": "2026-11-28",
       "preco": 27
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 36.95
     }
   ],
-  "imagemAlt": "Gaita JDR em Dó",
+  "imagemAlt": "Gaita diatônica dourada de 10 furos",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-11-30",
-    "catalogo": "https://www.mercadolivre.com.br/gaita-de-boca-harmonica-diatonica-jdr-10-furos-metal-fume-afinacao-do/p/MLB34194647"
+    "status": "ativo",
+    "desde": "2026-12-10",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/gaita-de-boca-diatonica-10-furos-20-vozes-harmonica-dourada-jdr-gold/p/MLB52108866"
   },
   "ficha": [
     [
-      "Marca",
-      "JDR"
-    ],
-    [
-      "Modelo",
-      "JDR-10B"
+      "Tipo",
+      "Diatônica"
     ],
     [
       "Tom",
-      "Dó"
+      "Dó (C)"
     ],
     [
-      "Tipo de gaita de boca",
-      "Gaita de boca diatônica"
-    ],
-    [
-      "Material",
-      "Metal"
-    ],
-    [
-      "Quantidade de furos",
+      "Furos",
       "10"
     ],
     [
-      "Quantidade de oitavas",
-      "3"
-    ],
-    [
-      "Quantidade de tons",
+      "Vozes",
       "20"
     ],
     [
-      "Itens inclusos",
-      "estojo"
+      "Cor",
+      "Dourado"
+    ],
+    [
+      "Inclui estojo",
+      "Sim"
     ]
   ],
-  "nota": 4.8,
-  "avaliacoes": 3200,
   "imagem": "/images/produtos/gaita-jdr-em-do.webp"
 }

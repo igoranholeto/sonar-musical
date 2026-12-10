@@ -1,37 +1,31 @@
 {
-  "nome": "Metrônomo mecânico de pêndulo Solo (pirâmide)",
-  "meli": "https://meli.la/2ozs28J",
-  "preco": 120,
-  "precoEm": "2026-12-09",
+  "nome": "Metrônomo mecânico de pêndulo (pirâmide)",
+  "meli": "https://meli.la/25Ff4NP",
+  "preco": 133.95,
+  "precoEm": "2026-12-10",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-11-30",
       "preco": 120
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 133.95
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 324,
   "ficha": [
-    [
-      "Marca",
-      "Solo"
-    ],
     [
       "Tipo",
       "Mecânico, de corda e pêndulo"
     ],
     [
+      "Formato",
+      "Pirâmide"
+    ],
+    [
       "Andamento",
       "40 a 208 bpm"
-    ],
-    [
-      "Acentos",
-      "2, 3, 4, 6 ou sem acento"
-    ],
-    [
-      "Corda",
-      "Cerca de 18 minutos por volta completa"
     ],
     [
       "Alimentação",
@@ -39,10 +33,14 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-10",
-    "catalogo": "https://www.mercadolivre.com.br/metronomo-mecanico-analogico-pendulo-classico-universal-solo/up/MLBU770736120"
+    "pix": true,
+    "cartao": 141,
+    "parcelas": "4x R$ 35,25 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://produto.mercadolivre.com.br/MLB-1213636793-metrnomo-mecnico-analogico-pendulo-classico-universal-_JM"
   },
-  "imagemAlt": "Metrônomo mecânico de pêndulo Solo (pirâmide)",
+  "imagemAlt": "Metrônomo mecânico de pêndulo em formato de pirâmide",
   "imagem": "/images/produtos/metronomo-mecanico-pendulo.webp"
 }

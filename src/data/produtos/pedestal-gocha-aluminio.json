@@ -1,8 +1,8 @@
 {
-  "nome": "Pedestal tripé Gochanmi M3 (alumínio)",
-  "meli": "https://meli.la/2beoxHE",
-  "preco": 239,
-  "precoEm": "2026-12-09",
+  "nome": "Pedestal tripé Gochanmi AC-M3 (alumínio)",
+  "meli": "https://meli.la/2UnMQoL",
+  "preco": 219,
+  "precoEm": "2026-12-10",
   "categoria": "acessorio",
   "historico": [
     {
@@ -16,10 +16,12 @@
     {
       "data": "2026-12-03",
       "preco": 239
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 219
     }
   ],
-  "nota": 5,
-  "avaliacoes": 25,
   "ficha": [
     [
       "Marca",
@@ -27,7 +29,7 @@
     ],
     [
       "Modelo",
-      "M3"
+      "AC-M3-BR"
     ],
     [
       "Tipo",
@@ -47,9 +49,11 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-10",
-    "catalogo": "https://www.mercadolivre.com.br/pedestal-microfone-tripe-aluminio-profissional-gochanmi-m3/up/MLBU3743284311"
+    "parcelas": "6x R$ 36,50 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/suporte-para-microfone-gochanmi-modelo-ac-m3-br/up/MLBU5614485090"
   },
   "imagemAlt": "Pedestal tripé Gochanmi M3 (alumínio)",
   "imagem": "/images/produtos/pedestal-gocha-aluminio.webp"

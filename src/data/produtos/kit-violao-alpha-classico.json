@@ -1,8 +1,8 @@
 {
-  "nome": "Kit Violão Clássico Alpha (nylon)",
-  "meli": "https://meli.la/29j77pb",
-  "preco": 266,
-  "precoEm": "2026-11-30",
+  "nome": "Kit Violão Clássico Alpha (nylon, bag e palheta)",
+  "meli": "https://meli.la/2jgdVA5",
+  "preco": 386.39,
+  "precoEm": "2026-12-10",
   "categoria": "violao",
   "historico": [
     {
@@ -12,10 +12,12 @@
     {
       "data": "2026-11-27",
       "preco": 266
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 386.39
     }
   ],
-  "nota": 4.4,
-  "avaliacoes": 31,
   "imagemAlt": "Kit Violão Clássico Alpha (nylon)",
   "imagem": "/images/produtos/kit-violao-alpha-classico.webp",
   "ficha": [
@@ -37,12 +39,14 @@
     ],
     [
       "Kit",
-      "Capa, capotraste, afinador e palheta"
+      "Bag e palheta"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-02",
-    "catalogo": "https://www.mercadolivre.com.br/violao-classico-alpha-nylon-capa-capo-afinador-palheta/up/MLBU3914160122"
+    "status": "ativo",
+    "desde": "2026-12-10",
+    "parcelas": "8x R$ 52,50 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/kit-violao-alpha-classico-preto-fosco-bag-e-palheta/up/MLBU5885086520"
   }
 }

@@ -1,8 +1,8 @@
 {
   "nome": "Clarinete Vedo em Si bemol (17 chaves)",
-  "meli": "https://meli.la/1TjUHuv",
-  "preco": 426,
-  "precoEm": "2026-12-08",
+  "meli": "https://meli.la/21GKhjo",
+  "preco": 367.63,
+  "precoEm": "2026-12-10",
   "categoria": "sopro",
   "historico": [
     {
@@ -12,10 +12,12 @@
     {
       "data": "2026-12-02",
       "preco": 426
+    },
+    {
+      "data": "2026-12-10",
+      "preco": 367.63
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 76,
   "ficha": [
     [
       "Marca",
@@ -34,18 +36,20 @@
       "ABS"
     ],
     [
-      "Peso",
-      "1,73 kg"
-    ],
-    [
       "Acompanha",
       "Estojo, boquilha, luvas e kit de limpeza"
+    ],
+    [
+      "Cor",
+      "Azul-turquesa"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-08",
-    "catalogo": "https://www.mercadolivre.com.br/clarinete-si-bemol-17-chaves-vedo-com-estojo-case-luxo-preto/up/MLBU4279682358"
+    "status": "ativo",
+    "desde": "2026-12-10",
+    "parcelas": "12x R$ 35,96",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/clarinete-vedo-si-bemol-bb-17-chaves-niquelada-estojo-case/up/MLBU5463933987"
   },
   "imagemAlt": "Clarinete Vedo em Si bemol (17 chaves)",
   "imagem": "/images/produtos/clarinete-vedo-17-chaves.webp"
