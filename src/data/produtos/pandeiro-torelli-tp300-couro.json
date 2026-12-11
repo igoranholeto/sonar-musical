@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Torelli TP300 10\" de ABS com pele de couro",
   "meli": "https://meli.la/2FcuuEb",
-  "preco": 152.99,
-  "precoEm": "2026-12-10",
+  "preco": 160,
+  "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 152.99
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 160
     }
   ],
   "nota": 4.8,
@@ -51,6 +55,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB25952125"
+    "parcelas": "5x R$ 31,96 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/pandeiro-torelli-abs-natural-pele-natural-tp300/p/MLB25952125"
   }
 }

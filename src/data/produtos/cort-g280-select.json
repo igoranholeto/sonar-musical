@@ -1,8 +1,8 @@
 {
   "nome": "Cort G280 Select",
   "meli": "https://meli.la/2XiAL8e",
-  "preco": 3737,
-  "precoEm": "2026-12-10",
+  "preco": 3968,
+  "precoEm": "2026-12-11",
   "categoria": "guitarra",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-10",
       "preco": 3737
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 3968
     }
   ],
   "nota": 4.9,
@@ -81,7 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 359,19",
+    "parcelas": "12x R$ 381,43",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-cort-g280-select-6-cordas-ambar-stratocaster-tremolo/p/MLB20287575"
   },

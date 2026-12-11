@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Contemporânea 20LT 10\" Light (pele de couro)",
   "meli": "https://meli.la/2KDoJmc",
-  "preco": 267.2,
-  "precoEm": "2026-12-10",
+  "preco": 272,
+  "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 267.2
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 272
     }
   ],
   "nota": 4.8,
@@ -47,6 +51,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB36601840"
+    "parcelas": "6x R$ 45,32 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/pandeiro-contemporanea-pele-couro-10-madeira-light-20lt/p/MLB36601840"
   }
 }

@@ -1,8 +1,8 @@
 {
   "nome": "Metrônomo mecânico de pêndulo (pirâmide)",
   "meli": "https://meli.la/25Ff4NP",
-  "preco": 133.95,
-  "precoEm": "2026-12-10",
+  "preco": 237,
+  "precoEm": "2026-12-11",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 133.95
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 237
     }
   ],
   "ficha": [
@@ -35,9 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "pix": true,
-    "cartao": 141,
-    "parcelas": "4x R$ 35,25 sem juros",
+    "parcelas": "6x R$ 39,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-1213636793-metrnomo-mecnico-analogico-pendulo-classico-universal-_JM"
   },

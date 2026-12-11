@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Yamaha YTR-3335",
   "meli": "https://meli.la/1zTNCPi",
-  "preco": 5970,
-  "precoEm": "2026-12-10",
+  "preco": 5649,
+  "precoEm": "2026-12-11",
   "categoria": "sopro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-10",
       "preco": 5970
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 5649
     }
   ],
   "nota": 4.9,
@@ -47,7 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 573,82",
+    "parcelas": "10x R$ 564,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-yamaha-ytr-3335-bb-dourado/p/MLB28747391"
   }

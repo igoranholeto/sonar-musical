@@ -1,8 +1,8 @@
 {
   "nome": "Caixa ativa Waldman RoadCab RC-1000X (15\")",
   "meli": "https://meli.la/1FawGs2",
-  "preco": 1677,
-  "precoEm": "2026-12-10",
+  "preco": 1784,
+  "precoEm": "2026-12-11",
   "categoria": "estudio",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-09",
       "preco": 1677
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 1784
     }
   ],
   "nota": 4.8,
@@ -93,7 +97,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "pix": true,
+    "parcelas": "12x R$ 171,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-som-ativa-15-waldman-roadcab-rc1000x-1000w-para-evento-preto/p/MLB69762375"
   },

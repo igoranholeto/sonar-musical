@@ -1,20 +1,24 @@
 {
   "nome": "Marquês UKC 204 Concert",
   "meli": "https://meli.la/11m24BK",
-  "preco": 195,
-  "precoEm": "2026-12-10",
+  "preco": 179,
+  "precoEm": "2026-12-11",
   "categoria": "ukulele",
   "historico": [
     {
       "data": "2026-12-10",
       "preco": 195
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 179
     }
   ],
   "imagemAlt": "Marquês UKC 204 Concert",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "parcelas": "12x R$ 19,29",
+    "parcelas": "5x R$ 35,86 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-concert-marques-ukc-204-mahogany-verniz-fosco-4-cordas/p/MLB30894359"
   },

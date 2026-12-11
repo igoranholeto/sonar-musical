@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Vedo VDXHJSD (Si bemol)",
   "meli": "https://meli.la/2gXWqHZ",
-  "preco": 568.08,
-  "precoEm": "2026-12-10",
+  "preco": 668,
+  "precoEm": "2026-12-11",
   "categoria": "sopro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-09",
       "preco": 568.08
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 668
     }
   ],
   "nota": 5,
@@ -69,7 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-09",
-    "pix": true,
+    "parcelas": "12x R$ 64,63",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-iniciantes-instrumentos-em-si-bemol-com-bocal/up/MLBU5300490521"
   },

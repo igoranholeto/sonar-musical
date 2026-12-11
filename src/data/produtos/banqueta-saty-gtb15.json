@@ -1,8 +1,8 @@
 {
   "nome": "Banqueta em X Saty GTB15",
   "meli": "https://meli.la/17gp42M",
-  "preco": 103,
-  "precoEm": "2026-12-10",
+  "preco": 114,
+  "precoEm": "2026-12-11",
   "categoria": "acessorio",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-08",
       "preco": 103
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 114
     }
   ],
   "nota": 4.9,
@@ -107,7 +111,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banqueta-banco-em-x-p-teclado-piano-gtb15-gakki-saty/p/MLB52055696"
   }

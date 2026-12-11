@@ -1,8 +1,8 @@
 {
   "nome": "Livro A Dose do Dia (piano, 4º livro), de Edna Mae Burnam",
   "meli": "https://meli.la/2fDAraV",
-  "preco": 55,
-  "precoEm": "2026-12-10",
+  "preco": 54,
+  "precoEm": "2026-12-11",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 55
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 54
     }
   ],
   "nota": 5,

@@ -1,8 +1,8 @@
 {
   "nome": "Bateria eletrônica Yamaha DTX6K-X",
   "meli": "https://meli.la/1EFvGsE",
-  "preco": 8765,
-  "precoEm": "2026-12-10",
+  "preco": 8870,
+  "precoEm": "2026-12-11",
   "categoria": "bateria",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 8765
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 8870
     }
   ],
   "nota": 5,
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 876,50 sem juros",
+    "parcelas": "10x R$ 887,06 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/yamaha-dtx6k-x-negro/p/MLB28265535"
   }

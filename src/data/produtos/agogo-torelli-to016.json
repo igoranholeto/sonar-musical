@@ -1,8 +1,8 @@
 {
   "nome": "Agogô duplo Torelli TO016 grande (cromado)",
   "meli": "https://meli.la/1qb22br",
-  "preco": 133.4,
-  "precoEm": "2026-12-10",
+  "preco": 123,
+  "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 133.4
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 123
     }
   ],
   "nota": 4.8,
@@ -43,6 +47,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB27916503"
+    "parcelas": "4x R$ 30,70 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/agogo-cromado-duplo-grande-to016-torelli/p/MLB27916503"
   }
 }

@@ -1,8 +1,8 @@
 {
   "nome": "Flauta transversal Yamaha YFL-212",
   "meli": "https://meli.la/1pH1pX3",
-  "preco": 5035,
-  "precoEm": "2026-12-10",
+  "preco": 5030,
+  "precoEm": "2026-12-11",
   "categoria": "sopro",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-09",
       "preco": 5035
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 5030
     }
   ],
   "nota": 5,
@@ -81,7 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "10x R$ 503,57 sem juros",
+    "parcelas": "10x R$ 503,01 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-transversal-soprano-c-yfl-212-prata-yamaha/p/MLB26770293"
   },

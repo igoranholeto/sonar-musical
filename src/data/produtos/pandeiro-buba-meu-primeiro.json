@@ -1,20 +1,23 @@
 {
   "nome": "Meu Primeiro Pandeiro Buba",
   "meli": "https://meli.la/1ND4HH9",
-  "preco": 30,
-  "precoEm": "2026-12-10",
+  "preco": 36,
+  "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-10",
       "preco": 30
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 36
     }
   ],
   "imagemAlt": "Meu Primeiro Pandeiro Buba",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/meu-primeiro-pandeiro-multicor-buba/p/MLB34783927"
   },

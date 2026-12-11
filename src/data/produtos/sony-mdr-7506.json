@@ -1,8 +1,8 @@
 {
   "nome": "Fone Sony MDR-7506",
   "meli": "https://meli.la/12x9vzd",
-  "preco": 629,
-  "precoEm": "2026-12-10",
+  "preco": 789,
+  "precoEm": "2026-12-11",
   "categoria": "fone",
   "historico": [
     {
@@ -96,13 +96,17 @@
     {
       "data": "2026-12-09",
       "preco": 629
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 789
     }
   ],
   "imagemAlt": "Fone Sony MDR-7506",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "parcelas": "12x R$ 60,82",
+    "parcelas": "10x R$ 78,92 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-over-ear-sony-professional-mdr-7506-preto/p/MLB6416458"
   },

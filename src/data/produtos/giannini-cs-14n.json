@@ -1,8 +1,8 @@
 {
   "nome": "Giannini CS-14N",
   "meli": "https://meli.la/17vYaQu",
-  "preco": 335,
-  "precoEm": "2026-12-10",
+  "preco": 353,
+  "precoEm": "2026-12-11",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-04",
       "preco": 335
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 353
     }
   ],
   "imagem": "/images/produtos/giannini-cs-14n.webp",
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
+    "parcelas": "12x R$ 34,50",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-acustico-giannini-cavaco-cs-14n-cor-natural/p/MLB25274030"
   },

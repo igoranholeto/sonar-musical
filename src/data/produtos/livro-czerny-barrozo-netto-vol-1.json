@@ -1,13 +1,17 @@
 {
   "nome": "Livro Czerny Barrozo Netto vol. 1",
   "meli": "https://meli.la/22Ama7d",
-  "preco": 26,
-  "precoEm": "2026-12-10",
+  "preco": 27,
+  "precoEm": "2026-12-11",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 26
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 27
     }
   ],
   "nota": 4.9,

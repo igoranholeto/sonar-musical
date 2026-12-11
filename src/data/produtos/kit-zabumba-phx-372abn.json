@@ -1,8 +1,8 @@
 {
   "nome": "Zabumba PHX 372ABN 20x18 pele napa + correia, baqueta e bacalhau",
   "meli": "https://meli.la/2hFmXCJ",
-  "preco": 682,
-  "precoEm": "2026-12-10",
+  "preco": 668,
+  "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-08",
       "preco": 682
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 668
     }
   ],
   "nota": 5,
@@ -51,9 +55,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-05",
-    "pix": true,
-    "cartao": 733,
-    "parcelas": "10x R$ 73,33 sem juros",
+    "parcelas": "10x R$ 66,81 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/zabumba-phx-20x18-napa-372abn-correia-baqueta-bacalhau/p/MLB35333254"
   }

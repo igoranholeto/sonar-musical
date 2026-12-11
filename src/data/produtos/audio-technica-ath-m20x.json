@@ -1,8 +1,8 @@
 {
   "nome": "Audio-Technica ATH-M20x",
   "meli": "https://meli.la/344kPDu",
-  "preco": 453,
-  "precoEm": "2026-12-10",
+  "preco": 515,
+  "precoEm": "2026-12-11",
   "categoria": "fone",
   "historico": [
     {
@@ -12,14 +12,16 @@
     {
       "data": "2026-12-10",
       "preco": 453
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 515
     }
   ],
   "imagemAlt": "Audio-Technica ATH-M20x",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
-    "cartao": 515,
     "parcelas": "10x R$ 51,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fones-de-ouvido-audio-technica-ath-m20x-professional-studio-cor-preto/p/MLB37993311"

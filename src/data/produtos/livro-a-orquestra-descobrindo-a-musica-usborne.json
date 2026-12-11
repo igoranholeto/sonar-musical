@@ -1,8 +1,8 @@
 {
   "nome": "Livro A Orquestra: Descobrindo a Música (Usborne)",
   "meli": "https://meli.la/1AVBiTD",
-  "preco": 94,
-  "precoEm": "2026-12-10",
+  "preco": 93,
+  "precoEm": "2026-12-11",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 94
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 93
     }
   ],
   "nota": 5,

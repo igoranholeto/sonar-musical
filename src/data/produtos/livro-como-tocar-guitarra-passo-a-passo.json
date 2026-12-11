@@ -1,13 +1,17 @@
 {
   "nome": "Livro Como Tocar Guitarra Passo a Passo (DK)",
   "meli": "https://meli.la/1UigzL2",
-  "preco": 131,
-  "precoEm": "2026-12-10",
+  "preco": 153,
+  "precoEm": "2026-12-11",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 131
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 153
     }
   ],
   "nota": 4.8,
@@ -63,7 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "4x R$ 32,72 sem juros",
+    "parcelas": "5x R$ 30,68 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/como-tocar-guitarra-passo-a-passo-o-guia-completo-para-dominar-a-guitarra-dorling-kindersley-editora-alta-books-capa-dura/p/MLB23581633"
   }

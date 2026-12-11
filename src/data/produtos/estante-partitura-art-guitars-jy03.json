@@ -1,8 +1,8 @@
 {
   "nome": "Estante de partitura Art Guitars JY03 (dobrável, com bag)",
   "meli": "https://meli.la/1d2YuYn",
-  "preco": 36,
-  "precoEm": "2026-12-10",
+  "preco": 42,
+  "precoEm": "2026-12-11",
   "categoria": "acessorio",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-08",
       "preco": 36
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 42
     }
   ],
   "nota": 4.9,
@@ -57,7 +61,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/estante-partitura-dobravel-portatil-c-bag-jy03-art-guitars-igreja-musico-banda-reforcada-suporte-letras-hinario-maestro-cor-preto/p/MLB44195068"
   },

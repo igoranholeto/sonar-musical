@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha P-145 (piano digital)",
   "meli": "https://meli.la/1LskgJN",
-  "preco": 2900,
-  "precoEm": "2026-12-10",
+  "preco": 3161,
+  "precoEm": "2026-12-11",
   "categoria": "piano",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-09",
       "preco": 2900
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 3161
     }
   ],
   "nota": 4.9,
@@ -85,7 +89,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 278,74",
+    "parcelas": "12x R$ 303,83",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-yamaha-p-145bt-bluetooth-c-fonte-p145bt-cor-preto/p/MLB52688693"
   },

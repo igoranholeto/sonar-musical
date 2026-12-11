@@ -1,8 +1,8 @@
 {
   "nome": "Tagima TG-510",
   "meli": "https://meli.la/1kRfMN7",
-  "preco": 830,
-  "precoEm": "2026-12-10",
+  "preco": 899,
+  "precoEm": "2026-12-11",
   "categoria": "guitarra",
   "historico": [
     {
@@ -96,6 +96,10 @@
     {
       "data": "2026-12-10",
       "preco": 830
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 899
     }
   ],
   "imagem": "/images/produtos/tagima-tg-510-2.webp",
@@ -103,7 +107,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 83 sem juros",
+    "parcelas": "12x R$ 86,93",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-tw-series-tg-510-stratocaster-tilia-preta/p/MLB17453005"
   },

@@ -1,20 +1,23 @@
 {
   "nome": "Pandeiro Zaidan's 10\" pele de couro",
   "meli": "https://meli.la/2ykM6DU",
-  "preco": 131,
-  "precoEm": "2026-12-10",
+  "preco": 137,
+  "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-10",
       "preco": 131
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 137
     }
   ],
   "imagemAlt": "Pandeiro Zaidan's 10\" pele de couro",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-pele-de-couro-animal-caprino-profissional-10-zaidans-percussao-samba/p/MLB45286909"
   },

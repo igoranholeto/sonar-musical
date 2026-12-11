@@ -1,8 +1,8 @@
 {
   "nome": "Interface de áudio Focusrite Scarlett 18i20 (4ª geração)",
   "meli": "https://meli.la/2bHQtWA",
-  "preco": 6194,
-  "precoEm": "2026-12-10",
+  "preco": 6898,
+  "precoEm": "2026-12-11",
   "categoria": "interface",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-10",
       "preco": 6194
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 6898
     }
   ],
   "nota": 5,
@@ -91,7 +95,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 595,35",
+    "parcelas": "10x R$ 689,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-audio-usb-focusrite-scarlett-4th-generation-18i20-cor-vermelho/p/MLB45802549"
   }
