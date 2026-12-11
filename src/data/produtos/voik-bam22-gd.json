@@ -1,7 +1,7 @@
 {
-  "nome": "Bateria Acústica Voik BAM22-GD",
-  "meli": "https://meli.la/2HQ3SdF",
-  "preco": 2599,
+  "nome": "Bateria Acústica Voik BAM22-MO (laranja fosco)",
+  "meli": "https://meli.la/2V8GUET",
+  "preco": 2559,
   "precoEm": "2026-12-11",
   "categoria": "bateria",
   "historico": [
@@ -16,13 +16,19 @@
     {
       "data": "2026-12-02",
       "preco": 2599
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 2559
     }
   ],
-  "imagemAlt": "Bateria Acústica Voik BAM22-GD",
+  "imagemAlt": "Bateria Acústica Voik BAM22-MO (laranja fosco)",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-11",
-    "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-voik-bam22-gd-cor-gold-brilhante-bumbo-22-caixa-com-botao-de-ajuste-fino-na-vibracao-8-pecas-maquina-de-chimbal-completa-com-pratos-banco-e-baqueta-para-iniciantes-focus-series/p/MLB51536132"
+    "parcelas": "12x R$ 245,96",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-voik-bam22-mo-cor-laranja-fosco-bumbo-22-caixa-com-botao-de-ajuste-fino-na-vibracao-8-pecas-maquina-de-chimbal-completa-com-pratos-banco-e-baqueta-para-iniciantes-focus-series/p/MLB44930553"
   },
   "ficha": [
     [
@@ -35,11 +41,11 @@
     ],
     [
       "Modelo",
-      "BAM22-WN"
+      "BAM22-MO"
     ],
     [
       "Cor",
-      "Gold Brilhante"
+      "Laranja fosco"
     ],
     [
       "Acabamento",
@@ -90,7 +96,7 @@
       "Sim"
     ]
   ],
-  "nota": 4.9,
-  "avaliacoes": 233,
+  "nota": 4.8,
+  "avaliacoes": 290,
   "imagem": "/images/produtos/voik-bam22-gd.webp"
 }

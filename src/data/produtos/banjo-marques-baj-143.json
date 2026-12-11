@@ -1,8 +1,8 @@
 {
-  "nome": "Banjo Marquês BAJ-143BLEQ (eletroacústico ativo)",
-  "meli": "https://meli.la/1wcVfw5",
-  "preco": 1298,
-  "precoEm": "2026-12-10",
+  "nome": "Banjo Marquês BAJ-143PUEQ (eletroacústico ativo)",
+  "meli": "https://meli.la/2qZuJA3",
+  "preco": 1347,
+  "precoEm": "2026-12-11",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -20,10 +20,12 @@
     {
       "data": "2026-12-09",
       "preco": 1298
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 1347
     }
   ],
-  "nota": 5,
-  "avaliacoes": 25,
   "ficha": [
     [
       "Marca",
@@ -31,7 +33,7 @@
     ],
     [
       "Modelo",
-      "BAJ-143BLEQ"
+      "BAJ-143PUEQ"
     ],
     [
       "Captação",
@@ -47,18 +49,28 @@
     ],
     [
       "Acabamento",
-      "Azul brilhante"
+      "Roxo"
     ],
     [
       "Estojo",
       "Não incluso"
+    ],
+    [
+      "Braço",
+      "Cedro"
+    ],
+    [
+      "Trastes",
+      "19"
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-11",
-    "catalogo": "https://www.mercadolivre.com.br/banjo-eletroacustico-ativo-azul-com-aro-cromado-baj-143bleq/up/MLBU5568884768"
+    "parcelas": "12x R$ 130,83",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/banjo-marques-baj-143pueq-badi-eletroacustico-ativo-eq-roxo/up/MLBU5063940291"
   },
-  "imagemAlt": "Banjo Marquês BAJ-143BLEQ (eletroacústico ativo)",
+  "imagemAlt": "Banjo Marquês BAJ-143PUEQ (eletroacústico ativo)",
   "imagem": "/images/produtos/banjo-marques-baj-143.webp"
 }

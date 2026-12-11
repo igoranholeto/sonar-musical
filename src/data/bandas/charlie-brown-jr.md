@@ -74,7 +74,7 @@ integrantes:
           nome: Music Man StingRay 5
           preco: ~R$ 13.890
           similar: "Sterling StingRay Ray35 (5 cordas)"
-          urlAfiliado: https://meli.la/2w5DTEK
+          urlAfiliado: https://meli.la/2DREfyr
         low:
           nome: Sterling by Music Man SUB Ray5
           preco: ~R$ 6.573

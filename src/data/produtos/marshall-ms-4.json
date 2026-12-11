@@ -1,8 +1,8 @@
 {
   "nome": "Marshall MS-4 Micro Stack",
-  "meli": "https://meli.la/1dbRVV8",
-  "preco": 455,
-  "precoEm": "2026-12-10",
+  "meli": "https://meli.la/1prxpsw",
+  "preco": 449,
+  "precoEm": "2026-12-11",
   "categoria": "amplificador",
   "historico": [
     {
@@ -20,16 +20,20 @@
     {
       "data": "2026-12-10",
       "preco": 455
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 449
     }
   ],
-  "nota": 5,
-  "avaliacoes": 1,
   "imagemAlt": "Marshall MS-4 Micro Stack",
   "imagem": "/images/produtos/marshall-ms-4.webp",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-11",
-    "catalogo": "https://www.mercadolivre.com.br/amplificador-guitarra-mini-combo-duplo-stack-marshall-ms-4/up/MLBU5174577503"
+    "parcelas": "8x R$ 56,12 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/amplificador-marshall-micro-amp-ms4-preto-novo-c-nf/up/MLBU2105960167"
   },
   "ficha": [
     [

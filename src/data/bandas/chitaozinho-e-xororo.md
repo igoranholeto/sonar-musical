@@ -26,8 +26,8 @@ integrantes:
         original:
           nome: Rozini Viola Caipira Artesanal
           preco: ~R$ 1.299
-          similar: "Rozini RV155"
-          urlAfiliado: https://meli.la/1k9r9xk
+          similar: "Rozini RV155 acústica, imbuia fosca"
+          urlAfiliado: https://meli.la/1JDjLpp
         low:
           nome: Rozini Viola Caipira Estudante
           preco: ~R$ 1.200

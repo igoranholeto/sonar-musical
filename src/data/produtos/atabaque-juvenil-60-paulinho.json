@@ -1,22 +1,26 @@
 {
-  "nome": "Atabaque juvenil Paulinho 60 cm (tarraxas)",
-  "meli": "https://meli.la/1szxLZE",
-  "preco": 630,
+  "nome": "Atabaque juvenil Paulinho 60 cm (tarraxas, com suporte)",
+  "meli": "https://meli.la/1nyqJ58",
+  "preco": 643,
   "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-10",
       "preco": 630
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 643
     }
   ],
-  "imagemAlt": "Atabaque juvenil Paulinho 60 cm (tarraxas)",
+  "imagemAlt": "Atabaque juvenil Paulinho 60 cm (tarraxas, com suporte)",
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-10",
-    "parcelas": "10x R$ 63 sem juros",
+    "desde": "2026-12-11",
+    "parcelas": "10x R$ 64,30 sem juros",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/atabaque-juvenil-60cm/up/MLBU1416589331"
+    "catalogo": "https://www.mercadolivre.com.br/atabaque-juvenil-60cm-c-suporte/up/MLBU1416585801"
   },
   "ficha": [
     [
@@ -45,10 +49,10 @@
     ],
     [
       "Inclui suporte",
-      "Não"
+      "Sim"
     ]
   ],
-  "nota": 4.6,
-  "avaliacoes": 14,
+  "nota": 4.9,
+  "avaliacoes": 33,
   "imagem": "/images/produtos/atabaque-juvenil-60-paulinho.webp"
 }
