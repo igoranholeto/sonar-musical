@@ -1,7 +1,7 @@
 {
   "nome": "Piano Digital Tomate MSC-A3",
   "meli": "https://meli.la/1L1XoAW",
-  "preco": 2265,
+  "preco": 2200,
   "precoEm": "2026-12-11",
   "categoria": "piano",
   "historico": [
@@ -24,13 +24,17 @@
     {
       "data": "2026-12-07",
       "preco": 2265
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 2200
     }
   ],
   "imagemAlt": "Piano Digital Tomate MSC-A3",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "10x R$ 226,53 sem juros",
+    "parcelas": "12x R$ 211,46",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-tomate-msc-a3-88-teclas-profissional-cpedal-triplo-preto/p/MLB69721382"
   },

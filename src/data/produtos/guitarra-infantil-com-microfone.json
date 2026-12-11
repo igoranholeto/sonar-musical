@@ -1,7 +1,7 @@
 {
   "nome": "Guitarra Infantil com Microfone",
   "meli": "https://meli.la/1M7SdQP",
-  "preco": 79,
+  "preco": 75,
   "precoEm": "2026-12-11",
   "categoria": "acessorio",
   "imagem": "/images/produtos/guitarra-infantil-com-microfone.webp",
@@ -46,11 +46,16 @@
     {
       "data": "2026-12-10",
       "preco": 79
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 75
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-e-microfone-infantil-instrumento-brinquedo-musical-cor-azul/p/MLB41517901"
   },

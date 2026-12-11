@@ -1,7 +1,7 @@
 {
   "nome": "Saxofone tenor Michael WTSM30N",
   "meli": "https://meli.la/2mCyduU",
-  "preco": 3999,
+  "preco": 4299,
   "precoEm": "2026-12-11",
   "categoria": "sopro",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 3999
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 4299
     }
   ],
   "nota": 4.9,
@@ -63,7 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 384,46",
+    "parcelas": "12x R$ 413,21",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-tenor-michael-wtsm30n-laqueado-bb-com-case/p/MLB24576717"
   }
