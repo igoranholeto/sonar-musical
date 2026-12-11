@@ -1,7 +1,7 @@
 {
   "nome": "Atabaque O Acústico ATQ100 de 1 m com suporte",
   "meli": "https://meli.la/24sgWsT",
-  "preco": 1205,
+  "preco": 1453,
   "precoEm": "2026-12-11",
   "categoria": "percussao",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-06",
       "preco": 1205
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 1453
     }
   ],
   "nota": 5,
@@ -57,7 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-05",
-    "parcelas": "10x R$ 120,59 sem juros",
+    "parcelas": "10x R$ 145,39 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kt-atabaque-100-cm-presilha-couro-animal-suporte-banquinho/up/MLBU1963173596"
   },

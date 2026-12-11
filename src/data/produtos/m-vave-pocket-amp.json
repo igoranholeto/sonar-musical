@@ -1,7 +1,7 @@
 {
   "nome": "M-Vave Pocket Amp",
   "meli": "https://meli.la/1Wno42r",
-  "preco": 228,
+  "preco": 207,
   "precoEm": "2026-12-11",
   "categoria": "pedaleira",
   "historico": [
@@ -67,7 +67,7 @@
     },
     {
       "data": "2026-12-11",
-      "preco": 228
+      "preco": 207
     }
   ],
   "imagemAlt": "M-Vave Pocket Amp",
@@ -75,6 +75,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "pix": true,
+    "cartao": 225,
+    "parcelas": "6x R$ 37,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-multiefeito-m-vave-pocket-amp-para-baixo-de-guitarra/p/MLB61396203"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Kit Tagima TG-520 com amplificador",
   "meli": "https://meli.la/2vB1AuS",
-  "preco": 1499,
-  "precoEm": "2026-12-08",
+  "preco": 1176,
+  "precoEm": "2026-12-11",
   "categoria": "guitarra",
   "historico": [
     {
@@ -44,12 +44,18 @@
     {
       "data": "2026-12-07",
       "preco": 1499
+    },
+    {
+      "data": "2026-12-11",
+      "preco": 1176
     }
   ],
   "imagemAlt": "Kit Tagima TG-520 com amplificador",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-08",
+    "status": "ativo",
+    "desde": "2026-12-11",
+    "parcelas": "12x R$ 114,25",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-guitarra-eletrica-tagima-tg-520-strato-destra-com-amplificador-30w-e-acessorios-completo-soundblue/p/MLB75995802"
   },
   "ficha": [
