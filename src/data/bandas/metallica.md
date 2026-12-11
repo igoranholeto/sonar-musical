@@ -31,7 +31,7 @@ integrantes:
           nome: ESP Snakebyte James Hetfield
           preco: ~R$ 11.865
           similar: "ESP LTD EC-1000 (captadores ativos Fishman)"
-          urlAfiliado: https://meli.la/2LeCSgC
+          urlAfiliado: https://meli.la/2UrQA9N
         low:
           nome: LTD Snakebyte (Signature Series)
           preco: ~R$ 1.969
@@ -84,9 +84,9 @@ integrantes:
           urlAfiliado: https://meli.la/2PGqdr2
         low:
           nome: Dunlop Cry Baby Standard GCB95
-          preco: ~R$ 450
+          preco: ~R$ 849
           obs: Mesmo circuito clássico do wah por bem menos.
-          urlAfiliado: https://meli.la/1KPsgCM
+          urlAfiliado: https://meli.la/2DEbLF1
   - foto: /images/robert-trujillo-integrante-sonar.webp
     fotoAlt: robert integrante metallica
     pontos:

@@ -67,7 +67,7 @@ integrantes:
           nome: Selmer Mark VI
           preco: ~R$ 26.982
           similar: "Yamaha YTS-62"
-          urlAfiliado: https://meli.la/1qpR2Xe
+          urlAfiliado: https://meli.la/2dRehri
         low:
           nome: Yamaha YTS-280
           preco: ~R$ 15.950

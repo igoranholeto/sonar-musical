@@ -241,7 +241,8 @@ integrantes:
           nome: Paiste PST7
           preco: ~R$ 5.590
           obs: Brilho e projeção.
-          urlAfiliado: https://meli.la/1M7hAz2
+          similar: "Paiste PST7 Thin Crash de 17 polegadas"
+          urlAfiliado: https://meli.la/2uibiCS
 albuns:
   - nome: The Number of the Beast
     ano: 1982
