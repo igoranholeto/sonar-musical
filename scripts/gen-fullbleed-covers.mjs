@@ -349,6 +349,16 @@ const MAP = {
   'melhor-microfone-de-lapela': { kicker: 'MICROFONES · GUIA 2026', l1: 'MICROFONE', l2: 'DE LAPELA', q: 'lavalier microphone', prefer: /lavalier|lapel|clip/i, avoid: /logo|stamp|painting|museum|diagram/i },
   'melhor-mesa-de-som-digital': { kicker: 'ÁUDIO · GUIA 2026', l1: 'MESA DE SOM', l2: 'DIGITAL', q: 'digital mixing console', prefer: /digital|console|mixer|desk|behringer|soundcraft|yamaha|midas/i, avoid: /logo|person|people|man|woman|girl|boy|painting|stamp|museum|diagram|crowd|festival/i },
   'melhor-pedaleira-profissional': { kicker: 'PEDALEIRAS · GUIA 2026', l1: 'PEDALEIRA', l2: 'PROFISSIONAL', q: 'guitar multi-effects pedal', prefer: /multi|effects|processor|helix|boss gt|zoom g|pedalboard|line 6/i, avoid: /amp|stack|peavey|logo|person|people|man|woman|girl|boy|painting|stamp|museum|diagram|crowd|festival|synth/i },
+  'hyperx-quadcast-e-bom': { kicker: 'MICROFONES · REVIEW', l1: 'HYPERX QUADCAST', l2: 'É BOM?', q: 'usb condenser microphone desk', prefer: /usb|condenser|microphone|podcast|stream/i, avoid: /logo|stamp|painting|museum|diagram|svg|person|woman|man/i },
+  'melhor-guitarra-headless': { kicker: 'GUITARRAS · GUIA 2026', l1: 'GUITARRA', l2: 'HEADLESS', q: 'headless guitar', prefer: /headless|strandberg|steinberger/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'violao-tagima-dallas-e-bom': { kicker: 'VIOLÕES · REVIEW', l1: 'TAGIMA DALLAS', l2: 'É BOM?', q: 'acoustic guitar cutaway steel string', prefer: /acoustic|cutaway|steel/i, avoid: /logo|stamp|painting|museum|diagram|svg|electric|classical/i },
+  'guitarra-gretsch-e-boa': { kicker: 'GUITARRAS · REVIEW', l1: 'GRETSCH', l2: 'É BOA?', q: 'Gretsch guitar', prefer: /gretsch/i, avoid: /logo|stamp|painting|museum|diagram|svg|amp/i },
+  'guitarra-rosa': { kicker: 'GUITARRAS · GUIA 2026', l1: 'GUITARRA', l2: 'ROSA', q: 'pink Fender Stratocaster', prefer: /pink/i, avoid: /logo|stamp|painting|museum|diagram|svg|floyd|rack|amp/i },
+  'rastilho-de-violao': { kicker: 'VIOLÃO · MANUTENÇÃO', l1: 'RASTILHO', l2: 'DE VIOLÃO', q: 'acoustic guitar bridge saddle', prefer: /bridge|saddle|bone/i, avoid: /logo|stamp|painting|museum|diagram|svg|electric/i },
+  'melhor-sax-tenor': { kicker: 'SOPROS · GUIA 2026', l1: 'SAX TENOR', l2: 'QUAL COMPRAR', q: 'tenor saxophone', prefer: /tenor sax|tenor saxophone/i, avoid: /logo|stamp|painting|museum|diagram|svg|person|player|playing|concert/i },
+  'baixo-fretless': { kicker: 'BAIXO · GUIA 2026', l1: 'BAIXO', l2: 'FRETLESS', q: 'fretless bass guitar', prefer: /fretless/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'melhor-violino-profissional': { kicker: 'CORDAS · GUIA 2026', l1: 'VIOLINO', l2: 'PROFISSIONAL', q: 'violin', prefer: /File:Violin/i, avoid: /logo|stamp|painting|museum|diagram|svg|person|player|orchestra|guitar|booth|namm|bass/i },
+  'preco-de-guitarra': { kicker: 'GUITARRAS · PREÇOS', l1: 'PREÇO DE', l2: 'GUITARRA', q: 'electric guitars wall shop', prefer: /guitars|shop|store|wall/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).
