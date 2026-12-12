@@ -1,7 +1,7 @@
 {
   "nome": "Meteoro Space 50",
   "meli": "https://meli.la/2AWwphC",
-  "preco": 1554,
+  "preco": 1496,
   "precoEm": "2026-12-12",
   "categoria": "amplificador",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-08",
       "preco": 1554
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1496
     }
   ],
   "imagem": "/images/produtos/meteoro-space-50.webp",
@@ -35,7 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 155,40 sem juros",
+    "parcelas": "10x R$ 149,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-meteoro-space-50-para-guitarra-de-50w-preto/p/MLB24754743"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha Pacifica 612VII",
   "meli": "https://meli.la/17uNsiJ",
-  "preco": 6828,
+  "preco": 6281,
   "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-06",
       "preco": 6828
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 6281
     }
   ],
   "imagem": "/images/produtos/yamaha-pacifica-612vii.webp",
@@ -27,6 +31,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
+    "pix": true,
+    "cartao": 6828,
     "parcelas": "10x R$ 682,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-pacifica-612-viix-vw-vintage-white-yamaha-orientacao-da-mao-destro/p/MLB46019766"

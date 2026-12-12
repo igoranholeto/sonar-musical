@@ -1,7 +1,7 @@
 {
   "nome": "Bateria acústica D-One Rocket DR20",
   "meli": "https://meli.la/1xX1DxP",
-  "preco": 3415,
+  "preco": 3712,
   "precoEm": "2026-12-12",
   "categoria": "bateria",
   "historico": [
@@ -15,7 +15,7 @@
     },
     {
       "data": "2026-12-12",
-      "preco": 3415
+      "preco": 3712
     }
   ],
   "nota": 4.8,
@@ -91,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "pix": true,
+    "parcelas": "12x R$ 356,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-d-one-rocket-dr20-bss-blue-satin-sparkle-cor-blue-satin-sparkle-bss/p/MLB50404074"
   }
