@@ -1,8 +1,8 @@
 {
   "nome": "Voik VIBE-500 Nitro Core",
   "meli": "https://meli.la/1JAPKjN",
-  "preco": 1733,
-  "precoEm": "2026-12-11",
+  "preco": 1899,
+  "precoEm": "2026-12-12",
   "categoria": "bateria",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-11",
       "preco": 1733
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1899
     }
   ],
   "nota": 4.8,
@@ -27,8 +31,10 @@
   "imagemAlt": "Voik VIBE-500 Nitro Core",
   "imagem": "/images/produtos/voik-vibe-500.webp",
   "anuncio": {
-    "status": "pausado",
+    "status": "ativo",
     "desde": "2026-12-12",
+    "parcelas": "10x R$ 189,99 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-voik-vibe-500-nitro-core-midi-usb-7-pecas-caixa-mesh-15-kits-silenciosa-completa-com-banco-fone-baqueta-para-iniciantes-e-drums-series-cor-preto-bivolt-110v220v/p/MLB47365552"
   },
   "ficha": [

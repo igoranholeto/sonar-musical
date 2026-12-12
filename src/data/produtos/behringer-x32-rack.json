@@ -1,7 +1,7 @@
 {
   "nome": "Mesa de som digital Behringer X32 Rack",
   "meli": "https://meli.la/2BDB3is",
-  "preco": 11559,
+  "preco": 10118,
   "precoEm": "2026-12-12",
   "categoria": "estudio",
   "historico": [
@@ -23,7 +23,7 @@
     },
     {
       "data": "2026-12-12",
-      "preco": 11559
+      "preco": 10118
     }
   ],
   "nota": 4.9,
@@ -99,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 1.156 sem juros",
+    "pix": true,
+    "cartao": 10998,
+    "parcelas": "10x R$ 1.099 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-digital-behringer-x32-rack-bivolt/p/MLB33580171"
   }

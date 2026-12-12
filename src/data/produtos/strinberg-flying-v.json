@@ -1,7 +1,7 @@
 {
   "nome": "Strinberg Flying V",
   "meli": "https://meli.la/19e2JNw",
-  "preco": 1917,
+  "preco": 2049,
   "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "imagem": "/images/produtos/strinberg-flying-v.webp",
@@ -109,15 +109,13 @@
     },
     {
       "data": "2026-12-12",
-      "preco": 1917
+      "preco": 2049
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
-    "cartao": 2083,
-    "parcelas": "10x R$ 208,39 sem juros",
+    "parcelas": "10x R$ 204,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-flyng-v-strinberg-fvs450-pw-pearl-white-passiva-bra-destro-unica/p/MLB68345933"
   },

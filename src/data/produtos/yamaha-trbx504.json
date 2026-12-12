@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha TRBX504",
   "meli": "https://meli.la/2KASsc4",
-  "preco": 3983,
+  "preco": 3970,
   "precoEm": "2026-12-12",
   "categoria": "baixo",
   "historico": [
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-11",
       "preco": 3983
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3970
     }
   ],
   "nota": 4.9,
@@ -65,7 +69,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 382,93",
+    "parcelas": "12x R$ 381,62",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-eletrico-yamaha-trbx504-de-4-cordas-ativo-e-na-cor-brick-burst/p/MLB48598493"
   },

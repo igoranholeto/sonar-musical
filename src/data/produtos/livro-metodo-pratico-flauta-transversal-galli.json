@@ -1,7 +1,7 @@
 {
   "nome": "Livro Método Prático para Flauta, de Galli",
   "meli": "https://meli.la/1mj8mN7",
-  "preco": 66,
+  "preco": 70,
   "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-11",
       "preco": 66
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 70
     }
   ],
   "nota": 4.9,

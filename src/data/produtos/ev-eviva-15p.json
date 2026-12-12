@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa Electro-Voice EVIVA-15P (15\", 1.000 W de pico)",
   "meli": "https://meli.la/1em5zG1",
-  "preco": 3084,
+  "preco": 2906,
   "precoEm": "2026-12-12",
   "categoria": "estudio",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-11",
       "preco": 3084
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2906
     }
   ],
   "nota": 4.9,
@@ -97,7 +101,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "10x R$ 308,40 sem juros",
+    "parcelas": "10x R$ 290,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-electro-voice-eviva-15p-15-1000w-bluetooth-preta-unitaria/p/MLB59147588"
   },
