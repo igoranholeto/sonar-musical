@@ -1,0 +1,56 @@
+{
+  "nome": "Epiphone Sheraton (Natural)",
+  "meli": "https://meli.la/2aULrbi",
+  "preco": 8500,
+  "precoEm": "2026-12-12",
+  "categoria": "guitarra",
+  "historico": [
+    {
+      "data": "2026-12-12",
+      "preco": 8500
+    }
+  ],
+  "ficha": [
+    [
+      "Marca",
+      "Epiphone"
+    ],
+    [
+      "Modelo",
+      "Sheraton"
+    ],
+    [
+      "Corpo",
+      "Semi-hollow"
+    ],
+    [
+      "Braço",
+      "Mogno"
+    ],
+    [
+      "Trastes",
+      "22"
+    ],
+    [
+      "Captadores",
+      "2 mini-humbuckers"
+    ],
+    [
+      "Inclui",
+      "Estojo"
+    ],
+    [
+      "Cor",
+      "Natural"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-12",
+    "parcelas": "10x R$ 850 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-sheraton-natural-semi-acustica/p/MLB38029671"
+  },
+  "imagemAlt": "Epiphone Sheraton (Natural)",
+  "imagem": "/images/produtos/epiphone-sheraton-natural.webp"
+}

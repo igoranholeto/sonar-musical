@@ -359,6 +359,16 @@ const MAP = {
   'baixo-fretless': { kicker: 'BAIXO · GUIA 2026', l1: 'BAIXO', l2: 'FRETLESS', q: 'fretless bass guitar', prefer: /fretless/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
   'melhor-violino-profissional': { kicker: 'CORDAS · GUIA 2026', l1: 'VIOLINO', l2: 'PROFISSIONAL', q: 'violin', prefer: /File:Violin/i, avoid: /logo|stamp|painting|museum|diagram|svg|person|player|orchestra|guitar|booth|namm|bass/i },
   'preco-de-guitarra': { kicker: 'GUITARRAS · PREÇOS', l1: 'PREÇO DE', l2: 'GUITARRA', q: 'electric guitars wall shop', prefer: /guitars|shop|store|wall/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'escala-menor-natural': { kicker: 'TEORIA · ESCALAS', l1: 'ESCALA MENOR', l2: 'NATURAL', q: 'electric guitar neck frets', prefer: /guitar|neck|fret/i, avoid: /logo|stamp|painting|museum|diagram|svg|tuning|segmented|chart|png/i },
+  'escala-menor-harmonica': { kicker: 'TEORIA · ESCALAS', l1: 'ESCALA MENOR', l2: 'HARMÔNICA', q: 'guitarist playing electric guitar', prefer: /guitar|playing/i, avoid: /logo|stamp|painting|museum|diagram|svg|tuning|chart|png/i },
+  'circulo-das-quintas': { kicker: 'TEORIA · HARMONIA', l1: 'CÍRCULO DAS', l2: 'QUINTAS', q: 'sheet music piano', prefer: /sheet|score|music/i, avoid: /logo|stamp|painting|museum|diagram|svg|circle/i },
+  'o-que-e-triade': { kicker: 'TEORIA · ACORDES', l1: 'O QUE É', l2: 'TRÍADE', q: 'guitar chord hand', prefer: /chord|hand|fret/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'guitarra-jaguar': { kicker: 'GUITARRAS · GUIA 2026', l1: 'GUITARRA', l2: 'JAGUAR', q: 'Fender Jaguar guitar', prefer: /jaguar/i, avoid: /logo|stamp|painting|museum|diagram|svg|car|cat|animal/i },
+  'gibson-es-335': { kicker: 'GUITARRAS · GUIA 2026', l1: 'GIBSON', l2: 'ES-335', q: 'Gibson ES-335', prefer: /ES-?335|semi/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'tipos-de-ukulele': { kicker: 'UKULELE · GUIA', l1: 'TIPOS DE', l2: 'UKULELE', q: 'ukuleles', prefer: /ukulele/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'violao-3-4': { kicker: 'VIOLÃO · GUIA 2026', l1: 'VIOLÃO', l2: '3/4', q: 'classical guitar child', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|electric/i },
+  'acessorios-para-guitarra': { kicker: 'ACESSÓRIOS · GUIA 2026', l1: 'ACESSÓRIOS', l2: 'PARA GUITARRA', q: 'guitar picks cable strap', prefer: /pick|cable|strap|accessor/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'instrumentos-de-corda': { kicker: 'INSTRUMENTOS · GUIA', l1: 'INSTRUMENTOS', l2: 'DE CORDA', q: 'string instruments', prefer: /string|violin|instrument/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

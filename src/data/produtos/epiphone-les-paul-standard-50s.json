@@ -1,7 +1,7 @@
 {
   "nome": "Epiphone Les Paul Standard 50s",
-  "meli": "https://meli.la/2SVg4Aq",
-  "preco": 7476,
+  "meli": "https://meli.la/2WHyAFA",
+  "preco": 7991,
   "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "imagem": "/images/produtos/epiphone-les-paul-standard-50s.webp",
@@ -42,11 +42,17 @@
     {
       "data": "2026-11-18",
       "preco": 7476
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 7991
     }
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-12",
+    "parcelas": "10x R$ 799,10 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-epiphone-les-paul-standard-50s-heritage-cherry-sunburst/p/MLB18347193"
   },
   "ficha": [

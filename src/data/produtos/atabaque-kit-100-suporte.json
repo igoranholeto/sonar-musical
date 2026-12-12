@@ -1,8 +1,8 @@
 {
-  "nome": "Atabaque O Acústico ATQ100 de 1 m com suporte",
-  "meli": "https://meli.la/24sgWsT",
-  "preco": 1453,
-  "precoEm": "2026-12-11",
+  "nome": "Kit atabaque ATQ90 de 90 cm com suporte",
+  "meli": "https://meli.la/2VQoSNT",
+  "preco": 986.9,
+  "precoEm": "2026-12-12",
   "categoria": "percussao",
   "historico": [
     {
@@ -24,45 +24,41 @@
     {
       "data": "2026-12-11",
       "preco": 1453
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 986.9
     }
   ],
-  "nota": 5,
-  "avaliacoes": 8,
   "ficha": [
     [
-      "Marca",
-      "O Acústico"
-    ],
-    [
       "Modelo",
-      "ATQ100"
+      "ATQ90"
     ],
     [
       "Altura",
-      "Cerca de 95 cm (ripas de 100 cm)"
-    ],
-    [
-      "Casco",
-      "Pinus e peroba com cintas metálicas"
+      "90 cm"
     ],
     [
       "Pele",
-      "Couro de boi"
+      "Couro animal"
     ],
     [
       "Afinação",
-      "4 garras (porca 11)"
+      "Presilhas"
     ],
     [
-      "Suporte",
-      "Incluso (banquinho)"
+      "Inclui",
+      "Suporte tipo banquinho"
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-12",
-    "catalogo": "https://www.mercadolivre.com.br/kt-atabaque-100-cm-presilha-couro-animal-suporte-banquinho/up/MLBU1963173596"
+    "parcelas": "12x R$ 95,80",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/kit-atabaque-90-cm-presilha-atq90-couro-animal-suporte/up/MLBU1999868161"
   },
-  "imagemAlt": "Atabaque O Acústico ATQ100 de 1 m com suporte",
+  "imagemAlt": "Kit atabaque ATQ90 de 90 cm com suporte",
   "imagem": "/images/produtos/atabaque-kit-100-suporte.webp"
 }
