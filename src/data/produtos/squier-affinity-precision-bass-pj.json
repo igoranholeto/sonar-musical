@@ -1,8 +1,8 @@
 {
   "nome": "Squier Affinity Precision Bass PJ",
   "meli": "https://meli.la/16ALw1L",
-  "preco": 3166,
-  "precoEm": "2026-12-11",
+  "preco": 3292,
+  "precoEm": "2026-12-12",
   "categoria": "baixo",
   "historico": [
     {
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-08",
       "preco": 3166
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3292
     }
   ],
   "imagem": "/images/produtos/squier-affinity-precision-bass-pj.webp",
@@ -91,7 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 304,33",
+    "pix": true,
+    "cartao": 3579,
+    "parcelas": "10x R$ 357,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-fender-squier-affinity-precision-bass-pj-mn-bp-branco/p/MLB23203720"
   },

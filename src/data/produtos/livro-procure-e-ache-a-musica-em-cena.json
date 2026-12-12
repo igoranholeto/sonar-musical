@@ -1,13 +1,17 @@
 {
   "nome": "Livro Procure e Ache Gigante: A Música em Cena!",
   "meli": "https://meli.la/1ikACkh",
-  "preco": 93,
-  "precoEm": "2026-12-11",
+  "preco": 92,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 93
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 92
     }
   ],
   "nota": 5,

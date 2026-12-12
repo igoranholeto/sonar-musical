@@ -1,8 +1,8 @@
 {
   "nome": "Zoom G6",
   "meli": "https://meli.la/2ERENSS",
-  "preco": 2929,
-  "precoEm": "2026-12-11",
+  "preco": 3946,
+  "precoEm": "2026-12-12",
   "categoria": "pedaleira",
   "imagem": "/images/produtos/zoom-g6.webp",
   "imagemAlt": "Pedaleira Zoom G6",
@@ -22,12 +22,16 @@
     {
       "data": "2026-12-11",
       "preco": 2929
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3946
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 292,95 sem juros",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/zoom-g6-pedaleira-para-guitarra-cor-preto/p/MLB18432849"
   },

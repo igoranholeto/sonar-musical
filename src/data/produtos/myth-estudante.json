@@ -1,8 +1,8 @@
 {
   "nome": "Cavaquinho Myth Estudante",
   "meli": "https://meli.la/2TBioxZ",
-  "preco": 325,
-  "precoEm": "2026-12-11",
+  "preco": 299,
+  "precoEm": "2026-12-12",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -60,13 +60,17 @@
     {
       "data": "2026-12-07",
       "preco": 325
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 299
     }
   ],
   "imagemAlt": "Cavaquinho Myth Estudante",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 31,79",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaco-cavaquinho-acustico-estudante-natural-cor-myth-zellmer/p/MLB46512865"
   },

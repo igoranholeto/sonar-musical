@@ -1,13 +1,17 @@
 {
   "nome": "Guitarra Tagima TW-61 (P-90)",
   "meli": "https://meli.la/2qSSEqi",
-  "preco": 1883,
-  "precoEm": "2026-12-11",
+  "preco": 1732,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 1883
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1732
     }
   ],
   "nota": 4.8,
@@ -79,6 +83,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "pix": true,
+    "cartao": 1883,
     "parcelas": "10x R$ 188,36 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-tw-61-p-90-jazzmaster-6-cordas-vintage-white/p/MLB17481897"

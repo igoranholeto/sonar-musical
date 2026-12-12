@@ -1,8 +1,8 @@
 {
   "nome": "Vogga VCA204NC (nylon, cutaway)",
   "meli": "https://meli.la/12KHj3E",
-  "preco": 522,
-  "precoEm": "2026-12-11",
+  "preco": 480,
+  "precoEm": "2026-12-12",
   "categoria": "violao",
   "historico": [
     {
@@ -28,12 +28,16 @@
     {
       "data": "2026-12-07",
       "preco": 522
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 480
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 50,48",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-nylon-acustico-cutway-preto-vogga-vca204ncbkacessori/up/MLBU3016451598"
   },

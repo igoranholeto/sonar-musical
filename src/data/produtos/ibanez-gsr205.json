@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez GSR205 5 cordas",
   "meli": "https://meli.la/294u1AL",
-  "preco": 2479,
-  "precoEm": "2026-12-11",
+  "preco": 2281,
+  "precoEm": "2026-12-12",
   "categoria": "baixo",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-07",
       "preco": 2479
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2281
     }
   ],
   "nota": 4.8,
@@ -49,7 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "parcelas": "12x R$ 238,37",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-ibanez-5-cordas-gsr-205-sm-ngt-e-destro-ngt-envernizado-5/p/MLB36833380"
   },

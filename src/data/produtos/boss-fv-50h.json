@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de volume Boss FV-50H",
   "meli": "https://meli.la/1rpvjJm",
-  "preco": 530,
-  "precoEm": "2026-12-11",
+  "preco": 488,
+  "precoEm": "2026-12-12",
   "categoria": "pedal",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-10",
       "preco": 530
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 488
     }
   ],
   "nota": 4.8,
@@ -61,7 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "12x R$ 51,24",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-volume-boss-fv50h-loja-autorizada/p/MLB20006301"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Boss GX-10",
   "meli": "https://meli.la/2ZDYcPk",
-  "preco": 3590,
-  "precoEm": "2026-12-11",
+  "preco": 3302,
+  "precoEm": "2026-12-12",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-11",
       "preco": 3590
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3302
     }
   ],
   "nota": 4.9,
@@ -95,7 +99,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 345,06",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/boss-pedaleira-gx-10-multi-efeitos-para-guitarra/p/MLB45441734"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Squier Mini Stratocaster",
   "meli": "https://meli.la/2kLTE6s",
-  "preco": 1850,
-  "precoEm": "2026-12-11",
+  "preco": 1925,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "imagem": "/images/produtos/squier-mini-stratocaster.webp",
   "imagemAlt": "Squier Mini Stratocaster",
@@ -22,12 +22,16 @@
     {
       "data": "2026-12-09",
       "preco": 1850
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1925
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 177,88",
+    "parcelas": "12x R$ 185,07",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-squier-mini-stratocaster-mn-wpg-0370122526-c/up/MLBU5086510857"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg EXS480",
   "meli": "https://meli.la/1E6mecd",
-  "preco": 1969,
-  "precoEm": "2026-12-11",
+  "preco": 2082,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-09",
       "preco": 1969
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2082
     }
   ],
   "imagem": "/images/produtos/strinberg-exs480.webp",
@@ -67,7 +71,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "12x R$ 189,25",
+    "parcelas": "12x R$ 200,15",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-strinberg-exs480-explorer-onyx-black-com-bag-estofada-hh/p/MLB75232781"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Taylor GS Mini-e Mahogany",
   "meli": "https://meli.la/1R9ixag",
-  "preco": 8397,
-  "precoEm": "2026-12-11",
+  "preco": 7725,
+  "precoEm": "2026-12-12",
   "categoria": "violao",
   "historico": [
     {
       "data": "2026-11-05",
       "preco": 8397
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 7725
     }
   ],
   "nota": 5,
@@ -17,7 +21,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "parcelas": "12x R$ 807,09",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-taylor-gs-mini-e-mogno-aco-com-capa/p/MLB15041438"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "O'Neal OCK 600X (amplificador para teclado, 200 W)",
   "meli": "https://meli.la/1KRhN8k",
-  "preco": 4214,
-  "precoEm": "2026-12-11",
+  "preco": 3877,
+  "precoEm": "2026-12-12",
   "categoria": "amplificador",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-06",
       "preco": 4214
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3877
     }
   ],
   "nota": 4.8,
@@ -86,6 +90,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
+    "pix": true,
+    "cartao": 4214,
     "parcelas": "10x R$ 421,46 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-oneal-ock-600x-transistor-para-teclado-de-200w-cor-preto/p/MLB15559487"

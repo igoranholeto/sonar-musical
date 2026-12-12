@@ -1,8 +1,8 @@
 {
   "nome": "Escaleta Hohner Student 32 (com estojo)",
   "meli": "https://meli.la/2KmQV4j",
-  "preco": 664,
-  "precoEm": "2026-12-11",
+  "preco": 607,
+  "precoEm": "2026-12-12",
   "categoria": "sopro",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-06",
       "preco": 664
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 607
     }
   ],
   "nota": 4.9,
@@ -49,7 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "parcelas": "10x R$ 66,40 sem juros",
+    "parcelas": "12x R$ 58,70",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/escaleta-hohner-student-32-azul-32-teclas-com-estojo/p/MLB26660874"
   },

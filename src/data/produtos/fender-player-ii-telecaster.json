@@ -1,8 +1,8 @@
 {
   "nome": "Fender Player II Telecaster",
   "meli": "https://meli.la/2HKeQg5",
-  "preco": 9765,
-  "precoEm": "2026-12-11",
+  "preco": 8984,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-09-30",
       "preco": 9765
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 8984
     }
   ],
   "imagem": "/images/produtos/fender-player-ii-telecaster.webp",
@@ -23,6 +27,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 9765,
     "parcelas": "10x R$ 976,58 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-player-ii-telecaster-mn-0140552529-mocha/up/MLBU3068213740"

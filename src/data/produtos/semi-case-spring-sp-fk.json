@@ -1,8 +1,8 @@
 {
   "nome": "Semi case Spring SP-FK (folk)",
   "meli": "https://meli.la/2naqnZQ",
-  "preco": 405,
-  "precoEm": "2026-12-11",
+  "preco": 380,
+  "precoEm": "2026-12-12",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-11",
       "preco": 405
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 380
     }
   ],
   "nota": 4.8,
@@ -29,7 +33,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "8x R$ 50,64 sem juros",
+    "parcelas": "7x R$ 54,29 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/semi-case-para-violao-folk-spring-sp-fk-preto/p/MLB64696498"
   },

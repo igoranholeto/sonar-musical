@@ -1,8 +1,8 @@
 {
   "nome": "Eagle CH70 Mini Jumbo",
   "meli": "https://meli.la/2pZA7wY",
-  "preco": 1803,
-  "precoEm": "2026-12-11",
+  "preco": 1658,
+  "precoEm": "2026-12-12",
   "categoria": "violao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-11",
       "preco": 1803
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1658
     }
   ],
   "imagemAlt": "Eagle CH70 Mini Jumbo",
@@ -55,6 +59,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 1803,
     "parcelas": "10x R$ 180,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eagle-ch70-yb-mini-jumbo-eletroacustico-com-bag/p/MLB80690170"

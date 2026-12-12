@@ -1,8 +1,8 @@
 {
   "nome": "Livro Iniciação ao Violão vol. 1, de Henrique Pinto",
   "meli": "https://meli.la/276zZfN",
-  "preco": 50,
-  "precoEm": "2026-12-11",
+  "preco": 49,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 50
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 49
     }
   ],
   "nota": 4.8,

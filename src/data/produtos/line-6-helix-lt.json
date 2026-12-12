@@ -1,8 +1,8 @@
 {
   "nome": "Line 6 Helix LT",
   "meli": "https://meli.la/1iqeaKL",
-  "preco": 10990,
-  "precoEm": "2026-12-11",
+  "preco": 10110,
+  "precoEm": "2026-12-12",
   "categoria": "pedaleira",
   "imagem": "/images/produtos/line-6-helix-lt.webp",
   "imagemAlt": "Pedaleira Line 6 Helix LT",
@@ -62,12 +62,16 @@
     {
       "data": "2026-12-11",
       "preco": 10990
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 10110
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 1.056",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-line6-helix-lt-helixlt-preto/p/MLB17430518"
   },

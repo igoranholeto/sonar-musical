@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha TRBX174",
   "meli": "https://meli.la/1J3ai3j",
-  "preco": 1925,
-  "precoEm": "2026-12-11",
+  "preco": 1771,
+  "precoEm": "2026-12-12",
   "categoria": "baixo",
   "historico": [
     {
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-07",
       "preco": 1925
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1771
     }
   ],
   "nota": 4.9,
@@ -101,7 +105,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 185,02",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-eletrico-de-4-cordas-yamaha-trbx-174-screwed-maple/p/MLB22764774"
   },

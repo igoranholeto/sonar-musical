@@ -1,8 +1,8 @@
 {
   "nome": "Mesa digital Soundcraft Ui24R",
   "meli": "https://meli.la/1CMrQ6N",
-  "preco": 4333,
-  "precoEm": "2026-12-11",
+  "preco": 4242,
+  "precoEm": "2026-12-12",
   "categoria": "estudio",
   "historico": [
     {
@@ -104,13 +104,17 @@
     {
       "data": "2026-12-11",
       "preco": 4333
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 4242
     }
   ],
   "imagemAlt": "Mesa digital Soundcraft Ui24R",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 433,30 sem juros",
+    "parcelas": "12x R$ 407,74",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-digital-soundcraft-ui24r-24-canais-rack-profissional/p/MLB15846900"
   },

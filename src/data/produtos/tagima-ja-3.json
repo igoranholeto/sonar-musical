@@ -1,13 +1,17 @@
 {
   "nome": "Guitarra Tagima JA-3 Signature",
   "meli": "https://meli.la/1PeFhvY",
-  "preco": 1934,
-  "precoEm": "2026-12-11",
+  "preco": 2174,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 1934
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2174
     }
   ],
   "nota": 4.8,
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 185,98",
+    "parcelas": "12x R$ 208,97",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-ja-3-signature-series-amieiro-tremolo-marrom/p/MLB17473272"
   }

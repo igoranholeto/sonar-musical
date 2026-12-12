@@ -1,8 +1,8 @@
 {
   "nome": "Fender American Professional II Stratocaster",
   "meli": "https://meli.la/1cqEFgJ",
-  "preco": 18749,
-  "precoEm": "2026-12-11",
+  "preco": 17249,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-16",
       "preco": 18749
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 17249
     }
   ],
   "imagem": "/images/produtos/fender-american-professional-ii-stratocaster.webp",
@@ -35,7 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 1.802",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-american-professional-ii-stratocaster-rw-ann/p/MLB42166852"
   },

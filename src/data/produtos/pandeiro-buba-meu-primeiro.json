@@ -1,8 +1,8 @@
 {
   "nome": "Meu Primeiro Pandeiro Buba",
   "meli": "https://meli.la/1ND4HH9",
-  "preco": 36,
-  "precoEm": "2026-12-11",
+  "preco": 44,
+  "precoEm": "2026-12-12",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-11",
       "preco": 36
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 44
     }
   ],
   "imagemAlt": "Meu Primeiro Pandeiro Buba",

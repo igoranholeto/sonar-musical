@@ -1,8 +1,8 @@
 {
   "nome": "Baqueta Vic Firth American Classic 5A (par)",
   "meli": "https://meli.la/28MGRQf",
-  "preco": 89,
-  "precoEm": "2026-12-11",
+  "preco": 96,
+  "precoEm": "2026-12-12",
   "categoria": "acessorio",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-11",
       "preco": 89
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 96
     }
   ],
   "imagem": "/images/produtos/baqueta-vic-firth-5a-american-classic.webp",
@@ -111,6 +115,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
+    "parcelas": "3x R$ 32,13 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baqueta-american-classic-5a-madeira/p/MLB34721533"
   },

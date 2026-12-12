@@ -1,8 +1,8 @@
 {
   "nome": "Fuhrmann BA01 Bass + Preamp",
   "meli": "https://meli.la/1ZNfVUC",
-  "preco": 498,
-  "precoEm": "2026-12-11",
+  "preco": 458,
+  "precoEm": "2026-12-12",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 498
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 458
     }
   ],
   "nota": 4.9,
@@ -45,6 +49,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
+    "pix": true,
+    "cartao": 513,
     "parcelas": "10x R$ 51,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-de-efeito-bass-preamp-fuhrmannn-original/up/MLBU1743973682"

@@ -1,8 +1,8 @@
 {
   "nome": "Harmonics GNA-111",
   "meli": "https://meli.la/2uPLW9p",
-  "preco": 300,
-  "precoEm": "2026-12-11",
+  "preco": 284,
+  "precoEm": "2026-12-12",
   "categoria": "violao",
   "historico": [
     {
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-11",
       "preco": 300
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 284
     }
   ],
   "nota": 4.7,
@@ -101,7 +105,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 29,35",
+    "parcelas": "12x R$ 27,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-harmonics-gna-111-acustico-sunburst-6-cordas-madeira/p/MLB16041604"
   },

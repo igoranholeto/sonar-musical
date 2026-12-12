@@ -1,8 +1,8 @@
 {
   "nome": "Augustine Classic Blue",
   "meli": "https://meli.la/21WnC5f",
-  "preco": 139,
-  "precoEm": "2026-12-11",
+  "preco": 127,
+  "precoEm": "2026-12-12",
   "categoria": "cordas",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-11",
       "preco": 139
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 127
     }
   ],
   "imagem": "/images/produtos/augustine-classic-blue.webp",
@@ -67,7 +71,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "4x R$ 34,75 sem juros",
+    "parcelas": "4x R$ 31,75 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-augustine-classic-blue-para-violao-nylon-tensao-mista/p/MLB21478823"
   },

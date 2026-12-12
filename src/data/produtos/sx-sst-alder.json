@@ -1,13 +1,17 @@
 {
   "nome": "Guitarra SX SST Alder Series",
   "meli": "https://meli.la/2WwSggF",
-  "preco": 1729,
-  "precoEm": "2026-12-11",
+  "preco": 1470,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-11-21",
       "preco": 1729
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1470
     }
   ],
   "imagemAlt": "Guitarra SX SST Alder Series",
@@ -53,7 +57,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "12x R$ 166,25",
+    "parcelas": "12x R$ 142,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-sx-alder-series-sst-alder-natural/up/MLBU4564371811"
   }

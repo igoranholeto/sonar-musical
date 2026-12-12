@@ -1,8 +1,8 @@
 {
   "nome": "Cavaquinho Strinberg CS25E",
   "meli": "https://meli.la/2K9yTaU",
-  "preco": 526,
-  "precoEm": "2026-12-11",
+  "preco": 518,
+  "precoEm": "2026-12-12",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -36,13 +36,17 @@
     {
       "data": "2026-11-29",
       "preco": 526
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 518
     }
   ],
   "imagemAlt": "Cavaquinho Strinberg CS25E",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "10x R$ 52,57 sem juros",
+    "parcelas": "10x R$ 51,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-eletrico-strinberg-cs25e-4-cordas-acessorios/up/MLBU3939333966"
   },

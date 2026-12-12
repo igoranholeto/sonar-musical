@@ -1,8 +1,8 @@
 {
   "nome": "Livro Scar Tissue, de Anthony Kiedis",
   "meli": "https://meli.la/2qgFh3V",
-  "preco": 113,
-  "precoEm": "2026-12-11",
+  "preco": 104,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-11",
       "preco": 113
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 104
     }
   ],
   "nota": 4.9,

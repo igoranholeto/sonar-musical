@@ -1,8 +1,8 @@
 {
   "nome": "Songbook Caetano Veloso vol. 1, de Almir Chediak",
   "meli": "https://meli.la/2hfYgbS",
-  "preco": 101,
-  "precoEm": "2026-12-11",
+  "preco": 102,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-11",
       "preco": 101
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 102
     }
   ],
   "nota": 5,

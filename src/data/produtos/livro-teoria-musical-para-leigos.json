@@ -1,13 +1,17 @@
 {
   "nome": "Livro Teoria Musical para Leigos, de Michael Pilhofer",
   "meli": "https://meli.la/2aTaGXh",
-  "preco": 91,
-  "precoEm": "2026-12-11",
+  "preco": 90,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 91
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 90
     }
   ],
   "nota": 4.9,

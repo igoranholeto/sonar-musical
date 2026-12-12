@@ -1,8 +1,8 @@
 {
   "nome": "Squier Classic Vibe '50s Stratocaster",
   "meli": "https://meli.la/2ip8E7V",
-  "preco": 4747,
-  "precoEm": "2026-12-11",
+  "preco": 4367,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-11-17",
       "preco": 4747
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 4367
     }
   ],
   "imagem": "/images/produtos/squier-classic-vibe-50s-stratocaster.webp",
@@ -31,7 +35,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 456,30",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-squier-classic-vibe-50s-stratocaster-fiesta-red/p/MLB32014967"
   },

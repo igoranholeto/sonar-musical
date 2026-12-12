@@ -1,8 +1,8 @@
 {
   "nome": "Squier Classic Vibe '50s Telecaster",
   "meli": "https://meli.la/1esbo9y",
-  "preco": 4010,
-  "precoEm": "2026-12-11",
+  "preco": 3839,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-09",
       "preco": 4010
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3839
     }
   ],
   "imagem": "/images/produtos/squier-classic-vibe-50s-telecaster.webp",
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-19",
-    "parcelas": "12x R$ 385,45",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-classic-vibe-50s-telecaster-de-pinho-butterscotch-blonde-brilhante-com-diapasao-de-bordo/p/MLB18383744"
   },

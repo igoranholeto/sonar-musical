@@ -1,13 +1,17 @@
 {
   "nome": "Violino Erudithus HV100 4/4",
   "meli": "https://meli.la/2QrwjAz",
-  "preco": 949,
-  "precoEm": "2026-12-11",
+  "preco": 999,
+  "precoEm": "2026-12-12",
   "categoria": "violino",
   "historico": [
     {
       "data": "2026-12-11",
       "preco": 949
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 999
     }
   ],
   "nota": 4.9,
@@ -45,7 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "parcelas": "12x R$ 92,13",
+    "parcelas": "12x R$ 96,98",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-44-erudithus-serie-hv100-brown-madeira-macica-ajustado-luthier/p/MLB43865769"
   },

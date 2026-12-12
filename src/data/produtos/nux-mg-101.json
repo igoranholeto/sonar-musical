@@ -1,8 +1,8 @@
 {
   "nome": "Nux MG-101",
   "meli": "https://meli.la/2zbrUvn",
-  "preco": 727,
-  "precoEm": "2026-12-11",
+  "preco": 728,
+  "precoEm": "2026-12-12",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-11",
       "preco": 727
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 728
     }
   ],
   "nota": 4.9,
@@ -29,7 +33,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 72,73 sem juros",
+    "parcelas": "10x R$ 72,79 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-nux-mg-101-para-guitarra-512-efeitos-cor-preta-com-pedal-de-expressao/p/MLB40672582"
   },

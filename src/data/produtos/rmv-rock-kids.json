@@ -1,8 +1,8 @@
 {
   "nome": "Bateria infantil RMV Rock Kids (com chimbal)",
   "meli": "https://meli.la/2ntGgDa",
-  "preco": 785,
-  "precoEm": "2026-12-11",
+  "preco": 734,
+  "precoEm": "2026-12-12",
   "categoria": "bateria",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-11",
       "preco": 785
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 734
     }
   ],
   "nota": 4.8,
@@ -85,7 +89,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "12x R$ 75,89",
+    "pix": true,
+    "cartao": 807,
+    "parcelas": "10x R$ 80,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-musical-infantil-rmv-rock-kids-com-chimbal-preta/p/MLB28075918"
   },

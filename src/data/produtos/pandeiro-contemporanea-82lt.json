@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Contemporânea 82LT 10\" de madeira",
   "meli": "https://meli.la/345zTWT",
-  "preco": 246,
-  "precoEm": "2026-12-11",
+  "preco": 226,
+  "precoEm": "2026-12-12",
   "categoria": "percussao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-11",
       "preco": 246
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 226
     }
   ],
   "nota": 4.9,
@@ -67,6 +71,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
+    "pix": true,
+    "cartao": 246,
     "parcelas": "6x R$ 41,03 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-10-pol-madeira-contemporanea-82lt-tarraxas-cromadas-cor-natural/p/MLB25952227"

@@ -1,13 +1,17 @@
 {
   "nome": "Livro Heavier Than Heaven (Kurt Cobain), de Charles R. Cross",
   "meli": "https://meli.la/1CHEsLf",
-  "preco": 65,
-  "precoEm": "2026-12-11",
+  "preco": 63,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 65
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 63
     }
   ],
   "nota": 4.9,

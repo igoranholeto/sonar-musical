@@ -1,8 +1,8 @@
 {
   "nome": "Boss DD-3T Digital Delay",
   "meli": "https://meli.la/1B8UwmT",
-  "preco": 1248,
-  "precoEm": "2026-12-11",
+  "preco": 1149,
+  "precoEm": "2026-12-12",
   "categoria": "pedal",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-11",
       "preco": 1248
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1149
     }
   ],
   "imagem": "/images/produtos/boss-dd-3t-digital-delay.webp",
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 121,25",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-boss-dd-3t-delay-digital-para-guitarra-branco/p/MLB18055126"
   },

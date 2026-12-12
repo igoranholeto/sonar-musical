@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha Revstar Element",
   "meli": "https://meli.la/1wqcApf",
-  "preco": 4383,
-  "precoEm": "2026-12-11",
+  "preco": 3834,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-11",
       "preco": 4383
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3834
     }
   ],
   "imagem": "/images/produtos/yamaha-revstar-element.webp",
@@ -79,7 +83,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "10x R$ 438,38 sem juros",
+    "pix": true,
+    "cartao": 4168,
+    "parcelas": "10x R$ 416,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-yamaha-revstar-rse20-red-copper/p/MLB23746479"
   },

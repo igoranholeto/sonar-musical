@@ -1,8 +1,8 @@
 {
   "nome": "Agogô quádruplo Contemporânea 01QC (4 campânulas)",
   "meli": "https://meli.la/2d2ndoK",
-  "preco": 519,
-  "precoEm": "2026-12-11",
+  "preco": 508,
+  "precoEm": "2026-12-12",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-11",
       "preco": 519
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 508
     }
   ],
   "nota": 5,
@@ -51,7 +55,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "12x R$ 50,19",
+    "parcelas": "12x R$ 49,13",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/agogo-quadruplo-contemporanea-01qc-preto-4-campanulas-aco/p/MLB34822847"
   }

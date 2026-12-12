@@ -1,8 +1,8 @@
 {
   "nome": "Saxofone alto Yamaha YAS-280",
   "meli": "https://meli.la/2B7gA35",
-  "preco": 11970,
-  "precoEm": "2026-12-11",
+  "preco": 10999,
+  "precoEm": "2026-12-12",
   "categoria": "sopro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-11",
       "preco": 11970
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 10999
     }
   ],
   "nota": 4.9,
@@ -67,7 +71,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 1.197 sem juros",
+    "parcelas": "10x R$ 1.099 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-yamaha-yas-280-yas280-indonesia-gold/p/MLB34132248"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Livro Método Prático para Violão, de Paraguassú",
   "meli": "https://meli.la/17H9YT3",
-  "preco": 32,
-  "precoEm": "2026-12-11",
+  "preco": 34,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-11",
       "preco": 32
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 34
     }
   ],
   "nota": 4.8,

@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Millenium 4 (ativo)",
   "meli": "https://meli.la/28iXawu",
-  "preco": 1444,
-  "precoEm": "2026-12-11",
+  "preco": 1328,
+  "precoEm": "2026-12-12",
   "categoria": "baixo",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-09",
       "preco": 1444
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1328
     }
   ],
   "nota": 4.9,
@@ -45,6 +49,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 1444,
     "parcelas": "10x R$ 144,42 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-4-cordas-tagima-ativo-iniciante-eletrico-mill4/up/MLBU4022713015"

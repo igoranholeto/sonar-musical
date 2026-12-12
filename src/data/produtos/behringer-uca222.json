@@ -1,8 +1,8 @@
 {
   "nome": "Behringer UCA222",
   "meli": "https://meli.la/2M6nzPp",
-  "preco": 218,
-  "precoEm": "2026-12-11",
+  "preco": 226,
+  "precoEm": "2026-12-12",
   "categoria": "interface",
   "historico": [
     {
@@ -76,13 +76,17 @@
     {
       "data": "2026-12-11",
       "preco": 218
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 226
     }
   ],
   "imagemAlt": "Behringer UCA222",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "6x R$ 36,33 sem juros",
+    "parcelas": "6x R$ 37,66 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-usb-uca222-behringer-vermelho/p/MLB66529409"
   },

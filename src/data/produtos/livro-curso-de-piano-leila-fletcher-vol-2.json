@@ -1,13 +1,17 @@
 {
   "nome": "Livro Curso de Piano vol. 2, de Leila Fletcher",
   "meli": "https://meli.la/2khgfFm",
-  "preco": 60,
-  "precoEm": "2026-12-11",
+  "preco": 59,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 60
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 59
     }
   ],
   "nota": 4.9,

@@ -1,13 +1,17 @@
 {
   "nome": "Amplificador de guitarra Orange Crush 20RT",
   "meli": "https://meli.la/2FpWzVz",
-  "preco": 2973,
-  "precoEm": "2026-12-11",
+  "preco": 2989,
+  "precoEm": "2026-12-12",
   "categoria": "amplificador",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2973
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2989
     }
   ],
   "nota": 4.9,
@@ -83,6 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "parcelas": "12x R$ 287,29",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-orange-crush-20rt-transistor-para-guitarra-de-20w-cor-laranja/p/MLB14485817"
   }

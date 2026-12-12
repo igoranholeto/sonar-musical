@@ -1,8 +1,8 @@
 {
   "nome": "Songbook Gilberto Gil vol. 1, de Almir Chediak",
   "meli": "https://meli.la/21NTTnz",
-  "preco": 116,
-  "precoEm": "2026-12-11",
+  "preco": 110,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-11",
       "preco": 116
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 110
     }
   ],
   "nota": 5,

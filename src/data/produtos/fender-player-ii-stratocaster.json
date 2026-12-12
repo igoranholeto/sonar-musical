@@ -1,8 +1,8 @@
 {
   "nome": "Fender Player II Stratocaster",
   "meli": "https://meli.la/1fxUt7H",
-  "preco": 9230,
-  "precoEm": "2026-12-11",
+  "preco": 8491,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-05",
       "preco": 9230
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 8491
     }
   ],
   "imagem": "/images/produtos/fender-player-ii-stratocaster.webp",
@@ -53,6 +57,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 9230,
     "parcelas": "10x R$ 923 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-player-ii-stratocaster-maple-fingerboard-destro-azul-bordo/p/MLB40457164"

@@ -1,13 +1,17 @@
 {
   "nome": "Giannini GVS (tampo maciço)",
   "meli": "https://meli.la/2fdHkk9",
-  "preco": 730,
-  "precoEm": "2026-12-11",
+  "preco": 690,
+  "precoEm": "2026-12-12",
   "categoria": "violino",
   "historico": [
     {
       "data": "2026-11-10",
       "preco": 730
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 690
     }
   ],
   "nota": 5,
@@ -17,7 +21,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 70,58",
+    "parcelas": "10x R$ 69 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-acustico-giannini-gvs-44-tampo-macico-ebano-brilhante-natural-com-case/p/MLB51861084"
   },

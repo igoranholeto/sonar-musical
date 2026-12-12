@@ -1,13 +1,17 @@
 {
   "nome": "Baixo Ibanez GSR206B (6 cordas)",
   "meli": "https://meli.la/1rWoDuw",
-  "preco": 4011,
-  "precoEm": "2026-12-11",
+  "preco": 3137,
+  "precoEm": "2026-12-12",
   "categoria": "baixo",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 4011
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3137
     }
   ],
   "nota": 4.8,
@@ -83,7 +87,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 401,12 sem juros",
+    "pix": true,
+    "cartao": 3409,
+    "parcelas": "10x R$ 341 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-ibanez-gsr-206b-wnf-6-cordas/p/MLB24059336"
   }

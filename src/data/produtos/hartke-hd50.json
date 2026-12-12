@@ -1,8 +1,8 @@
 {
   "nome": "Hartke HD50",
   "meli": "https://meli.la/1vuNKsU",
-  "preco": 3879,
-  "precoEm": "2026-12-11",
+  "preco": 3568,
+  "precoEm": "2026-12-12",
   "categoria": "amplificador",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-04",
       "preco": 3879
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 3568
     }
   ],
   "imagem": "/images/produtos/hartke-hd50.webp",
@@ -43,6 +47,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 3879,
     "parcelas": "10x R$ 387,91 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-hartke-hd-series-hd50-transistor-para-baixo-de-50w-cor-preto/p/MLB6074207"

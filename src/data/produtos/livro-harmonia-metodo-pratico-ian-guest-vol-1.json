@@ -1,8 +1,8 @@
 {
   "nome": "Livro Harmonia: Método Prático vol. 1, de Ian Guest",
   "meli": "https://meli.la/2tb8Zzx",
-  "preco": 126,
-  "precoEm": "2026-12-11",
+  "preco": 127,
+  "precoEm": "2026-12-12",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-11",
       "preco": 126
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 127
     }
   ],
   "nota": 5,

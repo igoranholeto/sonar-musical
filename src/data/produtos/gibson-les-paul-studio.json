@@ -1,8 +1,8 @@
 {
   "nome": "Gibson Les Paul Studio",
   "meli": "https://meli.la/19fYSYP",
-  "preco": 18090,
-  "precoEm": "2026-12-11",
+  "preco": 16643,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-08",
       "preco": 18090
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 16643
     }
   ],
   "imagem": "/images/produtos/gibson-les-paul-studio.webp",
@@ -31,6 +35,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "pix": true,
+    "cartao": 18090,
     "parcelas": "10x R$ 1.809 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-gibson-les-paul-studio-wine-red/up/MLBU5833223763"

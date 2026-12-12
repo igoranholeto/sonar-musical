@@ -1,8 +1,8 @@
 {
   "nome": "Epiphone Les Paul Special TV Yellow",
   "meli": "https://meli.la/2PabU7n",
-  "preco": 5367,
-  "precoEm": "2026-12-11",
+  "preco": 4938,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -16,12 +16,18 @@
     {
       "data": "2026-11-18",
       "preco": 5367
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 4938
     }
   ],
   "imagemAlt": "Epiphone Les Paul Special TV Yellow",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 5367,
     "parcelas": "10x R$ 536,76 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-les-paul-special-tv-yellow/p/MLB42647175"

@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra SX SST57+ Vintage Series",
   "meli": "https://meli.la/1ST8fve",
-  "preco": 1159,
-  "precoEm": "2026-12-11",
+  "preco": 1066,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-06",
       "preco": 1159
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1066
     }
   ],
   "nota": 4.9,
@@ -63,7 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "12x R$ 112,55",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-sx-vintage-series-sst57-stratocaster-de-tilia-2018-black-brilhante-com-diapasao-de-bordo/p/MLB18498567"
   }

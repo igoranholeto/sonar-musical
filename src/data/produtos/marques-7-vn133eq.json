@@ -1,13 +1,17 @@
 {
   "nome": "Violão Marquês 7-VN133EQ (7 cordas, cedro maciço)",
   "meli": "https://meli.la/1myxtt6",
-  "preco": 3166,
-  "precoEm": "2026-12-11",
+  "preco": 2913,
+  "precoEm": "2026-12-12",
   "categoria": "violao",
   "historico": [
     {
       "data": "2026-11-28",
       "preco": 3166
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2913
     }
   ],
   "ficha": [
@@ -47,7 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "12x R$ 304,39",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-marques-7vn133eq-7-cordas-nylon-vazado-7-vn-133bkseq/p/MLB70184878"
   },

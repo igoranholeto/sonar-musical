@@ -1,8 +1,8 @@
 {
   "nome": "Banjo Marquês BAJ-150NTEL (maple, aro dourado)",
   "meli": "https://meli.la/2YX29kN",
-  "preco": 1446,
-  "precoEm": "2026-12-11",
+  "preco": 1330,
+  "precoEm": "2026-12-12",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-03",
       "preco": 1446
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1330
     }
   ],
   "nota": 4.9,
@@ -57,7 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "parcelas": "12x R$ 140,42",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banjo-marques-maple-natural-aro-dourado-baj-150ntel/p/MLB28713560"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Bateria eletrônica NUX DM-8 (9 peças, all mesh)",
   "meli": "https://meli.la/24NUFRv",
-  "preco": 10879,
-  "precoEm": "2026-12-11",
+  "preco": 10009,
+  "precoEm": "2026-12-12",
   "categoria": "bateria",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 10879
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 10009
     }
   ],
   "nota": 4.8,
@@ -87,6 +91,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "pix": true,
+    "cartao": 10879,
     "parcelas": "10x R$ 1.088 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-nux-dm-8-9-pecas-bt-all-mesh-head-preto/p/MLB27230651"

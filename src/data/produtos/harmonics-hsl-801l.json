@@ -1,13 +1,17 @@
 {
   "nome": "Trombone de vara Harmonics HSL-801L (Bb/F)",
   "meli": "https://meli.la/2d6Y2ux",
-  "preco": 2841,
-  "precoEm": "2026-12-11",
+  "preco": 2735,
+  "precoEm": "2026-12-12",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2841
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2735
     }
   ],
   "nota": 4.8,
@@ -51,7 +55,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 273,07",
+    "parcelas": "12x R$ 262,95",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trombone-de-vara-tenor-bbf-hsl-801l-laqueado-harmonics/p/MLB24648268"
   }

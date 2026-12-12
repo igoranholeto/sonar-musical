@@ -1,8 +1,8 @@
 {
   "nome": "Condor GX40",
   "meli": "https://meli.la/1Um7SDc",
-  "preco": 1699,
-  "precoEm": "2026-12-11",
+  "preco": 1563,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-11-05",
       "preco": 1699
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 1563
     }
   ],
   "imagem": "/images/produtos/condor-gx40.webp",
@@ -19,6 +23,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 1699,
     "parcelas": "10x R$ 169,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-condor-gx40f-szbl-strato-estilizada/p/MLB36854148"

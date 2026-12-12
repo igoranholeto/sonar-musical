@@ -1,8 +1,8 @@
 {
   "nome": "Seymour Duncan Hot Rodded Set (JB + Jazz)",
   "meli": "https://meli.la/1HmsfsJ",
-  "preco": 2495,
-  "precoEm": "2026-12-11",
+  "preco": 2295,
+  "precoEm": "2026-12-12",
   "categoria": "acessorio",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-11-24",
       "preco": 2495
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2295
     }
   ],
   "imagem": "/images/produtos/seymour-duncan-hot-rodded-set-jb-jazz.webp",
@@ -39,7 +43,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "12x R$ 239,81",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/seymour-duncan-hot-rodded-set-jb-model-jazz-model-usa/up/MLBU2189316748"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez GRGR221PA",
   "meli": "https://meli.la/32SsFFG",
-  "preco": 2799,
-  "precoEm": "2026-12-11",
+  "preco": 2575,
+  "precoEm": "2026-12-12",
   "categoria": "guitarra",
   "historico": [
     {
@@ -68,12 +68,18 @@
     {
       "data": "2026-12-10",
       "preco": 2799
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2575
     }
   ],
   "imagemAlt": "Ibanez GRGR221PA",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
+    "pix": true,
+    "cartao": 2799,
     "parcelas": "10x R$ 279,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-ibanez-shaded-blue-grgr221pa-aqb-purpleheart-fingerboard-materialwhite-shark-tooth-inlay-orientacao-para-a-mao-direita/p/MLB60062514"

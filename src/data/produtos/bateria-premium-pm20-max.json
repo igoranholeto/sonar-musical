@@ -1,8 +1,8 @@
 {
   "nome": "Bateria acústica Premium PM20 Max",
   "meli": "https://meli.la/2DcjepL",
-  "preco": 2713,
-  "precoEm": "2026-12-11",
+  "preco": 2496,
+  "precoEm": "2026-12-12",
   "categoria": "bateria",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-05",
       "preco": 2713
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 2496
     }
   ],
   "nota": 5,
@@ -61,7 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "parcelas": "12x R$ 260,81",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-premium-20-max-pm20-intermediarios-ensaios-igrejas/up/MLBU5219815564"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Microfone condensador Neumann KM 184",
   "meli": "https://meli.la/2ywLpyH",
-  "preco": 6009,
-  "precoEm": "2026-12-11",
+  "preco": 5699,
+  "precoEm": "2026-12-12",
   "categoria": "microfone",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 6009
+    },
+    {
+      "data": "2026-12-12",
+      "preco": 5699
     }
   ],
   "nota": 5,
@@ -43,7 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 600,90 sem juros",
+    "parcelas": "10x R$ 569,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-condensador-neumann-km-184-mt-cardioide-diafragma-pequeno-para-violao-bateria-piano-estudio-preto-fosco-mq303/p/MLB80249186"
   }
