@@ -1,7 +1,7 @@
 {
   "nome": "Giannini Start S-14",
   "meli": "https://meli.la/1r5izbe",
-  "preco": 515,
+  "preco": 483,
   "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
@@ -59,7 +59,7 @@
     },
     {
       "data": "2026-12-13",
-      "preco": 515
+      "preco": 483
     }
   ],
   "imagem": "/images/produtos/giannini-start-s-14.webp",
@@ -67,7 +67,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 51,50 sem juros",
+    "pix": true,
+    "cartao": 525,
+    "parcelas": "10x R$ 52,45 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-aco-giannini-s-14-start-estudo-cor-preto-orientacao-da-mao-destro/p/MLB70068568"
   },

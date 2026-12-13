@@ -1,7 +1,7 @@
 {
   "nome": "Ibanez GRX120SP",
   "meli": "https://meli.la/1E6WkTM",
-  "preco": 1801,
+  "preco": 1958,
   "precoEm": "2026-12-13",
   "categoria": "guitarra",
   "historico": [
@@ -32,13 +32,17 @@
     {
       "data": "2026-12-12",
       "preco": 1801
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1958
     }
   ],
   "imagemAlt": "Ibanez GRX120SP",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
+    "parcelas": "12x R$ 188,21",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-ibanez-gio-grx120sp-noble-gray-metallic-matte/p/MLB66910004"
   },

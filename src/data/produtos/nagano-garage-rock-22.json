@@ -1,13 +1,17 @@
 {
   "nome": "Bateria acústica Nagano Garage Rock 22 (Silver Sparkle)",
   "meli": "https://meli.la/2e7fmvN",
-  "preco": 3599,
+  "preco": 3499,
   "precoEm": "2026-12-13",
   "categoria": "bateria",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3599
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3499
     }
   ],
   "nota": 5,
@@ -75,7 +79,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 359,97 sem juros",
+    "parcelas": "12x R$ 336,38",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-garage-rock-22-silver-sparkle-prata-nagano/p/MLB27836741"
   }

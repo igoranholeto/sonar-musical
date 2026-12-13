@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha C40 (nylon)",
   "meli": "https://meli.la/1xEtgLu",
-  "preco": 1103,
+  "preco": 1199,
   "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-12",
       "preco": 1103
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1199
     }
   ],
   "imagem": "/images/produtos/yamaha-c40-nylon.webp",
@@ -75,8 +79,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "pix": true,
-    "cartao": 1199,
     "parcelas": "10x R$ 119,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-yamaha-c40m-ii-acustico-nylon-iniciante/p/MLB28726740"

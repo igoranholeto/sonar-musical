@@ -1,13 +1,17 @@
 {
   "nome": "Violino Orquezz feito à mão 4/4 (fundo bipartido, verniz a óleo)",
   "meli": "https://meli.la/2BQLTUw",
-  "preco": 2766,
+  "preco": 3007,
   "precoEm": "2026-12-13",
   "categoria": "violino",
   "historico": [
     {
       "data": "2026-12-11",
       "preco": 2766
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3007
     }
   ],
   "ficha": [
@@ -43,8 +47,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "pix": true,
-    "cartao": 3007,
     "parcelas": "10x R$ 300,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-feito-mao-bipartido-44-verniz-oleo/p/MLB62129962"
