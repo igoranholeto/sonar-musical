@@ -6,7 +6,7 @@ ano: 1970
 blurb: "Sertanejo raiz que virou pop: viola caipira brilhante, violão dedilhado
   e harmonias vocais em terças características."
 fotoCapa: /images/capa-xitaozinho-sona.webp
-fotoCapaAlt: chitaozinho e xororo foto
+fotoCapaAlt: "Chitãozinho, de chapéu branco e camisa vermelha, ao lado de Xororó, de camisa jeans"
 fotoCapaPosition: 10
 integrantes:
   - nome: Chitãozinho
@@ -34,7 +34,7 @@ integrantes:
           obs: Timbre de viola de dez cordas pra começar.
           urlAfiliado: https://meli.la/2NGsLwn
   - foto: /images/xororo-integrante-sonar.webp
-    fotoAlt: xororo foto
+    fotoAlt: "Xororó sorrindo no palco com uma guitarra de 12 cordas amarela, de paletó vinho"
     pontos:
       - Base de violão que sustenta a marcação rítmica da dupla.
       - Segunda voz que veste a melodia em harmonia de terças.
@@ -63,7 +63,7 @@ integrantes:
     pontos:
       - Sanfona que enche o arranjo com o sotaque caipira.
       - Baixo simples que sustenta a marcação de baião e guarânia.
-    fotoAlt: banda toda
+    fotoAlt: "Chitãozinho & Xororó no palco com a banda de apoio, entre violões e microfones"
     foto: /images/banda-integrante-sonar.webp
 albuns:
   - ano: 1990

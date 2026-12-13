@@ -5,6 +5,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { isPublished } from './posts';
 import { detectMarca } from './schema';
+import { altProduto } from './imagens';
 import { valorComissao } from './comissao';
 import { linkAmazon, valorClique as valorCliqueAmazon, type LinkAmazon } from './amazon';
 
@@ -238,7 +239,7 @@ function montarOferta(p: CollectionEntry<'produtos'>, posts: PostQueRecomenda[])
     categoria,
     categoriaNome: categoria ? NOMES_CATEGORIA[categoria]?.singular ?? categoria : 'Equipamento',
     imagem: d.imagem,
-    imagemAlt: d.imagemAlt ?? d.nome,
+    imagemAlt: altProduto({ nome: d.nome, imagemAlt: d.imagemAlt, categoria, ficha: d.ficha }),
     meli: d.meli,
     preco,
     precoEm: d.precoEm,

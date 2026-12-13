@@ -5,9 +5,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import { normalizeSearch } from '../../utils/slug';
 import { breadcrumb, collectionPage } from '../../utils/schema';
+import { cardImg } from '../../utils/image';
 
 const allPosts = await getCollection('blog', isPublished);
 const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+// Capa do 1º card (eager, fetchpriority alta) com preload: é o LCP da listagem no celular.
+const capaTopo = cardImg(posts[0]?.data.image);
 
 const schema = [
   collectionPage({
@@ -29,6 +32,7 @@ const categories = ['Todas', ...Array.from(new Set(allPosts.map((p) => p.data.ca
   title="Análises e Artigos"
   description="Navegue por todas as análises de guitarras, amplificadores, pedais e acessórios do Sonar Musical. Guias de compra e dicas para todos os níveis."
   schema={schema}
+  preloadImage={capaTopo ? { href: capaTopo } : undefined}
 >
   <div class="max-w-6xl mx-auto px-4 py-16">
     <!-- Cabeçalho da página -->
@@ -76,7 +80,7 @@ const categories = ['Todas', ...Array.from(new Set(allPosts.map((p) => p.data.ca
 
     <!-- Grid de posts -->
     <div id="posts-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      {posts.map((post) => (
+      {posts.map((post, i) => (
         <div
           data-category-item={post.data.category}
           data-search={normalizeSearch(`${post.data.title} ${post.data.description} ${(post.data.tags ?? []).join(' ')}`)}
@@ -91,6 +95,7 @@ const categories = ['Todas', ...Array.from(new Set(allPosts.map((p) => p.data.ca
             imageAlt={post.data.imageAlt}
             rating={post.data.rating}
             featured={post.data.featured}
+            eager={i === 0}
           />
         </div>
       ))}

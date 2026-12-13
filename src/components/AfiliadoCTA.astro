@@ -4,6 +4,7 @@ import { ORG_ID, absUrl, detectMarca, organizationRef, personRef, productId } fr
 import { formatPreco } from '../utils/preco';
 import { precoDeTexto, valorComissao } from '../utils/comissao';
 import { carregarOfertas, fmtData, reais } from '../utils/ofertas';
+import { altProduto } from '../utils/imagens';
 import { emBlackFriday } from '../utils/temporada';
 import { linkAmazon, valorClique as valorCliqueAmazon, AVISO_AMAZON } from '../utils/amazon';
 
@@ -34,7 +35,12 @@ const produto = Astro.props.produto ?? cat?.nome ?? '';
 const url = Astro.props.url ?? cat?.meli ?? '';
 const preco = Astro.props.preco ?? (cat ? formatPreco(cat.preco) : undefined);
 const imagem = Astro.props.imagem ?? cat?.imagem;
-const imagemAlt = Astro.props.imagemAlt ?? cat?.imagemAlt;
+// Alt da foto: o escrito no MDX; senão o do catálogo (tipo + nome + cor); senão o nome.
+const imagemAlt =
+  Astro.props.imagemAlt ??
+  (cat && !Astro.props.imagem
+    ? altProduto({ nome: cat.nome, imagemAlt: cat.imagemAlt, categoria: cat.categoria, ficha: cat.ficha })
+    : produto);
 if (!produto || !url) {
   throw new Error('AfiliadoCTA: informe id= (catálogo) ou produto= e url=');
 }
@@ -123,7 +129,7 @@ const imagemAbs = imagem ? absUrl(imagem) : null;
 const post = Astro.locals.post;
 const pageUrl = post?.url ?? new URL(Astro.url.pathname, Astro.site).href;
 const id = productId(pageUrl, produto);
-const reviewNoPost = post?.reviewedProductId === id;
+const reviewNoPost = post?.reviewedProductId === id || (!!catalogoId && post?.reviewedCatalogId === catalogoId);
 
 const review =
   avaliacao != null && !reviewNoPost
@@ -169,7 +175,7 @@ const produtoSchema: Record<string, unknown> | null =
         (o BaseLayout conta a posição pelo botão; a foto sai do Tab e do leitor de tela). */}
     {imagem && (
       <a class="afi__media afi__link" href={url} target="_blank" rel="noopener noreferrer sponsored nofollow" tabindex="-1" aria-hidden="true" data-produto={produto} data-bloco="cta-foto" data-valor={valor} data-espelho>
-        <img class="afi__img" src={imagem} alt={produto} width="84" height="84" loading="lazy" decoding="async" />
+        <img class="afi__img" src={imagem} alt={imagemAlt} width="84" height="84" loading="lazy" decoding="async" />
         <div class="afi__shadow" aria-hidden="true"></div>
       </a>
     )}

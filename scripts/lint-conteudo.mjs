@@ -8,6 +8,10 @@
 // - nota do Sonar (avaliacao do CTA) diferente para o mesmo produto em posts diferentes, ou
 //   "Nossa nota" do texto diferente do rating do review (regra em lib/notas-redacao.mjs;
 //   a nota dos compradores do ML, no catálogo, é outra coisa e não entra aqui).
+// - texto alternativo de imagem ausente, curto (< 15 caracteres), genérico ("imagem", "foto")
+//   ou nome de arquivo: imageAlt da capa, <img> dentro do MDX (também exige width/height),
+//   fotoCapaAlt/fotoAlt/capaAlt das bandas e imagemAlt do catálogo. A busca de imagens, o
+//   Google Lens e as IAs leem o alt para saber o que a foto mostra.
 // Uso: node scripts/lint-conteudo.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -34,6 +38,29 @@ for (const [id, p] of catalogo) {
 }
 
 const linhaDe = (t, i) => t.slice(0, i).split('\n').length;
+
+// Alt de imagem: devolve o problema ou null. vazio só é aceito quando a imagem é decorativa.
+const ALT_GENERICO = /^(imagem|image|img|foto|photo|figura|capa|cover|banner|thumbnail|miniatura|produto|logo)( \d+)?$/i;
+const ALT_ARQUIVO = /\.(jpe?g|png|webp|avif|gif|svg)\b|^[a-z0-9]+(?:[-_][a-z0-9]+){2,}$/i;
+function problemaAlt(alt, { min = 15 } = {}) {
+  if (alt == null) return 'sem texto alternativo';
+  const a = alt.trim();
+  if (!a) return 'texto alternativo vazio';
+  if (ALT_GENERICO.test(a)) return `texto alternativo genérico ("${a}")`;
+  if (ALT_ARQUIVO.test(a)) return `texto alternativo parece nome de arquivo ("${a}")`;
+  if (a.length < min) return `texto alternativo curto demais ("${a}", mín. ${min} caracteres)`;
+  // "david glimour", "kirk metallica": palavra-chave solta, não descrição.
+  if (a === a.toLowerCase()) return `texto alternativo só com minúsculas, parece palavra-chave ("${a}")`;
+  if (/\bsonar\b(?! musical)/i.test(a)) return `texto alternativo com "sonar" solto, parece nome de arquivo ("${a}")`;
+  return null;
+}
+for (const [id, p] of catalogo) {
+  // O alt do catálogo é opcional (o site monta "tipo + nome + cor"), mas, se escrito, não pode ser genérico.
+  if (p.imagem && p.imagemAlt != null) {
+    const prob = problemaAlt(p.imagemAlt, { min: 4 });
+    if (prob) err(`produtos/${id}.json`, `imagemAlt: ${prob}`);
+  }
+}
 const TESTE = /\b(testamos|testei|testado por nós|nos nossos testes|em nossos testes|nossos testes)\b/gi;
 
 for (const [dir, ext] of [['src/data/blog', /\.mdx?$/], ['src/data/bandas', /\.mdx?$/]]) {
@@ -54,6 +81,23 @@ for (const [dir, ext] of [['src/data/blog', /\.mdx?$/], ['src/data/bandas', /\.m
         const card = `public/images/blog/cards/${path.basename(capa).replace(/\.(png|jpe?g|webp)$/i, '.webp')}`;
         if (!fs.existsSync(card)) err(p, `miniatura do card não gerada: ${card} (rode node scripts/gen-card-thumbs.mjs)`);
       }
+      // Capa com alt descritivo; <img> no corpo com alt e medidas (sem medidas a página pula ao carregar).
+      if (/^image:\s*\S/m.test(t)) {
+        const alt = t.match(/^imageAlt:\s*"(.*)"\s*$/m)?.[1] ?? t.match(/^imageAlt:\s*(.+)$/m)?.[1];
+        const prob = problemaAlt(alt);
+        if (prob) err(p, `imageAlt da capa: ${prob}`);
+      }
+      for (const m of t.matchAll(/<img\b[^>]*>/g)) {
+        const tag = m[0];
+        const onde = `${p}:${linhaDe(t, m.index)}`;
+        const alt = tag.match(/\balt=(?:"([^"]*)"|'([^']*)')/);
+        const decorativa = /aria-hidden="true"|role="presentation"/.test(tag);
+        if (!decorativa) {
+          const prob = problemaAlt(alt ? (alt[1] ?? alt[2]) : null);
+          if (prob) err(onde, `<img>: ${prob}`);
+        } else if (!alt) err(onde, '<img> decorativa sem alt=""');
+        if (!/\bwidth=/.test(tag) || !/\bheight=/.test(tag)) err(onde, '<img> sem width/height');
+      }
       for (const m of t.matchAll(TESTE)) err(`${p}:${linhaDe(t, m.index)}`, `"${m[0]}" (o autor não testa os equipamentos)`);
       for (const m of t.matchAll(/<AfiliadoCTA\b[\s\S]*?\/>/g)) {
         const bloco = m[0];
@@ -71,6 +115,42 @@ for (const [dir, ext] of [['src/data/blog', /\.mdx?$/], ['src/data/bandas', /\.m
       }
     }
   }
+}
+
+// Bandas: foto de capa, fotos dos integrantes e capas de álbum com alt próprio.
+for (const f of fs.readdirSync('src/data/bandas').filter((f) => /\.mdx?$/.test(f))) {
+  const p = path.join('src/data/bandas', f);
+  const t = ler(p);
+  const fm = t.split(/^---\s*$/m)[1] ?? '';
+  const val = (linha) => linha.replace(/^[^:]+:\s*/, '').replace(/^["']|["']\s*$/g, '');
+  const linhas = fm.split('\n');
+  const temCampo = (bloco, campo) => bloco.some((l) => new RegExp(`^\\s*${campo}:`).test(l));
+  if (temCampo(linhas, 'fotoCapa')) {
+    const l = linhas.find((l) => /^fotoCapaAlt:/.test(l));
+    const prob = problemaAlt(l ? val(l) : null);
+    if (prob) err(p, `fotoCapaAlt: ${prob}`);
+  }
+  // Itens de lista (integrantes e álbuns): cada "- nome:" abre um bloco.
+  let bloco = [];
+  const fecha = () => {
+    if (temCampo(bloco, 'foto') && !temCampo(bloco, 'fotoAlt')) {
+      const nome = bloco.find((l) => /nome:/.test(l));
+      err(p, `integrante ${nome ? val(nome.replace(/^\s*-\s*/, '')) : '?'} com foto sem fotoAlt`);
+    }
+    for (const campo of ['fotoAlt', 'capaAlt']) {
+      const l = bloco.find((x) => new RegExp(`^\\s*${campo}:`).test(x));
+      if (l) {
+        const prob = problemaAlt(val(l.trim()), { min: 20 });
+        if (prob) err(p, `${campo}: ${prob}`);
+      }
+    }
+    bloco = [];
+  };
+  for (const l of linhas) {
+    if (/^  - /.test(l)) fecha();
+    bloco.push(l);
+  }
+  fecha();
 }
 
 // Uma nota do Sonar por produto em todo o site.

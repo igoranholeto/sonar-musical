@@ -119,4 +119,6 @@ export interface PostSchemaContext {
   pubDate: Date;
   author?: Author;
   reviewedProductId?: string;
+  /** id no catálogo do produto avaliado (o CTA desse id também não repete a review). */
+  reviewedCatalogId?: string;
 }

@@ -15,7 +15,7 @@
     </svg>
   </button>
   <figure class="lightbox__figure">
-    <img id="lightbox-img" class="lightbox__img" src="" alt="" />
+    <img id="lightbox-img" class="lightbox__img" alt="" decoding="async" />
     <figcaption id="lightbox-caption" class="lightbox__caption"></figcaption>
   </figure>
 </div>
@@ -133,7 +133,7 @@
       document.body.style.overflow = '';
       const done = () => {
         overlay.hidden = true;
-        imgEl.src = '';
+        imgEl.removeAttribute('src');
         overlay.removeEventListener('transitionend', done);
       };
       overlay.addEventListener('transitionend', done);

@@ -10,7 +10,7 @@ fotoCapaAlt: Os quatro integrantes do Coldplay de mãos dadas e braços erguidos
 fotoCapaPosition: 25
 integrantes:
   - foto: /images/jonny-buckland-sonar.webp
-    fotoAlt: Jonny Buckland Guitarrista
+    fotoAlt: "Jonny Buckland, guitarrista do Coldplay, tocando guitarra ao vivo de boné"
     pontos:
       - Arpejos limpos com delay que criam a atmosfera hipnótica.
       - Riffs simples e melódicos que carregam as músicas.
@@ -47,7 +47,7 @@ integrantes:
           obs: Delay versátil com modos parecidos ao original.
           urlAfiliado: https://meli.la/24wtScj
   - foto: /images/chris-martin-sonar-otimizado.webp
-    fotoAlt: chris martin vocal
+    fotoAlt: "Chris Martin sorrindo e cantando ao microfone em show do Coldplay"
     pontos:
       - Acordes de piano simples que sustentam a melodia.
       - Voz melódica e dinâmica que varia do sussurro ao grito.
@@ -85,7 +85,7 @@ integrantes:
           similar: "Yamaha F310"
           urlAfiliado: https://meli.la/1hZ7Vcm
   - foto: /images/guy-berryman-sonar.webp
-    fotoAlt: guy berryman baixista
+    fotoAlt: "Guy Berryman tocando baixo vermelho ao vivo com o Coldplay, com fumaça verde ao fundo"
     pontos:
       - Linhas de baixo melódicas que se misturam com o teclado.
       - Groove discreto que dá espaço para o vocal.
@@ -110,7 +110,7 @@ integrantes:
           obs: Mesmo timbre estalado por um preço acessível.
           urlAfiliado: https://meli.la/28Wiyva
   - foto: /images/will-champion-sonar.webp
-    fotoAlt: will baterista coldplay
+    fotoAlt: "Will Champion, baterista do Coldplay, sentado diante da bateria com as baquetas na mão"
     pontos:
       - Levada estável que serve a canção sem excessos.
       - Uso de percussão extra (palmas, pandeiro) nas gravações.

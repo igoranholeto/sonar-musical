@@ -13,9 +13,12 @@ import PresentesLinks from '../components/ofertas/PresentesLinks.astro';
 import { slugifyCategory } from '../utils/slug';
 import { cardImg, unsplashSrc } from '../utils/image';
 import { getAuthorByName } from '../data/authors';
+import { getCollection } from 'astro:content';
+import { creditoDaCapa, imageObjectCapa, medidasImagem, produtoDoReview } from '../utils/imagens';
 import {
   ORG_ID,
   WEBSITE_ID,
+  absUrl,
   breadcrumb,
   detectMarca,
   organizationRef,
@@ -91,9 +94,26 @@ const formatosCapa = capaNome
   ? ['4x3', '1x1']
       .map((f) => `/images/blog/formatos/${capaNome}-${f}.webp`)
       .filter((p) => fs.existsSync(path.join(process.cwd(), 'public', p)))
-      .map((p) => `https://sonarmusical.com.br${p}`)
   : [];
-const articleImage = absoluteImage && formatosCapa.length ? [absoluteImage, ...formatosCapa] : absoluteImage;
+
+// Cada versão da capa vira um ImageObject com medidas, legenda (o alt) e, nas capas feitas
+// com foto do Wikimedia Commons, autor, licença e página de licença: é o que o Google usa
+// para o selo "Licenciável" na busca de imagens e para entender o que a foto mostra.
+// Ilustrações (.png) e capas sem crédito saem só com url, medidas e legenda.
+const postSlug = Astro.url.pathname.split('/').filter(Boolean).pop() ?? '';
+const creditoCapa =
+  image && /\.jpe?g$/i.test(image) ? (creditoDaCapa(postSlug) ?? (capaNome ? creditoDaCapa(capaNome) : undefined)) : undefined;
+const objetoCapa = (p: string) => {
+  const med = medidasImagem(p);
+  return med
+    ? imageObjectCapa({ url: absUrl(p), ...med, caption: imageAlt ?? title, credito: creditoCapa })
+    : absUrl(p);
+};
+const articleImage = image
+  ? !/^https?:\/\//.test(image)
+    ? [image, ...formatosCapa].map(objetoCapa)
+    : absoluteImage
+  : undefined;
 
 // Capa (LCP do post): capas locais usam o WebP de 800px dos cards no mobile e o
 // original de 1200px só em tela larga/retina. Antes ia sempre o JPG de 1200px
@@ -150,6 +170,12 @@ const negativeNotes = notes(cons);
 // AfiliadoCTA do produto gera; o CTA vê o mesmo id em Astro.locals e não repete o nó.
 const reviewedProductName = reviewedName ?? title;
 const reviewedMarca = detectMarca(reviewedProductName);
+// Imagem do Product = foto do próprio produto no catálogo (a mesma do CTA). A capa do post é
+// uma foto ilustrativa de outro instrumento parecido, e o Google Lens/Imagens associaria o
+// modelo errado à foto; sem foto no catálogo o Product sai sem imagem (ela não é obrigatória).
+const fotoRevisado = rating
+  ? produtoDoReview(reviewedProductName, (await getCollection('produtos')).map((p) => p.data))?.imagem
+  : undefined;
 const productSchema = rating
   ? {
       '@context': 'https://schema.org',
@@ -157,7 +183,7 @@ const productSchema = rating
       '@id': productId(canonicalPostUrl, reviewedProductName),
       name: reviewedProductName,
       ...(reviewedMarca && { brand: { '@type': 'Brand', name: reviewedMarca } }),
-      ...(absoluteImage && { image: absoluteImage }),
+      ...(fotoRevisado && { image: absUrl(fotoRevisado) }),
       review: {
         '@type': 'Review',
         reviewRating: {
@@ -199,6 +225,8 @@ const badgeClass = categoryColors[category] ?? 'bg-elevated text-muted';
   title={title}
   description={description}
   image={image}
+  imageAlt={image ? (imageAlt ?? title) : undefined}
+  preloadImage={image ? { href: heroSrc!, srcset: heroSrcset, sizes: heroSizes, media: formato === 'decisao' ? '(min-width: 768px)' : undefined } : undefined}
   type="article"
   pubDate={pubDate}
   author={author}

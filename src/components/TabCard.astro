@@ -20,7 +20,7 @@ const filename = pdf ? pdf.split('/').pop() : undefined;
       alt={`Prévia de ${titulo}`}
       width="300"
       height="400"
-      loading="lazy"
+      loading="lazy" decoding="async"
       class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
     />
     <span class={`absolute top-3 left-3 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full ${dificuldadeClasses(dificuldade)}`}>

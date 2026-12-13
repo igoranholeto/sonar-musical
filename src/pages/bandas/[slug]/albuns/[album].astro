@@ -89,6 +89,8 @@ const schema = [albumSchema, breadcrumbSchema];
   title={`${nome}, ${nomeBanda}`}
   description={metaDescription(descricao)}
   image={capa}
+  imageAlt={capa ? (capaAlt || `Capa do álbum ${nome}`) : undefined}
+  preloadImage={capa ? { href: capa } : undefined}
   schema={schema}
 >
   <div class="theme-locked-dark">
@@ -114,7 +116,7 @@ const schema = [albumSchema, breadcrumbSchema];
       <div class="flex items-end gap-6 mt-9 flex-wrap">
         <div class="album-hero-cover flex-shrink-0">
           {capa ? (
-            <img src={capa} alt={capaAlt || `Capa do álbum ${nome}`} width="168" height="168" loading="eager" fetchpriority="high" data-lightbox />
+            <img src={capa} alt={capaAlt || `Capa do álbum ${nome}`} width="168" height="168" loading="eager" fetchpriority="high" decoding="async" data-lightbox />
           ) : (
             <div class="w-full h-full flex items-center justify-center" style={`background:${gradient}`}>
               <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-opacity="0.85" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
@@ -308,7 +310,7 @@ const schema = [albumSchema, breadcrumbSchema];
             >
               <span class="w-13 h-13 rounded-lg overflow-hidden flex-shrink-0" style={`background:${gradient}`}>
                 {outro.capa && (
-                  <img src={outro.capa} alt={outro.capaAlt || `Capa do álbum ${outro.nome}`} width="52" height="52" loading="lazy" class="w-full h-full object-cover" />
+                  <img src={outro.capa} alt={outro.capaAlt || `Capa do álbum ${outro.nome}`} width="52" height="52" loading="lazy" decoding="async" class="w-full h-full object-cover" />
                 )}
               </span>
               <span class="min-w-0">

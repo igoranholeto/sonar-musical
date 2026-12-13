@@ -48,7 +48,7 @@ integrantes:
   - nome: Sonny Freeman
     funcao: Bateria
     foto: /images/sonny-freeman-bbking-sonar.webp
-    fotoAlt: Sonny Freeman Baterista BB King
+    fotoAlt: "Sonny Freeman, baterista de B.B. King, sorrindo atrás da bateria em foto preto e branco"
     status: Baterista de banda de longa data
     pontos:
       - Shuffle suingado que sustenta o groove do blues elétrico.
@@ -56,7 +56,7 @@ integrantes:
   - nome: Seção de sopros
     funcao: Metais
     foto: /images/big-band-bbking-sonar.webp
-    fotoAlt: big band sonar
+    fotoAlt: "Big band de B.B. King tocando no palco, com naipe de metais, guitarras e teclado"
     pontos:
       - Riffs de metais que respondem às frases da guitarra.
       - Acordes sustentados que engordam o refrão.

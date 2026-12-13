@@ -12,7 +12,7 @@ integrantes:
   - nome: Bruno Mars
     funcao: Vocal / Guitarra
     foto: /images/brunomars-integrante-sonar.webp
-    fotoAlt: "bruno mars "
+    fotoAlt: "Bruno Mars de boné, óculos escuros e camisa vermelha, posando em fundo branco"
     anos: 2004 – hoje
     status: Artista principal
     inspiracoes: Michael Jackson, James Brown, Prince
@@ -47,14 +47,14 @@ integrantes:
   - nome: The Hooligans
     funcao: Teclas / Sopros
     foto: /images/the-hooligans-brunomars-sonar.webp
-    fotoAlt: the hooligans banda completa sonar
+    fotoAlt: "The Hooligans, banda de apoio de Bruno Mars, posando juntos de ternos escuros"
     pontos:
       - Naipe de metais afiado que dá o tempero retrô às músicas.
       - Teclas quentes estilo Motown por trás dos vocais.
   - nome: Jamareo Artis
     funcao: Baixo
     foto: /images/jarameo-artis-sonar.webp
-    fotoAlt: Jarameo Baixista Bruno Mars
+    fotoAlt: "Jamareo Artis, baixista de Bruno Mars, tocando baixo amarelo de gorro colorido"
     status: Baixista da banda
     pontos:
       - Linhas de baixo groovadas que ancoram o funk retrô.

@@ -6,6 +6,7 @@ import PostCard from '../../components/PostCard.astro';
 import { BLOG_CATEGORIES } from '../../content.config';
 import { slugifyCategory } from '../../utils/slug';
 import { breadcrumb, collectionPage } from '../../utils/schema';
+import { cardImg } from '../../utils/image';
 
 export async function getStaticPaths() {
   return BLOG_CATEGORIES.map((category) => ({
@@ -20,6 +21,8 @@ const allPosts = await getCollection('blog', isPublished);
 const posts = allPosts
   .filter((p) => p.data.category === category)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+// Capa do 1º card (eager, fetchpriority alta) com preload: é o LCP da listagem no celular.
+const capaTopo = cardImg(posts[0]?.data.image);
 
 const intros: Record<(typeof BLOG_CATEGORIES)[number], string> = {
   Guitarras: 'Análises e guias de compra de guitarras elétricas e violões, dos modelos para iniciantes aos instrumentos profissionais.',
@@ -55,7 +58,7 @@ const schema = [
 ];
 ---
 
-<BaseLayout title={`${category}, Análises e Guias`} description={metaDesc} schema={schema}>
+<BaseLayout title={`${category}, Análises e Guias`} description={metaDesc} schema={schema} preloadImage={capaTopo ? { href: capaTopo } : undefined}>
   <div class="max-w-6xl mx-auto px-4 py-16">
     <nav aria-label="Navegação em breadcrumb" class="mb-8 flex items-center gap-2 text-sm text-muted">
       <a href="/" class="hover:text-foreground transition-colors">Início</a>
@@ -72,7 +75,7 @@ const schema = [
 
     {posts.length > 0 ? (
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {posts.map((post) => (
+        {posts.map((post, i) => (
           <PostCard
             title={post.data.title}
             description={post.data.description}
@@ -83,6 +86,7 @@ const schema = [
             imageAlt={post.data.imageAlt}
             rating={post.data.rating}
             featured={post.data.featured}
+            eager={i === 0}
           />
         ))}
       </div>

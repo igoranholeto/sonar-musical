@@ -10,7 +10,7 @@ fotoCapaAlt: Miles Davis tocando trompete ao vivo em 1987, de óculos escuros e 
 fotoCapaPosition: 15
 integrantes:
   - foto: /images/miles-davis-cap.webp
-    fotoAlt: miles davis
+    fotoAlt: "Miles Davis tocando trompete sob luz azul no palco, de jaqueta estampada"
     pontos:
       - Uso da surdina Harmon para um som sussurrado e íntimo.
       - Frases econômicas que valorizam o silêncio entre as notas.
@@ -48,7 +48,7 @@ integrantes:
           obs: Mesmo efeito abafado e nasal.
           urlAfiliado: https://meli.la/25QhiCT
   - foto: /images/john-coltrane-sonar.webp
-    fotoAlt: john coltrane sonar
+    fotoAlt: "Retrato em preto e branco de John Coltrane de perfil, com o saxofone"
     pontos:
       - Improvisação em "sheets of sound", cascatas rápidas de notas.
       - Exploração harmônica intensa dentro do modal.
@@ -75,7 +75,7 @@ integrantes:
           similar: "Yamaha YTS-480"
           urlAfiliado: https://meli.la/2tczk86
   - foto: /images/bill-evans-sonar.webp
-    fotoAlt: bill evans integrante
+    fotoAlt: "Bill Evans de óculos tocando piano, em foto preto e branco"
     pontos:
       - Voicings abertos e harmonias de influência impressionista.
       - Toque delicado que valoriza dinâmica e espaço.
@@ -100,7 +100,7 @@ integrantes:
           obs: Toque leve com sons de piano acústico convincentes.
           urlAfiliado: https://meli.la/1LskgJN
   - foto: /images/paulchambers_sq.webp
-    fotoAlt: paul chambers
+    fotoAlt: "Paul Chambers tocando contrabaixo acústico, em foto preto e branco"
     pontos:
       - Walking bass constante que sustenta a harmonia.
       - Solos com arco, pouco comuns no jazz da época.

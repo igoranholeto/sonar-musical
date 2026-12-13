@@ -10,7 +10,7 @@ fotoCapaAlt: Os quatro integrantes do Metallica lado a lado no Gershwin Prize da
 fotoCapaPosition: 25
 integrantes:
   - foto: /images/james-integrante-metallica.webp
-    fotoAlt: james integrante
+    fotoAlt: "James Hetfield gritando ao microfone e tocando guitarra ao vivo com o Metallica"
     pontos:
       - Palhetada de baixo (downpicking) pesada que virou marca do thrash.
       - Riffs percussivos com afinação rebaixada para peso extra.
@@ -50,7 +50,7 @@ integrantes:
           obs: Canais de alto ganho versáteis pro peso do thrash.
           urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/kirk-hammett-integrante-sonar.webp
-    fotoAlt: kirk metallica
+    fotoAlt: "Kirk Hammett tocando guitarra de pintura colorida ao vivo com o Metallica"
     pontos:
       - Uso extensivo do pedal wah em quase todos os solos.
       - Frases melódicas e bluesy sobre escalas pentatônicas.
@@ -88,7 +88,7 @@ integrantes:
           obs: Mesmo circuito clássico do wah por bem menos.
           urlAfiliado: https://meli.la/2DEbLF1
   - foto: /images/robert-trujillo-integrante-sonar.webp
-    fotoAlt: robert integrante metallica
+    fotoAlt: "Robert Trujillo, baixista do Metallica, fazendo careta e o sinal de chifres com a mão"
     pontos:
       - Levada percussiva com uso de slap e dedilhado.
       - Groove pesado que sustenta os riffs duplos das guitarras.
@@ -125,7 +125,7 @@ integrantes:
           similar: "Ampeg Rocket Bass RB-115"
           urlAfiliado: https://meli.la/2bjY7RU
   - foto: /images/lars-ulrich-integrante-sonar.jpg
-    fotoAlt: lars integrante metallica
+    fotoAlt: "Lars Ulrich tocando a bateria Tama amarela em estádio lotado com o Metallica"
     pontos:
       - Batida dupla de bumbo (double bass) acelerada.
       - Fills rápidos que pontuam as viradas do thrash.

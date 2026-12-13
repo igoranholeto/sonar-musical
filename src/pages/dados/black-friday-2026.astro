@@ -10,6 +10,7 @@ import GraficoEstudo from '../../components/GraficoEstudo.astro';
 import estudo from '../../data/estudos/black-friday-2026.json';
 import { anunciadoVsReal } from '../../utils/graficos-bf.mjs';
 import { absUrl, breadcrumb, ORG_ID } from '../../utils/schema';
+import { medidasImagem } from '../../utils/imagens';
 
 const BASE = '/dados/black-friday-2026';
 const POST = '/blog/black-friday-2026-instrumentos-desconto-real/';
@@ -134,7 +135,12 @@ const citacao = `Sonar Musical. Black Friday 2026: desconto exibido x desconto r
         {graficos.map(([arq, nome]) => (
           <li>
             <a href={`${BASE}/${arq}`} download>
-              <img src={`${BASE}/${arq}`} alt={nome} loading="lazy" width="520" />
+              {/* Miniatura WebP de 640 px (o PNG de 2080 px fica só no download): 96 KB em vez de 925 KB. */}
+              {(() => {
+                const mini = `${BASE}/miniaturas/${arq.replace(/\.png$/, '.webp')}`;
+                const med = medidasImagem(mini) ?? medidasImagem(`${BASE}/${arq}`);
+                return <img src={medidasImagem(mini) ? mini : `${BASE}/${arq}`} alt={nome} loading="lazy" decoding="async" width={med?.width ?? 640} height={med?.height ?? 360} />;
+              })()}
               <span>{nome}</span>
             </a>
           </li>

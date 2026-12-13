@@ -10,7 +10,7 @@ fotoCapaAlt: Iron Maiden ao vivo em Madri, 2016, baixista e três guitarristas n
 fotoCapaPosition: 40
 integrantes:
   - foto: /images/steve-harris-sonar-integrante.webp
-    fotoAlt: steve harris baixista
+    fotoAlt: "Steve Harris tocando baixo branco ao vivo com o Iron Maiden"
     pontos:
       - Palhetada com os dedos em galope, o motor rítmico do Maiden.
       - Linhas de baixo melódicas que soam quase como uma segunda guitarra.
@@ -50,7 +50,7 @@ integrantes:
           obs: Graves definidos pro galope.
           urlAfiliado: https://meli.la/1GXS6eE
   - foto: /images/bruce-dickinson-iron-maiden-sonar.webp
-    fotoAlt: Brucen DIckinson Vocalista
+    fotoAlt: "Bruce Dickinson, vocalista do Iron Maiden, cantando de gorro e colete jeans"
     pontos:
       - Alcance operático e vibrato potente, a "Air Raid Siren".
       - Presença teatral que conduz o show do começo ao fim.
@@ -90,7 +90,7 @@ integrantes:
           obs: Retorno limpo no palco.
           urlAfiliado: https://meli.la/1MKws86
   - foto: /images/dave-murray-sunburst-sonar.webp
-    fotoAlt: Dave Murray Guitarrista
+    fotoAlt: "Dave Murray tocando guitarra Stratocaster sunburst ao vivo com o Iron Maiden"
     pontos:
       - Legato fluido e vibrato suave, solos "líquidos".
       - "Strat com captação quente: sustain sem perder o brilho."
@@ -128,7 +128,7 @@ integrantes:
           obs: Ganho British apertado.
           urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/adrian-smith-iron-maiden-sonar.webp
-    fotoAlt: Adrian Smith Guitarrista
+    fotoAlt: "Adrian Smith tocando guitarra ao vivo com o Iron Maiden, de bandana na cabeça"
     pontos:
       - Fraseado melódico e preciso, solos que "cantam".
       - Veia de composição forte por trás dos riffs.
@@ -166,7 +166,7 @@ integrantes:
           obs: Crunch clássico.
           urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/janick-gers-iron-maiden-sonar.webp
-    fotoAlt: Janick Gers Kick Pose
+    fotoAlt: "Janick Gers tocando guitarra Stratocaster com a perna erguida no palco do Iron Maiden"
     pontos:
       - Estilo enérgico e imprevisível, muito movimento de palco.
       - Ataque agressivo que soma peso ao trio de guitarras.
@@ -204,7 +204,7 @@ integrantes:
           obs: Overdrive dinâmico.
           urlAfiliado: https://meli.la/27izYNA
   - foto: /images/nicko-mcbrain-sonar.webp
-    fotoAlt: Nicko Mcbrain Baterista
+    fotoAlt: "Nicko McBrain, baterista do Iron Maiden, sentado ao lado da bateria"
     pontos:
       - Levada potente com um swing incomum pro metal.
       - Viradas assinatura que sustentam os épicos do Maiden.

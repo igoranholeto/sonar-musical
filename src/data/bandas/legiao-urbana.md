@@ -6,11 +6,11 @@ ano: 1982
 blurb: "Rock brasileiro de letra afiada: guitarra com humbuckers quentes, violão
   marcado e a voz inconfundível de Renato Russo."
 fotoCapa: /images/legiao-urbana-banda-sonar.webp
-fotoCapaAlt: legiao urbana
+fotoCapaAlt: "Os quatro integrantes da Legião Urbana posando juntos ao ar livre"
 fotoCapaPosition: 60
 integrantes:
   - foto: /images/renato-russo-integrante-sonar.webp
-    fotoAlt: renato russo
+    fotoAlt: "Renato Russo cantando ao microfone com o braço estendido, em foto preto e branco"
     pontos:
       - Violão como base rítmica simples que sustenta a letra.
       - Interpretação vocal intensa e confessional.
@@ -36,7 +36,7 @@ integrantes:
           obs: Boa opção pra dedilhado e batida simples.
           urlAfiliado: https://meli.la/1zHdTuA
   - foto: /images/dado-villa-lobos-integrante-sonar.webp
-    fotoAlt: dado villa lobos
+    fotoAlt: "Dado Villa-Lobos tocando guitarra vermelha ao vivo"
     pontos:
       - Riffs limpos com chorus/delay que definem o som da Legião.
       - Uso de humbucker para solos mais quentes nos refrões.
@@ -87,7 +87,7 @@ integrantes:
           obs: Tom clássico de P-Bass por menos.
           urlAfiliado: https://meli.la/16ALw1L
     foto: /images/renato-rocha-integrante-sonar.webp
-    fotoAlt: renato rocha legiao
+    fotoAlt: "Renato Rocha, baixista da Legião Urbana nos anos 1980, tocando baixo"
   - nome: Marcelo Bonfá
     funcao: Bateria
     anos: 1982–1996 · 2006 – hoje
@@ -107,7 +107,7 @@ integrantes:
           obs: Kit de entrada com boa projeção para ensaio.
           urlAfiliado: https://meli.la/11MM4fN
     foto: /images/marcelo-bonfa-integrante-sonar.webp
-    fotoAlt: marcelo bonfa legiao
+    fotoAlt: "Marcelo Bonfá tocando bateria ao vivo, de camisa branca"
 albuns:
   - ano: 1985
     videoYoutubeId: 0H_Z_f5R218

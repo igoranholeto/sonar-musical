@@ -6,11 +6,11 @@ ano: 1965
 blurb: "Solos que respiram: delays espaçosos, sustain infinito e um Stratocaster
   preto que virou lenda nas mãos de Gilmour."
 fotoCapa: /images/pink-floyd-sonar.webp
-fotoCapaAlt: pink floyd
+fotoCapaAlt: "Integrantes do Pink Floyd posando envoltos em tecido rosa, em foto promocional"
 fotoCapaPosition: 10
 integrantes:
   - foto: /images/david-gilmour-sonar.webp
-    fotoAlt: david glimour
+    fotoAlt: "David Gilmour cantando ao microfone e tocando guitarra ao vivo"
     pontos:
       - Bends longos com sustain quase infinito.
       - Uso extensivo de delay para criar espaço e atmosfera.
@@ -94,7 +94,7 @@ integrantes:
           similar: "Yamaha PSR-E383"
           urlAfiliado: https://meli.la/1cXS2By
   - foto: /images/nick-mason-pink-floyd.webp
-    fotoAlt: nick mason pink floyd
+    fotoAlt: "Nick Mason tocando bateria ao vivo, de camiseta branca"
     pontos:
       - Levada minimalista que dá espaço para os solos.
       - Uso de efeitos sonoros e percussão experimental nas gravações.

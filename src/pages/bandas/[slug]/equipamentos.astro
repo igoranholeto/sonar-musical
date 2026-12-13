@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { generoAccent, generoGradient, generoSoft, iniciais } from '../../../utils/generos';
 import { WEBSITE_ID, ORG_ID } from '../../../utils/schema';
+import { srcsetLocal } from '../../../utils/imagens';
 import { precoDeTexto, valorComissao } from '../../../utils/comissao';
 
 export async function getStaticPaths() {
@@ -17,6 +18,10 @@ export async function getStaticPaths() {
 
 const { banda } = Astro.props;
 const { nome, genero, origem, ano, fotoCapa, fotoCapaAlt, fotoCapaPosition, integrantes } = banda.data;
+// Foto do banner (LCP): medidas reais, variante de ~900 px para o celular e preload.
+const heroFoto = srcsetLocal(fotoCapa);
+const heroPreload = fotoCapa ? { href: fotoCapa, srcset: heroFoto.srcset, sizes: heroFoto.srcset ? '100vw' : undefined } : undefined;
+
 
 const accent = generoAccent(genero);
 const gradient = generoGradient(genero);
@@ -97,6 +102,8 @@ const colecaoSchema = {
   title={nome.length > 16 ? `${nome}: Equipamentos e Setup Completo` : `${nome}: Equipamentos e Setup Completo da Banda`}
   description={`Que guitarra, amplificador e pedais cada integrante do ${nome} usa, e as alternativas mais baratas para chegar perto do mesmo som.`}
   image={fotoCapa}
+  imageAlt={fotoCapa ? (fotoCapaAlt ?? nome) : undefined}
+  preloadImage={heroPreload}
   schema={[breadcrumbSchema, colecaoSchema]}
 >
   <div class="theme-locked-dark">
@@ -105,13 +112,16 @@ const colecaoSchema = {
     {fotoCapa && (
       <img
         src={fotoCapa}
+        srcset={heroFoto.srcset}
+        sizes={heroFoto.srcset ? '100vw' : undefined}
         alt={fotoCapaAlt ?? nome}
-        width="1200"
-        height="300"
+        width={heroFoto.width ?? 1200}
+        height={heroFoto.height ?? 400}
         class="absolute inset-0 w-full h-full object-cover"
         style={`object-position:center ${fotoCapaPosition ?? 20}%`}
         loading="eager"
         fetchpriority="high"
+        decoding="async"
       />
     )}
     <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,10,10,.35),rgba(10,10,10,.85) 76%,#0a0a0a)"></div>
@@ -174,7 +184,7 @@ const colecaoSchema = {
               <div class="member-flip__front" style={`--front-border:#242424;background:#131313`}>
                 <div class="relative h-[214px]" style={`background:${gradient}`}>
                   {membro.foto ? (
-                    <img src={membro.foto} alt={membro.fotoAlt ?? membro.nome} width="228" height="214" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+                    <img src={membro.foto} alt={membro.fotoAlt ?? membro.nome} width="228" height="214" class="absolute inset-0 w-full h-full object-cover" loading="lazy" decoding="async" />
                   ) : (
                     <span class="absolute inset-0 flex items-center justify-center text-3xl font-extrabold text-white/85">{iniciais(membro.nome)}</span>
                   )}
@@ -210,7 +220,7 @@ const colecaoSchema = {
                 <div class="flex items-center gap-3.5 my-6.5">
                   <div class="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 flex items-center justify-center" style={`background:${gradient}`}>
                     {membro.foto ? (
-                      <img src={membro.foto} alt={membro.fotoAlt ?? membro.nome} width="40" height="40" class="w-full h-full object-cover" loading="lazy" />
+                      <img src={membro.foto} alt={membro.fotoAlt ?? membro.nome} width="40" height="40" class="w-full h-full object-cover" loading="lazy" decoding="async" />
                     ) : (
                       <span class="text-xs font-extrabold text-white/90">{iniciais(membro.nome)}</span>
                     )}
