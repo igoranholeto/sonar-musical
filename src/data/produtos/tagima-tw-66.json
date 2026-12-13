@@ -1,7 +1,7 @@
 {
   "nome": "Tagima Woodstock TW-66 (baixo)",
   "meli": "https://meli.la/1t6ZMKG",
-  "preco": 1225,
+  "preco": 1161,
   "precoEm": "2026-12-13",
   "categoria": "baixo",
   "historico": [
@@ -68,13 +68,17 @@
     {
       "data": "2026-12-12",
       "preco": 1225
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1161
     }
   ],
   "imagemAlt": "Tagima Woodstock TW-66 (baixo)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "12x R$ 118,92",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-eletrico-tagima-tw-66-woodstock-butterscotsh-cor-dourado-orientacao-da-mao-destro-quantidade-de-4/p/MLB23495591"
   },

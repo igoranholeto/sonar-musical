@@ -1,7 +1,7 @@
 {
   "nome": "Roland TD-07DMK",
   "meli": "https://meli.la/2iqXfYu",
-  "preco": 6515,
+  "preco": 6630,
   "precoEm": "2026-12-13",
   "categoria": "bateria",
   "historico": [
@@ -68,13 +68,17 @@
     {
       "data": "2026-12-12",
       "preco": 6515
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 6630
     }
   ],
   "imagemAlt": "Roland TD-07DMK",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "10x R$ 651,55 sem juros",
+    "parcelas": "12x R$ 637,25",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-roland-td-07dmk-v-drums-series-td07dmk-cor-preto/p/MLB29019768"
   },

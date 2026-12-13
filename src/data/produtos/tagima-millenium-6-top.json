@@ -1,7 +1,7 @@
 {
   "nome": "Baixo Tagima Millenium 6 Top (ativo, 6 cordas)",
   "meli": "https://meli.la/1babzy4",
-  "preco": 2089,
+  "preco": 2072,
   "precoEm": "2026-12-13",
   "categoria": "baixo",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-12",
       "preco": 2089
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 2072
     }
   ],
   "nota": 4.8,
@@ -95,7 +99,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 200,87",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-tagima-millenium-6-top-ativo-natural-6-cordas/p/MLB22930735"
   }

@@ -1,7 +1,7 @@
 {
   "nome": "Eagle EV744 4/4 (violino elétrico)",
   "meli": "https://meli.la/26jVWKw",
-  "preco": 1815,
+  "preco": 1669,
   "precoEm": "2026-12-13",
   "categoria": "violino",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-07",
       "preco": 1815
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1669
     }
   ],
   "nota": 5,
@@ -57,6 +61,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 1815,
     "parcelas": "10x R$ 181,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-eagle-ev744-c-case-cor-natural/p/MLB28135044"

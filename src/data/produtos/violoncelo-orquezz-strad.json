@@ -1,8 +1,8 @@
 {
   "nome": "Violoncelo Orquezz Strad Semi Profissional 4/4",
   "meli": "https://meli.la/33MPfRk",
-  "preco": 4278,
-  "precoEm": "2026-12-12",
+  "preco": 4650,
+  "precoEm": "2026-12-13",
   "categoria": "violino",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-12",
       "preco": 4278
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 4650
     }
   ],
   "nota": 5,
@@ -55,8 +59,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-13",
+    "parcelas": "10x R$ 465 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-semi-profissional-orquezz-strad-44/p/MLB52538803"
   },
   "imagemAlt": "Violoncelo Orquezz Strad Semi Profissional 4/4",

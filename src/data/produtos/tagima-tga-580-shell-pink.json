@@ -1,7 +1,7 @@
 {
   "nome": "Guitarra Tagima TGA-580 Shell Pink (HSS)",
   "meli": "https://meli.la/2NBUa6D",
-  "preco": 1100,
+  "preco": 1012,
   "precoEm": "2026-12-13",
   "categoria": "guitarra",
   "historico": [
@@ -11,7 +11,7 @@
     },
     {
       "data": "2026-12-13",
-      "preco": 1100
+      "preco": 1012
     }
   ],
   "nota": 4.7,
@@ -53,6 +53,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
+    "pix": true,
+    "cartao": 1100,
     "parcelas": "10x R$ 110 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-2s-1-h-escala-escura-escudo-mg-tga-580-shpk-tagima/p/MLB48957532"

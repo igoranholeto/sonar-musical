@@ -1,7 +1,7 @@
 {
   "nome": "Fender CD-60S",
   "meli": "https://meli.la/28vrSdv",
-  "preco": 2943,
+  "preco": 3199,
   "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-12",
       "preco": 2943
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3199
     }
   ],
   "imagemAlt": "Fender CD-60S",
@@ -33,8 +37,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
-    "cartao": 3199,
     "parcelas": "10x R$ 319,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-fender-classic-design-cd-60s-para-destros-natural-nogueira/p/MLB14788528"

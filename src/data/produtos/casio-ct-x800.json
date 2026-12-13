@@ -1,7 +1,7 @@
 {
   "nome": "Casio CT-X800",
   "meli": "https://meli.la/2JKdz2s",
-  "preco": 1690,
+  "preco": 1554,
   "precoEm": "2026-12-13",
   "categoria": "teclado",
   "historico": [
@@ -67,7 +67,7 @@
     },
     {
       "data": "2026-12-13",
-      "preco": 1690
+      "preco": 1554
     }
   ],
   "nota": 4.9,
@@ -77,6 +77,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 1690,
     "parcelas": "10x R$ 169 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-casio-ct-x-ct-x800-61-teclas-preto/p/MLB28114002"

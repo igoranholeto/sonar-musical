@@ -1,7 +1,7 @@
 {
   "nome": "Pedal de volume Boss FV-30H",
   "meli": "https://meli.la/1zZFPzR",
-  "preco": 839,
+  "preco": 735,
   "precoEm": "2026-12-13",
   "categoria": "pedal",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-11",
       "preco": 839
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 735
     }
   ],
   "nota": 5,
@@ -65,7 +69,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "10x R$ 83,90 sem juros",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-volume-boss-fv30h-p-baixo-guitarra-alta-impedancia-cor-cinza/p/MLB20698584"
   },

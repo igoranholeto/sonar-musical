@@ -1,13 +1,17 @@
 {
   "nome": "Tagima Ekosonic (Metallic Gold)",
   "meli": "https://meli.la/1uhETMc",
-  "preco": 3589,
+  "preco": 4999,
   "precoEm": "2026-12-13",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-12",
       "preco": 3589
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 4999
     }
   ],
   "ficha": [
@@ -63,7 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "parcelas": "10x R$ 359 sem juros",
+    "parcelas": "10x R$ 499,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-semiacustica-tagima-ekosonic-gd-humbucker-maple-metalic-gold/p/MLB62221416"
   },

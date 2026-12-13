@@ -1,7 +1,7 @@
 {
   "nome": "Hercules DJControl Mix",
   "meli": "https://meli.la/2TrykTS",
-  "preco": 1595,
+  "preco": 1467,
   "precoEm": "2026-12-13",
   "categoria": "controlador",
   "historico": [
@@ -15,7 +15,7 @@
     },
     {
       "data": "2026-12-13",
-      "preco": 1595
+      "preco": 1467
     }
   ],
   "nota": 4.8,
@@ -63,6 +63,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
+    "pix": true,
+    "cartao": 1595,
     "parcelas": "10x R$ 159,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controlador-dj-bluetooth-sem-fio-hercules-djcontrol-mix-comp-mix/p/MLB24734808"
