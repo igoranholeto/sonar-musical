@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Start SF-14",
   "meli": "https://meli.la/1DYuM6Y",
-  "preco": 588,
-  "precoEm": "2026-12-12",
+  "preco": 605,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -100,6 +100,10 @@
     {
       "data": "2026-12-12",
       "preco": 588
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 605
     }
   ],
   "imagem": "/images/produtos/giannini-start-sf-14.webp",
@@ -107,7 +111,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 58,84 sem juros",
+    "parcelas": "10x R$ 60,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-giannini-sf-14-flat-aco-preto/p/MLB21402668"
   },

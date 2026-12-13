@@ -1,8 +1,8 @@
 {
   "nome": "Shure SV200",
   "meli": "https://meli.la/2qhEUxP",
-  "preco": 208,
-  "precoEm": "2026-12-12",
+  "preco": 195,
+  "precoEm": "2026-12-13",
   "categoria": "microfone",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-11",
       "preco": 208
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 195
     }
   ],
   "nota": 4.8,
@@ -65,7 +69,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "6x R$ 34,68 sem juros",
+    "parcelas": "6x R$ 32,48 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-de-mao-shure-sv200-cardioide-para-karaoke-e-vocais-com-som-nitido-e-alta-saida/p/MLB18302793"
   },

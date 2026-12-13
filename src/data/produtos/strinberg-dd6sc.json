@@ -1,8 +1,8 @@
 {
   "nome": "Violão Strinberg Diamond DD6SC (tampo sólido)",
   "meli": "https://meli.la/2wBGiwJ",
-  "preco": 4836,
-  "precoEm": "2026-12-12",
+  "preco": 5127,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 4836
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 5127
     }
   ],
   "nota": 5,
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 464,82",
+    "parcelas": "12x R$ 492,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-strinberg-dd6sc-diamond-folk-eletroacustico-com-tampo-solido-roasted-e-case/p/MLB52116848"
   }

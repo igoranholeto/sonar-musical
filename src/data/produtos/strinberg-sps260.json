@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg SPS260",
   "meli": "https://meli.la/2He4cUp",
-  "preco": 1471,
-  "precoEm": "2026-12-12",
+  "preco": 1322,
+  "precoEm": "2026-12-13",
   "categoria": "guitarra",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-12",
       "preco": 1471
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1322
     }
   ],
   "imagemAlt": "Strinberg SPS260",
@@ -83,8 +87,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "pix": true,
-    "cartao": 1599,
-    "parcelas": "10x R$ 159,90 sem juros",
+    "cartao": 1437,
+    "parcelas": "10x R$ 143,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/strinberg-lps-series-sps260-les-paul/p/MLB17805303"
   },

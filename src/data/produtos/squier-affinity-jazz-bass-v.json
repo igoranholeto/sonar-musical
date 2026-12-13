@@ -1,8 +1,8 @@
 {
   "nome": "Squier Affinity Jazz Bass V",
   "meli": "https://meli.la/2cRGbUY",
-  "preco": 3156,
-  "precoEm": "2026-12-12",
+  "preco": 3328,
+  "precoEm": "2026-12-13",
   "categoria": "baixo",
   "historico": [
     {
@@ -120,6 +120,10 @@
     {
       "data": "2026-12-12",
       "preco": 3156
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3328
     }
   ],
   "imagem": "/images/produtos/squier-affinity-jazz-bass-v.webp",
@@ -127,7 +131,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
+    "parcelas": "12x R$ 319,88",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-eletrico-fender-squier-jazz-bass-v-affinity-5-cordas-sunburst/p/MLB59895551"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Livro Eu Queria Ser Cássia Eller, de Tom Cardoso",
   "meli": "https://meli.la/21ztjPB",
-  "preco": 34,
-  "precoEm": "2026-12-12",
+  "preco": 33,
+  "precoEm": "2026-12-13",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 34
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 33
     }
   ],
   "nota": 5,

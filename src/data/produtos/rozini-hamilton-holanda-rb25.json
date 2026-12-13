@@ -1,8 +1,8 @@
 {
   "nome": "Bandolim Rozini Hamilton Holanda RB25 (10 cordas)",
   "meli": "https://meli.la/1DBnzWw",
-  "preco": 3102,
-  "precoEm": "2026-12-12",
+  "preco": 3372,
+  "precoEm": "2026-12-13",
   "categoria": "bandolim",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-12",
       "preco": 3102
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3372
     }
   ],
   "nota": 5,
@@ -85,7 +89,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
+    "parcelas": "12x R$ 324,11",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bandolim-rozini-hamilton-holanda-10-cordas-rb25/p/MLB28186567"
   },

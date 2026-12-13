@@ -1,8 +1,8 @@
 {
   "nome": "Casio Casiotone SA-81 (44 mini teclas)",
   "meli": "https://meli.la/2TNnbHC",
-  "preco": 585,
-  "precoEm": "2026-12-12",
+  "preco": 632,
+  "precoEm": "2026-12-13",
   "categoria": "teclado",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-12",
       "preco": 585
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 632
     }
   ],
   "nota": 4.9,
@@ -81,7 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 58,50 sem juros",
+    "parcelas": "10x R$ 63,19 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-infantil-casiotone-sa-81-com-44-teclas-casio-cor-preto/p/MLB25164785"
   },

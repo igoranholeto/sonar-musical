@@ -1,8 +1,8 @@
 {
   "nome": "Violino elétrico Orquezz 1179 4/4",
   "meli": "https://meli.la/2L4zyTK",
-  "preco": 2536,
-  "precoEm": "2026-12-12",
+  "preco": 2757,
+  "precoEm": "2026-12-13",
   "categoria": "violino",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-12",
       "preco": 2536
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 2757
     }
   ],
   "ficha": [
@@ -55,8 +59,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "pix": true,
-    "cartao": 2757,
     "parcelas": "10x R$ 275,74 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-eletrico-44-profissional-orquezz-pretoamarelo/p/MLB70492429"

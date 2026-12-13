@@ -1,8 +1,8 @@
 {
   "nome": "Taylor 214ce",
   "meli": "https://meli.la/2ZcEDHz",
-  "preco": 12492,
-  "precoEm": "2026-12-12",
+  "preco": 13579,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-12",
       "preco": 12492
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 13579
     }
   ],
   "imagemAlt": "Taylor 214ce",
@@ -27,8 +31,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "pix": true,
-    "cartao": 13579,
     "parcelas": "10x R$ 1.357 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-taylor-214ce-grand-auditorium-aco-c-pre-amplificador/p/MLB15109469"

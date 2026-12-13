@@ -1,8 +1,8 @@
 {
   "nome": "Alesis Turbo Max",
   "meli": "https://meli.la/23W2hRv",
-  "preco": 2002,
-  "precoEm": "2026-12-12",
+  "preco": 1936,
+  "precoEm": "2026-12-13",
   "categoria": "bateria",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-11",
       "preco": 2002
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1936
     }
   ],
   "imagemAlt": "Alesis Turbo Max",
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 200,28 sem juros",
+    "parcelas": "10x R$ 193,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-alesis-turbo-max/up/MLBU3870949288"
   },

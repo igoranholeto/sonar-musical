@@ -1,8 +1,8 @@
 {
   "nome": "Fender CD-140SCE",
   "meli": "https://meli.la/2DPwdHU",
-  "preco": 2991,
-  "precoEm": "2026-12-12",
+  "preco": 3080,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-12",
       "preco": 2991
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3080
     }
   ],
   "nota": 4.7,

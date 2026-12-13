@@ -1,8 +1,8 @@
 {
   "nome": "Taylor Academy 10e",
   "meli": "https://meli.la/1KCRiSV",
-  "preco": 5137,
-  "precoEm": "2026-12-12",
+  "preco": 5584,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-12",
       "preco": 5137
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 5584
     }
   ],
   "imagem": "/images/produtos/taylor-academy-10.webp",
@@ -35,7 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "pix": true,
+    "parcelas": "12x R$ 536,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletrico-taylor-academy-10e-compact-c-bag-outlet/up/MLBU1993896010"
   },

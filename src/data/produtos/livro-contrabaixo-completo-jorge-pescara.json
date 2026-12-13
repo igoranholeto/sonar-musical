@@ -1,13 +1,17 @@
 {
   "nome": "Livro Contrabaixo Completo, de Jorge Pescara",
   "meli": "https://meli.la/1wzknJo",
-  "preco": 98,
-  "precoEm": "2026-12-12",
+  "preco": 103,
+  "precoEm": "2026-12-13",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 98
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 103
     }
   ],
   "nota": 4.5,

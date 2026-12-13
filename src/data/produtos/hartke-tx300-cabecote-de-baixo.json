@@ -1,8 +1,8 @@
 {
   "nome": "Hartke TX300 (cabeçote de baixo)",
   "meli": "https://meli.la/16BkZzo",
-  "preco": 4291,
-  "precoEm": "2026-12-12",
+  "preco": 4573,
+  "precoEm": "2026-12-13",
   "categoria": "amplificador",
   "historico": [
     {
@@ -24,13 +24,17 @@
     {
       "data": "2026-11-21",
       "preco": 4291
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 4573
     }
   ],
   "imagemAlt": "Hartke TX300 (cabeçote de baixo)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 429,16 sem juros",
+    "parcelas": "12x R$ 439,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cabecote-baixo-hartke-tx300-valvulado-300w-rms-20hz-20khz-preto/p/MLB20963401"
   },

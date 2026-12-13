@@ -1,8 +1,8 @@
 {
   "nome": "Sintetizador Novation MiniNova (37 teclas)",
   "meli": "https://meli.la/1XUNku4",
-  "preco": 4298,
-  "precoEm": "2026-12-12",
+  "preco": 3799,
+  "precoEm": "2026-12-13",
   "categoria": "teclado",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 4298
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3799
     }
   ],
   "nota": 5,
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 429,80 sem juros",
+    "parcelas": "12x R$ 365,15",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/novation-mininova-37-teclas/p/MLB22369245"
   }

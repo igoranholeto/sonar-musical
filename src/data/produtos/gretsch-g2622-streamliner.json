@@ -1,13 +1,17 @@
 {
   "nome": "Guitarra Gretsch G2622 Streamliner Center Block",
   "meli": "https://meli.la/2Boh4K3",
-  "preco": 4899,
-  "precoEm": "2026-12-12",
+  "preco": 5325,
+  "precoEm": "2026-12-13",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-11",
       "preco": 4899
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 5325
     }
   ],
   "ficha": [
@@ -43,8 +47,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "pix": true,
-    "cartao": 5325,
     "parcelas": "10x R$ 532,53 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-gretsch-g2622-streamliner-gunmetal/up/MLBU5660081344"

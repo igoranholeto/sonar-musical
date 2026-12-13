@@ -1,8 +1,8 @@
 {
   "nome": "Kit Violão Batuc BS100 Eletroacústico",
   "meli": "https://meli.la/16tEMtL",
-  "preco": 313,
-  "precoEm": "2026-12-12",
+  "preco": 390,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-12",
       "preco": 313
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 390
     }
   ],
   "nota": 4.8,
@@ -107,7 +111,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "pix": true,
+    "parcelas": "12x R$ 38,14",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletrico-iniciante-batuc-bs100-kit-completo-acessorios-cordas-aco-cutaway-38-polegadas-equalizador-cor-natural/p/MLB66394424"
   }

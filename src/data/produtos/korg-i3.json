@@ -1,8 +1,8 @@
 {
   "nome": "Korg i3",
   "meli": "https://meli.la/166XnYt",
-  "preco": 3863,
-  "precoEm": "2026-12-12",
+  "preco": 4199,
+  "precoEm": "2026-12-13",
   "categoria": "teclado",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 3863
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 4199
     }
   ],
   "nota": 4.7,
@@ -21,8 +25,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
-    "cartao": 4199,
     "parcelas": "10x R$ 419,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-workstation-korg-i3-mb-61-teclas-preto-lcd/p/MLB25164877"

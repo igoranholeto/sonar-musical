@@ -1,8 +1,8 @@
 {
   "nome": "Casio CDP-S360 (piano digital)",
   "meli": "https://meli.la/2EABHhS",
-  "preco": 3665,
-  "precoEm": "2026-12-12",
+  "preco": 3658,
+  "precoEm": "2026-12-13",
   "categoria": "piano",
   "historico": [
     {
@@ -76,13 +76,17 @@
     {
       "data": "2026-12-11",
       "preco": 3665
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3658
     }
   ],
   "imagemAlt": "Casio CDP-S360 (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "10x R$ 366,52 sem juros",
+    "parcelas": "12x R$ 351,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-casio-cdp-s360-stage-digital-preto/p/MLB46163762"
   },

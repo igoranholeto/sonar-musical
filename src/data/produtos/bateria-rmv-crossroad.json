@@ -1,8 +1,8 @@
 {
   "nome": "Bateria acústica RMV Crossroad (completa)",
   "meli": "https://meli.la/2XwwUwQ",
-  "preco": 2543,
-  "precoEm": "2026-12-12",
+  "preco": 2677,
+  "precoEm": "2026-12-13",
   "categoria": "bateria",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-06",
       "preco": 2543
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 2677
     }
   ],
   "nota": 5,
@@ -57,7 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "parcelas": "12x R$ 244,48",
+    "parcelas": "12x R$ 257,35",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-rmv-crossroad-castanho-completa/p/MLB66387362"
   },

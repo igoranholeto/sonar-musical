@@ -1,8 +1,8 @@
 {
   "nome": "Squier Classic Vibe '70s Jazz Bass",
   "meli": "https://meli.la/279bekP",
-  "preco": 4953,
-  "precoEm": "2026-12-12",
+  "preco": 5107,
+  "precoEm": "2026-12-13",
   "categoria": "baixo",
   "historico": [
     {
@@ -112,15 +112,17 @@
     {
       "data": "2026-12-12",
       "preco": 4953
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 5107
     }
   ],
   "imagemAlt": "Squier Classic Vibe '70s Jazz Bass",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "pix": true,
-    "cartao": 5383,
-    "parcelas": "10x R$ 538,40 sem juros",
+    "parcelas": "10x R$ 510,77 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-fender-squier-classic-vibe-70s-jazz-bass-mn-nat/p/MLB21747951"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Squier Affinity Stratocaster",
   "meli": "https://meli.la/2Khw91P",
-  "preco": 2244,
-  "precoEm": "2026-12-12",
+  "preco": 2335,
+  "precoEm": "2026-12-13",
   "categoria": "guitarra",
   "historico": [
     {
@@ -108,6 +108,10 @@
     {
       "data": "2026-12-12",
       "preco": 2244
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 2335
     }
   ],
   "imagem": "/images/produtos/squier-affinity-stratocaster-preta.webp",
@@ -115,9 +119,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
-    "cartao": 2439,
-    "parcelas": "10x R$ 243,91 sem juros",
+    "parcelas": "10x R$ 233,57 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-affinity-series-stratocaster-de-choupo-black-brilhante-com-diapasao-de-bordo/p/MLB17756114"
   },

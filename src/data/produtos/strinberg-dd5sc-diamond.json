@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg Diamond DD5SC",
   "meli": "https://meli.la/2kQgPBU",
-  "preco": 2442,
-  "precoEm": "2026-12-12",
+  "preco": 2665,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-12",
       "preco": 2442
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 2665
     }
   ],
   "imagem": "/images/produtos/strinberg-dd5sc-diamond.webp",
@@ -69,7 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
+    "parcelas": "12x R$ 256,24",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-strinberg-dd5sc-cb-cherry-burst-diamond-aco-c-case-cor-laranja-escuro-orientacao-da-mao-destro/p/MLB52496416"
   },

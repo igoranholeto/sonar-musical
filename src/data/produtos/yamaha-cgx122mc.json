@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha CGX122MC",
   "meli": "https://meli.la/1kXkYE5",
-  "preco": 3468,
-  "precoEm": "2026-12-12",
+  "preco": 3770,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -36,14 +36,16 @@
     {
       "data": "2026-12-12",
       "preco": 3468
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 3770
     }
   ],
   "imagemAlt": "Yamaha CGX122MC",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
-    "cartao": 3770,
     "parcelas": "10x R$ 377 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-yamaha-eletrico-cgx122mc-nylon-natural/p/MLB27561024"

@@ -1,13 +1,17 @@
 {
   "nome": "Kit de pratos Orion Solo Pro 10 SP102 (com bag)",
   "meli": "https://meli.la/2F1C2QJ",
-  "preco": 2945,
-  "precoEm": "2026-12-12",
+  "preco": 2710,
+  "precoEm": "2026-12-13",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2945
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 2710
     }
   ],
   "nota": 5,
@@ -43,7 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 283,13",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-pratos-de-bateria-orion-solo-pro10-sp102-full-set-cbag/p/MLB26519773"
   }

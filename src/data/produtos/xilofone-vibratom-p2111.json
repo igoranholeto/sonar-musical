@@ -1,13 +1,17 @@
 {
   "nome": "Xilofone Vibratom P2111 de madeira, 12 teclas afinadas",
   "meli": "https://meli.la/1sWyuA1",
-  "preco": 245.1,
-  "precoEm": "2026-12-12",
+  "preco": 254,
+  "precoEm": "2026-12-13",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-07",
       "preco": 245.1
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 254
     }
   ],
   "nota": 5,
@@ -39,7 +43,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "parcelas": "12x R$ 24,25",
+    "parcelas": "12x R$ 24,87",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/xilofone-12-teclas-madeira-natural-afinado-vibratom-cor-marrom/p/MLB45801934"
   }

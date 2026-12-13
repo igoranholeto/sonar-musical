@@ -1,8 +1,8 @@
 {
   "nome": "Marshall Origin 20C",
   "meli": "https://meli.la/1yWzYat",
-  "preco": 4357,
-  "precoEm": "2026-12-12",
+  "preco": 5444,
+  "precoEm": "2026-12-13",
   "categoria": "amplificador",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-12",
       "preco": 4357
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 5444
     }
   ],
   "imagem": "/images/produtos/marshall-origin-20c.webp",
@@ -43,7 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-05",
-    "pix": true,
+    "parcelas": "12x R$ 523,30",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/combo-para-guitarra-20w-origin-20c-marshall/p/MLB23062670"
   },

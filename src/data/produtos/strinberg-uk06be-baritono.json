@@ -1,13 +1,17 @@
 {
   "nome": "Ukulele barítono Strinberg UK06BE (elétrico)",
   "meli": "https://meli.la/2g9d2j7",
-  "preco": 438,
-  "precoEm": "2026-12-12",
+  "preco": 515,
+  "precoEm": "2026-12-13",
   "categoria": "ukulele",
   "historico": [
     {
       "data": "2026-12-12",
       "preco": 438
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 515
     }
   ],
   "ficha": [
@@ -35,7 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "parcelas": "8x R$ 54,72 sem juros",
+    "parcelas": "10x R$ 51,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-4083272481-ukulele-strinberg-baritono-uk06be-eletrico-com-bag-_JM"
   },

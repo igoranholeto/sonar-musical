@@ -1,13 +1,17 @@
 {
   "nome": "Triângulo Luen 19016 grande 38 cm x 8 mm de aço (com baqueta)",
   "meli": "https://meli.la/2cswtfb",
-  "preco": 83.86,
-  "precoEm": "2026-12-12",
+  "preco": 95,
+  "precoEm": "2026-12-13",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-06",
       "preco": 83.86
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 95
     }
   ],
   "nota": 4.3,
@@ -39,7 +43,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
-    "parcelas": "3x R$ 27,95 sem juros",
+    "parcelas": "3x R$ 31,77 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/triangulo-grande-38cm-x-8mm-aco-luen-19016/p/MLB24630941"
   }

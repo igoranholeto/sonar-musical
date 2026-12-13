@@ -1,8 +1,8 @@
 {
   "nome": "Fender CD-60S Canhoto",
   "meli": "https://meli.la/1AZtupz",
-  "preco": 1702,
-  "precoEm": "2026-12-12",
+  "preco": 1851,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-12",
       "preco": 1702
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1851
     }
   ],
   "nota": 4.8,
@@ -81,7 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
+    "parcelas": "12x R$ 177,91",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-fender-classic-design-cd-60s-para-canhotos-natural-nogueira-brilhante/p/MLB14073504"
   },

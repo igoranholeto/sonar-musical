@@ -1,13 +1,17 @@
 {
   "nome": "Metalofone Vibratom P2112 sopranino, 25 teclas cromático",
   "meli": "https://meli.la/2VVRS94",
-  "preco": 549.02,
-  "precoEm": "2026-12-12",
+  "preco": 536,
+  "precoEm": "2026-12-13",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-07",
       "preco": 549.02
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 536
     }
   ],
   "imagemAlt": "Metalofone sopranino Vibratom de 25 teclas",
@@ -37,7 +41,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "parcelas": "10x R$ 54,90 sem juros",
+    "parcelas": "12x R$ 51,83",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metalofone-sopranino-25-teclas-cromatico-aluminio-vibratom-cor-prateado/p/MLB51035201"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Roland Juno-D7 (76 teclas)",
   "meli": "https://meli.la/2Dr5cgo",
-  "preco": 10477,
-  "precoEm": "2026-12-12",
+  "preco": 11389,
+  "precoEm": "2026-12-13",
   "categoria": "teclado",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 10477
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 11389
     }
   ],
   "nota": 4.8,
@@ -58,8 +62,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "pix": true,
-    "cartao": 11389,
     "parcelas": "10x R$ 1.138 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-roland-juno-d7-76-teclas-preto-midi-128-vozes-127v/p/MLB47426378"
