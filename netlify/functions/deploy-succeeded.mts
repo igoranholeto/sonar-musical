@@ -2,9 +2,13 @@
 // catálogo só mudam por deploy (a rotina diária faz push), então é aqui que os alertas
 // de preço são conferidos e os avisos saem, logo depois que o preço novo vai ao ar.
 // Regras em netlify/lib/alertas-core.mjs; a reserva diária fica em alertas-diario.mts.
+// Depois dos alertas, avisa o IndexNow das páginas cujo conteúdo mudou neste deploy
+// (netlify/lib/indexnow-core.mjs), inclusive as que só mudaram de preço.
 import { connectLambda, getStore } from '@netlify/blobs';
 // @ts-ignore: módulo JS compartilhado com os scripts locais
 import * as core from '../lib/alertas-core.mjs';
+// @ts-ignore: módulo JS
+import { STORE as STORE_INDEXNOW, avisarMudancas } from '../lib/indexnow-core.mjs';
 
 export const handler = async (event: { body?: string | null }) => {
   let deploy: { context?: string; deploy_ssl_url?: string; ssl_url?: string } = {};
@@ -16,9 +20,11 @@ export const handler = async (event: { body?: string | null }) => {
   if (deploy.context && deploy.context !== 'production') {
     return { statusCode: 200, body: `deploy ${deploy.context} ignorado` };
   }
+  const baseUrl = deploy.deploy_ssl_url || deploy.ssl_url || 'https://sonarmusical.com.br';
+  let resposta = 'erro registrado';
   try {
     connectLambda(event as never);
-    const produtos = await core.carregarPrecos(deploy.deploy_ssl_url || deploy.ssl_url || 'https://sonarmusical.com.br');
+    const produtos = await core.carregarPrecos(baseUrl);
     const r = await core.verificarAlertas({
       // Consistência padrão (eventual): no formato Lambda o Blobs não tem a URL sem cache
       // que a leitura "strong" exige e a leitura falha. Um alerta criado segundos antes
@@ -29,9 +35,16 @@ export const handler = async (event: { body?: string | null }) => {
     });
     const { porProduto, ...resumo } = r;
     console.log(`alertas depois do deploy: ${JSON.stringify(resumo)}`);
-    return { statusCode: 200, body: JSON.stringify(resumo) };
+    resposta = JSON.stringify(resumo);
   } catch (err) {
     console.error(`alertas depois do deploy: ${String((err as Error)?.message ?? err).slice(0, 200)}`);
-    return { statusCode: 200, body: 'erro registrado' };
   }
+  // IndexNow depois dos alertas e independente deles: um erro num não impede o outro.
+  try {
+    const r = await avisarMudancas({ store: getStore(STORE_INDEXNOW), baseUrl });
+    console.log(`indexnow depois do deploy: ${JSON.stringify(r)}`);
+  } catch (err) {
+    console.error(`indexnow depois do deploy: ${String((err as Error)?.message ?? err).slice(0, 200)}`);
+  }
+  return { statusCode: 200, body: resposta };
 };

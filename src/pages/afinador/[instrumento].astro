@@ -19,6 +19,7 @@ const schema = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
+    '@id': `${url}#app`,
     name: `${p.h1}, Sonar Musical`,
     url,
     applicationCategory: 'MultimediaApplication',
@@ -40,7 +41,8 @@ const schema = [
 ];
 ---
 
-<BaseLayout title={p.title} description={p.description} schema={schema}>
+<BaseLayout
+  artigo={{ aboutId: `${url}#app`, articleSection: 'Ferramentas' }} title={p.title} description={p.description} schema={schema}>
   <section class="tuner-page">
     <Trilha itens={[{ name: 'Início', path: '/' }, { name: 'Ferramentas', path: '/ferramentas/' }, { name: 'Afinador', path: '/afinador/' }, { name: p.nome[0].toUpperCase() + p.nome.slice(1), path: `/afinador/${p.slug}/` }]} />
     <div class="tuner-header">

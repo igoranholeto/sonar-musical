@@ -128,7 +128,13 @@ const schema = [
 ];
 ---
 
-<BaseLayout title={titulo} description={descricao} schema={schema} image="/images/og/black-friday.jpg">
+<BaseLayout
+  title={titulo}
+  description={descricao}
+  schema={schema}
+  image="/images/og/black-friday.jpg"
+  artigo={{ headline: h1, aboutId: `${absUrl(path)}#webpage`, articleSection: 'Black Friday', modificadoEm: conferidoEm }}
+>
   <div class="bf">
     <nav class="bf__migalhas" aria-label="Você está em">
       {migalhas.map((m, i) => (i < migalhas.length - 1 ? <><a href={m.path}>{m.name}</a><span aria-hidden="true">/</span></> : <span>{m.name}</span>))}

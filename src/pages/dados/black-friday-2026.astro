@@ -71,7 +71,13 @@ const schema = [
 const citacao = `Sonar Musical. Black Friday 2026: desconto exibido x desconto real em ${estudo.produtos} instrumentos musicais. Disponível em: https://sonarmusical.com.br${POST}. Acesso em: [data].`;
 ---
 
-<BaseLayout title={titulo} description={descricao} schema={schema} image="/images/blog/black-friday-2026-instrumentos-desconto-real.png">
+<BaseLayout
+  title={titulo}
+  description={descricao}
+  schema={schema}
+  image="/images/blog/black-friday-2026-instrumentos-desconto-real.png"
+  artigo={{ aboutId: absUrl(`${BASE}/#dataset`), articleSection: 'Dados' }}
+>
   <div class="dd">
     <nav class="dd__migalhas" aria-label="Você está em">
       <a href="/">Início</a><span aria-hidden="true">/</span><span>Black Friday 2026 em dados</span>

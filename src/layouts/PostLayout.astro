@@ -14,6 +14,7 @@ import { slugifyCategory } from '../utils/slug';
 import { cardImg, unsplashSrc } from '../utils/image';
 import { getAuthorByName } from '../data/authors';
 import { getCollection } from 'astro:content';
+import { datasDaPagina } from '../utils/lastmod.mjs';
 import { creditoDaCapa, imageObjectCapa, medidasImagem, produtoDoReview } from '../utils/imagens';
 import {
   ORG_ID,
@@ -73,8 +74,22 @@ const formattedDate = pubDate.toLocaleDateString('pt-BR', {
   day: 'numeric',
 });
 
-const formattedUpdated = updatedDate?.toLocaleDateString('pt-BR', {
-  timeZone: 'UTC',
+// Data de modificação = a mais nova entre o updatedDate do frontmatter (revisão do texto) e o
+// último commit do .mdx ou dos produtos do catálogo citados nele (preço, link, foto): o preço
+// aparece no post, então mudar o preço é mudar o conteúdo. A mesma data vai para o
+// dateModified do JSON-LD, para o "Atualizado em" visível e para o lastmod do sitemap.
+const datasGit = datasDaPagina(Astro.url.pathname);
+const editorial = updatedDate ?? pubDate;
+const modificadoEm = datasGit.modificado && new Date(datasGit.modificado) > editorial ? new Date(datasGit.modificado) : editorial;
+// "(preços)" quando a data mais nova veio só do catálogo, não do texto do post.
+const diaSP = (d: Date) => d.toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
+const soPrecos =
+  modificadoEm !== editorial &&
+  (!datasGit.principal || diaSP(new Date(datasGit.principal)) !== diaSP(modificadoEm));
+const mostraAtualizado = modificadoEm.toISOString().slice(0, 10) !== pubDate.toISOString().slice(0, 10);
+const formattedUpdated = modificadoEm.toLocaleDateString('pt-BR', {
+  // Data do frontmatter é meia-noite UTC; a do git é um horário real (fuso de São Paulo).
+  timeZone: modificadoEm === editorial ? 'UTC' : 'America/Sao_Paulo',
   year: 'numeric',
   month: 'long',
   day: 'numeric',
@@ -142,7 +157,7 @@ const articleSchema = {
   datePublished: pubDate.toISOString(),
   // O Google usa dateModified para decidir o quão atual é o conteúdo. Sem o campo
   // ele assume a data de publicação; explicitar o fallback deixa o sinal consistente.
-  dateModified: (updatedDate ?? pubDate).toISOString(),
+  dateModified: modificadoEm.toISOString(),
   publisher: organizationRef,
   articleSection: category,
   ...(tags.length > 0 && { keywords: tags.join(', ') }),
@@ -272,9 +287,9 @@ const badgeClass = categoryColors[category] ?? 'bg-elevated text-muted';
       <time datetime={pubDate.toISOString()}>
         {formattedDate}
       </time>
-      {updatedDate && (
+      {mostraAtualizado && (
         <span>
-          Atualizado em: <time datetime={updatedDate.toISOString()}>{formattedUpdated}</time>
+          Atualizado em: <time datetime={modificadoEm.toISOString()}>{formattedUpdated}</time>{soPrecos && ' (preços)'}
         </span>
       )}
       <ShareButtons url={canonicalPostUrl} title={title} variante="topo" />

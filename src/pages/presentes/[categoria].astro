@@ -215,7 +215,13 @@ const schema = [
 ];
 ---
 
-<BaseLayout title={titulo} description={descricao} schema={schema} image={destaqueImg}>
+<BaseLayout
+  title={titulo}
+  description={descricao}
+  schema={schema}
+  image={destaqueImg}
+  artigo={{ headline: h1, aboutId: `${absUrl(path)}#webpage`, articleSection: 'Presentes para músicos', modificadoEm: conferidoEm }}
+>
   <div class="pc">
     <nav class="pc__migalhas" aria-label="Você está em">
       <a href="/">Início</a><span aria-hidden="true">/</span><a href="/presentes/">Presentes para músicos</a><span aria-hidden="true">/</span><span>{pc.nome}</span>

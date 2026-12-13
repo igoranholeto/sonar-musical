@@ -92,6 +92,7 @@ const schema = [albumSchema, breadcrumbSchema];
   imageAlt={capa ? (capaAlt || `Capa do álbum ${nome}`) : undefined}
   preloadImage={capa ? { href: capa } : undefined}
   schema={schema}
+  artigo={{ headline: `${nome}, de ${nomeBanda}: história, faixas e curiosidades`, aboutId: `${albumUrl}#album`, articleSection: 'Bandas' }}
 >
   <div class="theme-locked-dark">
   <!-- Banner com capa desfocada de fundo. É background CSS (não <img>) porque é só

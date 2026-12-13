@@ -34,6 +34,7 @@ const schema = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
+    '@id': 'https://sonarmusical.com.br/afinador/#app',
     name: 'Afinador Online de Guitarra e Violão, Sonar Musical',
     url: 'https://sonarmusical.com.br/afinador/',
     applicationCategory: 'MultimediaApplication',
@@ -56,6 +57,7 @@ const schema = [
 ---
 
 <BaseLayout
+  artigo={{ aboutId: 'https://sonarmusical.com.br/afinador/#app', articleSection: 'Ferramentas' }}
   title="Afinador Online de Violão e Guitarra, Grátis"
   description="Afinador de violão e guitarra online e grátis, pelo microfone. Detecção automática de notas e afinações prontas: Standard, Drop D, Open G e mais."
   schema={schema}

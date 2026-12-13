@@ -2,7 +2,9 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { ORG_ID, WEBSITE_ID, organizationRef } from '../utils/schema';
+import DataPagina from '../components/DataPagina.astro';
+import { ORG_ID, WEBSITE_ID, organizationRef, artigoDaPagina, absUrl } from '../utils/schema';
+import { datasDaPagina } from '../utils/lastmod.mjs';
 
 interface Props {
   title: string;
@@ -18,6 +20,18 @@ interface Props {
   author?: string;
   schema?: Record<string, unknown> | Record<string, unknown>[];
   noindex?: boolean;
+  /** Páginas editoriais que não são post (ferramentas, vitrines, estudo, álbuns): emite um
+   *  nó Article com datas (do git, as mesmas do lastmod do sitemap) ligado ao nó principal
+   *  da página pelo `aboutId`, e mostra "Atualizado em <time>" no fim do conteúdo. */
+  artigo?: {
+    headline?: string;
+    aboutId?: string;
+    articleSection?: string;
+    /** Data de conteúdo mais nova que o git não vê (ex.: preço conferido no build). */
+    modificadoEm?: string | Date | null;
+    /** false = só o JSON-LD (a página já mostra a data). */
+    mostrarData?: boolean;
+  };
 }
 
 const {
@@ -31,7 +45,30 @@ const {
   author,
   schema,
   noindex = false,
+  artigo,
 } = Astro.props;
+
+const datas = artigo ? datasDaPagina(Astro.url.pathname) : null;
+const maisNova = (a?: string | Date | null, b?: string | Date | null) => {
+  const ta = a ? new Date(a).getTime() : 0;
+  const tb = b ? new Date(b).getTime() : 0;
+  if (!ta && !tb) return null;
+  return new Date(Math.max(ta, tb)).toISOString();
+};
+const artigoModificado = artigo ? maisNova(datas?.modificado, artigo.modificadoEm) : null;
+const artigoPublicado = datas?.publicado ?? artigoModificado;
+const artigoSchema = artigo
+  ? artigoDaPagina({
+      path: Astro.url.pathname,
+      headline: artigo.headline ?? title,
+      description,
+      datePublished: artigoPublicado,
+      dateModified: artigoModificado,
+      image: image.startsWith('http') ? image : absUrl(image),
+      aboutId: artigo.aboutId,
+      articleSection: artigo.articleSection,
+    })
+  : null;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 // Anexa a marca só quando o resultado cabe nos ~60 caracteres exibidos na SERP;
@@ -195,6 +232,9 @@ const websiteSchema = {
     )}
     {schema && (
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    )}
+    {artigoSchema && (
+      <script type="application/ld+json" set:html={JSON.stringify(artigoSchema)} />
     )}
 
     <!-- Fonte Inter via font-face -->
@@ -362,6 +402,7 @@ const websiteSchema = {
 
     <main id="conteudo-principal" class="flex-1">
       <slot />
+      {artigo && artigo.mostrarData !== false && <DataPagina publicado={artigoPublicado} modificado={artigoModificado} />}
     </main>
 
     <Footer />

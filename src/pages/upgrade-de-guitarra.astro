@@ -121,7 +121,8 @@ const schema = {
 };
 ---
 
-<BaseLayout title={titulo} description={descricao} schema={schema}>
+<BaseLayout
+  artigo={{ aboutId: absUrl(path) + '#app', articleSection: 'Ferramentas' }} title={titulo} description={descricao} schema={schema}>
   <section class="ug">
     <Trilha itens={[{ name: 'Início', path: '/' }, { name: 'Ferramentas', path: '/ferramentas/' }, { name: 'Upgrade de guitarra', path }]} />
 

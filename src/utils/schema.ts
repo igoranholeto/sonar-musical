@@ -122,3 +122,44 @@ export interface PostSchemaContext {
   /** id no catálogo do produto avaliado (o CTA desse id também não repete a review). */
   reviewedCatalogId?: string;
 }
+
+/**
+ * Nó Article de páginas editoriais que não são post (ferramentas, vitrines, estudo, álbuns).
+ * Fica no mesmo grafo: @id próprio (#article), mainEntityOfPage na URL e isPartOf no site,
+ * sem substituir o WebApplication/CollectionPage/Dataset/MusicAlbum da página (o `about`
+ * aponta para o nó principal quando há um). Datas em ISO 8601 (de utils/lastmod.mjs).
+ */
+export function artigoDaPagina(opts: {
+  path: string;
+  headline: string;
+  description: string;
+  datePublished?: string | Date | null;
+  dateModified?: string | Date | null;
+  image?: unknown;
+  /** @id do nó principal da página (ex.: `${url}#app`, `${url}#album`). */
+  aboutId?: string;
+  articleSection?: string;
+}) {
+  const url = absUrl(opts.path);
+  const iso = (d?: string | Date | null) => (d ? new Date(d).toISOString() : undefined);
+  const publicado = iso(opts.datePublished);
+  const modificado = iso(opts.dateModified) ?? publicado;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    headline: opts.headline.slice(0, 110),
+    description: opts.description,
+    inLanguage: 'pt-BR',
+    url,
+    mainEntityOfPage: url,
+    isPartOf: { '@id': WEBSITE_ID },
+    author: organizationRef,
+    publisher: organizationRef,
+    ...(publicado && { datePublished: publicado }),
+    ...(modificado && { dateModified: modificado }),
+    ...(opts.image ? { image: opts.image } : {}),
+    ...(opts.aboutId ? { about: { '@id': opts.aboutId } } : {}),
+    ...(opts.articleSection ? { articleSection: opts.articleSection } : {}),
+  };
+}

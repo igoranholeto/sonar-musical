@@ -1,0 +1,37 @@
+---
+// Data visível e legível por máquina (<time datetime>) de páginas que não são post:
+// ferramentas, vitrines, estudo e álbuns. A mesma data do dateModified do JSON-LD e do
+// lastmod do sitemap (utils/lastmod.mjs), para as três não divergirem.
+interface Props {
+  modificado?: string | null;
+  publicado?: string | null;
+  /** Texto antes da data. */
+  rotulo?: string;
+  class?: string;
+}
+const { modificado, publicado, rotulo = 'Atualizado em', class: classe } = Astro.props;
+const data = modificado ?? publicado;
+const fmt = (d: string) =>
+  new Date(d).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', day: 'numeric', month: 'long', year: 'numeric' });
+---
+
+{data && (
+  <p class:list={['data-pagina', classe]}>
+    {rotulo} <time datetime={new Date(data).toISOString()}>{fmt(data)}</time>
+    {publicado && modificado && publicado.slice(0, 10) !== modificado.slice(0, 10) && (
+      <span class="data-pagina__pub">
+        {' '}· publicado em <time datetime={new Date(publicado).toISOString()}>{fmt(publicado)}</time>
+      </span>
+    )}
+  </p>
+)}
+
+<style>
+  .data-pagina {
+    margin: 1.5rem auto 2rem;
+    max-width: 72rem;
+    padding: 0 1rem;
+    font-size: 0.8rem;
+    color: var(--color-subtle, #888);
+  }
+</style>
