@@ -1,8 +1,8 @@
 {
   "nome": "Correia de couro Basso VT SL 52",
-  "meli": "https://meli.la/1tuPWdP",
-  "preco": 71,
-  "precoEm": "2026-12-12",
+  "meli": "https://meli.la/1vEb51S",
+  "preco": 113.62,
+  "precoEm": "2026-12-13",
   "categoria": "acessorio",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-10",
       "preco": 71
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 113.62
     }
   ],
   "nota": 4.9,
@@ -39,9 +43,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-13",
-    "catalogo": "https://www.mercadolivre.com.br/correia-alca-violao-guitarra-baixo-basso-vt-sl-52-couro/up/MLBU3574203710"
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/basso-vt-sl-52-correia-floral-preto/up/MLBU5457839118"
   },
   "imagem": "/images/produtos/correia-basso-vt-sl-52.webp",
   "imagemAlt": "Correia de couro Basso VT SL 52"

@@ -1,8 +1,8 @@
 {
-  "nome": "Atabaque juvenil Paulinho 60 cm (tarraxas, com suporte)",
-  "meli": "https://meli.la/1nyqJ58",
-  "preco": 643,
-  "precoEm": "2026-12-12",
+  "nome": "Atabaque Salles 60 cm de cedrinho (tarraxas, com suporte)",
+  "meli": "https://meli.la/11KgroX",
+  "preco": 630,
+  "precoEm": "2026-12-13",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,45 +12,51 @@
     {
       "data": "2026-12-11",
       "preco": 643
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 630
     }
   ],
-  "imagemAlt": "Atabaque juvenil Paulinho 60 cm (tarraxas, com suporte)",
+  "imagemAlt": "Atabaque Salles de 60 cm em madeira com suporte",
   "anuncio": {
-    "status": "pausado",
+    "status": "ativo",
     "desde": "2026-12-13",
-    "catalogo": "https://www.mercadolivre.com.br/atabaque-juvenil-60cm-c-suporte/up/MLBU1416585801"
+    "parcelas": "12x R$ 60,92",
+    "freteGratis": false,
+    "catalogo": "https://www.mercadolivre.com.br/atabaque-60-cm-com-suporte-afinacao-tarraxa-salles-marrom/up/MLBU5113808996"
   },
   "ficha": [
     [
       "Marca",
-      "Paulinho"
+      "Salles"
     ],
     [
       "Altura",
-      "60 cm"
+      "60 cm (70 cm com suporte)"
     ],
     [
-      "Diâmetro",
-      "11\""
+      "Boca",
+      "21 cm"
     ],
     [
-      "Casco",
-      "Ripas de pinus"
+      "Madeira",
+      "Cedrinho"
     ],
     [
       "Pele",
-      "Couro de boi"
+      "Animal"
     ],
     [
       "Afinação",
-      "4 tarraxas"
+      "Tarraxas"
     ],
     [
       "Inclui suporte",
       "Sim"
     ]
   ],
-  "nota": 4.9,
-  "avaliacoes": 33,
+  "nota": 5,
+  "avaliacoes": 1,
   "imagem": "/images/produtos/atabaque-juvenil-60-paulinho.webp"
 }

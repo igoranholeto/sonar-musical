@@ -3103,4 +3103,18 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "http://creativecommons.org/licenses/by-sa/3.0/",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/2654795",
   },
+  {
+    descricao: "Art Bromage's Pedalboard, 2009-01-07 (Revised) (post: boss-gt-1-e-boa)",
+    autor: "ArtBrom",
+    licenca: "CC BY-SA 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/26864943",
+  },
+  {
+    descricao: "Morgan hand-crafted guitars at Sagvåg skule primary school in Stord, Norway, photo 2018-03-06 IMG 5691 (post: suporte-para-guitarra)",
+    autor: "Wolfmann",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/67112413",
+  },
 ];

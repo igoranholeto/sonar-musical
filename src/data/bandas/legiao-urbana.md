@@ -57,9 +57,9 @@ integrantes:
           urlAfiliado: https://meli.la/1PAkAN3
         low:
           nome: Epiphone Les Paul Standard
-          preco: ~R$ 10.348
+          preco: ~R$ 7.991
           obs: Timbre encorpado de humbucker por menos.
-          urlAfiliado: https://meli.la/2SVg4Aq
+          urlAfiliado: https://meli.la/2WHyAFA
       - tipo: Pedais
         original:
           nome: Boss CE-2 Chorus (vintage)

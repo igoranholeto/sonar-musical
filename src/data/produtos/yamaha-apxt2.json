@@ -1,13 +1,17 @@
 {
   "nome": "Violão Yamaha APXT2 3/4 (eletroacústico)",
-  "meli": "https://meli.la/23GyRdy",
-  "preco": 1968,
-  "precoEm": "2026-12-12",
+  "meli": "https://meli.la/2QiZAiS",
+  "preco": 1990,
+  "precoEm": "2026-12-13",
   "categoria": "violao",
   "historico": [
     {
       "data": "2026-12-12",
       "preco": 1968
+    },
+    {
+      "data": "2026-12-13",
+      "preco": 1990
     }
   ],
   "ficha": [
@@ -53,8 +57,10 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
+    "status": "ativo",
     "desde": "2026-12-13",
+    "parcelas": "10x R$ 199 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-yamaha-apxt2-para-destros-black/p/MLB14502624"
   },
   "imagemAlt": "Violão Yamaha APXT2 3/4 (eletroacústico)",

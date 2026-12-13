@@ -369,6 +369,8 @@ const MAP = {
   'violao-3-4': { kicker: 'VIOLÃO · GUIA 2026', l1: 'VIOLÃO', l2: '3/4', q: 'classical guitar child', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|electric/i },
   'acessorios-para-guitarra': { kicker: 'ACESSÓRIOS · GUIA 2026', l1: 'ACESSÓRIOS', l2: 'PARA GUITARRA', q: 'guitar picks cable strap', prefer: /pick|cable|strap|accessor/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
   'instrumentos-de-corda': { kicker: 'INSTRUMENTOS · GUIA', l1: 'INSTRUMENTOS', l2: 'DE CORDA', q: 'string instruments', prefer: /string|violin|instrument/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'boss-gt-1-e-boa': { kicker: 'PEDAIS · REVIEW', l1: 'BOSS GT-1', l2: 'É BOA?', q: 'guitar pedalboard', prefer: /guitar|pedalboard/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|POG|EH |electro|ehx|big muff|organ|console/i },
+  'suporte-para-guitarra': { kicker: 'ACESSÓRIOS · GUIA 2026', l1: 'SUPORTE PARA', l2: 'GUITARRA', q: 'guitars hanging wall', prefer: /guitar|wall|hang/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

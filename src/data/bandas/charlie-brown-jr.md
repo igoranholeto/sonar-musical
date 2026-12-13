@@ -46,9 +46,9 @@ integrantes:
           urlAfiliado: https://meli.la/2iWtCWH
         low:
           nome: Epiphone Les Paul Standard
-          preco: ~R$ 10.348
+          preco: ~R$ 7.991
           obs: "Humbucker encorpado para as levadas mais pesadas."
-          urlAfiliado: https://meli.la/2SVg4Aq
+          urlAfiliado: https://meli.la/2WHyAFA
   - nome: Thiago Castanho
     funcao: Guitarra
     anos: 1992–2001 · 2005–2013
