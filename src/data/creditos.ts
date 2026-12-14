@@ -2706,6 +2706,13 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/27423993",
   },
   {
+    descricao: "Keyboard Warrior (Unsplash) (post: teclas-de-volume-mac-interface-de-audio)",
+    autor: "Glenn Carstens-Peters",
+    licenca: "CC0",
+    licencaUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/61682696",
+  },
+  {
     descricao: "Valve Glowing Blue (post: humble-duck-amplifier)",
     autor: "Nick carson at en.wikipedia",
     licenca: "CC BY 3.0",

@@ -1,3 +1,4 @@
+import { CURSOS_INSTRUMENTOS } from '../data/cursos-instrumentos';
 // Monta o /llms.txt (índice do site para IA, formato llmstxt.org) e o /llms-full.txt
 // (o mesmo índice com resumo, resposta rápida e perguntas frequentes de cada artigo, mais o
 // catálogo de preços). Os dois saem do conteúdo no build, então nunca ficam desatualizados.
@@ -115,6 +116,11 @@ function secoesFixas(d: DadosLlms): string[] {
     '',
     `- ${link('Cursos de música online', '/cursos/')}: cursos da Hotmart com nota 4,5 ou mais e avaliações de alunos (violão, guitarra, piano, canto, cavaquinho, pandeiro, teoria e produção musical), com para quem é cada um, preço de tabela e canais oficiais do autor.`,
     ...INFOPRODUTOS.filter((p) => p.tipo === 'curso').map((p) => `  - ${p.nome}, de ${p.produtor}: ${p.tema.toLowerCase()}, ${p.nivel.toLowerCase()}; nota ${p.nota.toLocaleString('pt-BR')} em ${p.avaliacoes.toLocaleString('pt-BR')} avaliações; até ${reais(p.preco)}.`),
+    '- Melhores cursos por instrumento (critério: nota 4,5 ou mais e pelo menos 30 avaliações de alunos na Hotmart; o Sonar não fez os cursos), cada página com trilha por nível, livros e ferramentas grátis:',
+    ...CURSOS_INSTRUMENTOS.map((c) => {
+      const top = INFOPRODUTOS.filter((p) => p.tema === c.tema).sort((x, y) => (x.tipo === y.tipo ? y.avaliacoes - x.avaliacoes : x.tipo === 'curso' ? -1 : 1))[0];
+      return `  - ${link(`Curso ${c.de} online`, `/cursos/${c.slug}/`)}${top ? `: mais bem avaliado é ${top.nome}, de ${top.produtor}` : ''}.`;
+    }),
     `- ${link('E-books de música', '/ebooks/')}: cifras simplificadas, método de bateria e improvisação em PDF, bem avaliados na Hotmart.`,
     ...INFOPRODUTOS.filter((p) => p.tipo === 'ebook').map((p) => `  - ${p.nome}, de ${p.produtor}: nota ${p.nota.toLocaleString('pt-BR')} em ${p.avaliacoes.toLocaleString('pt-BR')} avaliações; até ${reais(p.preco)}.`),
     `- ${link('Livros de música', '/livros/')}: ${porCat.get('livro') ?? 0} livros à venda no Mercado Livre (métodos de violão e piano, teoria e harmonia, outros instrumentos, songbooks, biografias e infantis), com o preço de hoje e a nota dos compradores.`,

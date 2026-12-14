@@ -1,0 +1,141 @@
+---
+title: "Teclas de Volume do Mac Não Funcionam na Interface de Áudio?"
+description: "Com interface de áudio USB ou monitor HDMI, o Mac desativa F10, F11 e F12. Por que isso acontece e 4 jeitos de resolver, incluindo o app VolumeKeys."
+pubDate: 2026-12-14T18:00:00-03:00
+category: "Home Studio"
+image: "/images/blog/teclas-de-volume-mac-interface-de-audio.jpg"
+imageAlt: "Pessoa digitando em um notebook com monitor externo ao fundo"
+tags: ["teclas de volume mac", "volume mac interface de áudio", "mac volume não funciona", "volumekeys", "interface de áudio mac", "volume hdmi mac", "home studio mac"]
+featured: false
+author: "Igor Silva Anholeto"
+---
+
+import FAQ from '../../components/FAQ.astro';
+import QuickAnswer from '../../components/QuickAnswer.astro';
+import AfiliadoCTA from '../../components/AfiliadoCTA.astro';
+
+Você liga a interface de áudio no Mac, escolhe ela como saída e pronto: as teclas de volume param de funcionar. Aperta F11 ou F12 e aparece na tela o alto-falante com um símbolo de proibido. Acontece o mesmo com monitor ou TV ligados por HDMI ou DisplayPort. Não é defeito da interface nem do Mac: é um limite do jeito que o macOS controla volume.
+
+Abaixo explico por que isso acontece e quatro jeitos de resolver, do grátis ao pago. Um deles é o **VolumeKeys**, um app novo feito só para esse problema.
+
+> **Transparência:** a Studiomood, empresa que faz o VolumeKeys, escreveu para o Sonar Musical apresentando o app. Este texto não é pago e não recebemos nada para publicar. As informações sobre o app vêm da página oficial e do kit de imprensa; o VolumeKeys não passou por teste nosso.
+
+<QuickAnswer pergunta="Por que as teclas de volume do Mac não funcionam com interface de áudio?">
+Porque a maioria das interfaces de áudio USB e dos monitores HDMI **não deixa o macOS mexer no volume da saída**: o volume é controlado no próprio aparelho, pelo botão físico. Sem esse controle, o Mac desativa F10, F11 e F12. Dá para resolver **usando o botão da interface**, ajustando no **Configuração de Áudio e MIDI**, com um app grátis como o **MonitorControl** (para monitores) ou com um app que cria um volume por software na frente da interface, como o **VolumeKeys** (€ 14,99, 7 dias grátis).
+</QuickAnswer>
+
+## Por que o Mac desativa as teclas de volume
+
+O macOS só mostra a barra de volume quando o aparelho de saída informa que **aceita controle de volume por software**. Os alto-falantes do próprio Mac, fones Bluetooth e AirPods aceitam. Já muitas interfaces de áudio foram projetadas para o volume ser ajustado no **botão de monitor** do painel, que é analógico e fica depois do conversor. Para não estragar o sinal, elas mandam o áudio cheio para o Mac e deixam o volume com você.
+
+Com monitor e TV acontece algo parecido: o áudio por HDMI ou DisplayPort sai em nível fixo e quem decide o volume é a tela, pelo menu ou pelo controle remoto.
+
+O resultado é o mesmo nos dois casos: o Mac não tem o que controlar e as teclas ficam mortas.
+
+## Jeito 1: use o botão da interface (grátis)
+
+É o caminho que o fabricante da interface espera que você use, e o de melhor qualidade: o volume é baixado no circuito analógico, sem mexer no áudio digital. Se a interface fica na mesa, ao alcance da mão, não há nada a resolver.
+
+O incômodo aparece quando a interface fica longe, embaixo da mesa ou num rack, ou quando você alterna o dia inteiro entre fone e caixas.
+
+## Jeito 2: Configuração de Áudio e MIDI (grátis)
+
+Abra o app **Configuração de Áudio e MIDI** (em Aplicativos > Utilitários) e selecione a interface na lista da esquerda. Em algumas interfaces, a aba de Saída mostra controles de volume por canal. Se eles aparecerem ativos, dá para baixar ali, mas as teclas do teclado continuam sem funcionar. Na maioria dos modelos, os controles aparecem desativados, pelo mesmo motivo de antes.
+
+É útil para conferir **taxa de amostragem e formato** da interface, mas raramente resolve o volume.
+
+## Jeito 3: MonitorControl, para monitor e TV (grátis)
+
+Se o problema é o **som do monitor externo** ligado por HDMI ou DisplayPort, o **MonitorControl** é um app grátis e de código aberto que conversa com a tela pelo protocolo DDC e faz as teclas de brilho e volume do Mac controlarem o monitor. Depende do monitor aceitar esse comando, o que varia por modelo. Para interface de áudio USB ele não serve.
+
+## Jeito 4: um app que cria o volume por software
+
+A saída mais completa é um app que se coloca **entre o macOS e a interface**: o Mac passa a ver um aparelho que aceita controle de volume, o app baixa o sinal no digital e entrega à interface. É isso que o **VolumeKeys** faz.
+
+### O que é o VolumeKeys
+
+É um app de barra de menus para macOS da **Studiomood**, lançado na versão 1.0. Segundo o fabricante, ele faz **F10, F11 e F12 voltarem a funcionar** (silenciar, baixar e subir) com interfaces de áudio e monitores que desativam essas teclas. A empresa cita como referência Focusrite Scarlett 16i16 (4ª geração), MOTU M4, SSL 2+ MKII, Universal Audio Volt 2 e Audient iD14 MKII.
+
+| | VolumeKeys |
+|---|---|
+| Fabricante | Studiomood |
+| Preço | € 14,99, pagamento único, sem assinatura (cobrado em euro no cartão internacional, com IOF) |
+| Teste grátis | 7 dias com tudo liberado, sem cartão; um teste por Mac |
+| Sistema | macOS 14.2 ou mais novo, Apple Silicon e Intel |
+| Licença | Um Mac por vez; depois de ativada, funciona sem internet |
+| Onde comprar | Só no site oficial (pagamento pela Paddle), não está na Mac App Store |
+
+### Recursos que o fabricante descreve
+
+- **Pares de saída:** você cadastra, por exemplo, as caixas principais e um par menor e alterna entre eles pelo teclado. A troca baixa o som, muda e sobe de novo, para não dar estalo, e **cada par guarda o próprio volume**.
+- **Proteção ao desligar:** se a interface ou o monitor forem desconectados, o som volta para os alto-falantes do Mac já em volume baixo.
+- **Checagem de mixagem:** botão de **mono** e o **Bass Focus**, que deixa só os graves abaixo de 150 Hz, para conferir o grave da música.
+- **Bass Night:** corta graves profundos para tocar à noite sem levar o subgrave para o vizinho, mantendo o som cheio.
+- **Atalhos globais** para ligar e desligar cada função, e menu com o status da interface, taxa e buffer.
+- Atenuação digital em ponto flutuante de 32 bits, processamento local e sem anúncios.
+
+Para usar junto com a DAW (Logic, Ableton, Reaper), a orientação é escolher a interface como entrada e o VolumeKeys como saída.
+
+### Ponto de atenção
+
+Qualquer volume por software baixa o sinal **no digital**, antes do conversor. Com áudio em 32 bits de ponto flutuante isso não é problema na prática para ouvir música e mixar em níveis normais, mas quem é exigente pode preferir deixar o volume do app no máximo durante a gravação e a mixagem final e usar o botão físico.
+
+O app também instala um **driver de áudio** do sistema (em /Library/Audio/Plug-Ins/HAL), como fazem outros utilitários de áudio do Mac. O instalador é assinado e notarizado pela Apple e normalmente não pede reinício.
+
+### Como testar
+
+O teste de 7 dias está na <a href="https://www.volumekeys.app/pt-br/" rel="noopener" target="_blank">página oficial do VolumeKeys</a>, em português. Quando o teste acaba, o áudio do Mac volta ao normal sem o app, e os ajustes ficam salvos caso você compre depois.
+
+## Qual caminho escolher
+
+| Situação | Melhor saída |
+|---|---|
+| Interface na mesa, ao alcance da mão | Botão da interface |
+| Som pelo monitor HDMI ou DisplayPort | MonitorControl (grátis), se o monitor aceitar DDC |
+| Interface longe, ou troca frequente entre caixas e fone | App de volume por software, como o VolumeKeys |
+| Gravação e mixagem final | Botão físico, com volume do app no máximo |
+
+## Montando o home studio no Mac
+
+Se você ainda vai escolher a interface, o comparativo da [melhor interface de áudio para guitarra](/blog/melhor-interface-de-audio-para-guitarra-2026/) ajuda a decidir, e o passo a passo de [como gravar guitarra no computador](/blog/como-gravar-guitarra-no-computador/) vale também para o Mac, com o GarageBand já instalado. Duas interfaces do nosso catálogo, com o preço do dia no Mercado Livre:
+
+<AfiliadoCTA
+  id="focusrite-scarlett-2i2-4-geracao"
+  descricao="Interface de duas entradas, padrão do home studio, plug and play no Mac sem instalar driver"
+  badge="A mais comum no home studio"
+  destaques={["Nota 4,8 com 812 avaliações", "Duas entradas combo para voz e instrumento", "Botão de monitor grande no painel"]}
+/>
+
+<AfiliadoCTA
+  id="audient-id14-mkii"
+  descricao="Interface com pré-amplificadores de console e botão de volume rotativo programável"
+  badge="Para quem quer mais"
+  destaques={["Nota 4,9 com 129 avaliações", "Pré-amplificadores de console Audient", "Saída para dois pares de caixas"]}
+/>
+
+<FAQ items={[
+  {
+    question: "Por que aparece um símbolo de proibido quando aperto o volume no Mac?",
+    answer: "Porque a saída de áudio escolhida não aceita controle de volume pelo sistema. É comum em interfaces de áudio USB e em monitores ou TVs ligados por HDMI ou DisplayPort. O volume tem que ser ajustado no próprio aparelho, ou com um app que crie um controle por software."
+  },
+  {
+    question: "É defeito da minha interface de áudio?",
+    answer: "Não. Muitas interfaces são feitas para o volume ser controlado pelo botão de monitor no painel, que é analógico e tem mais qualidade. Elas mandam o áudio cheio para o Mac de propósito."
+  },
+  {
+    question: "Quanto custa o VolumeKeys?",
+    answer: "O fabricante cobra € 14,99 em pagamento único, sem assinatura, pelo site oficial. No Brasil a compra é em euro no cartão internacional, com IOF. Dá para usar 7 dias grátis, com todos os recursos e sem cadastrar cartão."
+  },
+  {
+    question: "O VolumeKeys funciona no Windows?",
+    answer: "Não. Ele é só para macOS 14.2 ou mais novo, em Macs com Apple Silicon ou Intel. No Windows o controle de volume do sistema costuma funcionar com interfaces de áudio, então o problema é bem menos comum."
+  },
+  {
+    question: "Volume por software piora a qualidade do som?",
+    answer: "Para ouvir e mixar em níveis normais, a diferença é desprezível com processamento em 32 bits de ponto flutuante. Em gravação e mixagem final, quem é exigente prefere deixar o volume digital no máximo e usar o botão físico da interface."
+  },
+  {
+    question: "Tem opção grátis?",
+    answer: "Para monitor ou TV por HDMI, o MonitorControl é grátis e controla o volume da tela pelo teclado, se o monitor aceitar o protocolo DDC. Para interface de áudio USB, o jeito grátis é usar o botão de volume do próprio aparelho."
+  }
+]} />
