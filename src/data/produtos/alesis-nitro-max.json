@@ -1,8 +1,8 @@
 {
   "nome": "Alesis Nitro Max",
   "meli": "https://meli.la/2ZUfRrs",
-  "preco": 4488,
-  "precoEm": "2026-12-13",
+  "preco": 4449,
+  "precoEm": "2026-12-14",
   "categoria": "bateria",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-13",
       "preco": 4488
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 4449
     }
   ],
   "nota": 4.9,
@@ -49,7 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-18",
-    "parcelas": "12x R$ 431,37",
+    "parcelas": "12x R$ 427,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-alesis-nitro-max-kit-8-pecas-bluetooth/up/MLBU1473765089"
   },

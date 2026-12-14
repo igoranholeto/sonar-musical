@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Start NR 1/4",
   "meli": "https://meli.la/2eXPNX2",
-  "preco": 379,
-  "precoEm": "2026-12-13",
+  "preco": 401,
+  "precoEm": "2026-12-14",
   "categoria": "violao",
   "historico": [
     {
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-13",
       "preco": 379
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 401
     }
   ],
   "imagem": "/images/produtos/giannini-nr-1-4.webp",
@@ -91,7 +95,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 37,08",
+    "parcelas": "8x R$ 50,12 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-infantil-giannini-start-nr-14-para-criancas-tilio-verniz/p/MLB16056547"
   },

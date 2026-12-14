@@ -1,8 +1,8 @@
 {
   "nome": "Microfone HyperX QuadCast (USB)",
   "meli": "https://meli.la/1zqMDyK",
-  "preco": 1844,
-  "precoEm": "2026-12-13",
+  "preco": 1696,
+  "precoEm": "2026-12-14",
   "categoria": "microfone",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-13",
       "preco": 1844
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 1696
     }
   ],
   "nota": 4.9,
@@ -53,7 +57,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "parcelas": "12x R$ 177,29",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-condensador-gamer-hyperx-quadcast-usb/p/MLB15160609"
   },

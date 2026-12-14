@@ -1,8 +1,8 @@
 {
   "nome": "Microfone Shure SM7dB",
   "meli": "https://meli.la/27JAKsF",
-  "preco": 3699,
-  "precoEm": "2026-12-13",
+  "preco": 4184,
+  "precoEm": "2026-12-14",
   "categoria": "microfone",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 3699
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 4184
     }
   ],
   "nota": 4.9,
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 355,54",
+    "parcelas": "10x R$ 418,42 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-vocal-dinamico-com-pre-amplificador-shure-sm7db-preto/p/MLB61986730"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Kit 3 berimbaus de biriba: gunga, médio e viola",
   "meli": "https://meli.la/1bf9cgW",
-  "preco": 685,
-  "precoEm": "2026-12-13",
+  "preco": 723,
+  "precoEm": "2026-12-14",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-12",
       "preco": 685
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 723
     }
   ],
   "nota": 4,
@@ -43,7 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
-    "parcelas": "10x R$ 68,49 sem juros",
+    "parcelas": "10x R$ 72,29 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-berimbau-biriba-original-cabaca-viola-media-gunga-3-un/up/MLBU1720675527"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Datrel BS60E (baixo)",
   "meli": "https://meli.la/2wyWybJ",
-  "preco": 619,
-  "precoEm": "2026-12-13",
+  "preco": 721,
+  "precoEm": "2026-12-14",
   "categoria": "amplificador",
   "historico": [
     {
@@ -76,13 +76,17 @@
     {
       "data": "2026-12-12",
       "preco": 619
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 721
     }
   ],
   "imagemAlt": "Datrel BS60E (baixo)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "pix": true,
+    "parcelas": "12x R$ 69,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-datrel-para-contra-baixo-60w-8-bs60e-preto/p/MLB22243357"
   },

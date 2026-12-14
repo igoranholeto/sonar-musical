@@ -1,8 +1,8 @@
 {
   "nome": "Jackson Dinky Minion JS1X",
   "meli": "https://meli.la/1xH9h7j",
-  "preco": 2177,
-  "precoEm": "2026-12-13",
+  "preco": 2003,
+  "precoEm": "2026-12-14",
   "categoria": "guitarra",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-13",
       "preco": 2177
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 2003
     }
   ],
   "nota": 4.9,
@@ -65,7 +69,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 209,30",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-jackson-js-series-dinky-minion-js1x-amaranth-finger/p/MLB62470092"
   },

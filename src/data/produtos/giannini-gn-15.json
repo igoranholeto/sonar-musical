@@ -1,8 +1,8 @@
 {
   "nome": "Giannini GN-15",
   "meli": "https://meli.la/1zHdTuA",
-  "preco": 790,
-  "precoEm": "2026-12-13",
+  "preco": 727,
+  "precoEm": "2026-12-14",
   "categoria": "violao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 790
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 727
     }
   ],
   "imagem": "/images/produtos/giannini-gn-15.webp",
@@ -23,6 +27,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 790,
     "parcelas": "10x R$ 79 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-giannini-nylon-acustico-estudo-gn-15-preto-gn15/p/MLB27548383"

@@ -1,13 +1,17 @@
 {
   "nome": "Numark Party Mix III",
   "meli": "https://meli.la/1qaNuYw",
-  "preco": 1775,
-  "precoEm": "2026-12-13",
+  "preco": 2095,
+  "precoEm": "2026-12-14",
   "categoria": "controlador",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 1775
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 2095
     }
   ],
   "nota": 5,
@@ -49,7 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 170,68",
+    "parcelas": "12x R$ 201,36",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/numark-party-mix-iii-lancamento-com-nota-fiscal-e-garantia/up/MLBU4604057309"
   },

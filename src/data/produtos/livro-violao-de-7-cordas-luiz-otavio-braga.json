@@ -1,13 +1,17 @@
 {
   "nome": "Livro O Violão de 7 Cordas, de Luiz Otávio Braga",
   "meli": "https://meli.la/2B5shCw",
-  "preco": 140,
-  "precoEm": "2026-12-13",
+  "preco": 133,
+  "precoEm": "2026-12-14",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 140
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 133
     }
   ],
   "nota": 4.9,

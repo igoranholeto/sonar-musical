@@ -1,8 +1,8 @@
 {
   "nome": "Escaleta Yamaha Pianica P-37D (com estojo)",
   "meli": "https://meli.la/2dNAc79",
-  "preco": 1107,
-  "precoEm": "2026-12-13",
+  "preco": 1018,
+  "precoEm": "2026-12-14",
   "categoria": "sopro",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-13",
       "preco": 1107
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 1018
     }
   ],
   "nota": 5,
@@ -57,6 +61,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
+    "pix": true,
+    "cartao": 1107,
     "parcelas": "10x R$ 110,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/escaleta-37-teclas-yamaha-p37d-pianica-em-do-com-case/p/MLB35470630"

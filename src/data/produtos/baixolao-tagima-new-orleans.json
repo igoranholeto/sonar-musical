@@ -1,8 +1,8 @@
 {
   "nome": "Baixolão Tagima New Orleans Gran Reserva (5 cordas)",
   "meli": "https://meli.la/13oTeyz",
-  "preco": 1695,
-  "precoEm": "2026-12-13",
+  "preco": 1559,
+  "precoEm": "2026-12-14",
   "categoria": "baixo",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-13",
       "preco": 1695
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 1559
     }
   ],
   "nota": 4.9,
@@ -73,6 +77,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
+    "pix": true,
+    "cartao": 1695,
     "parcelas": "10x R$ 169,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixolao-eletroacustico-tagima-new-orleans-5-cordas-gran-reserva/p/MLB37730403"

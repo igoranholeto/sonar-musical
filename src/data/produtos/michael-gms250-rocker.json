@@ -1,8 +1,8 @@
 {
   "nome": "Michael Rocker GMS250 (com efeitos)",
   "meli": "https://meli.la/1Aw8gnj",
-  "preco": 951,
-  "precoEm": "2026-12-13",
+  "preco": 875,
+  "precoEm": "2026-12-14",
   "categoria": "guitarra",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-13",
       "preco": 951
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 875
     }
   ],
   "nota": 4.7,
@@ -41,7 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "parcelas": "12x R$ 92,27",
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-strato-cefeito-michael-rocker-gms250-sunburst-black/p/MLB28599032"
   },

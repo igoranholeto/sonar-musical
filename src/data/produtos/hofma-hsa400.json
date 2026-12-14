@@ -1,8 +1,8 @@
 {
   "nome": "Saxofone alto Hofma HSA400",
   "meli": "https://meli.la/1qr7nj9",
-  "preco": 2940,
-  "precoEm": "2026-12-13",
+  "preco": 2911,
+  "precoEm": "2026-12-14",
   "categoria": "sopro",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-13",
       "preco": 2940
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 2911
     }
   ],
   "nota": 4.9,
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 294 sem juros",
+    "parcelas": "10x R$ 291,10 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-hofma-hsa400-em-mi-bemol-com-case-laqueado/p/MLB35283928"
   }

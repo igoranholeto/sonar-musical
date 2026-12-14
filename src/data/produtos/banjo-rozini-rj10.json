@@ -1,8 +1,8 @@
 {
   "nome": "Banjo Rozini RJ10 Profissional (caixa baixa)",
   "meli": "https://meli.la/1FwCtCv",
-  "preco": 2359,
-  "precoEm": "2026-12-13",
+  "preco": 2170,
+  "precoEm": "2026-12-14",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 2359
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 2170
     }
   ],
   "nota": 5,
@@ -61,6 +65,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
+    "pix": true,
+    "cartao": 2359,
     "parcelas": "10x R$ 235,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banjo-profissional-rozini-caixa-baixa-rj10-elnj-brilhante/p/MLB24768445"

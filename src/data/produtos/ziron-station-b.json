@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Ziron Station-B (baixo)",
   "meli": "https://meli.la/117Kmg1",
-  "preco": 760,
-  "precoEm": "2026-12-13",
+  "preco": 699,
+  "precoEm": "2026-12-14",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-13",
       "preco": 760
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 699
     }
   ],
   "nota": 5,
@@ -57,6 +61,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
+    "pix": true,
+    "cartao": 760,
     "parcelas": "10x R$ 76 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-pre-amplif-32-efeitos-para-baixo-station-b-preto-ziron/p/MLB52363884"

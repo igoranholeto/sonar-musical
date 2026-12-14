@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg JBS55 5 cordas",
   "meli": "https://meli.la/2SZ3tUL",
-  "preco": 1575,
-  "precoEm": "2026-12-13",
+  "preco": 1449,
+  "precoEm": "2026-12-14",
   "categoria": "baixo",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-13",
       "preco": 1575
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 1449
     }
   ],
   "nota": 4.8,
@@ -85,6 +89,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "pix": true,
+    "cartao": 1575,
     "parcelas": "10x R$ 157,52 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-strinberg-jbs55na-natural-5-cordas-passivo-eletrico/p/MLB38893749"
