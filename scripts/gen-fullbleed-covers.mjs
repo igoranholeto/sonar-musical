@@ -371,6 +371,8 @@ const MAP = {
   'instrumentos-de-corda': { kicker: 'INSTRUMENTOS · GUIA', l1: 'INSTRUMENTOS', l2: 'DE CORDA', q: 'string instruments', prefer: /string|violin|instrument/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
   'boss-gt-1-e-boa': { kicker: 'PEDAIS · REVIEW', l1: 'BOSS GT-1', l2: 'É BOA?', q: 'guitar pedalboard', prefer: /guitar|pedalboard/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|POG|EH |electro|ehx|big muff|organ|console/i },
   'suporte-para-guitarra': { kicker: 'ACESSÓRIOS · GUIA 2026', l1: 'SUPORTE PARA', l2: 'GUITARRA', q: 'guitars hanging wall', prefer: /guitar|wall|hang/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
+  'como-afinar-baixo': { kicker: 'TUTORIAL', l1: 'COMO AFINAR', l2: 'O BAIXO', q: 'bass guitarist concert', prefer: /bass/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|double bass|contrabass|cello/i },
+  'notas-do-ukulele': { kicker: 'TEORIA', l1: 'NOTAS DO', l2: 'UKULELE', q: 'ukulele', prefer: /ukulele/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|chord chart|spinning|magnesium/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

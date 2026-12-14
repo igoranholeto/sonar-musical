@@ -1,6 +1,6 @@
 {
   "nome": "Fender Frontman 20G",
-  "meli": "https://meli.la/2AoNQzZ",
+  "meli": "https://meli.la/1Wc9zFu",
   "preco": 1197,
   "precoEm": "2026-12-14",
   "categoria": "amplificador",
@@ -32,13 +32,19 @@
     {
       "data": "2026-12-09",
       "preco": 1197
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 1197
     }
   ],
   "imagem": "/images/produtos/fender-frontman-20g.webp",
   "imagemAlt": "Fender Frontman 20G",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-14",
+    "parcelas": "12x R$ 116,20",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-para-guitarra-frontman-20g-120v-bra-fender/p/MLB79420857"
   },
   "ficha": [

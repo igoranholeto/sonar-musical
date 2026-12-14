@@ -3117,4 +3117,17 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/67112413",
   },
+  {
+    descricao: "US Navy 100325-N-0773H-037 Chief Musician Benjamin Grant, music director of the U.S. Navy band ensemble, the Cruisers, plays bass guitar during an evening concert at the historic Patterson Theater in Baltimore, Md (post: como-afinar-baixo)",
+    autor: "U.S. Navy photo by Chief Musician Stephen Hassay",
+    licenca: "Public domain",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/10328741",
+  },
+  {
+    descricao: "Soprano ukulele from China, made of laminated mahogany wood, variant (post: notas-do-ukulele)",
+    autor: "Zapyon",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/128459275",
+  },
 ];

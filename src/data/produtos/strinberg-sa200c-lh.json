@@ -1,20 +1,22 @@
 {
-  "nome": "Strinberg SA200C LH (canhoto)",
-  "meli": "https://meli.la/1sHggwm",
-  "preco": 1050,
-  "precoEm": "2026-12-13",
+  "nome": "Strinberg SD200C LH (canhoto)",
+  "meli": "https://meli.la/2rAZAs9",
+  "preco": 916,
+  "precoEm": "2026-12-14",
   "categoria": "violao",
   "historico": [
     {
-      "data": "2026-11-17",
-      "preco": 1050
+      "data": "2026-12-14",
+      "preco": 916
     }
   ],
-  "imagemAlt": "Strinberg SA200C LH (canhoto)",
+  "imagemAlt": "Violão eletroacústico Strinberg SD200C canhoto, folk com cutaway, natural acetinado",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-14",
-    "catalogo": "https://www.mercadolivre.com.br/violao-canhoto-strinberg-artistico-sa-200-c-eletrico-ns/up/MLBU1712428012"
+    "parcelas": "10x R$ 91,60 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-strinberg-sd200c-canhoto-folk-cutaway-natural/p/MLB18446662"
   },
   "ficha": [
     [
@@ -23,118 +25,46 @@
     ],
     [
       "Linha",
-      "Black"
+      "Black Series"
     ],
     [
       "Modelo",
-      "SA200C"
-    ],
-    [
-      "Cor",
-      "Natural fosco"
-    ],
-    [
-      "Acabamento do corpo",
-      "Fosco"
-    ],
-    [
-      "Forma do corpo",
-      "Mini Jumbo"
-    ],
-    [
-      "Material do tampo",
-      "Abeto"
-    ],
-    [
-      "Materiais do fundo",
-      "Sapele"
-    ],
-    [
-      "Materiais dos laterais",
-      "Sapele"
-    ],
-    [
-      "Tamanho do corpo",
-      "4/4"
-    ],
-    [
-      "Com braço desmontável",
-      "Não"
-    ],
-    [
-      "Materiais do braço",
-      "Nato"
-    ],
-    [
-      "Quantidade de trastes",
-      "20"
-    ],
-    [
-      "Comprimento da escala",
-      "647,7 mm"
+      "SD200C NS LH"
     ],
     [
       "Orientação da mão",
       "Canhoto"
     ],
     [
-      "É ressonador",
-      "Não"
-    ],
-    [
       "Tipo de violão",
-      "Eletroacústica"
+      "Eletroacústico"
     ],
     [
-      "É tamanho mini",
-      "Não"
+      "Forma do corpo",
+      "Folk com cutaway"
     ],
     [
-      "É infantil",
-      "Não"
-    ],
-    [
-      "Conectores de saída",
-      "Jack, XLR"
-    ],
-    [
-      "Tipo de ressonador",
-      "Cone único biscoito"
-    ],
-    [
-      "Com corte",
-      "Sim"
-    ],
-    [
-      "Inclui capa",
-      "Não"
+      "Cor",
+      "Natural acetinado"
     ],
     [
       "Quantidade de cordas",
       "6"
     ],
     [
-      "Marca das cordas",
-      "Strinberg"
-    ],
-    [
       "Material das cordas",
-      "Metal"
+      "Aço"
     ],
     [
-      "Material da ponte",
-      "Louro-indiano"
+      "Controles",
+      "Volume, grave, médio, agudo, presença, filtro de entalhe, fase e afinador"
     ],
     [
-      "Tipos de controle",
-      "Afinador, Pré-amplificador"
-    ],
-    [
-      "Acessórios incluídos",
-      "Bag, Cabo"
+      "Conectores de saída",
+      "Jack P10"
     ]
   ],
-  "nota": 5,
-  "avaliacoes": 1,
+  "nota": 4.9,
+  "avaliacoes": 69,
   "imagem": "/images/produtos/strinberg-sa200c-lh.webp"
 }
