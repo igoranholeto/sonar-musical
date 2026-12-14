@@ -138,7 +138,7 @@ const schema = [
                 {s.escolhas.map((e) => (
                   <tr>
                     <th scope="row">{e.perfil}</th>
-                    <td><a href={`/produto/${e.o.id}/`}>{e.o.nome}</a>{e.o.nota && <span class="lv__nota-ml"> · nota {nota(e.o)} ({e.o.avaliacoes})</span>}</td>
+                    <td><a href={`/produto/${e.o.id}/`} data-bloco="livros-tabela">{e.o.nome}</a>{e.o.nota && <span class="lv__nota-ml"> · nota {nota(e.o)} ({e.o.avaliacoes})</span>}</td>
                     <td class="lv__preco">{reais(e.o.preco)}</td>
                     <td>{e.motivo}</td>
                   </tr>

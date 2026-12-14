@@ -106,7 +106,7 @@ const schema = [
           <p class="ci__nota">Nota {nota(principal.nota)} <span>em {principal.avaliacoes.toLocaleString('pt-BR')} avaliações · {principal.nivel}</span></p>
           <div class="ci__compra">
             <span class="ci__preco">até {reais(principal.preco)}</span>
-            <a class="ci__btn" href={comSrc(principal)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={principal.nome} data-bloco={`cursos-${c.slug}-topo`}>Ver o {tipoNome(principal)} na Hotmart</a>
+            <a class="ci__btn" href={comSrc(principal)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={principal.tipo} data-produto={principal.nome} data-bloco={`cursos-${c.slug}-topo`}>Ver o {tipoNome(principal)} na Hotmart</a>
           </div>
         </div>
       </article>
@@ -135,7 +135,7 @@ const schema = [
                   <li class="trilha__item">
                     <img src={`/images/cursos/${curso.id}.webp`} alt="" width="96" height="96" loading="lazy" decoding="async" />
                     <span class="trilha__tipo">{curso.tipo === 'curso' ? 'Curso' : 'E-book'}</span>
-                    <a href={comSrc(curso)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={curso.nome} data-bloco={`cursos-${c.slug}-trilha`}>{curso.nome}</a>
+                    <a href={comSrc(curso)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={curso.tipo} data-produto={curso.nome} data-bloco={`cursos-${c.slug}-trilha`}>{curso.nome}</a>
                     <span class="trilha__meta">nota {nota(curso.nota)} · até {reais(curso.preco)}</span>
                   </li>
                 )}
@@ -143,7 +143,7 @@ const schema = [
                   <li class="trilha__item">
                     {l.imagem ? <img src={l.imagem} alt="" width="96" height="96" loading="lazy" decoding="async" class="trilha__livro" /> : <span class="trilha__vazio" />}
                     <span class="trilha__tipo">Livro</span>
-                    <a href={`/produto/${l.id}/`}>{l.nome}</a>
+                    <a href={`/produto/${l.id}/`} data-bloco={`cursos-${c.slug}-trilha`}>{l.nome}</a>
                     <span class="trilha__meta">{l.status === 'ativo' ? `a partir de ${reais(l.preco)}` : 'ver onde comprar'}</span>
                   </li>
                 )}
@@ -172,7 +172,7 @@ const schema = [
               {itens.map((p) => (
                 <tr id={p.id === principal.id ? undefined : p.id}>
                   <th scope="row">
-                    <a href={comSrc(p)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={p.nome} data-bloco={`cursos-${c.slug}-tabela`}>{p.nome}</a>
+                    <a href={comSrc(p)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={`cursos-${c.slug}-tabela`}>{p.nome}</a>
                     <span>{tipoNome(p)} de {p.produtor}</span>
                   </th>
                   <td>{p.nivel}</td>
@@ -211,7 +211,7 @@ const schema = [
         <ul class="ci__livros">
           {livros.map((l) => (
             <li>
-              <a href={`/produto/${l.id}/`}>
+              <a href={`/produto/${l.id}/`} data-bloco={`cursos-${c.slug}-livros`}>
                 <span class="ci__capa">{l.imagem && <img src={l.imagem} alt={l.imagemAlt} width="256" height="256" loading="lazy" decoding="async" />}</span>
                 <span class="ci__livro-nome">{l.nome}</span>
                 <span class="ci__livro-preco">{l.status === 'ativo' ? `a partir de ${reais(l.preco)}` : 'ver onde comprar'}</span>

@@ -379,6 +379,40 @@ const websiteSchema = {
         else { gtag('get', 'G-WZDXX7MLBD', 'client_id', enviar); setTimeout(enviar, 3000); }
       }, true);
 
+      // Clique em curso, e-book ou livro: evento infoproduto_click, separado do
+      // affiliate_click para o relatório da vertical de aprendizado. tipo = curso |
+      // ebook | livro; etapa = loja (link de afiliado: Hotmart, ML ou Amazon) ou
+      // ficha (link interno para a ficha /produto/livro-*/, vindo das vitrines).
+      document.addEventListener('click', function (e) {
+        var a = e.target instanceof Element ? e.target.closest('a[href]') : null;
+        if (!(a instanceof HTMLAnchorElement)) return;
+        var url: URL;
+        try { url = new URL(a.href); } catch (_) { return; }
+        var caminho = location.pathname;
+        var tipo = '';
+        var etapa = 'loja';
+        if (url.hostname === 'go.hotmart.com') {
+          tipo = a.dataset.tipo || 'curso';
+        } else if (url.hostname === location.hostname && /^\/produto\/livro-/.test(url.pathname)) {
+          tipo = 'livro';
+          etapa = 'ficha';
+        } else if (a.matches(AFILIADO) && (/^\/produto\/livro-/.test(caminho) || /^\/livros\//.test(caminho) || a.dataset.tipo === 'livro')) {
+          tipo = 'livro';
+        }
+        if (!tipo) return;
+        var params: Record<string, unknown> = {
+          tipo: tipo,
+          etapa: etapa,
+          produto: a.dataset.produto || (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+          bloco: a.dataset.bloco || 'texto',
+          link_url: a.href,
+          transport_type: 'beacon',
+        };
+        var valor = parseFloat(a.dataset.valor || '');
+        if (valor > 0) { params.value = valor; params.currency = 'BRL'; }
+        gtag('event', 'infoproduto_click', params);
+      }, true);
+
       // Formulários do Netlify: inscrição no alerta de preço (sign_up) e contato
       // (generate_lead). Enviado por beacon porque a página troca logo em seguida.
       document.addEventListener('submit', function (e) {
