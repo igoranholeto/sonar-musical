@@ -1,7 +1,7 @@
 {
   "nome": "Teyun Q-24",
   "meli": "https://meli.la/2BoHBDr",
-  "preco": 480,
+  "preco": 288,
   "precoEm": "2026-12-14",
   "categoria": "interface",
   "historico": [
@@ -36,13 +36,17 @@
     {
       "data": "2026-12-13",
       "preco": 480
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 288
     }
   ],
   "imagemAlt": "Teyun Q-24",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "12x R$ 46,42",
+    "parcelas": "12x R$ 28,17",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-usb-teyun-q-24-24bit-192khz-2-canais-preto/p/MLB49181541"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Malibu 23SE Concert Elétrico",
   "meli": "https://meli.la/1T2D8tF",
-  "preco": 369,
+  "preco": 367,
   "precoEm": "2026-12-14",
   "categoria": "ukulele",
   "historico": [
@@ -52,13 +52,17 @@
     {
       "data": "2026-12-13",
       "preco": 369
+    },
+    {
+      "data": "2026-12-14",
+      "preco": 367
     }
   ],
   "imagemAlt": "Malibu 23SE Concert Elétrico",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "12x R$ 36,09",
+    "parcelas": "12x R$ 35,89",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-eletroacustico-concert-malibu-23se-natural-fosco/p/MLB52162396"
   },
