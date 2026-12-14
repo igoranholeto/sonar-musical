@@ -300,12 +300,12 @@ export const CURSOS_INSTRUMENTOS: CursoInstrumento[] = [
     de: 'de produção musical',
     titulo: 'Curso de Produção Musical Online: FL Studio e Home Studio',
     h1: 'Curso de produção musical online',
-    descricao: 'Curso de FL Studio bem avaliado na Hotmart, teoria para produtores, livros e guias de home studio para começar a produzir música em casa.',
+    descricao: 'Cursos de FL Studio e de gravação em home studio bem avaliados na Hotmart, teoria para produtores, livros e guias para começar a produzir música em casa.',
     intro: 'Produzir música em casa nunca foi tão barato: um computador, uma DAW e fones já bastam para começar. O que falta para a maioria é método: as DAWs têm centenas de funções e é fácil se perder em plugins. Os cursos abaixo cobrem a DAW e a teoria que o produtor autodidata costuma pular.',
     trilha: [
       { nivel: 'Do zero', texto: 'A DAW: interface, padrões, piano roll e a primeira batida. Termine uma música curta antes de comprar qualquer plugin.', curso: 'fl-studio-absoluto', livro: 'livro-teoria-musical-para-leigos', ferramenta: { href: '/blog/como-gravar-guitarra-no-computador/', nome: 'Guia de gravação no computador' } },
       { nivel: 'Já produzo', texto: 'Notas, escalas e acordes para compor melodias e harmonias que funcionam, sem depender de preset.', curso: 'dominando-as-notas-musicais', livro: 'livro-harmonia-funcional-carlos-almada', ferramenta: escalas },
-      { nivel: 'Quero ir além', texto: 'Mixagem, arranjo e referência. Monitorar em fone ou monitor de referência confiável muda a mixagem.', curso: 'fl-studio-absoluto', livro: 'livro-o-som-e-o-sentido-wisnik', ferramenta: acordes },
+      { nivel: 'Quero gravar', texto: 'Gravar voz e instrumento em casa, editar, mixar, masterizar e subir a música para o streaming. Monitorar em fone ou monitor de referência confiável muda a mixagem.', curso: 'grave-voce-mesmo-sua-musica', livro: 'livro-o-som-e-o-sentido-wisnik', ferramenta: metronomo },
     ],
     escolher: [
       { titulo: 'A DAW que você usa', texto: 'Curso de FL Studio ensina FL Studio. Os conceitos passam para outras DAWs, os atalhos não.' },

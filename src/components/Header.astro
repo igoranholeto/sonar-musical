@@ -1,6 +1,7 @@
 ---
 import { slugifyCategory } from '../utils/slug';
 import { NOME_VITRINE, emBlackFriday, menuPresentes } from '../utils/temporada';
+import { CURSOS_INSTRUMENTOS } from '../data/cursos-instrumentos';
 
 const navLinks = [
   { href: '/', label: 'Início' },
@@ -23,8 +24,9 @@ const ferramentas = [
 ];
 
 // Aprender: cursos e e-books (Hotmart), livros (ML) e o jogo de teoria.
-const aprender = [
-  { href: '/cursos/', label: 'Cursos de Música Online' },
+// Cursos tem um submenu com as páginas por instrumento.
+const aprender: { href: string; label: string; filhos?: { href: string; label: string }[] }[] = [
+  { href: '/cursos/', label: 'Cursos de Música Online', filhos: CURSOS_INSTRUMENTOS.map((c) => ({ href: `/cursos/${c.slug}/`, label: c.nome })) },
   { href: '/ebooks/', label: 'E-books de Música' },
   { href: '/livros/', label: 'Livros de Música' },
   { href: '/aprender/', label: 'Jogo: Rock Star Quest' },
@@ -204,18 +206,34 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
 
         <div
           id="aprender-dropdown"
-          class="hidden absolute left-0 top-full mt-1 w-56 rounded-xl border border-border bg-card shadow-lg py-2 z-50"
+          class="hidden absolute left-0 top-full mt-1 w-60 max-h-[80vh] overflow-y-auto rounded-xl border border-border bg-card shadow-lg py-2 z-50"
           role="menu"
         >
-          {aprender.map(({ href, label }) => (
-            <a
-              href={href}
-              role="menuitem"
-              aria-current={currentPath.startsWith(href) ? 'page' : undefined}
-              class="block px-4 py-2 text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-            >
-              {label}
-            </a>
+          {aprender.map(({ href, label, filhos }) => (
+            <>
+              <a
+                href={href}
+                role="menuitem"
+                aria-current={(filhos ? currentPath === href : currentPath.startsWith(href)) ? 'page' : undefined}
+                class="block px-4 py-2 text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
+              >
+                {label}
+              </a>
+              {filhos && (
+                <div class="ml-4 mb-1 border-l border-border" role="group" aria-label={`${label} por instrumento`}>
+                  {filhos.map((f) => (
+                    <a
+                      href={f.href}
+                      role="menuitem"
+                      aria-current={currentPath.startsWith(f.href) ? 'page' : undefined}
+                      class="block pl-3 pr-4 py-1.5 text-[13px] text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
+                    >
+                      {f.label}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </>
           ))}
         </div>
       </li>
@@ -494,15 +512,30 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
           </button>
         </div>
         <ul id="mobile-aprender-submenu" class="hidden mt-1 ml-3 flex flex-col gap-0.5 border-l border-border pl-3" role="list">
-          {aprender.map(({ href, label }) => (
+          {aprender.map(({ href, label, filhos }) => (
             <li>
               <a
                 href={href}
-                aria-current={currentPath.startsWith(href) ? 'page' : undefined}
+                aria-current={(filhos ? currentPath === href : currentPath.startsWith(href)) ? 'page' : undefined}
                 class="block px-3 py-1.5 rounded-lg text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
               >
                 {label}
               </a>
+              {filhos && (
+                <ul class="ml-3 flex flex-col gap-0.5 border-l border-border pl-2" role="list" aria-label={`${label} por instrumento`}>
+                  {filhos.map((f) => (
+                    <li>
+                      <a
+                        href={f.href}
+                        aria-current={currentPath.startsWith(f.href) ? 'page' : undefined}
+                        class="block px-3 py-1 rounded-lg text-[13px] text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
+                      >
+                        {f.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </li>
           ))}
         </ul>

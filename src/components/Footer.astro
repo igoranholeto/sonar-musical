@@ -1,28 +1,58 @@
 ---
 import { slugifyCategory } from '../utils/slug';
 import { emBlackFriday, proximaBlackFriday } from '../utils/temporada';
+import { CURSOS_INSTRUMENTOS } from '../data/cursos-instrumentos';
 
-const categories = ['Guitarras', 'Amplificadores', 'Pedais', 'Acessórios', 'Guias de Compra', 'Dicas para Iniciantes'];
+const categories = ['Guitarras', 'Violões', 'Amplificadores', 'Pedais', 'Acessórios', 'Guias de Compra', 'Dicas para Iniciantes'];
 
-const links = [
-  { href: '/black-friday/', label: emBlackFriday ? `Black Friday ${proximaBlackFriday.ano}` : 'Ofertas de hoje' },
-  { href: '/presentes/', label: 'Presentes para Músicos' },
-  { href: '/livros/', label: 'Livros de Música' },
-  { href: '/cursos/', label: 'Cursos de Música Online' },
-  { href: '/ebooks/', label: 'E-books de Música' },
-  { href: '/blog/', label: 'Todas as Análises' },
-  { href: '/ferramentas/', label: 'Ferramentas Grátis' },
-  { href: '/afinador/', label: 'Afinador Online' },
-  { href: '/metronomo/', label: 'Metrônomo Online' },
-  { href: '/acordes/', label: 'Dicionário de Acordes' },
-  { href: '/gerador-de-escalas/', label: 'Gerador de Escalas' },
-  { href: '/about/', label: 'Sobre Nós' },
-  { href: '/como-avaliamos/', label: 'Como Avaliamos' },
-  { href: '/contact/', label: 'Contato' },
-  { href: '/creditos/', label: 'Créditos de Imagem' },
-  { href: '/privacidade/', label: 'Política de Privacidade' },
-  { href: '/rss.xml', label: 'Feed RSS' },
-  { href: '/llms.txt', label: 'llms.txt' },
+// Links do rodapé agrupados por assunto.
+const grupos: { titulo: string; links: { href: string; label: string; sub?: boolean }[] }[] = [
+  {
+    titulo: 'Guias e ofertas',
+    links: [
+      { href: '/blog/', label: 'Todas as análises' },
+      ...categories.map((c) => ({ href: `/categoria/${slugifyCategory(c)}/`, label: c, sub: true })),
+      { href: '/black-friday/', label: emBlackFriday ? `Black Friday ${proximaBlackFriday.ano}` : 'Ofertas de hoje' },
+      { href: '/presentes/', label: 'Presentes para músicos' },
+      { href: '/bandas/', label: 'Bandas e artistas' },
+    ],
+  },
+  {
+    titulo: 'Aprender música',
+    links: [
+      { href: '/cursos/', label: 'Cursos de música online' },
+      ...CURSOS_INSTRUMENTOS.map((c) => ({ href: `/cursos/${c.slug}/`, label: c.nome, sub: true })),
+      { href: '/ebooks/', label: 'E-books de música' },
+      { href: '/livros/', label: 'Livros de música' },
+      { href: '/aprender/', label: 'Jogo: Rock Star Quest' },
+    ],
+  },
+  {
+    titulo: 'Ferramentas grátis',
+    links: [
+      { href: '/ferramentas/', label: 'Todas as ferramentas' },
+      { href: '/afinador/', label: 'Afinador online' },
+      { href: '/metronomo/', label: 'Metrônomo online' },
+      { href: '/acordes/', label: 'Dicionário de acordes' },
+      { href: '/gerador-de-escalas/', label: 'Gerador de escalas' },
+      { href: '/tablaturas/', label: 'Tablaturas' },
+      { href: '/qual-guitarra/', label: 'Qual guitarra é pra você?' },
+      { href: '/calculadora-de-fonte-para-pedais/', label: 'Calculadora de fonte para pedais' },
+      { href: '/upgrade-de-guitarra/', label: 'Upgrade de guitarra' },
+    ],
+  },
+  {
+    titulo: 'Sobre o Sonar',
+    links: [
+      { href: '/about/', label: 'Sobre nós' },
+      { href: '/como-avaliamos/', label: 'Como avaliamos' },
+      { href: '/contact/', label: 'Contato' },
+      { href: '/creditos/', label: 'Créditos de imagem' },
+      { href: '/privacidade/', label: 'Política de privacidade' },
+      { href: '/rss.xml', label: 'Feed RSS' },
+      { href: '/llms.txt', label: 'llms.txt' },
+    ],
+  },
 ];
 
 const year = new Date().getFullYear();
@@ -31,7 +61,7 @@ import { AVISO_AMAZON } from '../utils/amazon';
 
 <footer class="border-t border-border mt-auto cv-auto">
   <div class="max-w-6xl mx-auto px-4 py-16">
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 mb-12">
       <!-- Coluna da marca -->
       <div class="sm:col-span-2 lg:col-span-2">
         <a href="/" class="inline-flex items-center gap-2 font-bold text-xl mb-4">
@@ -104,36 +134,20 @@ import { AVISO_AMAZON } from '../utils/amazon';
         </div>
       </div>
 
-      <!-- Links rápidos -->
-      <div>
-        <h3 class="text-xs font-semibold uppercase tracking-wider text-muted mb-4">Links Rápidos</h3>
-        <ul class="space-y-2.5">
-          {links.map(({ href, label }) => (
-            <li>
-              <a href={href} class="text-sm text-muted hover:text-foreground transition-colors">
-                {label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <!-- Categorias -->
-      <div>
-        <h3 class="text-xs font-semibold uppercase tracking-wider text-muted mb-4">Categorias</h3>
-        <ul class="space-y-2.5">
-          {categories.map((cat) => (
-            <li>
-              <a
-                href={`/categoria/${slugifyCategory(cat)}/`}
-                class="text-sm text-muted hover:text-foreground transition-colors"
-              >
-                {cat}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
+      {grupos.map((g) => (
+        <nav aria-label={g.titulo} class="lg:col-span-1">
+          <h3 class="text-sm font-bold text-foreground mb-4">{g.titulo}</h3>
+          <ul class="space-y-2">
+            {g.links.map(({ href, label, sub }) => (
+              <li class={sub ? 'pl-3' : undefined}>
+                <a href={href} class={`${sub ? 'text-[13px]' : 'text-sm'} text-muted hover:text-foreground transition-colors`}>
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))}
     </div>
 
     <p class="text-xs text-muted mb-6 leading-relaxed">Os botões de compra são links de afiliado do Mercado Livre e da Amazon: se você comprar por eles, o Sonar recebe uma comissão, sem custo extra. {AVISO_AMAZON}</p>

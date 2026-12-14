@@ -223,6 +223,22 @@ export const INFOPRODUTOS: Infoproduto[] = [
     desde: 2015,
     canais: { site: 'https://www.sombinario.com/', youtube: 'https://www.youtube.com/@JorgeSomBinario', inscritos: '40 mil', instagram: 'https://www.instagram.com/jorgebinario' },
   },
+  {
+    id: 'grave-voce-mesmo-sua-musica',
+    hotmartId: 1617622,
+    tipo: 'curso',
+    nome: 'Grave Você Mesmo a Sua Música 2.0',
+    produtor: 'Romullo Carvalho',
+    tema: 'Produção musical',
+    nivel: 'Iniciante',
+    link: 'https://go.hotmart.com/R108849702F',
+    preco: 99.9,
+    nota: 4.9,
+    avaliacoes: 38,
+    resumo: 'Curso para músico, cantor ou compositor gravar a própria música em casa: escolha de equipamento barato, configuração, gravação, edição, mixagem, masterização e envio para as plataformas de streaming.',
+    destaques: ['Home studio com pouco equipamento', 'Da gravação à masterização', 'Distribuição no streaming'],
+    desde: 2020,
+  },
   // ------------------------------------------------------------------ e-books
   {
     id: 'ebook-350-cifras-cavaquinho-victor-cazzoli',
