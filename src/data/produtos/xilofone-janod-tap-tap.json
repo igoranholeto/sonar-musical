@@ -1,7 +1,7 @@
 {
   "nome": "Xilofone Janod Tap Tap de madeira (com 3 bolinhas)",
   "meli": "https://meli.la/2amfk8N",
-  "preco": 143,
+  "preco": 138,
   "precoEm": "2026-12-15",
   "categoria": "percussao",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-14",
       "preco": 143
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 138
     }
   ],
   "nota": 5,
@@ -63,11 +67,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "antes": 155,
+    "antes": 150,
     "off": 8,
     "pix": true,
-    "cartao": 155,
-    "parcelas": "5x R$ 31,07 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/xilofone-musical-infantil-de-madeira-janod-com-3-bolinhas-para-bebe/p/MLB28196358"
   }

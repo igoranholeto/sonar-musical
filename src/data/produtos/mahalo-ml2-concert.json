@@ -1,21 +1,24 @@
 {
   "nome": "Mahalo ML2 Concert (série Island)",
   "meli": "https://meli.la/2ehseYc",
-  "preco": 325,
+  "preco": 326,
   "precoEm": "2026-12-15",
   "categoria": "ukulele",
   "historico": [
     {
       "data": "2026-12-15",
-      "preco": 325
+      "preco": 326
     }
   ],
   "imagemAlt": "Ukulele concert Mahalo ML2 da série Island, de acabamento fosco",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-15",
+    "antes": 400,
+    "off": 18,
+    "parcelas": "12x R$ 31,89",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB29333267"
+    "catalogo": "https://www.mercadolivre.com.br/ukulele-mahalo-ml2-concert-com-multipla-cores-fosco-capa-cor-verde/p/MLB29333267"
   },
   "ficha": [
     [

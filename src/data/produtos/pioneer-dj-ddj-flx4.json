@@ -1,7 +1,7 @@
 {
   "nome": "Pioneer DJ DDJ-FLX4",
   "meli": "https://meli.la/1BXLgUy",
-  "preco": 3348,
+  "preco": 3239,
   "precoEm": "2026-12-15",
   "categoria": "controlador",
   "historico": [
@@ -95,14 +95,16 @@
     },
     {
       "data": "2026-12-15",
-      "preco": 3348
+      "preco": 3239
     }
   ],
   "imagemAlt": "Pioneer DJ DDJ-FLX4",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 321,80",
+    "antes": 3599,
+    "off": 10,
+    "parcelas": "12x R$ 311,33",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controlador-pioneer-dj-ddj-flx4-preto/p/MLB22023879"
   },

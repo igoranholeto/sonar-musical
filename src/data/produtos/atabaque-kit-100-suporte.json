@@ -1,7 +1,7 @@
 {
   "nome": "Kit atabaque ATQ90 de 90 cm com suporte",
   "meli": "https://meli.la/2VQoSNT",
-  "preco": 986.9,
+  "preco": 1025,
   "precoEm": "2026-12-15",
   "categoria": "percussao",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-12",
       "preco": 986.9
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 1025
     }
   ],
   "ficha": [
@@ -55,7 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "parcelas": "12x R$ 95,80",
+    "parcelas": "12x R$ 99,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-atabaque-90-cm-presilha-atq90-couro-animal-suporte/up/MLBU1999868161"
   },

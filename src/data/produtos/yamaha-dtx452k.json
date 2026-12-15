@@ -1,7 +1,7 @@
 {
   "nome": "Bateria eletrônica Yamaha DTX452K",
   "meli": "https://meli.la/1znkAAE",
-  "preco": 5698,
+  "preco": 5998,
   "precoEm": "2026-12-15",
   "categoria": "bateria",
   "historico": [
@@ -27,7 +27,7 @@
     },
     {
       "data": "2026-12-15",
-      "preco": 5698
+      "preco": 5998
     }
   ],
   "nota": 4.9,
@@ -103,9 +103,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 5998,
-    "off": 5,
-    "pix": true,
+    "parcelas": "12x R$ 576,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-yamaha-dtx452k-serie-dtx402-preto/p/MLB28246085"
   }

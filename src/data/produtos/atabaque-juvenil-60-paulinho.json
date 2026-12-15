@@ -1,7 +1,7 @@
 {
   "nome": "Atabaque Salles 60 cm de cedrinho (tarraxas, com suporte)",
   "meli": "https://meli.la/11KgroX",
-  "preco": 630,
+  "preco": 600,
   "precoEm": "2026-12-15",
   "categoria": "percussao",
   "historico": [
@@ -16,13 +16,17 @@
     {
       "data": "2026-12-13",
       "preco": 630
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 600
     }
   ],
   "imagemAlt": "Atabaque Salles de 60 cm em madeira com suporte",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-13",
-    "parcelas": "12x R$ 60,92",
+    "parcelas": "12x R$ 58,02",
     "freteGratis": false,
     "catalogo": "https://www.mercadolivre.com.br/atabaque-60-cm-com-suporte-afinacao-tarraxa-salles-marrom/up/MLBU5113808996"
   },
