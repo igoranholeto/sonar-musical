@@ -1,11 +1,54 @@
 ---
+// Página Sobre. A ideia: mostrar o método com um produto de verdade do catálogo, em vez de
+// prometer "análises honestas". O bloco "Como avaliamos" monta, no build, a ficha, a nota
+// dos compradores e o histórico de preço de três produtos reais; a pessoa troca de produto
+// pelos botões (rádio + :has, sem script). Os números do site também saem do build.
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Newsletter from '../components/Newsletter.astro';
-import AuthorAvatar from '../components/AuthorAvatar.astro';
 import { authors } from '../data/authors';
 import { ORG_ID } from '../utils/schema';
+import { isPublished } from '../utils/posts';
+import { carregarOfertas, linhasDaFicha, fmtDataAno, reais, type Oferta } from '../utils/ofertas';
+import '../styles/paginas.css';
 
 const igor = authors['igor-anholeto'];
+
+const [ofertas, posts, bandas] = await Promise.all([
+  carregarOfertas(),
+  getCollection('blog', isPublished),
+  getCollection('bandas'),
+]);
+const ativos = [...ofertas.values()].filter((o) => o.status === 'ativo').length;
+const albuns = bandas.reduce((n, b) => n + b.data.albuns.length, 0);
+const fmtN = (n: number) => n.toLocaleString('pt-BR');
+
+// Três produtos com ficha longa, muitas avaliações e meses de histórico.
+const EXEMPLOS = ['casio-ct-s300', 'behringer-um2', 'giannini-n14-natural'];
+const exemplos = EXEMPLOS.map((id) => ofertas.get(id)).filter((o): o is Oferta => !!o && o.status === 'ativo');
+
+const W = 520;
+const H = 200;
+const P = { t: 16, r: 12, b: 16, l: 12 };
+function grafico(o: Oferta) {
+  const pts = o.historico.map((h) => ({ t: h.data.valueOf(), p: h.preco }));
+  if (o.precoEm.valueOf() > pts.at(-1)!.t) pts.push({ t: o.precoEm.valueOf(), p: o.preco });
+  const t0 = pts[0].t;
+  const t1 = pts.at(-1)!.t;
+  const pMax = Math.max(...pts.map((x) => x.p));
+  const pMin = Math.min(...pts.map((x) => x.p));
+  const folga = (pMax - pMin) * 0.15 || pMax * 0.05;
+  const X = (t: number) => P.l + ((t - t0) / Math.max(t1 - t0, 1)) * (W - P.l - P.r);
+  const Y = (p: number) => P.t + (1 - (p - (pMin - folga)) / (pMax + folga - (pMin - folga))) * (H - P.t - P.b);
+  let d = `M${X(t0).toFixed(1)} ${Y(pts[0].p).toFixed(1)}`;
+  for (let i = 1; i < pts.length; i++) d += ` H${X(pts[i].t).toFixed(1)} V${Y(pts[i].p).toFixed(1)}`;
+  return {
+    d,
+    area: `${d} V${H - P.b} H${X(t0).toFixed(1)} Z`,
+    fim: { x: X(t1), y: Y(pts.at(-1)!.p) },
+    desde: new Date(t0),
+    mudancas: pts.length - 1,
+  };
+}
 
 const aboutSchema = {
   '@context': 'https://schema.org',
@@ -13,110 +56,385 @@ const aboutSchema = {
   name: 'Sobre o Sonar Musical',
   url: 'https://sonarmusical.com.br/about',
   inLanguage: 'pt-BR',
-  description: 'O Sonar Musical é um blog de equipamentos musicais que publica análises honestas e guias de compra para guitarristas.',
+  description:
+    'O Sonar Musical publica guias de compra de instrumentos musicais que comparam modelos com o preço do dia no Mercado Livre.',
   publisher: { '@id': ORG_ID },
 };
 ---
 
 <BaseLayout
-  title="Sobre o Sonar Musical: Quem Analisa os Equipamentos"
-  description="O Sonar Musical é seu guia de confiança em equipamentos musicais: análises honestas e guias de compra para guitarristas de todos os níveis."
+  title="Sobre o Sonar Musical: Quem Escreve e Como Avaliamos"
+  description="Guias de compra de instrumentos escritos por quem toca, com ficha técnica, nota dos compradores e o preço do dia no Mercado Livre. Veja quem escreve e como avaliamos."
   schema={aboutSchema}
 >
-  <div class="max-w-3xl mx-auto px-4 py-16">
-    <!-- Cabeçalho -->
-    <div class="mb-16 text-center">
-      <div class="inline-flex items-center justify-center w-16 h-16 bg-brand/10 rounded-2xl mb-6" aria-hidden="true">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#e63946" stroke-width="2" stroke-linecap="round">
-          <path d="M9 18V5l12-2v13" />
-          <circle cx="6" cy="18" r="3" />
-          <circle cx="18" cy="16" r="3" />
-        </svg>
+  <div class="pg sb">
+    <!-- Topo: o que é o site, à esquerda; os números dele, à direita. -->
+    <section class="sb-topo" aria-labelledby="sb-titulo">
+      <div class="sb-topo__texto">
+        <h1 id="sb-titulo" class="pg-titulo pg-sobe">Sobre o Sonar Musical</h1>
+        <p class="pg-lead pg-sobe" style="--d:1">
+          Um site de guias de compra de instrumentos musicais, escrito por quem toca. Cada guia compara modelos com o
+          preço do dia no Mercado Livre e diz para quem serve cada um.
+        </p>
       </div>
-      <h1 class="text-4xl font-black mb-4">Sobre o Sonar Musical</h1>
-      <p class="text-muted text-lg leading-relaxed max-w-xl mx-auto">
-        Seu guia de confiança para guitarras, amplificadores, pedais e tudo mais.
-      </p>
-    </div>
-
-    <!-- Missão -->
-    <section class="mb-12 p-8 bg-elevated border border-border rounded-2xl">
-      <h2 class="text-xl font-bold mb-4 text-brand">Nossa Missão</h2>
-      <p class="text-foreground/80 leading-relaxed">
-        Comprar equipamento musical pela internet é difícil. Você está cercado de textos de marketing, especificações infladas e análises escritas por quem passou 20 minutos com o produto. Criamos o Sonar Musical para cortar esse ruído.
-      </p>
-      <p class="text-foreground/80 leading-relaxed mt-4">
-        Cada análise é escrita por quem toca, a partir da ficha do fabricante, das avaliações de quem comprou e do preço do dia. Entregamos um veredicto honesto, incluindo o que não funciona e para quem o produto não é indicado. Quando um texto vier de teste em mãos, isso estará escrito nele. Veja <a href="/como-avaliamos/" class="text-brand underline underline-offset-2">como avaliamos</a>.
-      </p>
+      <div class="pg-acoes sb-topo__acoes pg-sobe" style="--d:2">
+        <a class="pg-botao" href="/blog/">Ler os guias</a>
+        <a class="pg-link" href="#como-avaliamos">Como avaliamos</a>
+      </div>
+      <dl class="sb-numeros pg-sobe" style="--d:3" aria-label="O site em números">
+        <div><dt>produtos acompanhados</dt><dd>{fmtN(ativos)}</dd></div>
+        <div><dt>guias e análises</dt><dd>{fmtN(posts.length)}</dd></div>
+        <div><dt>conferências de preço por dia</dt><dd>3</dd></div>
+        <div><dt>bandas e {albuns} álbuns</dt><dd>{bandas.length}</dd></div>
+      </dl>
     </section>
 
-    <!-- Autor -->
-    <section class="mb-12">
-      <h2 class="text-xl font-bold mb-6">Quem Escreve Aqui</h2>
-      <a
-        href={`/autor/${igor.slug}/`}
-        class="flex flex-col sm:flex-row items-start sm:items-center gap-5 p-6 bg-card border border-border rounded-2xl hover:border-brand/40 transition-colors"
-      >
-        <AuthorAvatar photo={igor.photo} alt={igor.name} size={80} />
-        <div>
-          <h3 class="font-bold text-lg">{igor.name}</h3>
-          <p class="text-brand text-sm font-semibold mb-2">{igor.role}</p>
-          <p class="text-sm text-muted leading-relaxed">{igor.shortBio}</p>
+    <!-- Quem escreve: o retrato como capitular do texto. -->
+    <section class="sb-autor pg-revela" aria-labelledby="sb-autor-titulo">
+      <h2 id="sb-autor-titulo" class="pg-h2">Quem escreve</h2>
+      <div class="sb-autor__texto pg-texto">
+        <img class="sb-autor__foto" src={igor.photo} alt={`Retrato de ${igor.name}`} width="400" height="400" loading="lazy" decoding="async" />
+        <p class="sb-autor__nome">{igor.name}</p>
+        <p>{igor.bio}</p>
+        <p>
+          O site existe desde junho de 2026. Os guias partem da ficha do fabricante, das avaliações de quem comprou e do
+          preço do dia; quando um texto vier de teste em mãos, isso estará escrito nele.
+        </p>
+        <p class="sb-autor__links">
+          <a href={`/autor/${igor.slug}/`}>Textos do Igor</a>
+          <a href={igor.sameAs[0]} rel="me noopener noreferrer" target="_blank">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Como avaliamos: um produto real, em três pedaços na diagonal. -->
+    {exemplos.length > 0 && (
+      <section id="como-avaliamos" class="sb-metodo" aria-labelledby="sb-metodo-titulo">
+        <div class="sb-metodo__topo pg-revela">
+          <h2 id="sb-metodo-titulo" class="pg-h2">Como avaliamos</h2>
+          <p class="pg-texto">
+            Três coisas entram em cada recomendação: o que a ficha garante, o que dizem os compradores e quanto o
+            produto custa hoje, comparado ao que já custou. Veja com um produto do catálogo.
+          </p>
         </div>
-      </a>
-    </section>
 
-    <!-- O que cobrimos -->
-    <section class="mb-12">
-      <h2 class="text-xl font-bold mb-6">O que Abordamos</h2>
-      <div class="grid sm:grid-cols-2 gap-4">
-        {[
-          { icon: '🎸', title: 'Guitarras', desc: 'Elétricas e violões em todas as faixas de preço.' },
-          { icon: '🔊', title: 'Amplificadores', desc: 'Amps valvulados, transistorizados e de modelagem para treino e shows.' },
-          { icon: '⚡', title: 'Pedais e Efeitos', desc: 'Overdrive, delay, reverb, modulação e guias completos de pedalboard.' },
-          { icon: '📋', title: 'Guias de Compra', desc: 'Recomendações por estilo, orçamento e nível de experiência.' },
-          { icon: '🎵', title: 'Acessórios', desc: 'Cordas, palhetas, afinadores, straps e os detalhes que fazem diferença.' },
-          { icon: '🎓', title: 'Dicas para Iniciantes', desc: 'Conselhos práticos para quem está começando a jornada musical.' },
-        ].map(({ icon, title, desc }) => (
-          <div class="flex gap-4 p-5 bg-card border border-border rounded-xl">
-            <span class="text-2xl" aria-hidden="true">{icon}</span>
-            <div>
-              <h3 class="font-semibold mb-1">{title}</h3>
-              <p class="text-sm text-muted">{desc}</p>
-            </div>
-          </div>
-        ))}
+        <div class="sb-metodo__palco">
+          <fieldset class="sb-escolha">
+            <legend class="sr-only">Escolha um produto de exemplo</legend>
+            {exemplos.map((o, i) => (
+              <label class="sb-escolha__op">
+                <input type="radio" name="sb-produto" value={o.id} checked={i === 0} />
+                <span>{o.nome}</span>
+              </label>
+            ))}
+          </fieldset>
+
+          {exemplos.map((o, i) => {
+            const g = grafico(o);
+            const ficha = linhasDaFicha(o).slice(0, 7);
+            return (
+              <div class="sb-prod" data-i={i}>
+                <div class="sb-peca sb-peca--ficha">
+                  <h3 class="sb-peca__titulo">O que a ficha garante</h3>
+                  <table class="sb-ficha">
+                    <caption class="sr-only">Ficha técnica do {o.nome}</caption>
+                    <tbody>
+                      {ficha.map(([k, v]) => (
+                        <tr><th scope="row">{k}</th><td>{v}</td></tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="sb-peca sb-peca--nota">
+                  <h3 class="sb-peca__titulo">O que dizem os compradores</h3>
+                  <div class="sb-nota">
+                    {o.imagem && (
+                      <img src={o.imagem} alt={o.imagemAlt} width="256" height="256" loading="lazy" decoding="async" />
+                    )}
+                    <p>
+                      <span class="sb-nota__n">{o.nota?.toLocaleString('pt-BR', { minimumFractionDigits: 1 })}</span>
+                      <span class="sb-nota__de">
+                        de 5, em {fmtN(o.avaliacoes ?? 0)} avaliações no Mercado Livre
+                      </span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="sb-peca sb-peca--preco">
+                  <h3 class="sb-peca__titulo">Quanto custa hoje</h3>
+                  <p class="sb-preco">
+                    <span class="sb-preco__v">{reais(o.preco)}</span>
+                    <span class="sb-preco__d">
+                      em {fmtDataAno(o.precoEm)}. Entre {reais(o.menor.preco)} e {reais(o.maior.preco)} desde{' '}
+                      {fmtDataAno(g.desde)}, com {g.mudancas} mudanças de preço.
+                    </span>
+                  </p>
+                  <svg class="sb-grafico" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Preço do ${o.nome} desde ${fmtDataAno(g.desde)}: mínimo de ${reais(o.menor.preco)}, máximo de ${reais(o.maior.preco)}, hoje ${reais(o.preco)}.`}>
+                    <path d={g.area} class="sb-grafico__area" />
+                    <path d={g.d} class="sb-grafico__traco" />
+                    <circle cx={g.fim.x} cy={g.fim.y} r="5" class="sb-grafico__hoje" />
+                  </svg>
+                  <a class="pg-link sb-peca__link" href={`/produto/${o.id}/`}>Ver a ficha completa</a>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+        <p class="pg-texto sb-metodo__mais">
+          O passo a passo, com o que pesa em cada tipo de instrumento, está em <a href="/como-avaliamos/">como avaliamos</a>.
+        </p>
+      </section>
+    )}
+
+    <!-- Como o site se paga, ao lado do que não muda por causa disso. -->
+    <section class="sb-dinheiro" aria-labelledby="sb-dinheiro-titulo">
+      <div class="pg-revela">
+        <h2 id="sb-dinheiro-titulo" class="pg-h2">Como o site se paga</h2>
+        <div class="pg-texto">
+          <p>
+            Quando você compra pelos links dos guias, o Mercado Livre, a Amazon ou a Hotmart pagam uma comissão ao site.
+            O preço para você é o mesmo, e é isso que paga a hospedagem e o tempo gasto em cada comparativo.
+          </p>
+          <p>Nenhuma marca paga para aparecer num guia, e nenhum texto é patrocinado.</p>
+        </div>
       </div>
-    </section>
-
-    <!-- Padrões editoriais -->
-    <section class="mb-12 p-8 bg-elevated border border-border rounded-2xl">
-      <h2 class="text-xl font-bold mb-4">Nossos Padrões Editoriais</h2>
-      <ul class="space-y-3">
-        {[
-          'Nunca aceitamos pagamento por análises positivas.',
-          'Se recebemos um produto para análise, informamos claramente.',
-          'Nossas recomendações se baseiam em fichas técnicas, avaliações de compradores e preço, não em comissões de afiliados.',
-          'Atualizamos as análises quando os produtos mudam significativamente.',
-        ].map((item) => (
-          <li class="flex items-start gap-3 text-foreground/80 text-sm">
-            <span class="text-brand mt-0.5 font-bold" aria-hidden="true">✓</span>
-            {item}
-          </li>
-        ))}
+      <ul class="sb-regras pg-revela" role="list">
+        <li><strong>Só vendedores do Brasil.</strong> Anúncio internacional, com imposto e prazo de importação, não entra.</li>
+        <li><strong>Link com preço de verdade.</strong> Os preços são conferidos três vezes por dia, e anúncio encerrado sai do guia.</li>
+        <li><strong>O ponto fraco também vai no texto.</strong> Cada recomendação diz para quem o produto não serve.</li>
+        <li><strong>Produto recebido é avisado.</strong> Se uma marca mandar algo para análise, o texto diz.</li>
       </ul>
     </section>
-
-    <!-- CTA -->
-    <div class="text-center">
-      <a
-        href="/blog/"
-        class="inline-block px-8 py-3.5 bg-brand-fill text-white font-semibold rounded-xl hover:bg-brand-dark transition-colors shadow-lg shadow-brand/25"
-      >
-        Ler Nossas Análises
-      </a>
-    </div>
   </div>
 
-  <Newsletter />
+  <!-- Fechamento invertido: o e-mail em tamanho de título e o alerta de preço. -->
+  <section class="sb-fim" aria-labelledby="sb-fim-titulo">
+    <div class="pg sb-fim__in">
+      <div class="pg-revela">
+        <h2 id="sb-fim-titulo" class="sb-fim__titulo">Achou um preço errado?</h2>
+        <p class="sb-fim__texto">Escreva para o e-mail abaixo com o link da página. Respondemos em até três dias úteis.</p>
+        <a class="sb-fim__email" href="mailto:oi@sonarmusical.com.br">oi@sonarmusical.com.br</a>
+        <p class="sb-fim__texto"><a href="/contact/">Outros assuntos pelo formulário de contato</a></p>
+      </div>
+      <form
+        class="sb-alerta pg-revela"
+        aria-labelledby="sb-alerta-titulo"
+        name="newsletter"
+        method="POST"
+        action="/newsletter/confirme/"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+      >
+        <input type="hidden" name="form-name" value="newsletter" />
+        <p hidden aria-hidden="true"><label>Não preencha: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+        <h3 id="sb-alerta-titulo" class="sb-alerta__titulo">Alerta de preço</h3>
+        <p class="sb-alerta__texto">Quando um instrumento dos guias baixa de preço, a gente avisa por e-mail. No máximo um por semana.</p>
+        <label for="sb-alerta-email" class="sr-only">Seu e-mail</label>
+        <div class="sb-alerta__linha">
+          <input id="sb-alerta-email" type="email" name="email" placeholder="seu@email.com" autocomplete="email" required />
+          <button type="submit" class="pg-botao">Quero o alerta</button>
+        </div>
+        <p class="sb-alerta__nota">Cancele com um clique. <a href="/privacidade/">Política de privacidade</a>.</p>
+      </form>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  .sb { padding-top: clamp(1.5rem, 4vw, 3.5rem); }
+
+  /* Topo */
+  .sb-topo {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-areas: "texto numeros" "acoes numeros";
+    column-gap: clamp(2rem, 6vw, 5rem);
+    align-items: end;
+  }
+  .sb-topo__texto { grid-area: texto; }
+  .sb-topo__acoes { grid-area: acoes; align-self: start; }
+  .sb-numeros { grid-area: numeros; margin: 0; display: flex; flex-direction: column; gap: 1.25rem; }
+  .sb-numeros div { display: flex; flex-direction: column-reverse; gap: 0.1rem; }
+  .sb-numeros dd {
+    margin: 0;
+    font-size: clamp(2.5rem, 4.4vw, 3.75rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.045em;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-foreground);
+  }
+  .sb-numeros dt { font-size: 1rem; color: var(--color-muted); }
+
+  /* Quem escreve */
+  .sb-autor {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 2rem clamp(2rem, 6vw, 5rem);
+    margin-top: var(--pg-secao);
+  }
+  .sb-autor__texto { max-width: 42rem; }
+  .sb-autor__texto::after { content: ''; display: table; clear: both; }
+  .sb-autor__foto {
+    float: left;
+    width: clamp(8rem, 16vw, 12.5rem);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    margin: 0.35rem 1.75rem 1rem 0;
+    border-radius: 4px;
+    background: var(--color-elevated);
+  }
+  .sb-autor__nome { font-size: 1.375rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+  .pg-texto .sb-autor__nome + p { margin-top: 0; }
+  .sb-autor__links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+
+  /* Como avaliamos */
+  .sb-metodo { margin-top: var(--pg-secao); }
+  .sb-metodo__topo {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 1.5rem clamp(2rem, 6vw, 5rem);
+    align-items: end;
+  }
+  .sb-metodo__topo .pg-texto { margin: 0; max-width: 40rem; }
+  .sb-metodo__palco { margin-top: clamp(2rem, 4vw, 3rem); }
+
+  .sb-escolha { display: flex; flex-wrap: wrap; gap: 0.5rem; border: 0; margin: 0 0 2rem; padding: 0; }
+  .sb-escolha__op { position: relative; }
+  .sb-escolha__op input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .sb-escolha__op span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 1.2rem;
+    border-radius: 999px;
+    background: var(--color-elevated);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--color-foreground);
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+  }
+  .sb-escolha__op:hover span { background: var(--color-card); }
+  .sb-escolha__op input:checked + span { background: var(--color-foreground); color: var(--color-surface); }
+  .sb-escolha__op input:focus-visible + span { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  .sb-escolha__op:active span { transform: scale(0.96); }
+
+  /* Sem :has, fica o primeiro produto; com :has, o botão escolhe qual aparece. */
+  .sb-prod { display: none; }
+  .sb-prod[data-i='0'] { display: grid; }
+  .sb-metodo__palco:has(.sb-escolha__op:nth-of-type(2) input:checked) .sb-prod[data-i='0'],
+  .sb-metodo__palco:has(.sb-escolha__op:nth-of-type(3) input:checked) .sb-prod[data-i='0'] { display: none; }
+  .sb-metodo__palco:has(.sb-escolha__op:nth-of-type(2) input:checked) .sb-prod[data-i='1'],
+  .sb-metodo__palco:has(.sb-escolha__op:nth-of-type(3) input:checked) .sb-prod[data-i='2'] { display: grid; }
+
+  /* As três peças descem na diagonal. */
+  .sb-prod {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 1rem;
+    row-gap: 1rem;
+    animation: pg-sobe 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  .sb-peca { padding: clamp(1.25rem, 2.5vw, 2rem); border-radius: 4px; background: var(--color-elevated); }
+  .sb-peca--ficha { grid-column: 1 / span 5; grid-row: 1 / span 2; align-self: start; }
+  .sb-peca--nota { grid-column: 6 / span 3; grid-row: 1; margin-top: 4rem; }
+  .sb-peca--preco { grid-column: 9 / span 4; grid-row: 1 / span 2; margin-top: 9rem; align-self: start; }
+  .sb-peca__titulo { margin: 0 0 1.25rem; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
+  .sb-peca__link { display: inline-block; margin-top: 1rem; font-size: 1rem; }
+
+  .sb-ficha { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.4; }
+  .sb-ficha th, .sb-ficha td { padding: 0.55rem 0; text-align: left; vertical-align: top; }
+  .sb-ficha th { width: 48%; padding-right: 1rem; font-weight: 500; color: var(--color-muted); }
+  .sb-ficha td { font-weight: 600; color: var(--color-foreground); }
+  .sb-ficha tr + tr > * { border-top: 1px solid var(--color-border); }
+
+  .sb-nota img { display: block; width: 100%; max-width: 256px; height: auto; aspect-ratio: 1; object-fit: contain; margin: 0 auto 1.25rem; border-radius: 4px; background: #fff; }
+  .sb-nota p { margin: 0; display: flex; flex-direction: column; gap: 0.25rem; }
+  .sb-nota__n { font-size: clamp(2.75rem, 4.5vw, 3.75rem); font-weight: 800; line-height: 1; letter-spacing: -0.045em; color: var(--color-foreground); }
+  .sb-nota__de { font-size: 1rem; line-height: 1.45; color: var(--color-foreground); }
+
+  .sb-preco { margin: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+  .sb-preco__v { font-size: clamp(2.25rem, 3.8vw, 3rem); font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: var(--color-foreground); font-variant-numeric: tabular-nums; }
+  .sb-preco__d { font-size: 1rem; line-height: 1.5; color: var(--color-foreground); }
+  .sb-grafico { display: block; width: 100%; height: auto; margin-top: 1.25rem; overflow: visible; }
+  .sb-grafico__area { fill: color-mix(in srgb, var(--color-brand) 14%, transparent); }
+  .sb-grafico__traco { fill: none; stroke: var(--color-brand); stroke-width: 2.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+  .sb-grafico__hoje { fill: var(--color-brand); }
+  .sb-metodo__mais { margin-top: 2rem; }
+
+  /* Dinheiro e regras */
+  .sb-dinheiro {
+    display: grid;
+    grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+    gap: 2.5rem clamp(2rem, 6vw, 5rem);
+    margin-top: var(--pg-secao);
+    padding-bottom: var(--pg-secao);
+  }
+  .sb-dinheiro .pg-texto { margin-top: 1.5rem; max-width: 34rem; }
+  .sb-regras { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+  .sb-regras li {
+    padding: 1.25rem 1.5rem;
+    border-radius: 4px;
+    background: var(--color-elevated);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: var(--color-foreground);
+  }
+  .sb-regras strong { display: block; font-size: 1.1875rem; letter-spacing: -0.01em; margin-bottom: 0.15rem; }
+
+  /* Fechamento invertido */
+  .sb-fim { background: var(--color-foreground); color: var(--color-surface); padding: var(--pg-secao) 0; }
+  .sb-fim__in { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem clamp(2rem, 6vw, 5rem); align-items: end; }
+  .sb-fim__titulo { margin: 0; font-size: clamp(2rem, 3.6vw, 3rem); font-weight: 800; line-height: 1; letter-spacing: -0.04em; }
+  .sb-fim__texto { margin: 1.25rem 0 0; max-width: 32rem; font-size: 1.0625rem; line-height: 1.55; }
+  .sb-fim__texto a, .sb-alerta__nota a { color: inherit; font-weight: 600; text-underline-offset: 4px; }
+  .sb-fim__email {
+    display: inline-block;
+    margin-top: 1.5rem;
+    font-size: min(2.75rem, 7vw);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.045em;
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+  }
+  .sb-fim__email:hover { color: var(--color-brand-fill); }
+  .sb-fim__email:focus-visible, .sb-fim a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 4px; }
+
+  .sb-alerta { padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: 4px; background: color-mix(in srgb, var(--color-surface) 10%, var(--color-foreground)); }
+  .sb-alerta__titulo { margin: 0; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; }
+  .sb-alerta__texto { margin: 0.75rem 0 1.25rem; font-size: 1.0625rem; line-height: 1.5; }
+  .sb-alerta__linha { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .sb-alerta input {
+    flex: 1 1 12rem;
+    min-height: 3.375rem;
+    padding: 0 1.25rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-surface);
+    color: var(--color-foreground);
+    font: inherit;
+    font-size: 1rem;
+  }
+  .sb-alerta input:focus-visible { outline: 2px solid var(--color-brand-fill); outline-offset: 2px; }
+  .sb-alerta__nota { margin: 1rem 0 0; font-size: 0.9375rem; opacity: 0.8; }
+
+  @media (max-width: 63.99rem) {
+    .sb-topo { grid-template-areas: "texto" "numeros" "acoes"; row-gap: 2rem; }
+    .sb-topo__acoes { margin-top: 0; }
+    .sb-topo, .sb-autor, .sb-metodo__topo, .sb-dinheiro, .sb-fim__in { grid-template-columns: minmax(0, 1fr); }
+    .sb-numeros { flex-direction: row; flex-wrap: wrap; gap: 1.5rem 2.5rem; padding: 1.5rem; border-radius: 4px; background: var(--color-elevated); }
+    .sb-prod { grid-template-columns: minmax(0, 1fr); }
+    .sb-peca--ficha, .sb-peca--nota, .sb-peca--preco { grid-column: auto; grid-row: auto; margin-top: 0; }
+    .sb-nota { display: flex; align-items: center; gap: 1.25rem; }
+    .sb-nota img { width: 7rem; margin: 0; flex: none; }
+  }
+</style>
+
+<script>
+  import { revela } from '../scripts/revela';
+  revela();
+</script>

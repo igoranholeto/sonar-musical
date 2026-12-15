@@ -1,0 +1,103 @@
+/* Base das páginas institucionais (Sobre, Contato, Bandas). Mesma tipografia e o mesmo
+   botão da home: Inter pesada nos títulos, texto corrido na tinta cheia, uma cor de
+   destaque só no botão e em um detalhe por tela. Superfícies separadas por um degrau de
+   tom, sem linha e sem sombra. */
+
+.pg {
+  --pg-secao: clamp(5rem, 11vw, 9rem);
+  /* Mesma largura e margem do cabeçalho e do rodapé do site. */
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.pg-titulo {
+  margin: 0;
+  font-size: clamp(3rem, 6.2vw, 5rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  color: var(--color-foreground);
+  text-wrap: balance;
+}
+
+.pg-h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--color-foreground);
+  text-wrap: balance;
+}
+
+.pg-lead {
+  margin: 1.75rem 0 0;
+  max-width: 34rem;
+  font-size: clamp(1.125rem, 1.5vw, 1.3125rem);
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--color-foreground);
+}
+
+.pg-texto {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--color-foreground);
+}
+.pg-texto p + p { margin-top: 1rem; }
+.pg-texto a,
+.pg-link {
+  color: var(--color-foreground);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-foreground) 35%, transparent);
+  text-underline-offset: 4px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+.pg-texto a:hover,
+.pg-link:hover { color: var(--color-brand); text-decoration-color: currentColor; }
+
+.pg-nota { font-size: 0.9375rem; line-height: 1.55; color: var(--color-muted); }
+
+.pg-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.75rem; margin-top: 2.25rem; }
+
+.pg-botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 3.375rem;
+  padding: 0 1.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-brand-fill);
+  color: #fff;
+  font: inherit;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.2s ease;
+}
+@media (hover: hover) { .pg-botao:hover { background: var(--color-brand-dark); transform: translateY(-2px); } }
+.pg-botao:active { transform: scale(0.97); }
+.pg-botao:focus-visible,
+.pg-link:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; border-radius: 4px; }
+
+/* Entrada: título, texto e o resto sobem em sequência na primeira pintura. */
+.pg-sobe { animation: pg-sobe 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--d, 0) * 80ms); }
+@keyframes pg-sobe { from { opacity: 0; transform: translate3d(0, 24px, 0); } }
+
+/* Revelação ao rolar: só some quando o script confirmou que vai mostrar de volta. */
+.pg-js .pg-revela:not(.pg-visto) > * { opacity: 0; transform: translate3d(0, 24px, 0); }
+.pg-revela > * { transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.pg-revela > :nth-child(2) { transition-delay: 70ms; }
+.pg-revela > :nth-child(3) { transition-delay: 140ms; }
+.pg-revela > :nth-child(n + 4) { transition-delay: 210ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pg-sobe { animation: none; }
+  .pg-js .pg-revela:not(.pg-visto) > * { opacity: 1; transform: none; }
+  .pg-revela > *, .pg-botao { transition: none; }
+}

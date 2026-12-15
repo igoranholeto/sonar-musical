@@ -1,322 +1,481 @@
 ---
+// Índice de bandas. À esquerda, o título e a lista das bandas como uma escalação de
+// festival, todos os nomes no mesmo tamanho; à direita, um quadro fixo que acende a foto
+// da banda em que o cursor ou o foco estão. No celular o quadro sai e cada linha leva a
+// própria miniatura. Embaixo, o índice dos álbuns analisados, agrupado por banda.
+//
+// Fotos: só a da primeira banda baixa com a página; as outras entram depois do load (ou
+// na hora, se a pessoa passar por cima antes). No celular nenhuma foto do quadro baixa.
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import BandaCard from '../../components/BandaCard.astro';
-import { GENEROS, generoAccent, generoSoft, slugify } from '../../utils/generos';
+import { GENEROS, generoAccent, slugify } from '../../utils/generos';
 import { breadcrumb, collectionPage } from '../../utils/schema';
+import '../../styles/paginas.css';
 
 const allBandas = await getCollection('bandas');
 const bandas = allBandas
-  .map((b) => ({ ...b, membersCount: b.data.integrantes.length }))
-  .sort((a, b) => a.data.nome.localeCompare(b.data.nome));
+  .map((b) => ({
+    id: b.id,
+    nome: b.data.nome,
+    genero: b.data.genero,
+    origem: b.data.origem,
+    ano: b.data.ano,
+    foto: b.data.fotoCapa,
+    fotoAlt: b.data.fotoCapaAlt ?? b.data.nome,
+    pos: b.data.fotoCapaPosition ?? 35,
+    integrantes: b.data.integrantes.length,
+    albuns: b.data.albuns.length,
+    acento: generoAccent(b.data.genero),
+  }))
+  .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
 
 const counts: Record<string, number> = {};
-allBandas.forEach((b) => {
-  counts[b.data.genero] = (counts[b.data.genero] ?? 0) + 1;
-});
+for (const b of bandas) counts[b.genero] = (counts[b.genero] ?? 0) + 1;
+const generos = GENEROS.filter((g) => counts[g]);
 
-const chips = [
-  { key: 'Todas', label: 'Todas', count: allBandas.length, accent: '#e63946', soft: 'rgba(230,57,70,0.15)' },
-  ...GENEROS.filter((g) => counts[g]).map((g) => ({
-    key: g,
-    label: g,
-    count: counts[g],
-    accent: generoAccent(g),
-    soft: generoSoft(g),
-  })),
-];
+const porAno = [...bandas].sort((a, b) => a.ano - b.ano);
+const maisAntiga = porAno[0];
+const maisNova = porAno[porAno.length - 1];
+const primeira = bandas[0];
 
-const marqueeNames = allBandas.map((b) => b.data.nome);
-
-const bandasComAlbuns = bandas
+const bandasComAlbuns = allBandas
   .filter((b) => b.data.albuns.length > 0)
+  .sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'))
   .map((b) => ({
     nome: b.data.nome,
     slug: b.id,
-    accent: generoAccent(b.data.genero),
-    albuns: b.data.albuns.map((album) => ({
-      nome: album.nome,
-      ano: album.ano,
-      href: `/bandas/${b.id}/albuns/${slugify(album.nome)}/`,
-    })),
+    acento: generoAccent(b.data.genero),
+    albuns: [...b.data.albuns]
+      .sort((x, y) => (x.ano ?? 0) - (y.ano ?? 0))
+      .map((album) => ({ nome: album.nome, ano: album.ano, href: `/bandas/${b.id}/albuns/${slugify(album.nome)}/` })),
   }));
+const totalAlbuns = bandasComAlbuns.reduce((soma, b) => soma + b.albuns.length, 0);
+
+const plural = (n: number, um: string, varios: string) => `${n} ${n === 1 ? um : varios}`;
 
 const schema = [
   collectionPage({
     path: '/bandas/',
     name: 'Bandas e Artistas',
     description: 'Equipamentos, integrantes e álbuns de bandas e artistas, com opções acessíveis para chegar perto do timbre.',
-    items: bandas.map((b) => ({ name: b.data.nome, path: `/bandas/${b.id}/` })),
+    items: bandas.map((b) => ({ name: b.nome, path: `/bandas/${b.id}/` })),
   }),
   breadcrumb([
     { name: 'Início', path: '/' },
     { name: 'Bandas', path: '/bandas/' },
   ]),
 ];
-
-const totalAlbuns = bandasComAlbuns.reduce((soma, b) => soma + b.albuns.length, 0);
 ---
 
 <BaseLayout
   title="Bandas e Artistas: Equipamentos, Integrantes e Álbuns"
-  description="O equipamento por trás das lendas, quem toca o quê no palco, e como chegar perto daquele som sem quebrar o cofre."
+  description="O equipamento que cada integrante usa no palco, com uma opção mais em conta para chegar perto do som, e as análises dos álbuns de cada banda."
   schema={schema}
 >
-  <!-- Hero -->
-  <section class="max-w-6xl mx-auto px-4 pt-16 pb-6">
-    <div class="text-xs font-bold uppercase tracking-[0.22em] text-brand">Nova seção · Sonar Musical</div>
-    <h1 class="font-black tracking-tight leading-[0.9] mt-4" style="font-size:clamp(52px,10vw,116px)">Bandas</h1>
-    <p class="max-w-xl text-muted text-lg leading-relaxed mt-5">
-      O equipamento por trás das lendas, quem toca o quê no palco, e como chegar perto daquele som sem quebrar o cofre.
-    </p>
-  </section>
+  <div class="pg bd">
+    <section class="bd-topo" aria-labelledby="bd-titulo">
+      <div class="bd-col">
+        <h1 id="bd-titulo" class="pg-titulo pg-sobe">Bandas e artistas</h1>
+        <p class="pg-lead pg-sobe" style="--d:1">
+          O que cada integrante usa no palco e, quando existe, uma opção mais em conta para chegar perto do som. São
+          {bandas.length} bandas e artistas, de {maisAntiga.nome} ({maisAntiga.ano}) a {maisNova.nome} ({maisNova.ano}).
+        </p>
+        <p class="bd-albuns-link pg-sobe" style="--d:2">
+          <a class="pg-link" href="#albuns">Ver os {totalAlbuns} álbuns analisados</a>
+        </p>
 
-  <!-- Marquee -->
-  <div class="marquee-wrap">
-    <div class="marquee-track">
-      {[...marqueeNames, ...marqueeNames].map((nome) => (
-        <span>{nome}</span>
-        <span aria-hidden="true">·</span>
-      ))}
-    </div>
-  </div>
-
-  <!-- Barra de filtros -->
-  <div class="sticky top-16 z-40 bg-surface/92 backdrop-blur-md border-y border-border mt-3.5">
-    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center gap-3.5 flex-wrap">
-      <div class="flex gap-2 flex-wrap flex-1 min-w-60" id="genre-chips">
-        {chips.map((chip, i) => (
-          <button
-            type="button"
-            data-genre-chip={chip.key}
-            aria-pressed={i === 0 ? 'true' : 'false'}
-            class="genre-chip cursor-pointer text-[13px] font-semibold px-3.5 py-2 rounded-full transition-all flex items-center gap-2 border"
-            style={i === 0
-              ? `background:${chip.soft};color:var(--color-foreground);border-color:${chip.accent}`
-              : `background:var(--color-elevated);color:var(--color-muted);border-color:var(--color-border)`}
-            data-accent={chip.accent}
-            data-soft={chip.soft}
-          >
-            <span class="w-1.5 h-1.5 rounded-full" style={`background:${chip.accent}`}></span>
-            {chip.label}
-            <span class="opacity-55 font-medium">{chip.count}</span>
-          </button>
-        ))}
-      </div>
-
-      <div class="flex items-center gap-2.5 bg-elevated border border-border rounded-lg px-3.5 py-2.5 w-52">
-        <span class="text-subtle text-sm" aria-hidden="true">⌕</span>
-        <input
-          id="search-input"
-          type="search"
-          placeholder="Buscar banda…"
-          class="bg-transparent border-none text-foreground text-sm w-full focus:outline-none"
-        />
-      </div>
-
-      <details class="relative" id="sort-details">
-        <summary class="cursor-pointer list-none text-[13px] font-semibold text-muted bg-elevated border border-border rounded-lg px-3.5 py-2.5 flex items-center gap-2 select-none">
-          Ordenar: <span id="sort-label">A–Z</span><span class="text-subtle">▾</span>
-        </summary>
-        <div class="absolute top-12 left-0 sm:left-auto sm:right-0 bg-elevated border border-border rounded-xl p-1.5 min-w-48 shadow-2xl z-50">
-          <button type="button" data-sort="az" class="sort-option w-full text-left cursor-pointer text-[13.5px] px-3 py-2.5 rounded-lg text-foreground flex justify-between items-center hover:bg-foreground/10">A–Z<span class="text-brand sort-check">✓</span></button>
-          <button type="button" data-sort="genre" class="sort-option w-full text-left cursor-pointer text-[13.5px] px-3 py-2.5 rounded-lg text-muted flex justify-between items-center hover:bg-foreground/10">Gênero<span class="text-brand sort-check"></span></button>
-          <button type="button" data-sort="year" class="sort-option w-full text-left cursor-pointer text-[13.5px] px-3 py-2.5 rounded-lg text-muted flex justify-between items-center hover:bg-foreground/10">Mais antigas<span class="text-brand sort-check"></span></button>
+        <div class="bd-controles pg-sobe" style="--d:3">
+          <div class="bd-generos" role="group" aria-label="Filtrar por gênero">
+            <button type="button" class="bd-genero" data-genero="Todas" aria-pressed="true">
+              Todas <span class="bd-genero__n">{bandas.length}</span>
+            </button>
+            {generos.map((g) => (
+              <button type="button" class="bd-genero" data-genero={g} aria-pressed="false" style={`--acento:${generoAccent(g)}`}>
+                <span class="bd-genero__cor" aria-hidden="true"></span>
+                {g} <span class="bd-genero__n">{counts[g]}</span>
+              </button>
+            ))}
+          </div>
+          <div class="bd-busca">
+            <label class="sr-only" for="bd-busca">Buscar banda ou artista</label>
+            <input id="bd-busca" type="search" placeholder="Buscar banda ou artista" autocomplete="off" />
+            <label class="bd-ordem">
+              <span class="sr-only">Ordenar</span>
+              <select id="bd-ordem">
+                <option value="az">Ordem de A a Z</option>
+                <option value="ano">Mais antigas primeiro</option>
+                <option value="genero">Por gênero</option>
+              </select>
+            </label>
+            <p class="bd-conta sr-only" aria-live="polite"><span id="bd-conta">{bandas.length}</span> <span id="bd-conta-txt">bandas e artistas</span></p>
+          </div>
         </div>
-      </details>
-    </div>
-  </div>
 
-  <!-- Grid -->
-  <section class="max-w-6xl mx-auto px-4 py-8 pb-20">
-    <h2 class="text-2xl font-extrabold tracking-tight mb-4">Todas as bandas e artistas</h2>
-    <div class="flex items-baseline justify-between mb-5">
-      <div class="text-sm text-muted"><span id="result-count" class="text-foreground font-bold">{bandas.length}</span> <span id="result-noun">bandas</span></div>
-      <div class="text-[13px] text-subtle" id="active-genre-label">Todos os gêneros</div>
-    </div>
-
-    <div id="bandas-grid" class="grid gap-[18px]" style="grid-template-columns:repeat(auto-fill,minmax(248px,1fr))">
-      {bandas.map((banda) => (
-        <BandaCard
-          nome={banda.data.nome}
-          slug={banda.id}
-          genero={banda.data.genero}
-          origem={banda.data.origem}
-          ano={banda.data.ano}
-          fotoCapa={banda.data.fotoCapa}
-          fotoCapaAlt={banda.data.fotoCapaAlt}
-          integrantesCount={banda.membersCount}
-        />
-      ))}
-    </div>
-
-    <div id="empty-state" class="hidden text-center py-20 text-subtle">
-      <div class="text-4xl mb-2.5">🎸</div>
-      <div class="text-base text-muted font-semibold">Nenhuma banda encontrada</div>
-      <div class="text-sm mt-1.5">Tente outro gênero ou termo de busca.</div>
-    </div>
-  </section>
-
-  <!-- Índice de álbuns: cada análise acessível direto daqui -->
-  <section class="border-t border-border bg-elevated/35">
-    <div class="max-w-6xl mx-auto px-4 py-14">
-      <h2 class="text-2xl font-extrabold tracking-tight">Álbuns analisados</h2>
-      <p class="text-sm text-muted mt-2 mb-8">
-        {totalAlbuns} análises de álbum, temas, recepção da crítica e as faixas mais ouvidas de cada disco.
-      </p>
-
-      <div class="grid gap-x-8 gap-y-7" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">
-        {bandasComAlbuns.map((banda) => (
-          <div>
-            <h3 class="text-[13px] font-bold uppercase tracking-wider mb-3 pb-2 border-b border-border">
-              <a href={`/bandas/${banda.slug}/`} class="hover:opacity-75 transition-opacity" style={`color:${banda.accent}`}>
-                {banda.nome}
+        <ol class="bd-linhas" id="bd-linhas" role="list">
+          {bandas.map((b, i) => (
+            <li
+              class="bd-item"
+              data-id={b.id}
+              data-nome={b.nome.toLowerCase()}
+              data-genero={b.genero}
+              data-ano={b.ano}
+              style={`--i:${i};--acento:${b.acento}`}
+            >
+              <a class:list={['bd-linha', { 'is-ativa': i === 0 }]} href={`/bandas/${b.id}/`}>
+                {b.foto && (
+                  <img class="bd-linha__mini" src={b.foto} alt="" width="72" height="72" loading="lazy" decoding="async" style={`object-position:50% ${b.pos}%`} />
+                )}
+                <span class="bd-linha__texto">
+                  <span class="bd-linha__nome">{b.nome}</span>
+                  <span class="bd-linha__meta">
+                    <span class="bd-linha__cor" aria-hidden="true"></span>
+                    {b.genero === 'Nacional' ? 'Rock nacional' : b.genero}, {b.origem}, desde {b.ano}.{' '}
+                    {plural(b.integrantes, 'integrante', 'integrantes') + (b.albuns > 0 ? `, ${plural(b.albuns, 'álbum', 'álbuns')}` : '')}
+                  </span>
+                </span>
               </a>
+            </li>
+          ))}
+        </ol>
+        <p id="bd-vazio" class="bd-vazio" hidden>Nenhuma banda encontrada. Tente outro gênero ou outro nome.</p>
+      </div>
+
+      <figure class="bd-palco" aria-hidden="true">
+        <div class="bd-palco__quadro">
+          {bandas.filter((b) => b.foto).map((b, i) =>
+            i === 0 ? (
+              <img class="bd-palco__foto is-ativa" data-id={b.id} data-alt={b.fotoAlt} src={b.foto} alt="" width="1200" height="1500" decoding="async" fetchpriority="high" style={`object-position:50% ${b.pos}%`} />
+            ) : (
+              <img class="bd-palco__foto" data-id={b.id} data-alt={b.fotoAlt} data-src={b.foto} alt="" width="1200" height="1500" decoding="async" style={`object-position:50% ${b.pos}%`} />
+            )
+          )}
+        </div>
+        <figcaption class="bd-palco__leg">
+          <span class="bd-palco__nome" id="bd-palco-nome">{primeira.nome}</span>
+          <span id="bd-palco-alt">{primeira.fotoAlt}</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="albuns" class="bd-discos" aria-labelledby="albuns-titulo">
+      <div class="bd-discos__topo pg-revela">
+        <h2 id="albuns-titulo" class="pg-h2">Álbuns analisados</h2>
+        <p class="pg-texto">
+          {totalAlbuns} análises de álbum, com os temas, a recepção da crítica e as faixas mais ouvidas de cada disco, em
+          ordem de lançamento.
+        </p>
+      </div>
+      <div class="bd-discos__grade">
+        {bandasComAlbuns.map((banda) => (
+          <section class="bd-disco pg-revela" aria-labelledby={`disco-${banda.slug}`} style={`--acento:${banda.acento}`}>
+            <h3 id={`disco-${banda.slug}`} class="bd-disco__banda">
+              <a href={`/bandas/${banda.slug}/`}>{banda.nome}</a>
             </h3>
-            <ul class="flex flex-col gap-2">
+            <ol class="bd-disco__lista" role="list">
               {banda.albuns.map((album) => (
                 <li>
-                  <a href={album.href} class="text-[14px] text-muted hover:text-foreground transition-colors">
-                    {album.nome}{album.ano && <span class="text-subtle"> · {album.ano}</span>}
+                  <a href={album.href}>
+                    <span>{album.nome}</span>
+                    {album.ano && <span class="bd-disco__ano">{album.ano}</span>}
                   </a>
                 </li>
               ))}
-            </ul>
-          </div>
+            </ol>
+          </section>
         ))}
       </div>
-    </div>
-  </section>
+      <p class="pg-nota bd-credito">
+        Fotos das bandas do Wikimedia Commons, sob licenças Creative Commons. Autores e licenças em
+        <a class="pg-link" href="/creditos/">créditos de imagem</a>.
+      </p>
+    </section>
+  </div>
 </BaseLayout>
 
 <style>
-  .marquee-wrap {
-    overflow: hidden;
-    margin: 6px 0 4px;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
-    mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  .bd { padding-top: clamp(1.5rem, 4vw, 3.5rem); padding-bottom: var(--pg-secao); }
+
+  /* Topo: lista à esquerda, quadro à direita. */
+  .bd-topo {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    column-gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
   }
-  .marquee-track {
-    display: flex;
-    gap: 40px;
-    width: max-content;
-    white-space: nowrap;
-    animation: marq 34s linear infinite;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--color-subtle);
-  }
-  @keyframes marq {
-    to {
-      transform: translateX(-50%);
-    }
-  }
-  #sort-details[open] summary {
+  .bd-col { min-width: 0; }
+  .bd-albuns-link { margin: 1.25rem 0 0; font-size: 1.0625rem; }
+
+  .bd-controles { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+  .bd-generos { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .bd-genero {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0 1.1rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-elevated);
     color: var(--color-foreground);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
   }
-  #sort-details summary::-webkit-details-marker {
-    display: none;
+  .bd-genero:hover { background: var(--color-card); }
+  .bd-genero:active { transform: scale(0.96); }
+  .bd-genero:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  .bd-genero[aria-pressed='true'] { background: var(--color-foreground); color: var(--color-surface); }
+  .bd-genero__cor { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--acento); }
+  .bd-genero__n { opacity: 0.6; font-weight: 500; font-variant-numeric: tabular-nums; }
+
+  .bd-busca { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+  .bd-busca input,
+  .bd-ordem select {
+    min-height: 2.75rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-elevated);
+    color: var(--color-foreground);
+    font: inherit;
+    font-size: 1rem;
+  }
+  .bd-busca input { flex: 1 1 14rem; padding: 0 1.25rem; }
+  .bd-busca input::placeholder { color: var(--color-muted); }
+  .bd-busca input:focus-visible,
+  .bd-ordem select:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  .bd-ordem { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.9375rem; color: var(--color-muted); }
+  .bd-ordem select { padding: 0 2.5rem 0 1.1rem; appearance: none; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23999' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 1rem center; }
+  .bd-conta { align-self: center; margin: 0 0 0 auto; padding-left: 0.5rem; font-size: 0.9375rem; color: var(--color-muted); }
+  .bd-conta span:first-child { color: var(--color-foreground); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+  /* A escalação: todos os nomes no mesmo tamanho. */
+  .bd-linhas { display: flex; flex-direction: column; list-style: none; margin: 2rem 0 0; padding: 0; }
+  .bd-item { animation: pg-sobe 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(240ms + var(--i) * 45ms); }
+  .bd-linha {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem 0;
+    color: var(--color-foreground);
+    text-decoration: none;
+  }
+  .bd-linha__mini { display: none; }
+  .bd-linha__texto { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+  .bd-linha__nome {
+    font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    transition: color 0.2s ease, transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .bd-linha__meta { font-size: 1rem; line-height: 1.45; color: var(--color-muted); }
+  .bd-linha__cor { display: inline-block; width: 0.6rem; height: 0.6rem; margin-right: 0.5rem; border-radius: 50%; background: var(--acento); vertical-align: 0.05em; }
+  .bd-linha.is-ativa .bd-linha__nome { color: var(--color-brand); transform: translateX(0.5rem); }
+  .bd-linha:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 4px; border-radius: 6px; }
+  .bd-vazio { margin: 2rem 0 0; font-size: 1.125rem; color: var(--color-foreground); }
+
+  /* O quadro que acende. */
+  .bd-palco { position: sticky; top: 5.5rem; margin: 0; }
+  .bd-palco__quadro {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    max-height: calc(100svh - 9rem);
+    width: 100%;
+    overflow: hidden;
+    border-radius: 4px;
+    background: var(--color-elevated);
+  }
+  .bd-palco__foto {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transform: scale(1.06);
+    transition: opacity 0.45s ease, transform 1.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .bd-palco__foto.is-ativa { opacity: 1; transform: scale(1); }
+  .bd-palco__leg { display: flex; flex-direction: column; gap: 0.25rem; margin-top: 1rem; font-size: 0.9375rem; line-height: 1.45; color: var(--color-muted); }
+  .bd-palco__nome { font-size: 1.125rem; font-weight: 700; color: var(--color-foreground); }
+
+  /* Álbuns: grupos por banda, ano alinhado à direita. */
+  .bd-discos { margin-top: var(--pg-secao); }
+  .bd-discos__topo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.5rem clamp(2rem, 5vw, 4.5rem); align-items: end; }
+  .bd-discos__topo .pg-texto { margin: 0; max-width: 36rem; }
+  .bd-discos__grade { columns: 3 17rem; column-gap: clamp(2rem, 4vw, 3.5rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
+  .bd-disco { break-inside: avoid; padding: 1.5rem 1.5rem 1.25rem; margin-bottom: 1rem; border-radius: 4px; background: var(--color-elevated); }
+  .bd-disco__banda { margin: 0 0 0.75rem; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.03em; }
+  .bd-disco__banda a { color: var(--color-foreground); text-decoration: none; display: inline-flex; align-items: center; gap: 0.6rem; }
+  .bd-disco__banda a::before { content: ''; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--acento); }
+  .bd-disco__banda a:hover { color: var(--color-brand); }
+  .bd-disco__lista { list-style: none; margin: 0; padding: 0; }
+  .bd-disco__lista a {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.4rem 0;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--color-foreground);
+    text-decoration: none;
+  }
+  .bd-disco__lista a:hover span:first-child { color: var(--color-brand); }
+  .bd-disco__lista a:focus-visible,
+  .bd-disco__banda a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; border-radius: 4px; }
+  .bd-disco__ano { color: var(--color-muted); font-variant-numeric: tabular-nums; flex: none; }
+  .bd-credito { margin: 2rem 0 0; max-width: 60ch; }
+
+  @media (hover: hover) {
+    .bd-linha:hover .bd-linha__nome { color: var(--color-brand); }
+  }
+
+  @media (max-width: 63.99rem) {
+    .bd-topo { grid-template-columns: minmax(0, 1fr); }
+    .bd-palco { display: none; }
+    .bd-linha__mini {
+      display: block;
+      width: 4.5rem;
+      height: 4.5rem;
+      flex: none;
+      object-fit: cover;
+      border-radius: 4px;
+      background: var(--color-elevated);
+    }
+    .bd-linha.is-ativa .bd-linha__nome { color: var(--color-foreground); transform: none; }
+    .bd-linha__nome { font-size: clamp(1.5rem, 6vw, 2.25rem); }
+    .bd-discos__topo { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bd-item { animation: none; }
+    .bd-palco__foto, .bd-linha__nome { transition: none; transform: none; }
   }
 </style>
 
 <script>
-  const chipButtons = document.querySelectorAll<HTMLButtonElement>('[data-genre-chip]');
-  const searchInput = document.getElementById('search-input') as HTMLInputElement;
-  const sortButtons = document.querySelectorAll<HTMLButtonElement>('.sort-option');
-  const sortDetails = document.getElementById('sort-details') as HTMLDetailsElement;
-  const sortLabel = document.getElementById('sort-label')!;
-  const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-band-card]'));
-  const grid = document.getElementById('bandas-grid')!;
-  const emptyState = document.getElementById('empty-state')!;
-  const resultCount = document.getElementById('result-count')!;
-  const resultNoun = document.getElementById('result-noun')!;
-  const activeGenreLabel = document.getElementById('active-genre-label')!;
+  import { revela } from '../../scripts/revela';
+  revela();
 
-  const sortNames: Record<string, string> = { az: 'A–Z', genre: 'Gênero', year: 'Mais antigas' };
+  const itens = [...document.querySelectorAll<HTMLLIElement>('.bd-item')];
+  const lista = document.getElementById('bd-linhas')!;
+  const botoes = [...document.querySelectorAll<HTMLButtonElement>('.bd-genero')];
+  const busca = document.getElementById('bd-busca') as HTMLInputElement;
+  const ordem = document.getElementById('bd-ordem') as HTMLSelectElement;
+  const conta = document.getElementById('bd-conta')!;
+  const contaTxt = document.getElementById('bd-conta-txt')!;
+  const vazio = document.getElementById('bd-vazio')!;
+  const fotos = [...document.querySelectorAll<HTMLImageElement>('.bd-palco__foto')];
+  const palcoNome = document.getElementById('bd-palco-nome')!;
+  const palcoAlt = document.getElementById('bd-palco-alt')!;
+  const desktop = matchMedia('(min-width: 64rem)');
 
-  let activeGenre = 'Todas';
-  let query = '';
-  let sort = 'az';
+  let genero = 'Todas';
 
-  function applyChipStyles() {
-    chipButtons.forEach((btn) => {
-      const key = btn.dataset.genreChip!;
-      const active = key === activeGenre;
-      const accent = btn.dataset.accent!;
-      const soft = btn.dataset.soft!;
-      btn.setAttribute('aria-pressed', String(active));
-      btn.style.background = active ? soft : 'var(--color-elevated)';
-      btn.style.color = active ? 'var(--color-foreground)' : 'var(--color-muted)';
-      btn.style.borderColor = active ? accent : 'var(--color-border)';
-    });
-  }
-
-  function applySortStyles() {
-    sortLabel.textContent = sortNames[sort];
-    sortButtons.forEach((btn) => {
-      const active = btn.dataset.sort === sort;
-      btn.classList.toggle('text-foreground', active);
-      btn.classList.toggle('text-muted', !active);
-      btn.querySelector('.sort-check')!.textContent = active ? '✓' : '';
-    });
-  }
-
-  function render() {
-    let visible = 0;
-    cards.forEach((card) => {
-      const matchesGenre = activeGenre === 'Todas' || card.dataset.genre === activeGenre;
-      const matchesQuery = !query.trim() || card.dataset.name!.includes(query.trim().toLowerCase());
-      const show = matchesGenre && matchesQuery;
-      card.style.display = show ? '' : 'none';
-      if (show) visible++;
-    });
-
-    const visibleCards = cards.filter((c) => c.style.display !== 'none');
-    visibleCards.sort((a, b) => {
-      if (sort === 'az') return a.dataset.name!.localeCompare(b.dataset.name!);
-      if (sort === 'genre') return a.dataset.genre!.localeCompare(b.dataset.genre!) || a.dataset.name!.localeCompare(b.dataset.name!);
-      if (sort === 'year') return Number(a.dataset.year) - Number(b.dataset.year);
-      return 0;
-    });
-    visibleCards.forEach((card, i) => card.style.order = String(i));
-
-    emptyState.classList.toggle('hidden', visible > 0);
-    grid.classList.toggle('hidden', visible === 0);
-    resultCount.textContent = String(visible);
-    resultNoun.textContent = visible === 1 ? 'banda' : 'bandas';
-    activeGenreLabel.textContent = activeGenre === 'Todas' ? 'Todos os gêneros' : activeGenre;
-
-    applyChipStyles();
-    applySortStyles();
-  }
-
-  chipButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      activeGenre = btn.dataset.genreChip!;
-      render();
-    });
-  });
-
-  searchInput.addEventListener('input', () => {
-    query = searchInput.value;
-    render();
-  });
-
-  sortButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      sort = btn.dataset.sort!;
-      sortDetails.removeAttribute('open');
-      render();
-    });
-  });
-
-  document.addEventListener('click', (e) => {
-    if (sortDetails.open && !sortDetails.contains(e.target as Node)) {
-      sortDetails.removeAttribute('open');
+  const carrega = (img: HTMLImageElement) => {
+    if (img.dataset.src) {
+      img.src = img.dataset.src;
+      img.removeAttribute('data-src');
     }
+  };
+
+  // Acende a foto da banda no quadro (desktop) e marca a linha.
+  const acende = (item: HTMLLIElement) => {
+    const id = item.dataset.id;
+    for (const l of document.querySelectorAll('.bd-linha.is-ativa')) l.classList.remove('is-ativa');
+    item.querySelector('.bd-linha')!.classList.add('is-ativa');
+    const foto = fotos.find((f) => f.dataset.id === id);
+    if (!foto || !desktop.matches) return;
+    carrega(foto);
+    for (const f of fotos) f.classList.toggle('is-ativa', f === foto);
+    palcoNome.textContent = item.querySelector('.bd-linha__nome')!.textContent;
+    palcoAlt.textContent = foto.dataset.alt ?? '';
+  };
+
+  for (const item of itens) {
+    const a = item.querySelector('a')!;
+    a.addEventListener('pointerenter', () => acende(item));
+    a.addEventListener('focus', () => acende(item));
+  }
+
+  // Ao rolar, a linha que passa por 40% da altura da tela acende (só no desktop e só se o
+  // cursor não acabou de escolher outra).
+  let ultimoHover = 0;
+  for (const item of itens) item.addEventListener('pointerenter', () => (ultimoHover = Date.now()));
+  let pendente = false;
+  addEventListener(
+    'scroll',
+    () => {
+      if (pendente || !desktop.matches || Date.now() - ultimoHover < 800) return;
+      pendente = true;
+      requestAnimationFrame(() => {
+        pendente = false;
+        const alvo = innerHeight * 0.4;
+        let melhor: HTMLLIElement | undefined;
+        let dist = Infinity;
+        for (const it of itens) {
+          if (it.hidden) continue;
+          const r = it.getBoundingClientRect();
+          if (r.bottom < 0 || r.top > innerHeight) continue;
+          const d = Math.abs(r.top + r.height / 2 - alvo);
+          if (d < dist) { dist = d; melhor = it; }
+        }
+        if (melhor && !melhor.querySelector('.bd-linha.is-ativa')) acende(melhor);
+      });
+    },
+    { passive: true }
+  );
+
+  // Depois do load, com o quadro na tela, as outras fotos baixam aos poucos.
+  addEventListener('load', () => {
+    if (!desktop.matches) return;
+    const ocioso = (cb: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(cb) : setTimeout(cb, 300));
+    let i = 0;
+    const proxima = () => {
+      const f = fotos.filter((x) => x.dataset.src)[0];
+      if (!f || i++ > 30) return;
+      carrega(f);
+      f.addEventListener('load', () => ocioso(proxima), { once: true });
+      f.addEventListener('error', () => ocioso(proxima), { once: true });
+    };
+    ocioso(proxima);
   });
 
-  render();
+  const filtra = () => {
+    const q = busca.value.trim().toLowerCase();
+    const visiveis = itens.filter((it) => {
+      const ok = (genero === 'Todas' || it.dataset.genero === genero) && (!q || it.dataset.nome!.includes(q));
+      it.hidden = !ok;
+      return ok;
+    });
+    const por = ordem.value;
+    visiveis
+      .sort((a, b) =>
+        por === 'ano'
+          ? Number(a.dataset.ano) - Number(b.dataset.ano)
+          : por === 'genero'
+            ? a.dataset.genero!.localeCompare(b.dataset.genero!) || a.dataset.nome!.localeCompare(b.dataset.nome!)
+            : a.dataset.nome!.localeCompare(b.dataset.nome!, 'pt-BR')
+      )
+      .forEach((it, i) => (it.style.order = String(i)));
+    conta.textContent = String(visiveis.length);
+    contaTxt.textContent = visiveis.length === 1 ? 'banda ou artista' : 'bandas e artistas';
+    vazio.hidden = visiveis.length > 0;
+    lista.hidden = visiveis.length === 0;
+    const primeira = [...visiveis].sort((a, b) => Number(a.style.order) - Number(b.style.order))[0];
+    if (primeira) acende(primeira);
+  };
+
+  for (const b of botoes)
+    b.addEventListener('click', () => {
+      genero = b.dataset.genero!;
+      for (const x of botoes) x.setAttribute('aria-pressed', String(x === b));
+      filtra();
+    });
+  busca.addEventListener('input', filtra);
+  ordem.addEventListener('change', filtra);
 </script>

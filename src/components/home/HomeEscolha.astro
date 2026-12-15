@@ -1,7 +1,7 @@
 ---
 // Seletor da home: o visitante escolhe o instrumento (fichas com foto) e quanto quer gastar.
 // O painel do instrumento mostra o histograma de preços do catálogo com o orçamento
-// marcado, quantos produtos cabem, os mais avaliados que cabem e o guia certo para o valor.
+// marcado, quantos produtos custam até ele, os mais avaliados nessa faixa e o guia certo para o valor.
 //
 // Sem JS, os painéis aparecem empilhados (noscript) e cada ficha é um link para o painel.
 // Todos os painéis ficam no HTML; o JS só mostra um por vez e troca o orçamento.
@@ -134,7 +134,7 @@ const paineis = LINHAS.map((l) => {
     <div class="escolha__topo">
       <h2 id="escolha-titulo" class="escolha__titulo">Escolha o instrumento</h2>
       <p class="escolha__frase">
-        Veja quanto custa cada instrumento hoje, quantos cabem no seu bolso e os mais bem avaliados dentro do valor.
+        Veja quanto custa cada instrumento hoje, quantos modelos entram no seu orçamento e quais são os mais bem avaliados nessa faixa.
       </p>
     </div>
 
@@ -678,7 +678,7 @@ const paineis = LINHAS.map((l) => {
       }
       txt.textContent = orc
         ? alvo
-          ? `de ${totalP.toLocaleString('pt-BR')} cabem até ${fmt(orc)}`
+          ? `de ${totalP.toLocaleString('pt-BR')} custam até ${fmt(orc)}`
           : `nenhum até ${fmt(orc)}; o mais barato custa ${fmt(min)}`
         : `produtos com preço, de ${fmt(min)} a ${fmt(max)}`;
 

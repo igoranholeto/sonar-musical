@@ -1,5 +1,13 @@
 ---
+// Página de contato. O e-mail é o protagonista (em tamanho de título), o formulário fica ao
+// lado num degrau de tom, e embaixo vão as respostas para o que mais chega por aqui: o site
+// não vende nada, então problema de pedido é com o vendedor no Mercado Livre.
+// O formulário é do Netlify Forms: name, action, honeypot e os nomes dos campos não mudam.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { authors } from '../data/authors';
+import '../styles/paginas.css';
+
+const igor = authors['igor-anholeto'];
 
 const contactSchema = {
   '@context': 'https://schema.org',
@@ -21,145 +29,189 @@ const contactSchema = {
     },
   },
 };
+
+const perguntas = [
+  {
+    q: 'Comprei pelo link e o pedido deu problema',
+    a: 'O Sonar Musical não vende nada: a compra é feita direto com o vendedor no Mercado Livre ou na Amazon. Para troca, atraso ou defeito, abra o pedido em Minhas compras e fale com o vendedor por lá. A garantia do Mercado Livre cobre a compra.',
+  },
+  {
+    q: 'O preço ou o link de um guia está errado',
+    a: 'Mande o endereço da página e o nome do produto. Os preços são conferidos três vezes por dia, mas um anúncio pode mudar entre uma conferência e outra. Corrigimos no mesmo dia em que a mensagem chega.',
+  },
+  {
+    q: 'Quero sugerir um produto ou um guia',
+    a: 'Diga a marca, o modelo e o link do anúncio. Só entram produtos vendidos por lojas do Brasil, sem compra internacional.',
+  },
+  {
+    q: 'Sou de uma marca, loja ou escola de música',
+    a: 'Escreva com o assunto Parceria. Não existe espaço pago nos guias: um produto entra pela ficha, pelas avaliações e pelo preço. Conteúdo em conjunto, como um guia técnico assinado pela marca, dá para conversar.',
+  },
+];
 ---
 
 <BaseLayout
   title="Contato: Fale com o Sonar Musical"
-  description="Tem uma dúvida, quer sugerir um produto para análise ou apenas quer falar com a gente? Entre em contato com o Sonar Musical."
+  description="Achou um preço errado, quer sugerir um produto ou falar de parceria? Escreva para oi@sonarmusical.com.br ou use o formulário. Respondemos em até três dias úteis."
   schema={contactSchema}
 >
-  <div class="max-w-2xl mx-auto px-4 py-16">
-    <!-- Cabeçalho -->
-    <div class="mb-12 text-center">
-      <h1 class="text-4xl font-black mb-4">Entre em Contato</h1>
-      <p class="text-muted text-lg">
-        Tem uma pergunta, sugestão de análise ou só quer dizer oi? Lemos todas as mensagens.
-      </p>
-    </div>
-
-    <!-- Formulário de contato -->
-    <form
-      name="contato"
-      class="space-y-5 mb-16"
-      aria-label="Formulário de contato"
-      action="/contato-enviado/"
-      method="post"
-      data-netlify="true"
-      netlify-honeypot="bot-field"
-    >
-      <!-- Netlify Forms: identifica o formulário no envio e captura bots no campo escondido -->
-      <input type="hidden" name="form-name" value="contato" />
-      <p class="hidden" aria-hidden="true">
-        <label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
-      </p>
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div>
-          <label for="name" class="block text-sm font-medium mb-2">Nome</label>
-          <input
-            id="name"
-            name="name"
-            type="text"
-            autocomplete="name"
-            required
-            placeholder="Seu nome"
-            class="w-full px-4 py-3 bg-card border border-border rounded-xl text-foreground placeholder-subtle text-sm focus:outline-none focus:border-brand transition-colors"
-          />
-        </div>
-        <div>
-          <label for="contact-email" class="block text-sm font-medium mb-2">E-mail</label>
-          <input
-            id="contact-email"
-            name="email"
-            type="email"
-            autocomplete="email"
-            required
-            placeholder="seu@email.com"
-            class="w-full px-4 py-3 bg-card border border-border rounded-xl text-foreground placeholder-subtle text-sm focus:outline-none focus:border-brand transition-colors"
-          />
+  <div class="pg ct">
+    <section class="ct-topo" aria-labelledby="ct-titulo">
+      <div class="ct-topo__texto">
+        <h1 id="ct-titulo" class="pg-titulo pg-sobe">Fale com o Sonar Musical</h1>
+        <p class="pg-lead pg-sobe" style="--d:1">
+          Preço errado, link quebrado, sugestão de produto ou parceria. Respondemos em até três dias úteis.
+        </p>
+        <a class="ct-email pg-sobe" style="--d:2" href="mailto:oi@sonarmusical.com.br">oi@sonarmusical.com.br</a>
+        <div class="ct-quem pg-sobe" style="--d:3">
+          <img src={igor.photo} alt={`Retrato de ${igor.name}`} width="400" height="400" decoding="async" />
+          <p>
+            Quem responde é o <a class="pg-link" href={`/autor/${igor.slug}/`}>{igor.name}</a>, que escreve os guias.
+            No Instagram, <a class="pg-link" href="https://www.instagram.com/sonar_musical" rel="me noopener noreferrer" target="_blank">@sonar_musical</a>.
+          </p>
         </div>
       </div>
 
-      <div>
-        <label for="subject" class="block text-sm font-medium mb-2">Assunto</label>
-        <select
-          id="subject"
-          name="subject"
-          class="w-full px-4 py-3 bg-card border border-border rounded-xl text-foreground text-sm focus:outline-none focus:border-brand transition-colors appearance-none"
-        >
-          <option value="">Selecione um assunto…</option>
-          <option value="review-request">Sugestão de análise</option>
-          <option value="question">Dúvida geral</option>
-          <option value="correction">Correção ou atualização</option>
-          <option value="partnership">Parceria / colaboração</option>
-          <option value="other">Outro</option>
-        </select>
-      </div>
-
-      <div>
-        <label for="message" class="block text-sm font-medium mb-2">Mensagem</label>
-        <textarea
-          id="message"
-          name="message"
-          required
-          rows="5"
-          placeholder="O que você quer nos dizer?"
-          class="w-full px-4 py-3 bg-card border border-border rounded-xl text-foreground placeholder-subtle text-sm focus:outline-none focus:border-brand transition-colors resize-none"
-        ></textarea>
-      </div>
-
-      <button
-        type="submit"
-        class="w-full py-3.5 bg-brand-fill text-white font-semibold rounded-xl hover:bg-brand-dark transition-colors shadow-lg shadow-brand/25"
+      <form
+        name="contato"
+        class="ct-form pg-sobe"
+        style="--d:2"
+        aria-labelledby="ct-form-titulo"
+        action="/contato-enviado/"
+        method="post"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
       >
-        Enviar Mensagem
-      </button>
-    </form>
-
-    <!-- Contato direto -->
-    <div class="mb-12 p-8 bg-elevated border border-border rounded-2xl text-center">
-      <p class="text-sm text-muted mb-4">Prefere falar direto? Escreva pra gente:</p>
-      <a
-        href="mailto:oi@sonarmusical.com.br"
-        class="inline-flex items-center gap-2 text-lg font-semibold text-brand hover:text-brand-dark transition-colors"
-      >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="4" width="20" height="16" rx="2" />
-          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-        </svg>
-        oi@sonarmusical.com.br
-      </a>
-      <div class="mt-6 pt-6 border-t border-border">
-        <p class="text-sm text-muted mb-3">Ou acompanhe a gente no Instagram:</p>
-        <a
-          href="https://www.instagram.com/sonar_musical"
-          rel="me noopener noreferrer"
-          target="_blank"
-          class="inline-flex items-center gap-2 font-semibold hover:text-brand transition-colors"
-        >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-          </svg>
-          @sonar_musical
-        </a>
-      </div>
-    </div>
-
-    <!-- Cards informativos -->
-    <div class="grid sm:grid-cols-2 gap-4">
-      <div class="p-6 bg-elevated border border-border rounded-xl">
-        <h2 class="font-semibold mb-2">Sugestões de Análise</h2>
-        <p class="text-sm text-muted">
-          Tem um produto que gostaria que analisássemos? Nos conte a marca, modelo e onde encontrá-lo.
+        <!-- Netlify Forms: identifica o formulário no envio e captura bots no campo escondido -->
+        <input type="hidden" name="form-name" value="contato" />
+        <p hidden aria-hidden="true">
+          <label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
         </p>
-      </div>
-      <div class="p-6 bg-elevated border border-border rounded-xl">
-        <h2 class="font-semibold mb-2">Tempo de Resposta</h2>
-        <p class="text-sm text-muted">
-          Geralmente respondemos em 2 a 3 dias úteis. Para assuntos urgentes, mencione no assunto da mensagem.
-        </p>
-      </div>
-    </div>
+        <h2 id="ct-form-titulo" class="ct-form__titulo">Ou escreva por aqui</h2>
+        <div class="ct-form__dupla">
+          <div class="ct-campo">
+            <label for="name">Nome</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="ct-campo">
+            <label for="contact-email">E-mail</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required />
+          </div>
+        </div>
+        <div class="ct-campo">
+          <label for="subject">Assunto</label>
+          <select id="subject" name="subject">
+            <option value="correction">Preço, link ou informação errada</option>
+            <option value="review-request">Sugestão de produto ou guia</option>
+            <option value="question">Dúvida sobre um instrumento</option>
+            <option value="partnership">Parceria</option>
+            <option value="other">Outro assunto</option>
+          </select>
+        </div>
+        <div class="ct-campo">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" required rows="6" placeholder="Se for sobre um guia, cole o endereço da página."></textarea>
+        </div>
+        <button type="submit" class="pg-botao ct-form__enviar">Enviar mensagem</button>
+        <p class="ct-form__nota">Usamos seu e-mail só para responder. <a href="/privacidade/">Política de privacidade</a>.</p>
+      </form>
+    </section>
+
+    <section class="ct-antes" aria-labelledby="ct-antes-titulo">
+      <h2 id="ct-antes-titulo" class="pg-h2 pg-revela"><span>Antes de escrever</span></h2>
+      <dl class="ct-qa">
+        {perguntas.map(({ q, a }) => (
+          <div class="ct-qa__item pg-revela">
+            <dt>{q}</dt>
+            <dd>{a}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
   </div>
 </BaseLayout>
+
+<style>
+  .ct { padding-top: clamp(1.5rem, 4vw, 3.5rem); padding-bottom: var(--pg-secao); }
+
+  .ct-topo {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 3rem clamp(2rem, 6vw, 5rem);
+    align-items: start;
+  }
+  .ct-email {
+    display: inline-block;
+    margin-top: clamp(2rem, 4vw, 3rem);
+    font-size: min(2.75rem, 7vw);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.045em;
+    color: var(--color-brand);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+  }
+  .ct-email:hover { color: var(--color-foreground); }
+  .ct-email:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 4px; border-radius: 4px; }
+
+  .ct-quem { display: flex; align-items: center; gap: 1.25rem; margin-top: clamp(2rem, 4vw, 3rem); max-width: 34rem; }
+  .ct-quem img { width: clamp(5rem, 9vw, 8rem); height: auto; aspect-ratio: 1; flex: none; border-radius: 4px; object-fit: cover; background: var(--color-elevated); }
+  .ct-quem p { margin: 0; font-size: 1.0625rem; line-height: 1.55; color: var(--color-foreground); }
+
+  .ct-form { padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: 4px; background: var(--color-elevated); }
+  .ct-form__titulo { margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--color-foreground); }
+  .ct-form__dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .ct-campo { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+  .ct-campo label { font-size: 0.9375rem; font-weight: 600; color: var(--color-foreground); }
+  .ct-campo input,
+  .ct-campo select,
+  .ct-campo textarea {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-foreground);
+    font: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+  }
+  .ct-campo textarea { resize: vertical; min-height: 9rem; line-height: 1.5; }
+  .ct-campo textarea::placeholder { color: var(--color-muted); }
+  .ct-campo select { appearance: none; padding-right: 2.5rem; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23999' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 1rem center; }
+  .ct-campo input:focus-visible,
+  .ct-campo select:focus-visible,
+  .ct-campo textarea:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 1px; border-color: transparent; }
+  .ct-form__enviar { width: 100%; justify-content: center; margin-top: 0.5rem; }
+  .ct-form__nota { margin: 1rem 0 0; font-size: 0.9375rem; line-height: 1.5; color: var(--color-muted); }
+  .ct-form__nota a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+  .ct-antes {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 2rem clamp(2rem, 6vw, 5rem);
+    margin-top: var(--pg-secao);
+  }
+  .ct-antes h2 { position: sticky; top: 6rem; align-self: start; }
+  .ct-qa { margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+  .ct-qa__item { padding: 1.5rem 1.75rem; border-radius: 4px; background: var(--color-elevated); }
+  .ct-qa dt { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; color: var(--color-foreground); }
+  .ct-qa dd { margin: 0.6rem 0 0; font-size: 1.0625rem; line-height: 1.6; color: var(--color-foreground); max-width: 40rem; }
+
+  @media (max-width: 63.99rem) {
+    .ct-topo, .ct-antes { grid-template-columns: minmax(0, 1fr); }
+    .ct-antes h2 { position: static; }
+  }
+  @media (max-width: 30rem) {
+    .ct-form__dupla { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  }
+</style>
+
+<script>
+  import { revela } from '../scripts/revela';
+  revela();
+</script>
