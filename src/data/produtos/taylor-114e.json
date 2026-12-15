@@ -1,0 +1,79 @@
+{
+  "nome": "Taylor 114e",
+  "meli": "https://meli.la/2fi7NUM",
+  "preco": 8899,
+  "precoEm": "2026-12-15",
+  "categoria": "violao",
+  "historico": [
+    {
+      "data": "2026-12-15",
+      "preco": 8899
+    }
+  ],
+  "imagemAlt": "Violão eletroacústico Taylor 114e Grand Auditorium natural",
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-15",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/p/MLB15109452"
+  },
+  "ficha": [
+    [
+      "Marca",
+      "Taylor"
+    ],
+    [
+      "Linha",
+      "100"
+    ],
+    [
+      "Modelo",
+      "114e"
+    ],
+    [
+      "Tipo de violão",
+      "Eletroacústico"
+    ],
+    [
+      "Forma do corpo",
+      "Grand Auditorium"
+    ],
+    [
+      "Com corte",
+      "Não"
+    ],
+    [
+      "Material do tampo",
+      "Abeto"
+    ],
+    [
+      "Materiais do fundo",
+      "Nogueira"
+    ],
+    [
+      "Material do diapasão",
+      "Ébano"
+    ],
+    [
+      "Quantidade de cordas",
+      "6"
+    ],
+    [
+      "Marca das cordas",
+      "Elixir"
+    ],
+    [
+      "Material das cordas",
+      "Metal"
+    ],
+    [
+      "Inclui capa",
+      "Sim"
+    ],
+    [
+      "Orientação da mão",
+      "Destro"
+    ]
+  ],
+  "imagem": "/images/produtos/taylor-114e.webp"
+}

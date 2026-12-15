@@ -1,8 +1,8 @@
 {
   "nome": "Mini bateria infantil Atentu (5 tambores)",
-  "meli": "https://meli.la/1UigbiL",
-  "preco": 120,
-  "precoEm": "2026-12-14",
+  "meli": "https://meli.la/1acgVKF",
+  "preco": 119.5,
+  "precoEm": "2026-12-15",
   "categoria": "bateria",
   "historico": [
     {
@@ -40,10 +40,14 @@
     {
       "data": "2026-12-14",
       "preco": 120
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 119.5
     }
   ],
   "nota": 4.5,
-  "avaliacoes": 2572,
+  "avaliacoes": 2752,
   "ficha": [
     [
       "Marca",
@@ -71,9 +75,13 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
+    "status": "ativo",
     "desde": "2026-12-15",
-    "catalogo": "https://www.mercadolivre.com.br/mini-bateria-infantil-banquinho-brinquedo-com-5-tambores-cor-azul/p/MLB44607464"
+    "antes": 173,
+    "off": 31,
+    "pix": true,
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/atentu-mini-bateria-infantil-atentu-banquinho-brinquedo-com-5-tambores-vermelho/p/MLB44604914"
   },
   "imagem": "/images/produtos/atentu-mini-bateria-5-tambores.webp",
   "imagemAlt": "Mini bateria infantil Atentu (5 tambores)"

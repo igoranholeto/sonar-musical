@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha FSX800C",
-  "meli": "https://meli.la/1cjob1m",
-  "preco": 2825,
-  "precoEm": "2026-12-14",
+  "meli": "https://meli.la/1gG4xob",
+  "preco": 4266,
+  "precoEm": "2026-12-15",
   "categoria": "violao",
   "historico": [
     {
@@ -28,16 +28,22 @@
     {
       "data": "2026-12-11",
       "preco": 2825
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 4266
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 21,
-  "imagemAlt": "Yamaha FSX800C",
+  "nota": 5,
+  "avaliacoes": 1,
+  "imagemAlt": "Violão eletroacústico Yamaha FSX800C sunburst com cutaway",
   "imagem": "/images/produtos/yamaha-fsx800c.webp",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-15",
-    "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-yamaha-fsx800c-concert-com-cutaway-ruby-red/p/MLB15261919"
+    "parcelas": "12x R$ 410,10",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-yamaha-aco-fsx800c02-sunburst-fsx-800/p/MLB35887406"
   },
   "ficha": [
     [
@@ -54,7 +60,7 @@
     ],
     [
       "Cor",
-      "Ruby red"
+      "Tabacco Sunburst"
     ],
     [
       "Acabamento do corpo",

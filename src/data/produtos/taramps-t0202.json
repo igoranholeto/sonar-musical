@@ -1,8 +1,8 @@
 {
   "nome": "Taramps T0202",
-  "meli": "https://meli.la/2QSfRAA",
-  "preco": 151,
-  "precoEm": "2026-12-14",
+  "meli": "https://meli.la/13Kb9zu",
+  "preco": 211.56,
+  "precoEm": "2026-12-15",
   "categoria": "interface",
   "historico": [
     {
@@ -28,10 +28,14 @@
     {
       "data": "2026-12-12",
       "preco": 151
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 211.56
     }
   ],
-  "nota": 4.8,
-  "avaliacoes": 176,
+  "nota": 4.7,
+  "avaliacoes": 128,
   "ficha": [
     [
       "Marca",
@@ -63,9 +67,11 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
+    "status": "ativo",
     "desde": "2026-12-15",
-    "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-taramps-t0202-usb-de-2-canais-branca-com-led-rgb-e-phantom-power/p/MLB49101450"
+    "parcelas": "12x R$ 20,94",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-interface-de-audio-stereo-usb-taramps-t0202/p/MLB63048927"
   },
   "imagem": "/images/produtos/taramps-t0202.webp",
   "imagemAlt": "Taramps T0202"

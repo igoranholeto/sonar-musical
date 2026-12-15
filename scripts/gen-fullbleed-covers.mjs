@@ -374,6 +374,11 @@ const MAP = {
   'suporte-para-guitarra': { kicker: 'ACESSÓRIOS · GUIA 2026', l1: 'SUPORTE PARA', l2: 'GUITARRA', q: 'guitars hanging wall', prefer: /guitar|wall|hang/i, avoid: /logo|stamp|painting|museum|diagram|svg/i },
   'como-afinar-baixo': { kicker: 'TUTORIAL', l1: 'COMO AFINAR', l2: 'O BAIXO', q: 'bass guitarist concert', prefer: /bass/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|double bass|contrabass|cello/i },
   'notas-do-ukulele': { kicker: 'TEORIA', l1: 'NOTAS DO', l2: 'UKULELE', q: 'ukulele', prefer: /ukulele/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|chord chart|spinning|magnesium/i },
+  'guitarra-epiphone-e-boa': { kicker: 'GUITARRAS · GUIA 2026', l1: 'GUITARRA EPIPHONE', l2: 'É BOA?', q: 'electric guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|case|ibanez/i },
+  'ukulele-mahalo-e-bom': { kicker: 'UKULELE · GUIA 2026', l1: 'UKULELE MAHALO', l2: 'É BOM?', q: 'soprano ukulele', prefer: /ukulele/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium|mahogany wood, variant/i },
+  'ordem-das-cordas-do-violao': { kicker: 'TEORIA', l1: 'ORDEM DAS CORDAS', l2: 'DO VIOLÃO', q: 'acoustic guitar strings', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|electric|ukulele|spinning|magnesium/i },
+  'partes-do-violao': { kicker: 'INICIANTES', l1: 'PARTES DO', l2: 'VIOLÃO', q: 'Modern Classical Guitar', prefer: /classical guitar 121/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|electric|player/i },
+  'curso-de-violao-online': { kicker: 'APRENDER', l1: 'CURSO DE VIOLÃO', l2: 'ONLINE', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

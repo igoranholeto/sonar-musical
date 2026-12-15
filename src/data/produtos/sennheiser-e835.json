@@ -1,8 +1,8 @@
 {
   "nome": "Sennheiser e835-S",
-  "meli": "https://meli.la/1KLSb1H",
-  "preco": 809,
-  "precoEm": "2026-12-14",
+  "meli": "https://meli.la/2oSJXd2",
+  "preco": 1005,
+  "precoEm": "2026-12-15",
   "categoria": "microfone",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-30",
       "preco": 809
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 1005
     }
   ],
   "ficha": [
@@ -49,10 +53,16 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-15",
-    "catalogo": "https://www.mercadolivre.com.br/microfone-vocal-dinamico-sennheiser-e-835-s/up/MLBU4421302948"
+    "antes": 1117,
+    "off": 9,
+    "parcelas": "10x R$ 100,59 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/microfone-sennheiser-e835-s-com-botao-on-off-nfiscal/p/MLB24062073"
   },
   "imagemAlt": "Sennheiser e835-S",
-  "imagem": "/images/produtos/sennheiser-e835.webp"
+  "imagem": "/images/produtos/sennheiser-e835.webp",
+  "nota": 4.8,
+  "avaliacoes": 53
 }
