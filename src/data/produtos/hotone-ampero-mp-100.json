@@ -2,7 +2,7 @@
   "nome": "Pedaleira Hotone Ampero MP-100",
   "meli": "https://meli.la/1XTEoLH",
   "preco": 2558,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -87,6 +87,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 2949,
+    "off": 13,
     "parcelas": "10x R$ 255,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-hotone-ampero-mp-100-multi-efeitos-p-guitarra/p/MLB17374681"

@@ -2,7 +2,7 @@
   "nome": "Livro Contrabaixo Completo, de Jorge Pescara",
   "meli": "https://meli.la/1wzknJo",
   "preco": 103,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "livro",
   "historico": [
     {
@@ -63,6 +63,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 108,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-completo-pescara-jorge-irmaos-vitale-capa-mole/p/MLB19393248"
   }

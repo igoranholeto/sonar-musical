@@ -1,8 +1,8 @@
 {
   "nome": "Memphis Denver Nylon",
   "meli": "https://meli.la/28x3KLa",
-  "preco": 399,
-  "precoEm": "2026-12-14",
+  "preco": 437,
+  "precoEm": "2026-12-15",
   "categoria": "violao",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-11",
       "preco": 399
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 437
     }
   ],
   "nota": 4.7,
@@ -45,7 +49,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 39,03",
+    "antes": 526,
+    "off": 17,
+    "parcelas": "12x R$ 42,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-tagima-memphis-denver-natural-satin-fosco-diestro/p/MLB26068681"
   },

@@ -2,7 +2,7 @@
   "nome": "Captadores Malagoli",
   "meli": "https://meli.la/1fGYw4S",
   "preco": 665.1,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "acessorio",
   "historico": [
     {
@@ -53,6 +53,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
+    "antes": 739,
+    "off": 10,
     "parcelas": "10x R$ 66,51 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/set-de-captador-firehawk-firebucker-59-paf-vintage-alnico-v-humbucker-para-guitarra-eletrica-kit-com-2-unidades-ponte-e-braco/p/MLB62731075"

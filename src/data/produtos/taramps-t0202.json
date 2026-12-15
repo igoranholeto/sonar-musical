@@ -63,12 +63,8 @@
     ]
   ],
   "anuncio": {
-    "status": "ativo",
-    "desde": "2026-11-27",
-    "pix": true,
-    "cartao": 156,
-    "parcelas": "5x R$ 31,16 sem juros",
-    "freteGratis": true,
+    "status": "pausado",
+    "desde": "2026-12-15",
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-taramps-t0202-usb-de-2-canais-branca-com-led-rgb-e-phantom-power/p/MLB49101450"
   },
   "imagem": "/images/produtos/taramps-t0202.webp",

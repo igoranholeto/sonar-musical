@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Offset Duo Smart-H (com efeitos)",
   "meli": "https://meli.la/2RGLzz6",
-  "preco": 989,
-  "precoEm": "2026-12-14",
+  "preco": 1045,
+  "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-13",
       "preco": 989
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 1045
     }
   ],
   "ficha": [
@@ -59,7 +63,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "parcelas": "10x R$ 98,90 sem juros",
+    "antes": 1866,
+    "off": 43,
+    "parcelas": "10x R$ 104,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-offset-duo-smart-h-jaguar-efeitos-integrados/up/MLBU4682105130"
   },

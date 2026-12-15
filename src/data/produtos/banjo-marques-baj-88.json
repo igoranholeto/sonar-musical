@@ -1,8 +1,8 @@
 {
   "nome": "Banjo Marquês BAJ-88BLEL (azul, aro cromado)",
   "meli": "https://meli.la/17DwzEw",
-  "preco": 1248,
-  "precoEm": "2026-12-14",
+  "preco": 1220,
+  "precoEm": "2026-12-15",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-14",
       "preco": 1248
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 1220
     }
   ],
   "nota": 4.8,
@@ -93,7 +97,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "parcelas": "10x R$ 124,80 sem juros",
+    "antes": 1284,
+    "off": 5,
+    "pix": true,
+    "cartao": 1284,
+    "parcelas": "10x R$ 128,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banjo-acustico-marques-baj-88blel-aro-cromado-azul/p/MLB41559336"
   },

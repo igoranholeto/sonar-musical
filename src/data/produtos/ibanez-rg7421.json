@@ -2,7 +2,7 @@
   "nome": "Ibanez RG7421",
   "meli": "https://meli.la/1ihDDTi",
   "preco": 4570,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
     {
@@ -35,6 +35,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 6544,
+    "off": 30,
     "parcelas": "10x R$ 457 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-7-cordas-super-strato-ibanez-rg7421-wnf-walnut-flat/up/MLBU3046290020"

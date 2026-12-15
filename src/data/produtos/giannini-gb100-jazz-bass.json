@@ -1,8 +1,8 @@
 {
   "nome": "Giannini GB100 Jazz Bass",
   "meli": "https://meli.la/2YtfaDs",
-  "preco": 940,
-  "precoEm": "2026-12-14",
+  "preco": 882,
+  "precoEm": "2026-12-15",
   "categoria": "baixo",
   "historico": [
     {
@@ -52,13 +52,19 @@
     {
       "data": "2026-12-14",
       "preco": 940
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 882
     }
   ],
   "imagemAlt": "Giannini GB100 Jazz Bass",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 94 sem juros",
+    "antes": 1800,
+    "off": 51,
+    "parcelas": "12x R$ 85,29",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-giannini-gb100-jazz-bass-4-cordas-preto-tortoise/p/MLB23013100"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Cabeçote valvulado Marshall Origin 20H",
   "meli": "https://meli.la/1bQH6hp",
-  "preco": 5490,
-  "precoEm": "2026-12-14",
+  "preco": 5215,
+  "precoEm": "2026-12-15",
   "categoria": "amplificador",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 5490
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 5215
     }
   ],
   "nota": 5,
@@ -79,7 +83,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 527,68",
+    "antes": 5490,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-marshall-origin-origin20h-valvular-para-guitarra-de-20w-cor-pretodourado/p/MLB15707448"
   }

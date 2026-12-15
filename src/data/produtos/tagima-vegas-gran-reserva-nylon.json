@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Vegas Gran Reserva Nylon",
   "meli": "https://meli.la/29424UC",
-  "preco": 891,
-  "precoEm": "2026-12-14",
+  "preco": 936,
+  "precoEm": "2026-12-15",
   "categoria": "violao",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-13",
       "preco": 891
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 936
     }
   ],
   "imagem": "/images/produtos/tagima-vegas-gran-reserva-nylon.webp",
@@ -83,6 +87,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
+    "antes": 1235,
+    "off": 24,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-nylon-gran-reserva-vegas-eq-natural-open-pore-marrom-escuro/p/MLB27788719"

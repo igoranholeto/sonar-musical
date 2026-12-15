@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha P-45 (piano digital)",
   "meli": "https://meli.la/2Xg85kN",
-  "preco": 2036,
-  "precoEm": "2026-12-14",
+  "preco": 2311,
+  "precoEm": "2026-12-15",
   "categoria": "piano",
   "historico": [
     {
@@ -96,13 +96,19 @@
     {
       "data": "2026-12-14",
       "preco": 2036
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 2311
     }
   ],
   "imagemAlt": "Yamaha P-45 (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
-    "parcelas": "12x R$ 195,69",
+    "antes": 3305,
+    "off": 30,
+    "parcelas": "12x R$ 222,16",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-p-45-preto-yamaha-p45-com-fonte/p/MLB26918237"
   },

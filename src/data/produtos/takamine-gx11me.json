@@ -1,8 +1,8 @@
 {
   "nome": "Violão Takamine GX11ME (Taka-mini)",
   "meli": "https://meli.la/1ZkPL37",
-  "preco": 3069,
-  "precoEm": "2026-12-14",
+  "preco": 2912,
+  "precoEm": "2026-12-15",
   "categoria": "violao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-14",
       "preco": 3069
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 2912
     }
   ],
   "nota": 4.7,
@@ -99,7 +103,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 306,90 sem juros",
+    "antes": 3411,
+    "off": 14,
+    "parcelas": "12x R$ 279,93",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-takamine-gx11me-para-destros-natural/p/MLB15571227"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha Revstar RSS02T",
   "meli": "https://meli.la/1gYwDr4",
-  "preco": 6630,
-  "precoEm": "2026-12-14",
+  "preco": 5865,
+  "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
     {
@@ -48,13 +48,19 @@
     {
       "data": "2026-12-14",
       "preco": 6630
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 5865
     }
   ],
   "imagemAlt": "Yamaha Revstar RSS02T",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 663 sem juros",
+    "antes": 6499,
+    "off": 9,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-yamaha-revstar-standard-rss02t-chambered-de-mogno-hot-merlot-poliuretano-brilhante-com-diapasao-de-pau-rosa/p/MLB22522683"
   },

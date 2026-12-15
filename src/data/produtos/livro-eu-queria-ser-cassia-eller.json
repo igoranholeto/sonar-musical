@@ -1,8 +1,8 @@
 {
   "nome": "Livro Eu Queria Ser Cássia Eller, de Tom Cardoso",
   "meli": "https://meli.la/21ztjPB",
-  "preco": 33,
-  "precoEm": "2026-12-14",
+  "preco": 37,
+  "precoEm": "2026-12-15",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 33
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 37
     }
   ],
   "nota": 5,
@@ -63,6 +67,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 70,
+    "off": 47,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/eu-queria-ser-cassia-eller-uma-biografia-cardoso-tom-harpercollins-capa-mole/p/MLB59316989"
   }

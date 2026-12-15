@@ -1,8 +1,8 @@
 {
   "nome": "Memphis MD-18 Folk Eletroacústico",
   "meli": "https://meli.la/2snFkH2",
-  "preco": 999,
-  "precoEm": "2026-12-14",
+  "preco": 949,
+  "precoEm": "2026-12-15",
   "categoria": "violao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-14",
       "preco": 999
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 949
     }
   ],
   "imagemAlt": "Violão Tagima Memphis MD-18 folk eletroacústico natural",
@@ -55,6 +59,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
+    "antes": 999,
+    "off": 5,
+    "pix": true,
+    "cartao": 999,
     "parcelas": "10x R$ 99,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-memphis-md-18-natural-novo-original/up/MLBU1127571012"

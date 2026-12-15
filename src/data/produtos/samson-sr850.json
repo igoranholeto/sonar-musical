@@ -1,8 +1,8 @@
 {
   "nome": "Fone Samson SR850",
   "meli": "https://meli.la/2ZuYRao",
-  "preco": 415,
-  "precoEm": "2026-12-14",
+  "preco": 382,
+  "precoEm": "2026-12-15",
   "categoria": "fone",
   "historico": [
     {
@@ -72,13 +72,17 @@
     {
       "data": "2026-12-12",
       "preco": 415
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 382
     }
   ],
   "imagemAlt": "Fone Samson SR850",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "parcelas": "8x R$ 51,84 sem juros",
+    "parcelas": "12x R$ 37,37",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-profissional-samson-sr850-semi-aberto-para-estudio/p/MLB24605419"
   },

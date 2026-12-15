@@ -2,7 +2,7 @@
   "nome": "Bateria eletrônica AMW ED15 Pro (9 corpos)",
   "meli": "https://meli.la/1K2QyYf",
   "preco": 9340,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "bateria",
   "historico": [
     {
@@ -95,6 +95,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 10699,
+    "off": 12,
     "parcelas": "12x R$ 897,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-amw-ed15-pro-com-9-corpos-550-sons-e-ferragens-premium/p/MLB27563034"

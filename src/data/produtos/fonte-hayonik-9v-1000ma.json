@@ -2,7 +2,7 @@
   "nome": "Fonte Hayonik 9V 1000 mA (daisy chain, 4 pedais)",
   "meli": "https://meli.la/1c4kJxc",
   "preco": 40,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -29,6 +29,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
+    "antes": 46,
+    "off": 12,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fonte-para-pedais-9v-1000ma-4-pedal-guitarra-baixo-hayonik/up/MLBU1417189162"
   },

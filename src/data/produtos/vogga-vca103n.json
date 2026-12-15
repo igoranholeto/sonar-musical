@@ -1,8 +1,8 @@
 {
   "nome": "Vogga VCA103N (38\", nylon)",
   "meli": "https://meli.la/1PmVmF5",
-  "preco": 339,
-  "precoEm": "2026-12-14",
+  "preco": 301,
+  "precoEm": "2026-12-15",
   "categoria": "violao",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-14",
       "preco": 339
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 301
     }
   ],
   "nota": 4.7,
@@ -85,7 +89,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "6x R$ 56,50 sem juros",
+    "antes": 334,
+    "off": 10,
+    "parcelas": "6x R$ 50,08 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-vogga-vca103n-nylon-classico-38-natural/p/MLB22356073"
   },

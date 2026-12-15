@@ -1,20 +1,26 @@
 {
   "nome": "Teclado Voik VTM-3000",
   "meli": "https://meli.la/1D6LwQd",
-  "preco": 339,
-  "precoEm": "2026-12-14",
+  "preco": 398,
+  "precoEm": "2026-12-15",
   "categoria": "teclado",
   "historico": [
     {
       "data": "2026-12-10",
       "preco": 339
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 398
     }
   ],
   "imagemAlt": "Teclado Voik VTM-3000",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "parcelas": "12x R$ 33,16",
+    "antes": 884,
+    "off": 55,
+    "parcelas": "12x R$ 38,89",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-voik-vtm-3000-61-teclas-255-timbres-255-ritmos-24-musicas-demo-com-2-alto-falantes-e-microfone-perfeita-para-estudantes-iniciantes-cor-preto-bivolt-110v220v/p/MLB43901459"
   },

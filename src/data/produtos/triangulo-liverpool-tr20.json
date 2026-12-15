@@ -2,7 +2,7 @@
   "nome": "Triângulo Liverpool TR20 de aço 20 cm (com baqueta)",
   "meli": "https://meli.la/2xo5FzT",
   "preco": 44,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "percussao",
   "historico": [
     {
@@ -51,6 +51,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
+    "antes": 50,
+    "off": 11,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/liverpool-triangulo-de-aco-20cm-tr20/p/MLB24630953"
   }

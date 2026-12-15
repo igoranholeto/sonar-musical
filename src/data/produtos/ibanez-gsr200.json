@@ -2,7 +2,7 @@
   "nome": "Ibanez GSR200",
   "meli": "https://meli.la/2dpzzo2",
   "preco": 2106,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "baixo",
   "historico": [
     {
@@ -57,6 +57,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 2393,
+    "off": 12,
     "parcelas": "12x R$ 202,48",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-4-cordas-ibanez-eletrico-gsr-200-bk/p/MLB25808635"

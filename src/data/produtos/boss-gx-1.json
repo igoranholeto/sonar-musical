@@ -2,7 +2,7 @@
   "nome": "Boss GX-1",
   "meli": "https://meli.la/1m7SiF9",
   "preco": 1739,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -115,6 +115,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 1999,
+    "off": 13,
     "parcelas": "10x R$ 173,91 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-de-efeitos-p-guitarra-boss-gx1-gx-1-multiefeitos-preto/p/MLB65287987"

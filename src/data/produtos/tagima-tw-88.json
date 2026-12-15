@@ -2,7 +2,7 @@
   "nome": "Tagima TW-88",
   "meli": "https://meli.la/1cb5GEh",
   "preco": 1313,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
     {
@@ -62,6 +62,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
+    "antes": 1642,
+    "off": 20,
     "parcelas": "12x R$ 127,53",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-telecaster-escala-escura-tw-88-olympic-white/p/MLB55907921"

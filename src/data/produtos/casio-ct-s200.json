@@ -2,7 +2,7 @@
   "nome": "Casio Casiotone CT-S200",
   "meli": "https://meli.la/27grj6r",
   "preco": 745,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "teclado",
   "historico": [
     {
@@ -86,6 +86,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
+    "antes": 828,
+    "off": 10,
     "pix": true,
     "cartao": 828,
     "parcelas": "10x R$ 82,80 sem juros",

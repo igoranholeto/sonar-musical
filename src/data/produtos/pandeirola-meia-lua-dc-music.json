@@ -2,7 +2,7 @@
   "nome": "Pandeirola meia-lua DC Music",
   "meli": "https://meli.la/2uXfRB7",
   "preco": 32,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "percussao",
   "historico": [
     {
@@ -30,6 +30,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 49,
+    "off": 34,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-meia-lua-pandeirola-pandeiro-profissional-preto-diversos-marca-dc-music/p/MLB49090876"
   },

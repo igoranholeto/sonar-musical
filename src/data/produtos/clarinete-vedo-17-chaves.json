@@ -2,7 +2,7 @@
   "nome": "Clarinete Vedo em Si bemol (17 chaves)",
   "meli": "https://meli.la/21GKhjo",
   "preco": 367.63,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "sopro",
   "historico": [
     {
@@ -47,6 +47,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
+    "antes": 799,
+    "off": 53,
     "parcelas": "12x R$ 35,96",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-vedo-si-bemol-bb-17-chaves-niquelada-estojo-case/up/MLBU5463933987"

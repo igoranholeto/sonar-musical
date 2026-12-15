@@ -2,7 +2,7 @@
   "nome": "Livro Jogos Musicais, de Vania Malagutti",
   "meli": "https://meli.la/2kKUSuL",
   "preco": 32,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "livro",
   "historico": [
     {
@@ -63,6 +63,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 51,
+    "off": 36,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/jogos-musicais-malagutti-vania-matrix-capa-mole/p/MLB19442211"
   }

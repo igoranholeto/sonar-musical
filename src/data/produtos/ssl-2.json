@@ -2,7 +2,7 @@
   "nome": "SSL 2+",
   "meli": "https://meli.la/12Gis3d",
   "preco": 2501,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "interface",
   "historico": [
     {
@@ -71,6 +71,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 3967,
+    "off": 36,
     "parcelas": "12x R$ 240,41",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-solid-state-logic-ssl-2-mkii-2x4-usb-cor-cinza-escuro/p/MLB42367455"

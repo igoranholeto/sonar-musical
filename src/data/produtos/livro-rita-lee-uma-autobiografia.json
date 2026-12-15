@@ -1,8 +1,8 @@
 {
   "nome": "Livro Rita Lee: Uma Autobiografia",
   "meli": "https://meli.la/1boeUHb",
-  "preco": 52,
-  "precoEm": "2026-12-14",
+  "preco": 51,
+  "precoEm": "2026-12-15",
   "categoria": "livro",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-14",
       "preco": 52
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 51
     }
   ],
   "nota": 4.9,

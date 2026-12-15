@@ -1,8 +1,8 @@
 {
   "nome": "Amplificador de baixo Fender Rumble 100",
   "meli": "https://meli.la/1bTroZi",
-  "preco": 4050,
-  "precoEm": "2026-12-14",
+  "preco": 4190,
+  "precoEm": "2026-12-15",
   "categoria": "amplificador",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-14",
       "preco": 4050
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 4190
     }
   ],
   "nota": 4.8,
@@ -95,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 389,27",
+    "antes": 4990,
+    "off": 16,
+    "parcelas": "10x R$ 419 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-fender-rumble-series-100-transistor-para-baixo-de-100w-cor-pretoprata/p/MLB15142587"
   }

@@ -2,7 +2,7 @@
   "nome": "Kit cavaquinho Giannini CS14 (preto)",
   "meli": "https://meli.la/1npceTt",
   "preco": 430,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -73,6 +73,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-09",
+    "antes": 634,
+    "off": 32,
     "parcelas": "8x R$ 53,75 sem juros",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-2186741214-kit-cavaquinho-estudante-giannini-acustico-cs14-acessorios-_JM"

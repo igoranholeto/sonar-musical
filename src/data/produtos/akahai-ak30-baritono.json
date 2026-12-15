@@ -1,13 +1,17 @@
 {
   "nome": "Ukulele barítono Akahai AK-30 (eletroacústico)",
   "meli": "https://meli.la/2nYExf6",
-  "preco": 1094,
-  "precoEm": "2026-12-14",
+  "preco": 974,
+  "precoEm": "2026-12-15",
   "categoria": "ukulele",
   "historico": [
     {
       "data": "2026-12-12",
       "preco": 1094
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 974
     }
   ],
   "ficha": [
@@ -51,7 +55,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "parcelas": "10x R$ 109,40 sem juros",
+    "antes": 1094,
+    "off": 10,
+    "parcelas": "10x R$ 97,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-eletroacustico-akahai-baritono-ak-30-natural-com-capa/p/MLB55982323"
   },

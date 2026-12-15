@@ -2,7 +2,7 @@
   "nome": "Alesis Turbo Max",
   "meli": "https://meli.la/28994RF",
   "preco": 1919,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "bateria",
   "historico": [
     {
@@ -95,6 +95,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-14",
+    "antes": 2399,
+    "off": 20,
     "parcelas": "12x R$ 184,50",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-alesis-turbo-max-7-pecas-profissional/up/MLBU3882515360"

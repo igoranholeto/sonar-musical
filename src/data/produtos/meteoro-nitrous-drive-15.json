@@ -2,7 +2,7 @@
   "nome": "Meteoro Nitrous Drive 15",
   "meli": "https://meli.la/2yvCmDd",
   "preco": 881,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "amplificador",
   "historico": [
     {
@@ -51,6 +51,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 928,
+    "off": 5,
     "pix": true,
     "cartao": 928,
     "parcelas": "10x R$ 92,75 sem juros",

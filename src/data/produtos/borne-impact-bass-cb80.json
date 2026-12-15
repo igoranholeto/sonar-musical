@@ -2,7 +2,7 @@
   "nome": "Borne Impact Bass CB80 (30 W)",
   "meli": "https://meli.la/2uth9Jk",
   "preco": 874,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "amplificador",
   "historico": [
     {
@@ -93,6 +93,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
+    "antes": 1258,
+    "off": 30,
     "pix": true,
     "cartao": 930,
     "parcelas": "10x R$ 93 sem juros",

@@ -2,7 +2,7 @@
   "nome": "Suporte ASK G6 Dobrável",
   "meli": "https://meli.la/2nh7tuj",
   "preco": 42,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "acessorio",
   "historico": [
     {
@@ -65,6 +65,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 60,
+    "off": 29,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/suporte-violao-guitarra-baixo-ask-g6-dobravel-preto/p/MLB27048519"
   },

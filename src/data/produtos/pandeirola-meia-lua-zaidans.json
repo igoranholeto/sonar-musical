@@ -2,7 +2,7 @@
   "nome": "Pandeirola meia-lua Zaidan's",
   "meli": "https://meli.la/1fe1vih",
   "preco": 35,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "percussao",
   "historico": [
     {
@@ -14,6 +14,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
+    "antes": 37,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-meia-lua-profissional-samba-pandeirola-zaidans-cor-vermelho/p/MLB53355971"
   },

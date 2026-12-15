@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira HeadRush MX5",
   "meli": "https://meli.la/16cLgLP",
-  "preco": 3696,
-  "precoEm": "2026-12-14",
+  "preco": 3511,
+  "precoEm": "2026-12-15",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 3696
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 3511
     }
   ],
   "nota": 4.8,
@@ -91,6 +95,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 3696,
+    "off": 5,
+    "pix": true,
+    "cartao": 3696,
     "parcelas": "10x R$ 369,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-multi-efeitos-headrush-mx5-p-guitarra-e-baixo/p/MLB18436615"

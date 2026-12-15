@@ -1,8 +1,8 @@
 {
   "nome": "Microfone dinâmico Shure SM57-LC",
   "meli": "https://meli.la/27Bpojx",
-  "preco": 799,
-  "precoEm": "2026-12-14",
+  "preco": 673,
+  "precoEm": "2026-12-15",
   "categoria": "microfone",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-13",
       "preco": 799
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 673
     }
   ],
   "nota": 4.9,
@@ -61,7 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "parcelas": "10x R$ 79,90 sem juros",
+    "parcelas": "12x R$ 65,08",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-shure-sm-sm57-lc-legendary-instrument-preto/p/MLB15160606"
   },

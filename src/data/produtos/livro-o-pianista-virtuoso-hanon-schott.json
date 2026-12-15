@@ -2,7 +2,7 @@
   "nome": "Livro O Pianista Virtuoso, de Hanon (edição A. Schott)",
   "meli": "https://meli.la/2cVFXd5",
   "preco": 60,
-  "precoEm": "2026-12-14",
+  "precoEm": "2026-12-15",
   "categoria": "livro",
   "historico": [
     {
@@ -55,6 +55,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 65,
+    "off": 7,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metodo-de-piano-hanon-o-pianista-virtuoso-a-schott/p/MLB19836708"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Gretsch Electromatic G5222 Double Jet",
   "meli": "https://meli.la/2aiKZ74",
-  "preco": 4270,
-  "precoEm": "2026-12-14",
+  "preco": 4057,
+  "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 4270
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 4057
     }
   ],
   "nota": 4.8,
@@ -57,6 +61,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
+    "antes": 4420,
+    "off": 8,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-gretsch-electromatic-g5222-double-cutaway-preta/p/MLB24814421"
   },

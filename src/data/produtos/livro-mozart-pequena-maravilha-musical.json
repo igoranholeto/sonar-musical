@@ -1,8 +1,8 @@
 {
   "nome": "Livro Mozart: Pequena Maravilha Musical (Yoyo)",
   "meli": "https://meli.la/1pKn4Qt",
-  "preco": 50,
-  "precoEm": "2026-12-14",
+  "preco": 49,
+  "precoEm": "2026-12-15",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-14",
       "preco": 50
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 49
     }
   ],
   "nota": 4.9,
@@ -63,6 +67,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 85,
+    "off": 42,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mozart-pequena-maravilha-musical-catapulta-editores-ltda-capa-dura/p/MLB41921618"
   }

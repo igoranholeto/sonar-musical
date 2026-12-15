@@ -1,8 +1,8 @@
 {
   "nome": "Suporte Hercules GS200B",
   "meli": "https://meli.la/1KwKRMi",
-  "preco": 119,
-  "precoEm": "2026-12-14",
+  "preco": 100,
+  "precoEm": "2026-12-15",
   "categoria": "acessorio",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-14",
       "preco": 119
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 100
     }
   ],
   "nota": 4.9,
@@ -65,6 +69,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 496,
+    "off": 79,
+    "parcelas": "3x R$ 33,32 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/suporte-para-guitarra-hercules-gs-200b-cor-preto-cor-negro/p/MLB27037803"
   },
