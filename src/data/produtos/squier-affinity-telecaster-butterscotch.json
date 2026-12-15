@@ -1,7 +1,7 @@
 {
   "nome": "Squier Affinity Telecaster Butterscotch",
   "meli": "https://meli.la/2KXtYMk",
-  "preco": 2955,
+  "preco": 2807,
   "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-13",
       "preco": 2955
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 2807
     }
   ],
   "imagem": "/images/produtos/squier-affinity-telecaster-butterscotch.webp",
@@ -19,7 +23,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 284,05",
+    "antes": 2955,
+    "off": 5,
+    "parcelas": "12x R$ 269,85",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-squier-by-fender-affinity-telecaster-mn-btb-amarela-destro-amarelo-madeira-de-bordo/p/MLB24105310"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Guitarra Donner Hush X Pro (headless, com efeitos)",
   "meli": "https://meli.la/2EnRNpm",
-  "preco": 3215,
+  "preco": 4122,
   "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-11",
       "preco": 3215
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 4122
     }
   ],
   "ficha": [
@@ -47,11 +51,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "antes": 4122,
-    "off": 22,
-    "parcelas": "10x R$ 321,59 sem juros",
-    "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/guitarra-donner-hush-x-pro-headless-preta-com-bag/up/MLBU5414018931"
+    "freteGratis": false,
+    "catalogo": "https://produto.mercadolivre.com.br/MLB-7777991384-guitarra-donner-hush-x-pro-headless-preta-com-bag-_JM"
   },
   "imagemAlt": "Guitarra Donner Hush X Pro (headless, com efeitos)",
   "imagem": "/images/produtos/donner-hush-x-pro.webp"

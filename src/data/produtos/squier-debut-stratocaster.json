@@ -1,7 +1,7 @@
 {
   "nome": "Squier Debut Stratocaster",
   "meli": "https://meli.la/2QfDgoY",
-  "preco": 1372,
+  "preco": 1303,
   "precoEm": "2026-12-15",
   "categoria": "guitarra",
   "historico": [
@@ -79,7 +79,7 @@
     },
     {
       "data": "2026-12-15",
-      "preco": 1372
+      "preco": 1303
     }
   ],
   "imagem": "/images/produtos/squier-debut-stratocaster.webp",
@@ -88,8 +88,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1860,
-    "off": 26,
-    "parcelas": "12x R$ 133,22",
+    "off": 29,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-squier-debut-stratocaster-lr-cor-preto/p/MLB38228088"
   },

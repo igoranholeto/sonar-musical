@@ -1,7 +1,7 @@
 {
   "nome": "Korg minilogue",
   "meli": "https://meli.la/1Df3oMw",
-  "preco": 4408,
+  "preco": 4258,
   "precoEm": "2026-12-15",
   "categoria": "teclado",
   "historico": [
@@ -15,7 +15,7 @@
     },
     {
       "data": "2026-12-15",
-      "preco": 4408
+      "preco": 4258
     }
   ],
   "nota": 4.8,
@@ -55,7 +55,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 423,73",
+    "antes": 4408,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-sintetizador-analogico-korg-minilogue/up/MLBU778599444"
   }

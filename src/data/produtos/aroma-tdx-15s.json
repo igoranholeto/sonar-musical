@@ -1,7 +1,7 @@
 {
   "nome": "Aroma TDX-15S com caixa mesh e banco",
   "meli": "https://meli.la/2urUeAF",
-  "preco": 2990,
+  "preco": 2792,
   "precoEm": "2026-12-15",
   "categoria": "bateria",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-13",
       "preco": 2990
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 2792
     }
   ],
   "nota": 4.9,
@@ -95,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
-    "parcelas": "12x R$ 287,39",
+    "antes": 3490,
+    "off": 20,
+    "parcelas": "10x R$ 279,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-aroma-tdx-15s-com-caixa-mesh-e-banco/p/MLB24835899"
   }

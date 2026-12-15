@@ -1,8 +1,8 @@
 {
   "nome": "Kit Cavaquinho DC Music",
   "meli": "https://meli.la/1WgzjEs",
-  "preco": 320,
-  "precoEm": "2026-12-14",
+  "preco": 301,
+  "precoEm": "2026-12-15",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -20,12 +20,19 @@
     {
       "data": "2026-12-10",
       "preco": 320
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 301
     }
   ],
   "imagemAlt": "Kit Cavaquinho DC Music",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-15",
+    "antes": 500,
+    "off": 39,
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-cavaquinho-acustico-dc-music-natural-estudante-iniciante-com-afinador-digital-e-palheta-para-samba-pagode-chorinho/p/MLB69621064"
   },
   "ficha": [

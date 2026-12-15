@@ -1,7 +1,7 @@
 {
   "nome": "Giannini Start N-14",
   "meli": "https://meli.la/2qJ4A17",
-  "preco": 457,
+  "preco": 435,
   "precoEm": "2026-12-15",
   "categoria": "violao",
   "historico": [
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-14",
       "preco": 457
+    },
+    {
+      "data": "2026-12-15",
+      "preco": 435
     }
   ],
   "imagemAlt": "Giannini Start N-14",
@@ -72,7 +76,9 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 652,
-    "off": 29,
+    "off": 33,
+    "pix": true,
+    "cartao": 457,
     "parcelas": "9x R$ 50,83 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-giannini-acustico-nylon-estudo-n-14-natural/p/MLB37006505"
