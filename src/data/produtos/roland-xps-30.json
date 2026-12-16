@@ -93,6 +93,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
+    "antes": 5999,
+    "off": 8,
     "parcelas": "10x R$ 547,95 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-sintetizador-roland-61-teclas-xps30-rd-vermelho/p/MLB37742080"
