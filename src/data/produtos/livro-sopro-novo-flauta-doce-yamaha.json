@@ -1,7 +1,7 @@
 {
   "nome": "Livro Sopro Novo Yamaha: Flauta Doce Soprano",
   "meli": "https://meli.la/1nFQDxP",
-  "preco": 68,
+  "preco": 66,
   "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-15",
       "preco": 68
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 66
     }
   ],
   "nota": 4.8,

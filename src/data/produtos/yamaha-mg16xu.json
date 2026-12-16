@@ -1,7 +1,7 @@
 {
   "nome": "Mesa de som Yamaha MG16XU (16 canais)",
   "meli": "https://meli.la/26vmqH5",
-  "preco": 3699,
+  "preco": 3708,
   "precoEm": "2026-12-16",
   "categoria": "estudio",
   "historico": [
@@ -23,7 +23,7 @@
     },
     {
       "data": "2026-12-16",
-      "preco": 3699
+      "preco": 3708
     }
   ],
   "nota": 4.9,
@@ -99,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 369,90 sem juros",
+    "antes": 5502,
+    "off": 32,
+    "parcelas": "10x R$ 370,85 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/console-yamaha-mg16xu-de-mistura/p/MLB15909847"
   }

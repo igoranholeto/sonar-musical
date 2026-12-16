@@ -1,7 +1,7 @@
 {
   "nome": "Casio Privia PX-5S (piano digital)",
   "meli": "https://meli.la/1c6LziU",
-  "preco": 5486,
+  "preco": 5199,
   "precoEm": "2026-12-16",
   "categoria": "piano",
   "historico": [
@@ -44,15 +44,19 @@
     {
       "data": "2026-12-15",
       "preco": 5486
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 5199
     }
   ],
   "imagemAlt": "Casio Privia PX-5S (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "antes": 6096,
-    "off": 9,
-    "parcelas": "10x R$ 548,68 sem juros",
+    "antes": 8499,
+    "off": 38,
+    "parcelas": "12x R$ 499,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-casio-privia-px-5s-wec-2-px5s-pedal-e-fonte/p/MLB22022147"
   },
