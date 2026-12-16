@@ -5,6 +5,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FAQ from '../../components/FAQ.astro';
+import AmazonCaixa from '../../components/AmazonCaixa.astro';
 import OfertasVitrine from '../../components/ofertas/OfertasVitrine.astro';
 import OfertaCard from '../../components/ofertas/OfertaCard.astro';
 import { isPublished } from '../../utils/posts';
@@ -242,6 +243,8 @@ for (const banda of BANDAS_CAMPEOES) {
         sem custo extra para você. Preço, estoque, frete e prazo de entrega podem mudar; o que vale é o que aparece no anúncio.
       </p>
     </section>
+
+    <AmazonCaixa tipo="prime-natal" bloco="presentes-prime" />
 
     <FAQ items={faq} />
   </div>

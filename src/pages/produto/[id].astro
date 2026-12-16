@@ -235,11 +235,14 @@ const schema = [
               </a>
             )}
             {o.amazon && (
-              <a class="pr__amz" href={o.amazon.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={o.nome} data-bloco="ficha-esgotado-amazon" data-valor={o.amazon.valor}>
-                {o.amazon.produto ? 'Ver também na Amazon' : 'Buscar também na Amazon'}
-              </a>
+              <>
+                <p class="pr__amz-txt">Enquanto isso, dá para procurar o mesmo modelo na Amazon:</p>
+                <a class="pr__btn pr__btn--amz" href={o.amazon.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={o.nome} data-bloco="ficha-esgotado-amazon" data-valor={o.amazon.valor}>
+                  {o.amazon.produto ? 'Ver na Amazon' : 'Buscar na Amazon'}
+                </a>
+                <p class="pr__conferido">{AVISO_AMAZON} O preço da Amazon aparece só na página dela.</p>
+              </>
             )}
-            {o.amazon && <p class="pr__conferido">{AVISO_AMAZON}</p>}
           </div>
         )}
 
@@ -393,6 +396,9 @@ const schema = [
     text-decoration: none;
   }
   .pr__btn:hover { background: var(--color-brand-dark); color: #fff; }
+  .pr__btn--amz { background: #ff9900; color: #111; }
+  .pr__btn--amz:hover { background: #f08804; color: #111; }
+  .pr__amz-txt { margin-top: 14px; font-size: 14px; font-weight: 700; }
   .pr__amz {
     display: block;
     margin-top: 8px;

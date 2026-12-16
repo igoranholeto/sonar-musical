@@ -8,6 +8,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import FAQ from '../../../components/FAQ.astro';
+import AmazonCaixa from '../../../components/AmazonCaixa.astro';
 import { CURSOS_INSTRUMENTOS, type CursoInstrumento } from '../../../data/cursos-instrumentos';
 import { INFOPRODUTOS, INFOPRODUTOS_CONFERIDOS_EM, type Infoproduto } from '../../../data/infoprodutos';
 import { carregarOfertas, fmtDataAno, reais, type Oferta } from '../../../utils/ofertas';
@@ -260,6 +261,8 @@ const schema = [
       sem custo extra para você. O preço mostrado é o de tabela na Hotmart em {data}; a página de venda pode ter desconto ou
       parcelamento, e o que vale é o que aparece lá.
     </p>
+
+    {['violao', 'piano-e-teclado', 'teoria-musical'].includes(c.slug) && <AmazonCaixa tipo="kindle" bloco={`cursos-${c.slug}-kindle`} />}
 
     <FAQ items={c.faq} />
   </div>

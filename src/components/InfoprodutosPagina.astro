@@ -8,6 +8,7 @@ import { fmtDataAno, reais } from '../utils/ofertas';
 import { absUrl, breadcrumb, collectionPage } from '../utils/schema';
 import { cursoInstrumentoPorTema } from '../data/cursos-instrumentos';
 import { urlInfoproduto } from '../utils/cursos';
+import AmazonCaixa from './AmazonCaixa.astro';
 
 interface Props {
   tipo: TipoInfoproduto;
@@ -201,6 +202,8 @@ const schema = [
       para você. O preço mostrado é o de tabela do produto na Hotmart; a página de venda pode ter desconto, parcelamento ou
       outras ofertas, e o que vale é o que aparece lá.
     </p>
+
+    {!curso && <AmazonCaixa tipo="kindle" bloco="ebooks-kindle" />}
 
     <FAQ items={faq} />
   </div>

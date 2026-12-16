@@ -1,0 +1,60 @@
+---
+// Caixas da Amazon que não disputam clique com o Mercado Livre: Prime (só na reta final
+// do Natal, para quem precisa de entrega rápida) e Kindle Unlimited (e-books de música).
+// Ambas pagam bônus fixo por assinatura no Associados. Nunca mostrar preço da Amazon.
+import { AVISO_AMAZON, LINK_KINDLE_UNLIMITED, LINK_PRIME, TAG_AMAZON } from '../utils/amazon';
+import { HOJE, temporadaPresentes } from '../utils/temporada';
+
+interface Props {
+  tipo: 'prime-natal' | 'kindle';
+  /** Bloco no GA. */
+  bloco: string;
+}
+
+const { tipo, bloco } = Astro.props;
+// Prime: de 10 a 24/12, só na temporada de Natal. O site é recompilado 3x por dia.
+const ano = HOJE.getFullYear();
+const mostraPrime =
+  temporadaPresentes.id === 'natal' &&
+  HOJE >= new Date(`${ano}-12-10T00:00:00-03:00`) &&
+  HOJE <= new Date(`${ano}-12-24T23:59:59-03:00`);
+---
+
+{tipo === 'prime-natal' && mostraPrime && (
+  <aside class="az" aria-label="Entrega rápida para o Natal">
+    <p class="az__tit">O presente precisa chegar antes do Natal?</p>
+    <p>
+      Nos anúncios do Mercado Livre, a data prevista aparece depois que você informa o CEP: confira antes de fechar.
+      Se o prazo estiver apertado, o Amazon Prime tem frete grátis e entrega rápida em produtos elegíveis, e a Amazon
+      costuma oferecer um período de teste grátis para quem nunca assinou.
+    </p>
+    <p class="az__links">
+      <a href={LINK_PRIME} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto="Amazon Prime" data-bloco={bloco}>Conhecer o Amazon Prime</a>
+    </p>
+    <p class="az__aviso">{AVISO_AMAZON}</p>
+  </aside>
+)}
+
+{tipo === 'kindle' && (
+  <aside class="az" aria-label="Kindle Unlimited">
+    <p class="az__tit">Prefere ler no celular?</p>
+    <p>
+      O Kindle Unlimited, a assinatura de e-books da Amazon, tem métodos de instrumento, livros de teoria e partituras no
+      catálogo. Dá para ler no app Kindle, sem o aparelho.
+    </p>
+    <p class="az__links">
+      <a href={LINK_KINDLE_UNLIMITED} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto="Kindle Unlimited" data-bloco={bloco}>Conhecer o Kindle Unlimited</a>
+      <a href={`https://www.amazon.com.br/s?k=livros+de+m%C3%BAsica&i=digital-text&tag=${TAG_AMAZON}`} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto="E-books de música (Kindle)" data-bloco={`${bloco}-busca`}>Ver e-books de música na Amazon</a>
+    </p>
+    <p class="az__aviso">{AVISO_AMAZON}</p>
+  </aside>
+)}
+
+<style>
+  .az { margin: 28px 0; padding: 16px 18px; border: 1px solid var(--color-border); border-left: 4px solid #ff9900; border-radius: 12px; background: var(--color-card); font-size: 15px; line-height: 1.55; }
+  .az p { margin: 0; }
+  .az .az__tit { font-weight: 800; margin-bottom: 4px; }
+  .az .az__links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; }
+  .az .az__links a { font-weight: 700; color: var(--color-brand-fill); text-decoration: underline; text-underline-offset: 2px; }
+  .az .az__aviso { margin-top: 8px; font-size: 12px; color: var(--color-subtle); }
+</style>

@@ -33,8 +33,24 @@ function buscaLivro(nome: string): string {
     .trim();
 }
 
-export function linkAmazon(campo: string | undefined, nome: string, categoria?: string): LinkAmazon | undefined {
-  const valor = campo?.trim() || (categoria === 'livro' ? buscaLivro(nome) : '');
+/** Busca por marca e modelo: nome do catálogo sem parênteses, sem "cor ..." e sem o que vem depois da vírgula. */
+export function buscaProduto(nome: string): string {
+  return nome
+    .replace(/\s*\([^)]*\)/g, '')
+    .replace(/,.*$/, '')
+    .replace(/\s+cor\s+.*$/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Link da Amazon. `semAnuncioML`: o anúncio do Mercado Livre está pausado ou encerrado; aí
+ * todo produto ganha a busca por marca e modelo (sem tirar clique do ML, que não vende).
+ * Quando o anúncio volta a `ativo` (a Action de preços confere 3x por dia), só fica o
+ * link do campo `amazon` ou a busca dos livros, como antes.
+ */
+export function linkAmazon(campo: string | undefined, nome: string, categoria?: string, semAnuncioML = false): LinkAmazon | undefined {
+  const valor = campo?.trim() || (categoria === 'livro' ? buscaLivro(nome) : semAnuncioML ? buscaProduto(nome) : '');
   if (!valor) return undefined;
   if (ASIN.test(valor)) return { url: `https://www.amazon.com.br/dp/${valor}?tag=${TAG_AMAZON}`, produto: true };
   const indice = categoria === 'livro' ? '&i=stripbooks' : '';
@@ -47,5 +63,8 @@ export function valorClique(preco: number | undefined, categoria?: string): numb
   const taxa = (categoria && TAXA_AMAZON[categoria]) || TAXA_AMAZON_PADRAO;
   return Math.round(preco * taxa * 100) / 100;
 }
+
+/** Página do Prime (bônus fixo por assinatura de teste, plano padrão: R$ 9). */
+export const LINK_PRIME = `https://www.amazon.com.br/amazonprime?tag=${TAG_AMAZON}`;
 
 export const LINK_KINDLE_UNLIMITED = `https://www.amazon.com.br/kindleunlimited?tag=${TAG_AMAZON}`;

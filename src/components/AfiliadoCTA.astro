@@ -46,7 +46,12 @@ if (!produto || !url) {
 }
 // Link secundário na Amazon: só para produto do catálogo que tem o campo (ou é livro) e
 // quando o post não troca o link principal.
-const amz = cat && !Astro.props.url ? linkAmazon(cat.amazon, cat.nome, cat.categoria) : undefined;
+// Anúncio do ML pausado ou encerrado (a Action de preços confere 3x por dia): a Amazon vira o
+// botão principal, com busca por marca e modelo. Quando o anúncio volta, o ML reassume.
+const estadoML = cat && !Astro.props.url ? (await carregarOfertas()).get(catalogoId!) : undefined;
+const semML = !!estadoML && estadoML.status !== 'ativo';
+const amz = cat && !Astro.props.url ? linkAmazon(cat.amazon, cat.nome, cat.categoria, semML) : undefined;
+const amzPrincipal = semML && amz ? amz : undefined;
 // Comissão estimada do clique (GA, affiliate_click.value): preço do post ou do catálogo.
 const valor = valorComissao(
   (Astro.props.preco ? precoDeTexto(Astro.props.preco) : undefined) ?? cat?.preco,
@@ -216,19 +221,29 @@ const produtoSchema: Record<string, unknown> | null =
   </div>
 
   <div class="afi__action">
-    {precoValor && (
+    {precoValor && !amzPrincipal && (
       <div class="afi__price-group">
         <span class="afi__price-label">A partir de</span>
         <span class="afi__price">{precoValor}</span>
       </div>
     )}
 
+    {amzPrincipal ? (
+      <>
+        <span class="afi__price-label">Esgotado no Mercado Livre</span>
+        <a class="afi__btn afi__btn--amz" href={amzPrincipal.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-amazon-principal" data-valor={valorCliqueAmazon(cat?.preco, cat?.categoria)} title={AVISO_AMAZON}>
+          {amzPrincipal.produto ? 'Ver na Amazon' : 'Buscar na Amazon'}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </>
+    ) : (
     <a class="afi__btn" href={url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta" data-valor={valor}>
       Ver melhor preço
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
+    )}
 
-    {amz && (
+    {amz && !amzPrincipal && (
       <a class="afi__amz" href={amz.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-amazon" data-valor={valorCliqueAmazon(cat?.preco, cat?.categoria)} title={AVISO_AMAZON}>
         {amz.produto ? 'ou ver na Amazon' : 'ou buscar na Amazon'}
       </a>
@@ -363,6 +378,8 @@ const produtoSchema: Record<string, unknown> | null =
   .afi .afi__btn:hover { background: var(--afi-brand-hover); color: #fff !important; text-decoration: none !important; }
   .afi .afi__btn:active { background: var(--afi-brand-active); transform: translateY(1px); }
   .afi .afi__btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .afi .afi__btn--amz { background: #ff9900; color: #111 !important; box-shadow: 0 8px 20px rgba(255, 153, 0, 0.25); }
+  .afi .afi__btn--amz:hover { background: #f08804; color: #111 !important; }
   .afi .afi__btn svg { width: 15px; height: 15px; flex: 0 0 auto; }
   .afi .afi__amz { font-size: 12px; font-weight: 600; color: rgba(255, 255, 255, 0.85) !important; text-decoration: underline !important; text-underline-offset: 2px; }
   .afi .afi__amz:hover { color: #fff !important; }

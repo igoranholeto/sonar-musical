@@ -7,6 +7,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FAQ from '../../components/FAQ.astro';
+import AmazonCaixa from '../../components/AmazonCaixa.astro';
 import OfertaCard from '../../components/ofertas/OfertaCard.astro';
 import { isPublished } from '../../utils/posts';
 import { carregarOfertas, fichaIndexavel, fmtData, fmtDataAno, reais, type Oferta } from '../../utils/ofertas';
@@ -344,6 +345,8 @@ const schema = [
       Os botões levam ao Mercado Livre por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão, sem custo
       extra para você. Preço, estoque, frete e prazo de entrega podem mudar; o que vale é o que aparece no anúncio.
     </p>
+
+    <AmazonCaixa tipo="prime-natal" bloco={`presentes-${categoria}-prime`} />
 
     <FAQ items={faq} />
   </div>

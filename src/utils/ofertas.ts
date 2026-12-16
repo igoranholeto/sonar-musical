@@ -9,8 +9,8 @@ import { altProduto } from './imagens';
 import { valorComissao } from './comissao';
 import { linkAmazon, valorClique as valorCliqueAmazon, type LinkAmazon } from './amazon';
 
-function amazonDe(campo: string | undefined, nome: string, categoria: string | undefined, preco: number) {
-  const l = linkAmazon(campo, nome, categoria);
+function amazonDe(campo: string | undefined, nome: string, categoria: string | undefined, preco: number, semAnuncioML = false) {
+  const l = linkAmazon(campo, nome, categoria, semAnuncioML);
   return l ? { ...l, valor: valorCliqueAmazon(preco, categoria) } : undefined;
 }
 
@@ -263,7 +263,7 @@ function montarOferta(p: CollectionEntry<'produtos'>, posts: PostQueRecomenda[])
     posts,
     ficha: d.ficha ?? [],
     valorClique: valorComissao(preco, categoria),
-    amazon: amazonDe(d.amazon, d.nome, categoria, preco),
+    amazon: amazonDe(d.amazon, d.nome, categoria, preco, status !== 'ativo'),
   };
 }
 
