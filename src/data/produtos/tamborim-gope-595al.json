@@ -2,7 +2,7 @@
   "nome": "Tamborim Gope 595AL 6\" de alumínio",
   "meli": "https://meli.la/26v5BeE",
   "preco": 159,
-  "precoEm": "2026-12-15",
+  "precoEm": "2026-12-16",
   "categoria": "percussao",
   "historico": [
     {
@@ -65,8 +65,9 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-15",
+    "status": "ativo",
+    "desde": "2026-12-16",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/tamborim-gope-6-pol-aluminio-profissional-original/p/MLB26215425"
   }
 }

@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Gope 631PEA 10\" de madeira (pele de couro)",
   "meli": "https://meli.la/32BzpvG",
-  "preco": 256,
-  "precoEm": "2026-12-15",
+  "preco": 249,
+  "precoEm": "2026-12-16",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-11",
       "preco": 256
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 249
     }
   ],
   "nota": 4.8,
@@ -55,7 +59,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "12x R$ 25,03",
+    "antes": 265,
+    "off": 6,
+    "parcelas": "12x R$ 24,66",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-gope-10-pol-madeira-pele-animal-631pea/p/MLB26128657"
   }

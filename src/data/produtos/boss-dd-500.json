@@ -1,13 +1,17 @@
 {
   "nome": "Pedal de delay Boss DD-500",
   "meli": "https://meli.la/1wTTi3F",
-  "preco": 3215,
-  "precoEm": "2026-12-15",
+  "preco": 3489,
+  "precoEm": "2026-12-16",
   "categoria": "pedal",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3215
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 3489
     }
   ],
   "nota": 4.9,
@@ -83,9 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 3489,
-    "off": 7,
-    "parcelas": "10x R$ 321,51 sem juros",
+    "parcelas": "10x R$ 348,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-digital-delay-dd-500-branco/p/MLB17410589"
   }

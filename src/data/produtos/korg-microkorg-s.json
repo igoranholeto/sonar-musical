@@ -1,8 +1,8 @@
 {
   "nome": "Korg microKORG S",
   "meli": "https://meli.la/2eq14Fz",
-  "preco": 3911,
-  "precoEm": "2026-12-15",
+  "preco": 4061,
+  "precoEm": "2026-12-16",
   "categoria": "teclado",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-15",
       "preco": 3911
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 4061
     }
   ],
   "ficha": [
@@ -53,7 +57,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-09",
-    "antes": 4061,
     "parcelas": "10x R$ 406,17 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-sintetizador-korg-microkorg-mk-1s/up/MLBU2966728002"

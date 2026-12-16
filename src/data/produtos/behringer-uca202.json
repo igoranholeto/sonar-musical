@@ -1,8 +1,8 @@
 {
   "nome": "Behringer U-Control UCA202",
   "meli": "https://meli.la/1Rohgmb",
-  "preco": 264,
-  "precoEm": "2026-12-15",
+  "preco": 246,
+  "precoEm": "2026-12-16",
   "categoria": "interface",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-03",
       "preco": 264
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 246
     }
   ],
   "nota": 4.9,
@@ -45,9 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 330,
-    "off": 20,
-    "parcelas": "6x R$ 44 sem juros",
+    "parcelas": "12x R$ 24,35",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-behringer-u-control-uca202/p/MLB15458358"
   },

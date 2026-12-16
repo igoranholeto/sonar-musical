@@ -1,8 +1,8 @@
 {
   "nome": "Livro Método para Acordeon, de Alencar Terra",
   "meli": "https://meli.la/1F66iCj",
-  "preco": 92,
-  "precoEm": "2026-12-15",
+  "preco": 87,
+  "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-15",
       "preco": 92
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 87
     }
   ],
   "nota": 4.9,

@@ -1,8 +1,8 @@
 {
   "nome": "Condor CTX50",
   "meli": "https://meli.la/1bJsyMH",
-  "preco": 2858,
-  "precoEm": "2026-12-15",
+  "preco": 2599,
+  "precoEm": "2026-12-16",
   "categoria": "guitarra",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-13",
       "preco": 2858
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 2599
     }
   ],
   "imagem": "/images/produtos/condor-ctx50.webp",
@@ -19,7 +23,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 285,89 sem juros",
+    "parcelas": "10x R$ 259,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-condor-ctx50-natural/p/MLB36957888"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Zaidan's 10\" ABS pele leitosa",
   "meli": "https://meli.la/1mdGdBo",
-  "preco": 77,
-  "precoEm": "2026-12-15",
+  "preco": 73,
+  "precoEm": "2026-12-16",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,12 +16,18 @@
     {
       "data": "2026-12-15",
       "preco": 77
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 73
     }
   ],
   "imagemAlt": "Pandeiro Zaidan's 10\" ABS pele leitosa",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
+    "antes": 77,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-profissional-abs-preto-10-polegadas-pele-leitosa-nylon-samba-zaidans/p/MLB45205061"
   },

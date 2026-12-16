@@ -1,8 +1,8 @@
 {
   "nome": "Violão Takamine GD14CE",
   "meli": "https://meli.la/1o1LoJQ",
-  "preco": 2830,
-  "precoEm": "2026-12-15",
+  "preco": 2979,
+  "precoEm": "2026-12-16",
   "categoria": "violao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-15",
       "preco": 2830
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 2979
     }
   ],
   "nota": 4.8,
@@ -103,9 +107,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 2979,
-    "off": 5,
-    "pix": true,
+    "parcelas": "12x R$ 286,33",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-takamine-gd14ce-tobacco-satin/p/MLB41221274"
   }

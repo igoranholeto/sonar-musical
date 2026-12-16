@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha PSR-SX600",
   "meli": "https://meli.la/2r93RdE",
-  "preco": 7028,
-  "precoEm": "2026-12-15",
+  "preco": 6999,
+  "precoEm": "2026-12-16",
   "categoria": "teclado",
   "historico": [
     {
@@ -20,15 +20,19 @@
     {
       "data": "2026-12-15",
       "preco": 7028
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 6999
     }
   ],
   "imagemAlt": "Yamaha PSR-SX600",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "antes": 7398,
-    "off": 5,
-    "parcelas": "10x R$ 702,81 sem juros",
+    "antes": 9999,
+    "off": 30,
+    "parcelas": "10x R$ 699,93 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-arranjador-yamaha-psr-sx600-bra/p/MLB20365810"
   },

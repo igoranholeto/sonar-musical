@@ -1,8 +1,8 @@
 {
   "nome": "Tagima TW-73",
   "meli": "https://meli.la/2YeT67f",
-  "preco": 1422,
-  "precoEm": "2026-12-15",
+  "preco": 1259,
+  "precoEm": "2026-12-16",
   "categoria": "baixo",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-07",
       "preco": 1422
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 1259
     }
   ],
   "nota": 4.9,
@@ -42,8 +46,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1629,
-    "off": 12,
-    "parcelas": "12x R$ 138,14",
+    "off": 22,
+    "parcelas": "12x R$ 122,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-tagima-4-cordas-tw-73-tw73-mdsv-4c-passivo/p/MLB37782240"
   },

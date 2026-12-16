@@ -1,8 +1,8 @@
 {
   "nome": "Livro Meu Piano É Divertido vol. 2, de Alice G. Botelho",
   "meli": "https://meli.la/31yDYuT",
-  "preco": 52,
-  "precoEm": "2026-12-15",
+  "preco": 50,
+  "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-15",
       "preco": 52
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 50
     }
   ],
   "nota": 4.9,
@@ -67,8 +71,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 63,
-    "off": 17,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/meu-piano-e-divertido-vol-2-de-alice-g-botelho-editora-ricordi-capa-mole-em-portugues/p/MLB19866180"
   }

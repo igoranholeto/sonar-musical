@@ -1,8 +1,8 @@
 {
   "nome": "Arturia MiniLab 3",
   "meli": "https://meli.la/28HgmGK",
-  "preco": 854,
-  "precoEm": "2026-12-15",
+  "preco": 902,
+  "precoEm": "2026-12-16",
   "categoria": "controlador",
   "historico": [
     {
@@ -108,15 +108,19 @@
     {
       "data": "2026-12-15",
       "preco": 854
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 902
     }
   ],
   "imagemAlt": "Arturia MiniLab 3",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 1363,
-    "off": 37,
-    "parcelas": "12x R$ 82,57",
+    "antes": 1345,
+    "off": 32,
+    "parcelas": "10x R$ 90,19 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/arturia-minilab-25-black-teclado-controlador-midi-usb-loja/p/MLB22433021"
   },

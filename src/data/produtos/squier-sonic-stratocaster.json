@@ -1,8 +1,8 @@
 {
   "nome": "Squier Sonic Stratocaster",
   "meli": "https://meli.la/1Lc6ewB",
-  "preco": 1745,
-  "precoEm": "2026-12-15",
+  "preco": 1819,
+  "precoEm": "2026-12-16",
   "categoria": "guitarra",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-10",
       "preco": 1745
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 1819
     }
   ],
   "imagem": "/images/produtos/squier-sonic-stratocaster.webp",
@@ -87,9 +91,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2500,
-    "off": 30,
-    "parcelas": "12x R$ 167,81",
+    "antes": 2750,
+    "off": 33,
+    "parcelas": "10x R$ 181,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-squier-sonic-strat-preta-destro-black-madeira-de-bordo/p/MLB25343104"
   },

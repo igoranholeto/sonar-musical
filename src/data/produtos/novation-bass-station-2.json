@@ -1,8 +1,8 @@
 {
   "nome": "Novation Bass Station II",
   "meli": "https://meli.la/1ZJyoB9",
-  "preco": 5223,
-  "precoEm": "2026-12-15",
+  "preco": 5498,
+  "precoEm": "2026-12-16",
   "categoria": "teclado",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-15",
       "preco": 5223
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 5498
     }
   ],
   "nota": 5,
@@ -49,10 +53,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 5498,
-    "off": 5,
-    "pix": true,
-    "cartao": 5498,
     "parcelas": "10x R$ 549,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sintetizador-analogico-novation-bass-station-ii-25-teclas/p/MLB28796878"

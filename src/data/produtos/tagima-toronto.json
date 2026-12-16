@@ -1,8 +1,8 @@
 {
   "nome": "Violão Tagima Toronto (Canada Series)",
   "meli": "https://meli.la/1PYXDUm",
-  "preco": 2564,
-  "precoEm": "2026-12-15",
+  "preco": 2699,
+  "precoEm": "2026-12-16",
   "categoria": "violao",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-15",
       "preco": 2564
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 2699
     }
   ],
   "nota": 4.9,
@@ -96,9 +100,7 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 3016,
-    "off": 14,
-    "pix": true,
-    "cartao": 2699,
+    "off": 10,
     "parcelas": "10x R$ 269,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-toronto-ntop-natural-fosco-canada-series-eletroacustico-tampo-solido-c-bag/p/MLB41269173"

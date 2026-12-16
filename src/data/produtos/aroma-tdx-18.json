@@ -1,8 +1,8 @@
 {
   "nome": "Aroma TDX-18",
   "meli": "https://meli.la/2sXGGdj",
-  "preco": 2287,
-  "precoEm": "2026-12-15",
+  "preco": 2407,
+  "precoEm": "2026-12-16",
   "categoria": "bateria",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-15",
       "preco": 2287
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 2407
     }
   ],
   "imagemAlt": "Aroma TDX-18",
@@ -51,9 +55,7 @@
     "status": "ativo",
     "desde": "2026-12-11",
     "antes": 2791,
-    "off": 18,
-    "pix": true,
-    "cartao": 2407,
+    "off": 13,
     "parcelas": "10x R$ 240,76 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-portatil-aroma-tdx-18-10-corpos-bluetooth-usb-preta/p/MLB36522227"

@@ -1,8 +1,8 @@
 {
   "nome": "Squier Classic Vibe '70s Jaguar (Surf Green)",
   "meli": "https://meli.la/2FjQH7R",
-  "preco": 4952,
-  "precoEm": "2026-12-15",
+  "preco": 5213,
+  "precoEm": "2026-12-16",
   "categoria": "guitarra",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-15",
       "preco": 4952
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 5213
     }
   ],
   "ficha": [
@@ -68,8 +72,8 @@
     "status": "ativo",
     "desde": "2026-12-12",
     "antes": 5488,
-    "off": 9,
-    "pix": true,
+    "off": 5,
+    "parcelas": "12x R$ 501,12",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-classic-vibe-70s-jaguar-de-choupo-surf-green-poliuretano-brilhante-com-diapasao-de-louro-indiano/p/MLB17770421"
   },

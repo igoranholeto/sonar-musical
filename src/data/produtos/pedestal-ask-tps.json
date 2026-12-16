@@ -1,8 +1,8 @@
 {
   "nome": "Pedestal girafa ASK TPS para microfone",
   "meli": "https://meli.la/1cZqbqR",
-  "preco": 56,
-  "precoEm": "2026-12-15",
+  "preco": 64,
+  "precoEm": "2026-12-16",
   "categoria": "acessorio",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-15",
       "preco": 56
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 64
     }
   ],
   "nota": 4.6,
@@ -91,8 +95,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
-    "antes": 59,
-    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedestal-ask-para-1-microfone-girafa-tps-preto/p/MLB26429061"
   }

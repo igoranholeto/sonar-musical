@@ -1,8 +1,8 @@
 {
   "nome": "Korg microKORG 2",
   "meli": "https://meli.la/1TpLwWa",
-  "preco": 3499,
-  "precoEm": "2026-12-15",
+  "preco": 3649,
+  "precoEm": "2026-12-16",
   "categoria": "teclado",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-15",
       "preco": 3499
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 3649
     }
   ],
   "nota": 5,
@@ -49,7 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-15",
-    "antes": 3649,
+    "parcelas": "12x R$ 350,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-sintetizador-korg-microkorg2-mk-2/p/MLB55923832"
   },

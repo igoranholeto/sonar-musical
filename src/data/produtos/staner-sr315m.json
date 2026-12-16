@@ -1,8 +1,8 @@
 {
   "nome": "Caixa ativa Staner SR315M (15\", 300 W)",
   "meli": "https://meli.la/1Zzo2t7",
-  "preco": 1946,
-  "precoEm": "2026-12-15",
+  "preco": 2211,
+  "precoEm": "2026-12-16",
   "categoria": "estudio",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-15",
       "preco": 1946
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 2211
     }
   ],
   "nota": 4.9,
@@ -113,9 +117,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 2116,
-    "off": 8,
-    "pix": true,
+    "antes": 3030,
+    "off": 27,
+    "parcelas": "12x R$ 212,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-ativa-staner-300w-2-vias-bluetooth-radio-fm-sr315m-preta/p/MLB62223711"
   },
