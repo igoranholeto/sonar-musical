@@ -2965,6 +2965,27 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/11781758",
   },
   {
+    descricao: "Speaker box with perforated mesh (post: caixa-de-som-datrel-e-boa)",
+    autor: "Sindugab",
+    licenca: "CC0",
+    licencaUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/158197003",
+  },
+  {
+    descricao: "Show room pa speaker (post: amplificador-datrel-e-bom)",
+    autor: "Sogarer",
+    licenca: "CC BY-SA 3.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/31498142",
+  },
+  {
+    descricao: "Vibe 56 rack 1 (post: amplificador-de-potencia-datrel)",
+    autor: "CJ Sorg from Hendersonville, United States",
+    licenca: "CC BY-SA 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/7553706",
+  },
+  {
     descricao: "Pedalino, Multi-Effects Device from Vintage-Revolution (post: melhor-pedaleira-profissional)",
     autor: "Vintage-Rev",
     licenca: "CC BY-SA 3.0",
