@@ -1,7 +1,7 @@
 {
   "nome": "AZ Keys Sense KS61BT",
   "meli": "https://meli.la/1VPdMsd",
-  "preco": 660,
+  "preco": 600,
   "precoEm": "2026-12-16",
   "categoria": "teclado",
   "historico": [
@@ -52,15 +52,19 @@
     {
       "data": "2026-12-15",
       "preco": 660
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 600
     }
   ],
   "imagemAlt": "AZ Keys Sense KS61BT",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 938,
+    "antes": 857,
     "off": 29,
-    "parcelas": "10x R$ 66 sem juros",
+    "parcelas": "12x R$ 58,02",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-az-keys-sense-ks61bt-com-61-teclas-sensiveis-bluetooth-e-midi-usb/p/MLB49256662"
   },

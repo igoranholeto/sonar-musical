@@ -1,7 +1,7 @@
 {
   "nome": "Violão Crafter D-28CE Pro",
   "meli": "https://meli.la/1ZyiqbX",
-  "preco": 5022,
+  "preco": 4935,
   "precoEm": "2026-12-16",
   "categoria": "violao",
   "historico": [
@@ -35,7 +35,7 @@
     },
     {
       "data": "2026-12-16",
-      "preco": 5022
+      "preco": 4935
     }
   ],
   "nota": 5,
@@ -93,8 +93,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-16",
+    "parcelas": "12x R$ 474,35",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-folk-crafter-stg-d-28ce-pro-com-bag-cor-natural/p/MLB42683439"
   }
 }

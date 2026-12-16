@@ -1,7 +1,7 @@
 {
   "nome": "Livro Iniciação ao Ukulele, de Vinicius Vivas",
   "meli": "https://meli.la/2YG5RyP",
-  "preco": 63,
+  "preco": 60,
   "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-15",
       "preco": 63
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 60
     }
   ],
   "nota": 4.6,
