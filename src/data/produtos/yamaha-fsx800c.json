@@ -1,8 +1,8 @@
 {
-  "nome": "Yamaha FSX800C",
-  "meli": "https://meli.la/1gG4xob",
-  "preco": 4266,
-  "precoEm": "2026-12-15",
+  "nome": "Yamaha FSX830C",
+  "meli": "https://meli.la/2UFtv3K",
+  "preco": 4797,
+  "precoEm": "2026-12-16",
   "categoria": "violao",
   "historico": [
     {
@@ -32,16 +32,20 @@
     {
       "data": "2026-12-15",
       "preco": 4266
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 4797
     }
   ],
-  "nota": 5,
-  "avaliacoes": 1,
-  "imagemAlt": "Violão eletroacústico Yamaha FSX800C sunburst com cutaway",
+  "imagemAlt": "Violão eletroacústico Yamaha FSX830C sunburst com cutaway",
   "imagem": "/images/produtos/yamaha-fsx800c.webp",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-16",
-    "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-yamaha-aco-fsx800c02-sunburst-fsx-800/p/MLB35887406"
+    "parcelas": "10x R$ 479,70 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/yamaha-violao-fsx830c-bs-destro-sunburst/up/MLBU5355298412"
   },
   "ficha": [
     [
@@ -50,55 +54,43 @@
     ],
     [
       "Linha",
-      "FG/FSX"
+      "FS/FSX"
     ],
     [
       "Modelo",
-      "FSX800C"
+      "FSX830C"
     ],
     [
       "Cor",
-      "Tabacco Sunburst"
-    ],
-    [
-      "Acabamento do corpo",
-      "Brilhante"
+      "Brown Sunburst"
     ],
     [
       "Forma do corpo",
       "Concert"
     ],
     [
+      "Com corte",
+      "Sim"
+    ],
+    [
       "Material do tampo",
-      "Abeto"
+      "Abeto maciço"
     ],
     [
       "Materiais do fundo",
-      "Mogno"
+      "Pau-rosa"
     ],
     [
       "Materiais dos laterais",
-      "Mogno"
-    ],
-    [
-      "Tamanho do corpo",
-      "4/4"
-    ],
-    [
-      "Orientação da mão",
-      "Destro"
+      "Pau-rosa"
     ],
     [
       "Tipo de violão",
-      "Acústica"
+      "Eletroacústico"
     ],
     [
       "Quantidade de cordas",
       "6"
-    ],
-    [
-      "Recursos",
-      "tamanho mini, corte"
     ]
   ]
 }

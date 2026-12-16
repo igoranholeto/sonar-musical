@@ -1,8 +1,8 @@
 {
   "nome": "Kit Yamaha PSR-E483 com suporte X, capa e pedal",
-  "meli": "https://meli.la/1KPkw29",
-  "preco": 2790,
-  "precoEm": "2026-12-15",
+  "meli": "https://meli.la/2HqJeYu",
+  "preco": 2779,
+  "precoEm": "2026-12-16",
   "categoria": "teclado",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-08",
       "preco": 2790
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 2779
     }
   ],
   "imagemAlt": "Kit Yamaha PSR-E483 com suporte X, capa e pedal",
@@ -39,8 +43,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-15",
-    "catalogo": "https://www.mercadolivre.com.br/kit-teclado-yamaha-psr-e483-suporte-x-capa-pedal/up/MLBU3795001542"
+    "status": "ativo",
+    "desde": "2026-12-16",
+    "parcelas": "12x R$ 267,11",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/kit-teclado-yamaha-psr-e483-suporte-x-capa-pedal/up/MLBU5238955173"
   }
 }

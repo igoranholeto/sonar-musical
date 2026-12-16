@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Tank-G",
-  "meli": "https://meli.la/1tNza3C",
-  "preco": 483,
-  "precoEm": "2026-12-15",
+  "meli": "https://meli.la/2ZrfAJ3",
+  "preco": 450,
+  "precoEm": "2026-12-16",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -108,14 +108,20 @@
     {
       "data": "2026-12-15",
       "preco": 483
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 450
     }
   ],
   "imagem": "/images/produtos/m-vave-tank-g.webp",
   "imagemAlt": "M-Vave Tank-G",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-15",
-    "catalogo": "https://www.mercadolivre.com.br/pedal-de-guitarra-multi-efeitos-effects-pedal-guitarra-m-vave-tank-g/p/MLB66054835"
+    "status": "ativo",
+    "desde": "2026-12-16",
+    "parcelas": "9x R$ 50 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/m-vave-tank-g-willaudio/up/MLBU6373834268"
   },
   "ficha": [
     [

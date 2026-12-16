@@ -378,6 +378,16 @@ const MAP = {
   'ukulele-mahalo-e-bom': { kicker: 'UKULELE · GUIA 2026', l1: 'UKULELE MAHALO', l2: 'É BOM?', q: 'soprano ukulele', prefer: /ukulele/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium|mahogany wood, variant/i },
   'ordem-das-cordas-do-violao': { kicker: 'TEORIA', l1: 'ORDEM DAS CORDAS', l2: 'DO VIOLÃO', q: 'acoustic guitar strings', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|electric|ukulele|spinning|magnesium/i },
   'partes-do-violao': { kicker: 'INICIANTES', l1: 'PARTES DO', l2: 'VIOLÃO', q: 'Modern Classical Guitar', prefer: /classical guitar 121/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|electric|player/i },
+  'campo-harmonico-de-do-maior': { kicker: 'TEORIA', l1: 'CAMPO HARMÔNICO', l2: 'DE DÓ MAIOR', q: 'classical guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'modo-dorico': { kicker: 'TEORIA', l1: 'MODO', l2: 'DÓRICO', q: 'electric guitar fretboard', prefer: /guitar|fret/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'modo-frigio': { kicker: 'TEORIA', l1: 'MODO', l2: 'FRÍGIO', q: 'flamenco guitar', prefer: /guitar|flamenco/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'modo-mixolidio': { kicker: 'TEORIA', l1: 'MODO', l2: 'MIXOLÍDIO', q: 'electric guitar player', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'escala-cromatica': { kicker: 'TÉCNICA E TEORIA', l1: 'ESCALA', l2: 'CROMÁTICA', q: 'electric guitar fretboard', prefer: /strat|guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'escala-blues': { kicker: 'TÉCNICA E TEORIA', l1: 'ESCALA', l2: 'BLUES', q: 'guitar player', prefer: /blues|guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'cavalete-de-violao': { kicker: 'VIOLÃO', l1: 'CAVALETE', l2: 'DE VIOLÃO', q: 'acoustic guitar', prefer: /bridge|guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'tarraxa-de-guitarra': { kicker: 'ACESSÓRIOS', l1: 'TARRAXA', l2: 'DE GUITARRA', q: 'guitar headstock', prefer: /headstock|tuner|machine/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'tablatura-de-violao-para-iniciantes': { kicker: 'INICIANTES', l1: 'TABLATURA DE', l2: 'VIOLÃO', q: 'person playing acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'o-que-e-captador': { kicker: 'GUITARRA', l1: 'O QUE É', l2: 'CAPTADOR', q: 'humbucker', prefer: /pickup|humbucker/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'curso-de-violao-online': { kicker: 'APRENDER', l1: 'CURSO DE VIOLÃO', l2: 'ONLINE', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar/i },
 };
 
