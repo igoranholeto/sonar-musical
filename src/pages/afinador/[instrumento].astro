@@ -5,6 +5,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Trilha from '../../components/Trilha.astro';
 import Afinador from '../../components/Afinador.astro';
+import CursoDestaque from '../../components/CursoDestaque.astro';
 import { AFINADORES, type Pagina } from '../../data/afinadores';
 
 export function getStaticPaths() {
@@ -88,6 +89,8 @@ const schema = [
           <Fragment set:html={s.html} />
         </Fragment>
       ))}
+
+      {p.slug === 'cavaquinho' && <CursoDestaque hub="cavaquinho" bloco="afinador-cavaquinho" titulo="Cavaquinho afinado. E agora, quer aprender a tocar?" />}
 
       <h2>Outros afinadores</h2>
       <p>

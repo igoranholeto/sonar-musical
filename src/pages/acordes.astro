@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Trilha from '../components/Trilha.astro';
 import FAQ from '../components/FAQ.astro';
+import CursoDestaque from '../components/CursoDestaque.astro';
 
 const faqItems = [
   {
@@ -106,6 +107,8 @@ const QUALITIES_UI = [
         Para treinar a troca entre acordes no tempo, use o nosso <a href="/metronomo/">metrônomo online</a>. E para entender a lógica das notas de cada acorde, o <a href="/blog/nome-das-cordas-da-guitarra/">guia das cordas da guitarra</a> e o <a href="/aprender/jogo/">jogo de teoria musical</a> ajudam a fixar.
       </p>
     </section>
+
+    <CursoDestaque hub="violao" bloco="acordes" titulo="Quer passar dos acordes soltos para as músicas inteiras?" />
 
     <FAQ items={faqItems} />
   </div>

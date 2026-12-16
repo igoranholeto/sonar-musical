@@ -6,13 +6,14 @@
 // O seletor "Onde você está?" é só CSS (rádios + :has). Sem suporte a :has, as três fases
 // aparecem empilhadas.
 import { getCollection } from 'astro:content';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import FAQ from '../../components/FAQ.astro';
-import { CURSOS_INSTRUMENTOS, type CursoInstrumento } from '../../data/cursos-instrumentos';
-import { INFOPRODUTOS, INFOPRODUTOS_CONFERIDOS_EM, type Infoproduto } from '../../data/infoprodutos';
-import { carregarOfertas, fmtDataAno, reais, type Oferta } from '../../utils/ofertas';
-import { isPublished } from '../../utils/posts';
-import { absUrl, breadcrumb, collectionPage } from '../../utils/schema';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FAQ from '../../../components/FAQ.astro';
+import { CURSOS_INSTRUMENTOS, type CursoInstrumento } from '../../../data/cursos-instrumentos';
+import { INFOPRODUTOS, INFOPRODUTOS_CONFERIDOS_EM, type Infoproduto } from '../../../data/infoprodutos';
+import { carregarOfertas, fmtDataAno, reais, type Oferta } from '../../../utils/ofertas';
+import { isPublished } from '../../../utils/posts';
+import { absUrl, breadcrumb, collectionPage } from '../../../utils/schema';
+import { notaPonderada, urlInfoproduto } from '../../../utils/cursos';
 
 export function getStaticPaths() {
   return CURSOS_INSTRUMENTOS.map((c) => ({ params: { instrumento: c.slug }, props: { c } }));
@@ -25,7 +26,7 @@ const [ofertas, posts] = await Promise.all([carregarOfertas(), getCollection('bl
 const porId = new Map(INFOPRODUTOS.map((p) => [p.id, p]));
 const itens = INFOPRODUTOS.filter((p) => p.tema === c.tema).sort((a, b) => (a.tipo === b.tipo ? b.avaliacoes - a.avaliacoes : a.tipo === 'curso' ? -1 : 1));
 const cursos = itens.filter((p) => p.tipo === 'curso');
-const principal = cursos[0] ?? itens[0];
+const principal = [...cursos].sort((a, b) => notaPonderada(b) - notaPonderada(a))[0] ?? itens[0];
 const livro = (id?: string): Oferta | undefined => (id ? ofertas.get(id) : undefined);
 const livros = c.livros.map((id) => ofertas.get(id)).filter((o): o is Oferta => !!o);
 
@@ -101,7 +102,7 @@ const schema = [
         <img src={`/images/cursos/${principal.id}.webp`} alt={`Capa de ${principal.nome}`} width="480" height="480" fetchpriority="high" decoding="async" />
         <div class="ci__destaque-corpo">
           <p class="ci__selo">O mais bem avaliado {c.de}</p>
-          <h2>{principal.nome}</h2>
+          <h2><a href={urlInfoproduto(principal)}>{principal.nome}</a></h2>
           <p class="ci__autor">por {principal.produtor}</p>
           <p class="ci__nota">Nota {nota(principal.nota)} <span>em {principal.avaliacoes.toLocaleString('pt-BR')} avaliações · {principal.nivel}</span></p>
           <div class="ci__compra">
@@ -173,7 +174,7 @@ const schema = [
                 <tr id={p.id === principal.id ? undefined : p.id}>
                   <th scope="row">
                     <a href={comSrc(p)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={`cursos-${c.slug}-tabela`}>{p.nome}</a>
-                    <span>{tipoNome(p)} de {p.produtor}</span>
+                    <span>{tipoNome(p)} de {p.produtor} · <a class="ci__analise" href={urlInfoproduto(p)}>vale a pena?</a></span>
                   </th>
                   <td>{p.nivel}</td>
                   <td class="ci__num">{nota(p.nota)} <span>({p.avaliacoes.toLocaleString('pt-BR')})</span></td>
@@ -185,7 +186,7 @@ const schema = [
         </div>
         <ul class="ci__resumos">
           {itens.map((p) => (
-            <li><strong>{p.nome}.</strong> {p.resumo}</li>
+            <li><strong><a href={urlInfoproduto(p)}>{p.nome}</a>.</strong> {p.resumo}</li>
           ))}
         </ul>
       </section>
@@ -282,6 +283,9 @@ const schema = [
   .ci__destaque-corpo { padding: 20px 22px 22px; display: grid; gap: 6px; }
   .ci__selo { font-size: 14px; font-weight: 700; color: var(--color-brand); }
   .ci__destaque h2 { font-size: 26px; line-height: 1.15; font-weight: 900; letter-spacing: -0.02em; }
+  .ci__destaque h2 a { color: inherit; text-decoration: none; }
+  .ci__destaque h2 a:hover { color: var(--color-brand); }
+  .ci__analise { font-size: 12px; font-weight: 700; }
   .ci__autor { font-size: 14px; color: var(--color-muted); }
   .ci__nota { font-size: 15px; font-weight: 800; }
   .ci__nota span:last-child { font-weight: 400; color: var(--color-muted); }

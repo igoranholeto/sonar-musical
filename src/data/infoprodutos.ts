@@ -30,7 +30,7 @@ export interface Infoproduto {
   canais?: { site?: string; youtube?: string; inscritos?: string; instagram?: string };
 }
 
-export const INFOPRODUTOS_CONFERIDOS_EM = new Date('2026-12-08T12:00:00-03:00');
+export const INFOPRODUTOS_CONFERIDOS_EM = new Date('2026-12-16T12:00:00-03:00');
 
 export const TEMAS_ORDEM = ['Violão', 'Guitarra', 'Piano e teclado', 'Canto', 'Cavaquinho', 'Percussão', 'Teoria e leitura', 'Produção musical'];
 
@@ -47,7 +47,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     link: 'https://go.hotmart.com/M108849680C',
     preco: 597,
     nota: 4.9,
-    avaliacoes: 1524,
+    avaliacoes: 1528,
     resumo: 'O curso de guitarra com mais avaliações de alunos entre os da Hotmart que acompanhamos. Vai do primeiro contato com o instrumento a técnica, solos e conteúdo avançado, em ordem, com acesso vitalício.',
     destaques: ['Acesso vitalício', 'Do absoluto zero ao avançado', 'Professor com mais de 20 anos de palco e ensino, segundo a página do curso'],
     desde: 2016,
@@ -336,6 +336,22 @@ export const INFOPRODUTOS: Infoproduto[] = [
     desde: 2016,
   },
   {
+    id: 'como-tocar-cavaquinho',
+    hotmartId: 85339,
+    tipo: 'curso',
+    nome: 'Como Tocar Cavaquinho 3.0',
+    produtor: 'Xodó do Cavaco',
+    tema: 'Cavaquinho',
+    nivel: 'Do zero ao avançado',
+    link: 'https://go.hotmart.com/J109010724G',
+    preco: 497,
+    nota: 4.9,
+    avaliacoes: 28,
+    resumo: 'Portal de cavaquinho com acesso vitalício a todos os treinamentos, do iniciante ao avançado, e aulas de banjo. Inclui uma seção de PDFs com e-book e cifras. O autor se apresenta como professor de cavaquinho desde 1991.',
+    destaques: ['Acesso vitalício a todo o portal', 'Cavaquinho e banjo', 'PDFs de cifras e e-book'],
+    canais: { site: 'https://xododocavaco.com/' },
+  },
+  {
     id: 'curso-audio-para-igrejas',
     hotmartId: 297631,
     tipo: 'curso',
@@ -346,7 +362,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     link: 'https://go.hotmart.com/N108969690K',
     preco: 530,
     nota: 4.8,
-    avaliacoes: 180,
+    avaliacoes: 181,
     resumo: 'Curso para operar o som da igreja: mixagem em mesas digitais e analógicas, projeto e montagem do sistema de som, com foco na prática e suporte do professor.',
     destaques: ['Mesa digital e analógica', 'Montagem do sistema de som', 'Foco no som ao vivo da igreja'],
     desde: 2017,

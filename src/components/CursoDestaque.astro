@@ -1,0 +1,89 @@
+---
+// Card de curso para posts e ferramentas: o curso mais avaliado do tema na Hotmart, mais
+// duas alternativas, com link para a página do curso e para o hub /cursos/<slug>/.
+// Uso: <CursoDestaque hub="cavaquinho" bloco="post-acordes-de-cavaquinho" />
+import { INFOPRODUTOS_CONFERIDOS_EM } from '../data/infoprodutos';
+import { CURSOS_INSTRUMENTOS } from '../data/cursos-instrumentos';
+import { fmtDataAno, reais } from '../utils/ofertas';
+import { comOrigem, itensDoTema, notaBR, notaPonderada, urlInfoproduto } from '../utils/cursos';
+
+interface Props {
+  /** Slug do hub (/cursos/<slug>/). */
+  hub: string;
+  /** Nome do bloco no GA e origem (?src=) na Hotmart. */
+  bloco: string;
+  titulo?: string;
+}
+
+const { hub: slug, bloco, titulo } = Astro.props;
+const hub = CURSOS_INSTRUMENTOS.find((c) => c.slug === slug);
+const cursos = hub ? itensDoTema(hub.tema).filter((p) => p.tipo === 'curso').sort((a, b) => notaPonderada(b) - notaPonderada(a)) : [];
+const [principal, ...resto] = cursos;
+const alternativas = resto.slice(0, 2);
+const origem = `sonar-${bloco}`.slice(0, 60);
+---
+
+{hub && principal && (
+  <aside class="cd" aria-labelledby={`cd-${slug}`}>
+    <p class="cd__sobre">Curso online {hub.de}</p>
+    <h2 class="cd__titulo" id={`cd-${slug}`}>{titulo ?? `Quer aprender ${hub.nome.toLowerCase()} com método?`}</h2>
+    <div class="cd__principal">
+      <a class="cd__capa" href={urlInfoproduto(principal)} tabindex="-1" aria-hidden="true">
+        <img src={`/images/cursos/${principal.id}.webp`} alt="" width="160" height="160" loading="lazy" decoding="async" />
+      </a>
+      <div class="cd__corpo">
+        <p class="cd__selo">O mais bem avaliado pelos alunos</p>
+        <p class="cd__nome"><a href={urlInfoproduto(principal)}>{principal.nome}</a></p>
+        <p class="cd__meta"><span class="cd__estrela" aria-hidden="true">★</span> {notaBR(principal.nota)} <span>({principal.avaliacoes.toLocaleString('pt-BR')} avaliações) · {principal.nivel} · {principal.produtor}</span></p>
+        <div class="cd__compra">
+          <a class="cd__btn" href={comOrigem(principal.link, origem)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo="curso" data-produto={principal.nome} data-bloco={bloco}>Ver o curso na Hotmart</a>
+          <span class="cd__preco">até {reais(principal.preco)} · garantia de 7 dias</span>
+        </div>
+      </div>
+    </div>
+    {alternativas.length > 0 && (
+      <ul class="cd__alt">
+        {alternativas.map((a) => (
+          <li>
+            <a href={urlInfoproduto(a)}>{a.nome}</a>
+            <span>★ {notaBR(a.nota)} ({a.avaliacoes.toLocaleString('pt-BR')}) · {a.nivel} · {reais(a.preco)}</span>
+          </li>
+        ))}
+      </ul>
+    )}
+    <p class="cd__rodape">
+      <a href={`/cursos/${hub.slug}/`}>Comparar {cursos.length > 1 ? `os ${cursos.length} cursos` : 'cursos e e-books'} {hub.de}</a>
+      <span>Nota e preço da Hotmart em {fmtDataAno(INFOPRODUTOS_CONFERIDOS_EM)}. Link de afiliado.</span>
+    </p>
+  </aside>
+)}
+
+<style>
+  .cd p, .cd ul, .cd h2 { margin: 0; font-size: inherit; line-height: 1.4; }
+  .cd { margin: 40px 0; padding: 18px 20px; border: 1px solid var(--color-border); border-radius: 16px; background: var(--color-card); }
+  .cd .cd__sobre { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-brand); }
+  .cd .cd__titulo { margin: 4px 0 14px; font-size: 20px; font-weight: 800; line-height: 1.25; }
+  .cd .cd__principal { display: flex; gap: 16px; align-items: flex-start; }
+  .cd .cd__capa { flex: 0 0 auto; }
+  .cd .cd__capa img { width: 112px; height: 112px; object-fit: cover; border-radius: 12px; border: 1px solid var(--color-border); background: var(--color-border); }
+  .cd .cd__corpo { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .cd .cd__selo { font-size: 12px; font-weight: 700; color: var(--color-subtle); }
+  .cd .cd__nome { font-size: 17px; font-weight: 800; line-height: 1.3; }
+  .cd .cd__nome a { color: var(--color-foreground); text-decoration: none; }
+  .cd .cd__nome a:hover { color: var(--color-brand); }
+  .cd .cd__meta { font-size: 13px; font-weight: 700; }
+  .cd .cd__meta span { font-weight: 400; color: var(--color-subtle); }
+  .cd .cd__estrela { color: #f5a524; }
+  .cd .cd__compra { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 4px; }
+  .cd .cd__btn { padding: 9px 16px; border-radius: 999px; background: var(--color-brand-fill); color: #fff !important; font-size: 14px; font-weight: 800; text-decoration: none !important; }
+  .cd .cd__btn:hover { filter: brightness(1.08); }
+  .cd .cd__preco { font-size: 12px; color: var(--color-subtle); }
+  .cd .cd__alt { display: grid; gap: 6px; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--color-border); list-style: none; }
+  .cd .cd__alt li { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 14px; }
+  .cd .cd__alt a { color: var(--color-foreground); font-weight: 700; }
+  .cd .cd__alt span { color: var(--color-subtle); font-size: 13px; }
+  .cd .cd__rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; margin-top: 12px; font-size: 13px; }
+  .cd .cd__rodape a { font-weight: 700; }
+  .cd .cd__rodape span { color: var(--color-subtle); font-size: 12px; }
+  @media (max-width: 520px) { .cd__capa img { width: 80px; height: 80px; } }
+</style>

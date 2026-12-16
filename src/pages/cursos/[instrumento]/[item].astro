@@ -1,0 +1,282 @@
+---
+// /cursos/<instrumento>/<id>/: página de um curso ou e-book da Hotmart ("vale a pena?").
+// Tudo vem de src/data/infoprodutos.ts (nota, avaliações e preço do mercado da Hotmart,
+// conteúdo da página de venda). O Sonar não fez os cursos: a página compara os dados
+// públicos com os outros do mesmo tema e diz para quem cada um faz sentido.
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FAQ from '../../../components/FAQ.astro';
+import { INFOPRODUTOS, INFOPRODUTOS_CONFERIDOS_EM, type Infoproduto } from '../../../data/infoprodutos';
+import type { CursoInstrumento } from '../../../data/cursos-instrumentos';
+import { fmtDataAno, reais } from '../../../utils/ofertas';
+import { comOrigem, hubDoInfoproduto, itensDoTema, notaBR, urlInfoproduto } from '../../../utils/cursos';
+import { absUrl, breadcrumb, ORG_ID } from '../../../utils/schema';
+
+export function getStaticPaths() {
+  return INFOPRODUTOS.flatMap((p) => {
+    const hub = hubDoInfoproduto(p);
+    return hub ? [{ params: { instrumento: hub.slug, item: p.id }, props: { p, hub } }] : [];
+  });
+}
+
+const { p, hub } = Astro.props as { p: Infoproduto; hub: CursoInstrumento };
+const path = urlInfoproduto(p)!;
+const curso = p.tipo === 'curso';
+const nomeTipo = curso ? 'curso' : 'e-book';
+const quem = curso ? 'alunos' : 'compradores';
+const data = fmtDataAno(INFOPRODUTOS_CONFERIDOS_EM);
+const link = comOrigem(p.link, `sonar-item-${p.id}`);
+const aval = p.avaliacoes.toLocaleString('pt-BR');
+
+// Comparação com o mesmo tema.
+const doTema = itensDoTema(p.tema);
+const mesmosTipo = doTema.filter((o) => o.tipo === p.tipo);
+const posicao = [...mesmosTipo].sort((a, b) => b.avaliacoes - a.avaliacoes).findIndex((o) => o.id === p.id) + 1;
+const outros = doTema.filter((o) => o.id !== p.id);
+const maisAvaliado = mesmosTipo.filter((o) => o.id !== p.id).sort((a, b) => b.avaliacoes - a.avaliacoes)[0];
+const maisBarato = mesmosTipo.filter((o) => o.id !== p.id && o.preco < p.preco * 0.6).sort((a, b) => a.preco - b.preco)[0];
+const maisCaro = mesmosTipo.filter((o) => o.id !== p.id && o.preco > p.preco * 1.5).sort((a, b) => b.avaliacoes - a.avaliacoes)[0];
+
+const iniciante = /zero|inicia|básic|primeir/i.test(p.nivel);
+const vitalicio = p.destaques.some((d) => /vital/i.test(d)) || /vital/i.test(p.resumo);
+const nivelMin = p.nivel.charAt(0).toLowerCase() + p.nivel.slice(1);
+
+const veredito = (() => {
+  const partes: string[] = [];
+  if (p.nota >= 4.8 && p.avaliacoes >= 150) partes.push(`Pelos números, sim: nota ${notaBR(p.nota)} em ${aval} avaliações de ${quem} é das mais sólidas entre os ${curso ? 'cursos' : 'e-books'} ${hub.de} da Hotmart.`);
+  else if (p.nota >= 4.7) partes.push(`Nota ${notaBR(p.nota)} em ${aval} avaliações de ${quem} da Hotmart: a satisfação é alta${p.avaliacoes < 60 ? ', ainda com uma base pequena de avaliações' : ''}.`);
+  else partes.push(`Nota ${notaBR(p.nota)} em ${aval} avaliações de ${quem} da Hotmart: acima da média, mas não entre as mais altas do tema.`);
+  if (mesmosTipo.length > 1) partes.push(posicao === 1 ? `É o ${nomeTipo} ${hub.de} com mais avaliações entre os ${mesmosTipo.length} que selecionamos.` : `É o ${posicao}º em número de avaliações entre os ${mesmosTipo.length} ${curso ? 'cursos' : 'e-books'} ${hub.de} que selecionamos.`);
+  partes.push(curso ? `Faz mais sentido para quem quer ${iniciante ? 'começar do zero com' : 'avançar seguindo'} um método em ordem, em vez de juntar aula solta no YouTube.` : 'Funciona como material de consulta e repertório, não como aula: rende mais junto com um professor, um curso ou vídeos.');
+  return partes;
+})();
+
+const paraQuem = [
+  iniciante ? `Quem está começando a aprender ${hub.nome.toLowerCase()} e quer uma sequência pronta de estudo.` : `Quem já passou do básico e quer sair do platô com conteúdo de ${nivelMin}.`,
+  vitalicio ? 'Quem estuda no próprio ritmo: o acesso é vitalício, segundo a página do produto.' : 'Quem prefere material próprio para estudar no seu ritmo.',
+  ...(p.canais?.youtube ? [`Quem já gosta das aulas grátis do autor no YouTube${p.canais.inscritos ? ` (${p.canais.inscritos} inscritos)` : ''}: o ${nomeTipo} organiza esse estilo de ensino.`] : []),
+];
+const quandoOutro = [
+  ...(maisAvaliado && maisAvaliado.avaliacoes > p.avaliacoes * 2 ? [{ texto: `Se quiser o ${nomeTipo} com mais histórico de ${quem}:`, alvo: maisAvaliado }] : []),
+  ...(maisBarato ? [{ texto: 'Se o orçamento estiver curto:', alvo: maisBarato }] : []),
+  ...(maisCaro && !maisAvaliado ? [{ texto: 'Se quiser algo mais completo:', alvo: maisCaro }] : []),
+];
+
+const titulo = `${p.nome} vale a pena? Nota ${notaBR(p.nota)} de ${aval} ${quem}`;
+const descricao = `${p.nome}, de ${p.produtor}: nota ${notaBR(p.nota)} em ${aval} avaliações na Hotmart, preço de tabela ${reais(p.preco)}, ${nivelMin}. Para quem é, o que inclui e como se compara a outros ${curso ? 'cursos' : 'e-books'} ${hub.de}.`;
+
+const faq = [
+  {
+    question: `${p.nome} é confiável?`,
+    answer: `O ${nomeTipo} é vendido pela Hotmart, que processa o pagamento e libera o acesso. Em ${data}, tinha nota ${notaBR(p.nota)} em ${aval} avaliações de ${quem} no mercado da Hotmart${p.desde ? `, e ${p.produtor} vende na plataforma desde ${p.desde}` : ''}.`,
+  },
+  {
+    question: `Quanto custa o ${p.nome}?`,
+    answer: `O preço de tabela na Hotmart é ${reais(p.preco)}. A página de venda costuma mostrar parcelamento e, às vezes, oferta com desconto; o que vale é o preço que aparece no pagamento.`,
+  },
+  {
+    question: `O ${p.nome} tem garantia?`,
+    answer: 'Sim. A Hotmart exige garantia de pelo menos 7 dias em todos os produtos: dentro do prazo, dá para pedir o reembolso pela própria Hotmart. O prazo exato de cada produto aparece na página de pagamento.',
+  },
+  {
+    question: `O ${p.nome} serve para iniciante?`,
+    answer: iniciante ? `Sim. O nível declarado é "${p.nivel}", então começa do básico.` : `O nível declarado é "${p.nivel}". Quem está no zero absoluto aproveita mais começando por um ${nomeTipo} para iniciantes ${hub.de}.`,
+  },
+  ...(vitalicio ? [{ question: `O acesso ao ${p.nome} é vitalício?`, answer: 'Sim, segundo a página do produto: depois da compra, o acesso não expira.' }] : []),
+];
+
+const img = `/images/cursos/${p.id}.webp`;
+const migalhas = [
+  { name: 'Início', path: '/' },
+  { name: 'Cursos de música online', path: '/cursos/' },
+  { name: hub.nome, path: `/cursos/${hub.slug}/` },
+  { name: p.nome, path },
+];
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${absUrl(path)}#pagina`,
+    url: absUrl(path),
+    name: titulo,
+    description: descricao,
+    inLanguage: 'pt-BR',
+    dateModified: INFOPRODUTOS_CONFERIDOS_EM.toISOString(),
+    publisher: { '@id': ORG_ID },
+    primaryImageOfPage: { '@type': 'ImageObject', url: absUrl(img) },
+    about: { '@id': `${absUrl(path)}#item` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': curso ? 'Course' : 'Book',
+    '@id': `${absUrl(path)}#item`,
+    name: p.nome,
+    description: p.resumo,
+    image: absUrl(img),
+    inLanguage: 'pt-BR',
+    ...(curso
+      ? { provider: { '@type': 'Person', name: p.produtor }, educationalLevel: p.nivel, teaches: `${hub.nome}` }
+      : { author: { '@type': 'Person', name: p.produtor }, bookFormat: 'https://schema.org/EBook' }),
+  },
+  breadcrumb(migalhas),
+];
+---
+
+<BaseLayout title={titulo} description={descricao} schema={schema} image={img}>
+  <div class="it">
+    <nav class="it__migalhas" aria-label="Você está em">
+      <a href="/">Início</a><span aria-hidden="true">/</span><a href="/cursos/">Cursos</a><span aria-hidden="true">/</span><a href={`/cursos/${hub.slug}/`}>{hub.nome}</a><span aria-hidden="true">/</span><span>{p.nome}</span>
+    </nav>
+
+    <header class="it__topo">
+      <img class="it__capa" src={img} alt={`Capa de ${p.nome}`} width="480" height="480" fetchpriority="high" decoding="async" />
+      <div class="it__texto">
+        <p class="it__sobre">{curso ? 'Curso online' : 'E-book'} {hub.de} · Hotmart</p>
+        <h1>{p.nome} vale a pena?</h1>
+        <p class="it__autor">por {p.produtor}{p.desde ? ` · na Hotmart desde ${p.desde}` : ''}</p>
+        <dl class="it__fatos">
+          <div><dt>Nota dos {quem}</dt><dd><span class="it__estrela" aria-hidden="true">★</span> {notaBR(p.nota)} <small>({aval} avaliações)</small></dd></div>
+          <div><dt>Preço de tabela</dt><dd>{reais(p.preco)}</dd></div>
+          <div><dt>Nível</dt><dd>{p.nivel}</dd></div>
+          {vitalicio && <div><dt>Acesso</dt><dd>Vitalício</dd></div>}
+        </dl>
+        <div class="it__compra">
+          <a class="it__btn" href={link} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco="item-topo">Ver o {nomeTipo} na Hotmart</a>
+          <span class="it__garantia">Garantia de pelo menos 7 dias pela Hotmart</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="it__secao it__veredito" aria-labelledby="veredito">
+      <h2 id="veredito">Resposta curta</h2>
+      {veredito.map((v) => <p>{v}</p>)}
+      <p class="it__data">Nota, avaliações e preço conferidos no mercado da Hotmart em {data}. Não fizemos o {nomeTipo}: a análise usa as avaliações de {quem} e o que a página de venda descreve.</p>
+    </section>
+
+    <section class="it__secao" aria-labelledby="inclui">
+      <h2 id="inclui">O que o {nomeTipo} oferece</h2>
+      <p>{p.resumo}</p>
+      <ul class="it__destaques">
+        {p.destaques.map((d) => <li>{d}</li>)}
+      </ul>
+    </section>
+
+    <section class="it__secao it__duas" aria-labelledby="para-quem">
+      <div>
+        <h2 id="para-quem">Para quem faz sentido</h2>
+        <ul class="it__lista">{paraQuem.map((t) => <li>{t}</li>)}</ul>
+      </div>
+      {quandoOutro.length > 0 && (
+        <div>
+          <h2 id="outro">Quando escolher outro</h2>
+          <ul class="it__lista">
+            {quandoOutro.map((q) => (
+              <li>{q.texto} <a href={urlInfoproduto(q.alvo)}>{q.alvo.nome}</a> (nota {notaBR(q.alvo.nota)}, {q.alvo.avaliacoes.toLocaleString('pt-BR')} avaliações, {reais(q.alvo.preco)}).</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+
+    {p.canais && (
+      <section class="it__secao" aria-labelledby="autor">
+        <h2 id="autor">Conheça o autor antes de comprar</h2>
+        <p>Canais oficiais de {p.produtor}, conferidos pela página de venda ou pelo nome e tema do canal. Assistir algumas aulas grátis é o melhor teste do estilo de ensino.</p>
+        <ul class="it__canais">
+          {p.canais.site && <li><a href={p.canais.site} target="_blank" rel="noopener noreferrer">Site oficial</a></li>}
+          {p.canais.youtube && <li><a href={p.canais.youtube} target="_blank" rel="noopener noreferrer">YouTube{p.canais.inscritos ? ` · ${p.canais.inscritos} inscritos` : ''}</a></li>}
+          {p.canais.instagram && <li><a href={p.canais.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>}
+        </ul>
+      </section>
+    )}
+
+    {outros.length > 0 && (
+      <section class="it__secao" aria-labelledby="comparar">
+        <h2 id="comparar">Comparado aos outros {hub.de}</h2>
+        <div class="it__tabela-wrap">
+          <table class="it__tabela">
+            <thead><tr><th scope="col">Nome</th><th scope="col">Nível</th><th scope="col">Nota</th><th scope="col">Preço</th></tr></thead>
+            <tbody>
+              {[p, ...outros].map((o) => (
+                <tr class={o.id === p.id ? 'it__atual' : undefined}>
+                  <th scope="row">{o.id === p.id ? <strong>{o.nome}</strong> : <a href={urlInfoproduto(o)}>{o.nome}</a>}<span>{o.tipo === 'curso' ? 'curso' : 'e-book'} de {o.produtor}</span></th>
+                  <td>{o.nivel}</td>
+                  <td class="it__num">{notaBR(o.nota)} <span>({o.avaliacoes.toLocaleString('pt-BR')})</span></td>
+                  <td class="it__num">{reais(o.preco)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="it__mais"><a href={`/cursos/${hub.slug}/`}>Como escolher um curso {hub.de}, com trilha por nível e livros</a></p>
+      </section>
+    )}
+
+    <section class="it__fim" aria-label="Comprar">
+      <div>
+        <p class="it__fim-nome">{p.nome}</p>
+        <p class="it__fim-meta">★ {notaBR(p.nota)} · {aval} avaliações · {reais(p.preco)}</p>
+      </div>
+      <a class="it__btn" href={link} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco="item-fim">Ver o {nomeTipo} na Hotmart</a>
+    </section>
+
+    <p class="it__nota">
+      O botão leva à Hotmart por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão, sem custo extra
+      para você. O preço mostrado é o de tabela; a página de venda pode ter desconto ou parcelamento, e o que vale é o que aparece lá.
+    </p>
+
+    <FAQ items={faq} />
+  </div>
+</BaseLayout>
+
+<style>
+  .it { max-width: 980px; margin: 0 auto; padding: 20px 16px 64px; }
+  .it__migalhas { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--color-subtle); }
+  .it__migalhas a { color: var(--color-muted); text-decoration: none; }
+  .it__migalhas a:hover { color: var(--color-brand); }
+  .it__topo { display: grid; gap: 24px; grid-template-columns: minmax(0, 300px) 1fr; align-items: start; margin: 20px 0 8px; }
+  @media (max-width: 720px) { .it__topo { grid-template-columns: 1fr; } .it__capa { max-width: 320px; } }
+  .it__capa { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; border: 1px solid var(--color-border); background: var(--color-border); }
+  .it__sobre { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-brand); }
+  .it__texto h1 { margin: 8px 0 6px; font-size: clamp(28px, 4.4vw, 42px); line-height: 1.08; font-weight: 900; letter-spacing: -0.02em; }
+  .it__autor { font-size: 14px; color: var(--color-subtle); }
+  .it__fatos { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 18px 0; }
+  .it__fatos div { padding: 10px 12px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-card); }
+  .it__fatos dt { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-subtle); }
+  .it__fatos dd { margin-top: 2px; font-size: 17px; font-weight: 800; }
+  .it__fatos small { font-size: 12px; font-weight: 500; color: var(--color-subtle); }
+  .it__estrela { color: #f5a524; }
+  .it__compra { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .it__btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--color-brand-fill); color: #fff; font-size: 15px; font-weight: 800; text-decoration: none; }
+  .it__btn:hover { filter: brightness(1.08); }
+  .it__garantia { font-size: 13px; color: var(--color-subtle); }
+  .it__secao { margin: 36px 0; }
+  .it__secao h2 { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
+  .it__secao p { max-width: 72ch; line-height: 1.65; color: var(--color-muted); margin-bottom: 8px; }
+  .it__veredito { padding: 18px 20px; border-left: 4px solid var(--color-brand); border-radius: 0 12px 12px 0; background: var(--color-card); }
+  .it__veredito p { color: var(--color-foreground); }
+  .it__data { font-size: 12px; color: var(--color-subtle) !important; }
+  .it__destaques { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; margin-top: 6px; }
+  .it__destaques li { padding: 4px 12px; border-radius: 999px; background: var(--color-border); font-size: 13px; }
+  .it__duas { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .it__lista { display: grid; gap: 8px; padding-left: 18px; list-style: disc; line-height: 1.6; color: var(--color-muted); }
+  .it__lista a { color: var(--color-foreground); font-weight: 700; }
+  .it__canais { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .it__canais a { display: inline-block; padding: 6px 14px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-foreground); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .it__canais a:hover { border-color: var(--color-brand); color: var(--color-brand); }
+  .it__tabela-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: 12px; }
+  .it__tabela { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+  .it__tabela th, .it__tabela td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+  .it__tabela tbody tr:last-child > * { border-bottom: 0; }
+  .it__tabela thead th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-subtle); }
+  .it__tabela tbody th a { color: var(--color-foreground); font-weight: 800; }
+  .it__tabela tbody th span { display: block; font-weight: 400; font-size: 13px; color: var(--color-subtle); }
+  .it__atual { background: color-mix(in srgb, var(--color-brand) 8%, transparent); }
+  .it__num { white-space: nowrap; font-weight: 700; }
+  .it__num span { font-weight: 400; color: var(--color-subtle); }
+  @media (max-width: 640px) { .it__tabela td:nth-child(2), .it__tabela thead th:nth-child(2) { display: none; } }
+  .it__mais { margin-top: 12px; font-weight: 700; }
+  .it__fim { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin: 36px 0 16px; padding: 18px 20px; border: 1px solid var(--color-border); border-radius: 16px; background: var(--color-card); }
+  .it__fim-nome { font-size: 18px; font-weight: 800; }
+  .it__fim-meta { font-size: 14px; color: var(--color-subtle); }
+  .it__nota { max-width: 72ch; font-size: 13px; line-height: 1.6; color: var(--color-subtle); }
+</style>

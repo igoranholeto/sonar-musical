@@ -7,6 +7,8 @@ import { cardImg } from '../../utils/image';
 import { getAuthorByName } from '../../data/authors';
 import { productId } from '../../utils/schema';
 import { produtoDoReview } from '../../utils/imagens';
+import CursoDestaque from '../../components/CursoDestaque.astro';
+import { hubLinkadoNoTexto } from '../../utils/cursos';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', isPublished);
@@ -18,6 +20,9 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content, headings } = await render(post);
+
+// Posts que linkam um hub /cursos/<slug>/ ganham o card do curso mais avaliado do tema.
+const cursoHub = hubLinkadoNoTexto(post.body ?? '');
 
 // Contexto para os componentes MDX (AfiliadoCTA): autor e data da review, e o @id do
 // produto quando o post é review de produto único (o CTA dele não repete a review).
@@ -75,6 +80,8 @@ const related = allPosts
   headings={headings}
 >
   <Content />
+
+  {cursoHub && <div data-pagefind-ignore><CursoDestaque hub={cursoHub.slug} bloco={`post-${post.id}`} /></div>}
 
   {related.length > 0 && (
     <section class="mt-20 pt-12 border-t border-border" data-pagefind-ignore>
