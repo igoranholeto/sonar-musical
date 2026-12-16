@@ -1,0 +1,147 @@
+---
+// "Qual curso é para você?": o leitor marca o nível e o orçamento e vê o curso que combina.
+// Sem JavaScript: o resultado de cada combinação (2 níveis × 3 orçamentos) é calculado no build
+// e o CSS (:has) mostra o card certo. Sem suporte a :has, aparece só o resultado padrão.
+// Uso no MDX: <QualCurso hub="violao" />
+import { INFOPRODUTOS_CONFERIDOS_EM, type Infoproduto } from '../data/infoprodutos';
+import { CURSOS_INSTRUMENTOS } from '../data/cursos-instrumentos';
+import { fmtDataAno, reais } from '../utils/ofertas';
+import { comOrigem, itensDoTema, notaBR, notaPonderada, urlInfoproduto } from '../utils/cursos';
+
+interface Props {
+  hub: string;
+  /** Bloco no GA e origem (?src=) na Hotmart. */
+  bloco?: string;
+}
+
+const { hub: slug, bloco = `quiz-${Astro.props.hub}` } = Astro.props;
+const hub = CURSOS_INSTRUMENTOS.find((c) => c.slug === slug);
+const cursos = hub ? itensDoTema(hub.tema).filter((p) => p.tipo === 'curso') : [];
+const uid = `qc-${slug}`;
+
+const niveis = [
+  { rotulo: 'Do zero', ok: (p: Infoproduto) => /zero|inicia|básic/i.test(p.nivel) },
+  { rotulo: 'Já tenho uma base', ok: (p: Infoproduto) => !/^iniciante$/i.test(p.nivel.trim()) },
+];
+const orcamentos = [
+  { rotulo: 'Até R$ 100', max: 100 },
+  { rotulo: 'Até R$ 400', max: 400 },
+  { rotulo: 'Tanto faz', max: Infinity },
+];
+
+const minusc = (t: string) => t.charAt(0).toLowerCase() + t.slice(1);
+
+type Resultado = { p: Infoproduto; motivo: string };
+const resultado = (n: number, o: number): Resultado | undefined => {
+  const nivel = niveis[n];
+  const orc = orcamentos[o];
+  const doNivel = cursos.filter(nivel.ok);
+  const base = doNivel.length ? doNivel : cursos;
+  const cabe = base.filter((p) => p.preco <= orc.max).sort((a, b) => notaPonderada(b) - notaPonderada(a));
+  if (cabe[0]) {
+    const p = cabe[0];
+    const partes = [
+      n === 0 ? 'começa do básico' : / ao /.test(p.nivel) ? `vai até o ${p.nivel.split(' ao ').pop()!.toLowerCase()}` : `é feito para ${minusc(p.nivel)}`,
+      orc.max < Infinity ? `cabe em ${minusc(orc.rotulo)} (${reais(p.preco)} de tabela)` : `é o mais bem avaliado entre os que servem para o seu nível`,
+      `nota ${notaBR(p.nota)} em ${p.avaliacoes.toLocaleString('pt-BR')} avaliações`,
+    ];
+    return { p, motivo: `Combina porque ${partes.join(', ')}.` };
+  }
+  const barato = [...base].sort((a, b) => a.preco - b.preco)[0];
+  return barato && { p: barato, motivo: `Nenhum curso ${hub!.de} desta lista sai por ${minusc(orc.rotulo)}. O mais em conta é este, por ${reais(barato.preco)} de tabela; a página de venda costuma parcelar.` };
+};
+
+// Combinações → card. Padrão: do zero, até R$ 400.
+const combos = niveis.flatMap((_, n) => orcamentos.map((_, o) => ({ n, o, r: resultado(n, o) })));
+const porCurso = new Map<string, { r: Resultado; chaves: string[] }>();
+for (const c of combos) {
+  if (!c.r) continue;
+  const k = `${c.r.p.id}|${c.r.motivo}`;
+  const e = porCurso.get(k) ?? { r: c.r, chaves: [] };
+  e.chaves.push(`${c.n}-${c.o}`);
+  porCurso.set(k, e);
+}
+const cards = [...porCurso.values()];
+const padrao = '0-1';
+const css = cards
+  .map((c, i) => c.chaves.map((k) => {
+    const [n, o] = k.split('-');
+    return `#${uid}:has(#${uid}-n${n}:checked):has(#${uid}-o${o}:checked) .qc__res[data-i="${i}"]{display:grid}`;
+  }).join(''))
+  .join('') + `#${uid}:has(input:checked) .qc__res[data-padrao]{display:none}` +
+  cards.map((c, i) => c.chaves.includes(padrao) ? `#${uid}:has(#${uid}-n0:checked):has(#${uid}-o1:checked) .qc__res[data-i="${i}"]{display:grid}` : '').join('');
+---
+
+{hub && cursos.length > 0 && (
+  <section class="qc" id={uid} aria-labelledby={`${uid}-t`} data-pagefind-ignore>
+    <p class="qc__sobre">Seletor de curso {hub.de}</p>
+    <h2 class="qc__titulo" id={`${uid}-t`}>Qual curso {hub.de} é para você?</h2>
+    <p class="qc__sub">Marque duas respostas. A indicação usa a nota dos alunos na Hotmart, o nível de cada curso e o preço de tabela.</p>
+    <div class="qc__perguntas">
+      <fieldset>
+        <legend>Onde você está?</legend>
+        {niveis.map((n, i) => (
+          <label class="qc__op"><input type="radio" name={`${uid}-n`} id={`${uid}-n${i}`} checked={i === 0} /><span>{n.rotulo}</span></label>
+        ))}
+      </fieldset>
+      <fieldset>
+        <legend>Quanto quer investir?</legend>
+        {orcamentos.map((o, i) => (
+          <label class="qc__op"><input type="radio" name={`${uid}-o`} id={`${uid}-o${i}`} checked={i === 1} /><span>{o.rotulo}</span></label>
+        ))}
+      </fieldset>
+    </div>
+    <div class="qc__resultados" aria-live="polite">
+      {cards.map((c, i) => (
+        <article class="qc__res" data-i={i} data-padrao={c.chaves.includes(padrao) ? '' : undefined}>
+          <img src={`/images/cursos/${c.r.p.id}.webp`} alt="" width="120" height="120" loading="lazy" decoding="async" />
+          <div class="qc__corpo">
+            <p class="qc__rotulo">Indicação para você</p>
+            <p class="qc__nome"><a href={urlInfoproduto(c.r.p)}>{c.r.p.nome}</a></p>
+            <p class="qc__meta"><span aria-hidden="true">★</span> {notaBR(c.r.p.nota)} <small>({c.r.p.avaliacoes.toLocaleString('pt-BR')} avaliações) · {c.r.p.nivel} · {c.r.p.produtor}</small></p>
+            <p class="qc__motivo">{c.r.motivo}</p>
+            <div class="qc__acoes">
+              <a class="qc__btn" href={comOrigem(c.r.p.link, `sonar-${bloco}`.slice(0, 60))} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo="curso" data-produto={c.r.p.nome} data-bloco={bloco}>Ver o curso na Hotmart</a>
+              <a class="qc__link" href={urlInfoproduto(c.r.p)}>Vale a pena? Ver a análise</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="qc__rodape">Nota e preço conferidos na Hotmart em {fmtDataAno(INFOPRODUTOS_CONFERIDOS_EM)}. Garantia de pelo menos 7 dias. Link de afiliado: se você comprar, o Sonar Musical recebe comissão, sem custo extra. <a href={`/cursos/${hub.slug}/`}>Ver todos os cursos {hub.de}</a></p>
+    <style is:inline set:html={css} />
+  </section>
+)}
+
+<style>
+  .qc { margin: 32px 0; padding: 20px; border: 1px solid var(--color-border); border-radius: 18px; background: linear-gradient(160deg, color-mix(in srgb, var(--color-brand) 10%, var(--color-card)), var(--color-card) 55%); }
+  .qc p, .qc h2, .qc fieldset, .qc legend { margin: 0; font-size: inherit; line-height: 1.45; }
+  .qc .qc__sobre { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-brand); }
+  .qc .qc__titulo { margin: 4px 0 4px; font-size: 22px; font-weight: 900; line-height: 1.2; }
+  .qc .qc__sub { font-size: 14px; color: var(--color-muted); }
+  .qc .qc__perguntas { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 16px 0; }
+  .qc fieldset { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .qc legend { width: 100%; margin-bottom: 8px; font-size: 13px; font-weight: 800; }
+  .qc .qc__op { cursor: pointer; }
+  .qc .qc__op input { position: absolute; opacity: 0; pointer-events: none; }
+  .qc .qc__op span { display: inline-block; padding: 8px 14px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-card); font-size: 14px; font-weight: 700; transition: border-color 0.15s, background 0.15s; }
+  .qc .qc__op input:checked + span { border-color: var(--color-brand); background: var(--color-brand-fill); color: #fff; }
+  .qc .qc__op input:focus-visible + span { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  .qc .qc__res { display: none; grid-template-columns: 120px 1fr; gap: 16px; align-items: start; padding: 14px; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-card); }
+  .qc .qc__res[data-padrao] { display: grid; }
+  .qc .qc__res img { width: 120px; height: 120px; object-fit: cover; border-radius: 10px; background: var(--color-border); }
+  .qc .qc__corpo { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .qc .qc__rotulo { font-size: 12px; font-weight: 800; color: var(--color-brand); }
+  .qc .qc__nome { font-size: 18px; font-weight: 900; line-height: 1.25; }
+  .qc .qc__nome a { color: var(--color-foreground); text-decoration: none; }
+  .qc .qc__meta { font-size: 13px; font-weight: 700; }
+  .qc .qc__meta span { color: #f5a524; }
+  .qc .qc__meta small { font-weight: 400; color: var(--color-subtle); font-size: 13px; }
+  .qc .qc__motivo { font-size: 14px; color: var(--color-muted); }
+  .qc .qc__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 4px; }
+  .qc .qc__btn { padding: 9px 16px; border-radius: 999px; background: var(--color-brand-fill); color: #fff !important; font-size: 14px; font-weight: 800; text-decoration: none !important; }
+  .qc .qc__btn:hover { filter: brightness(1.08); }
+  .qc .qc__link { font-size: 13px; font-weight: 700; }
+  .qc .qc__rodape { margin-top: 12px; font-size: 12px; color: var(--color-subtle); }
+  @media (max-width: 520px) { .qc .qc__res { grid-template-columns: 72px 1fr; } .qc .qc__res img { width: 72px; height: 72px; } }
+</style>

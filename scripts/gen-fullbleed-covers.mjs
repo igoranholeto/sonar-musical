@@ -391,6 +391,8 @@ const MAP = {
   'tarraxa-de-guitarra': { kicker: 'ACESSÓRIOS', l1: 'TARRAXA', l2: 'DE GUITARRA', q: 'guitar headstock', prefer: /headstock|tuner|machine/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'tablatura-de-violao-para-iniciantes': { kicker: 'INICIANTES', l1: 'TABLATURA DE', l2: 'VIOLÃO', q: 'person playing acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'o-que-e-captador': { kicker: 'GUITARRA', l1: 'O QUE É', l2: 'CAPTADOR', q: 'humbucker', prefer: /pickup|humbucker/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'como-aprender-violao-sozinho': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'VIOLÃO SOZINHO', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar|concert|stage/i },
+  'como-aprender-a-cantar': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'A CANTAR', q: 'Shure SM58', prefer: /sm58|microphone/i, avoid: /logo|diagram|svg/i },
   'curso-de-violao-online': { kicker: 'APRENDER', l1: 'CURSO DE VIOLÃO', l2: 'ONLINE', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar/i },
 };
 

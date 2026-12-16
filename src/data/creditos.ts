@@ -3187,6 +3187,20 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/18153867",
   },
   {
+    descricao: "Man playing an acoustic brazilian guitar (Violão) on Marco Zero Square, Refice, Pernambuco, Brazil (post: como-aprender-violao-sozinho)",
+    autor: "Wilfredo Rodríguez (Wilfredor)",
+    licenca: "CC0",
+    licencaUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/86334911",
+  },
+  {
+    descricao: "Yamaha MG32-14FX and Shure microphones 20131026 (post: como-aprender-a-cantar)",
+    autor: "Thamizhpparithi Maari",
+    licenca: "CC BY-SA 3.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/30326769",
+  },
+  {
     descricao: "Aria acoustic guitar type aw 77 rsb bridge (post: curso-de-violao-online)",
     autor: "Elmschrat",
     licenca: "CC BY-SA 4.0",

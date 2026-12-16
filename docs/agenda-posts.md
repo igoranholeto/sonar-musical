@@ -117,3 +117,26 @@ Validar volume de cada música no autocomplete/SERP antes; trocar por outra mús
 9. `acordes-com-setima`
 10. `quanto-tempo-praticar-guitarra-por-dia`
 - Reserva: `escala-blues-guitarra`.
+
+## Agenda de cursos, 16 a 19/12/2026 (2 posts por dia)
+
+Objetivo: pautas "como aprender X" (intenção de quem vai comprar curso), cada uma com o seletor `<QualCurso hub="..." />` no meio do texto e o card `CursoDestaque` no fim (entra sozinho quando o post linka `/cursos/<hub>/`). Demanda validada pelo autocompletar do Google em 16/12 (Ahrefs sem plano). Formato: plano por semanas com metas medíveis, rotina diária curta, erros comuns, tabela sozinho × curso × professor, FAQ. Linkar as ferramentas grátis do site (afinador, metrônomo, acordes, gerador de escalas). Nada de "testamos".
+
+### Terça, 16/12 (publicados)
+1. `como-aprender-violao-sozinho` (hub violao): plano de 8 semanas com metas de BPM. Variações: "do zero", "em casa", "rápido".
+2. `como-aprender-a-cantar` (hub canto): 4 pilares, rotina de 15 min, extensão vocal pelo afinador. Variações: "sozinho", "em casa", "do zero".
+
+### Quarta, 17/12
+3. `como-aprender-teclado-sozinho` (hub piano-e-teclado): mão direita, acordes na esquerda, plano de 8 semanas; variação "sem teclado" (app/teclado de papel) e "teclado gospel".
+4. `como-aprender-cavaquinho` (hub cavaquinho): afinação Ré Sol Si Ré, primeiros acordes, batida de samba e pagode; linkar acordes-de-cavaquinho-para-iniciantes e /afinador/cavaquinho/.
+
+### Quinta, 18/12
+5. `como-tocar-pandeiro` (hub percussao): segurar, os 4 toques (polegar, ponta, base, tapa), levada de samba e pagode; variações "iniciante", "na igreja".
+6. `quanto-tempo-para-aprender-violao` (hub violao): marcos por mês (1ª música, pestana, solo), o que acelera e o que atrasa; não canibalizar `quanto-tempo-aprender-guitarra`.
+
+### Sexta, 19/12
+7. `como-ler-partitura` (hub teoria-musical): pauta, claves, figuras e tempo, exercícios; variações por instrumento (piano, violão, bateria) como seções.
+8. `como-produzir-musica-em-casa` (hub producao-musical): DAW grátis × paga, interface, monitor, primeiro beat; seção "com IA" (demanda forte no autocompletar), sem prometer resultado.
+
+Reservas: `como-aprender-bateria` (só entra quando houver curso de bateria aprovado; Lapidando Bateristas pendente), `aula-de-violao-online-gratis`, `curso-de-teclado-online`.
+Medir: cliques nos blocos `quiz-*` e `post-*` no GA (infoproduto_click) em ~30/12.
