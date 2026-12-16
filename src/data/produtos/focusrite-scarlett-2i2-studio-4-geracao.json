@@ -1,7 +1,7 @@
 {
   "nome": "Focusrite Scarlett 2i2 Studio (4ª geração)",
   "meli": "https://meli.la/1ojwjst",
-  "preco": 2833,
+  "preco": 3074,
   "precoEm": "2026-12-16",
   "categoria": "interface",
   "historico": [
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-15",
       "preco": 2833
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 3074
     }
   ],
   "imagem": "/images/produtos/focusrite-scarlett-2i2-studio-4-geracao.webp",
@@ -91,9 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "antes": 4221,
-    "off": 32,
-    "parcelas": "12x R$ 272,30",
+    "antes": 4220,
+    "off": 27,
+    "parcelas": "12x R$ 295,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-interface-audio-focusrite-scarlett-2i2-studio-4th-gen-cor-vermelho/p/MLB27884876"
   },

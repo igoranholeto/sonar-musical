@@ -1,7 +1,7 @@
 {
   "nome": "Boss CH-1 Super Chorus",
   "meli": "https://meli.la/2HAFJKC",
-  "preco": 920,
+  "preco": 878,
   "precoEm": "2026-12-16",
   "categoria": "pedal",
   "historico": [
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-13",
       "preco": 920
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 878
     }
   ],
   "imagem": "/images/produtos/boss-ch-1-super-chorus.webp",
@@ -87,7 +91,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 89,30",
+    "antes": 925,
+    "off": 5,
+    "parcelas": "12x R$ 84,90",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-super-chorus-ch-1-azul/p/MLB17474248"
   },

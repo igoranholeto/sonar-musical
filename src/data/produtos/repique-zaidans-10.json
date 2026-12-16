@@ -51,8 +51,12 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-16",
+    "antes": 250,
+    "off": 5,
+    "parcelas": "12x R$ 23,50",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-zaidans-profissional-10-para-samba-e-pagode-em-madeira-vernizada/p/MLB64641988"
   },
   "imagemAlt": "Repique de mão Zaidan's 10\" x 30 cm (madeira)",

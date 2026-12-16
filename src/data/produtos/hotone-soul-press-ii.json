@@ -1,7 +1,7 @@
 {
   "nome": "Pedal Hotone Soul Press II (wah, volume e expressão)",
   "meli": "https://meli.la/2m42CFn",
-  "preco": 806,
+  "preco": 766,
   "precoEm": "2026-12-16",
   "categoria": "pedal",
   "historico": [
@@ -47,7 +47,7 @@
     },
     {
       "data": "2026-12-16",
-      "preco": 806
+      "preco": 766
     }
   ],
   "nota": 4.8,
@@ -74,7 +74,9 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 896,
-    "off": 10,
+    "off": 14,
+    "pix": true,
+    "cartao": 806,
     "parcelas": "10x R$ 80,64 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-wah-wah-hotone-soul-press-2-guitarra-eletrica-volume-expressao-warm-classic/p/MLB19522298"

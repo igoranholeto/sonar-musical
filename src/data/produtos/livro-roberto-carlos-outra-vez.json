@@ -1,7 +1,7 @@
 {
   "nome": "Livro Roberto Carlos Outra Vez vol. 1, de Paulo Cesar de Araújo",
   "meli": "https://meli.la/2aCowuJ",
-  "preco": 53,
+  "preco": 63,
   "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 53
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 63
     }
   ],
   "nota": 4.9,

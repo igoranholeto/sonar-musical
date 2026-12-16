@@ -1,7 +1,7 @@
 {
   "nome": "Bag para pratos Log Bags (3 divisórias)",
   "meli": "https://meli.la/1w6na1o",
-  "preco": 107,
+  "preco": 123,
   "precoEm": "2026-12-16",
   "categoria": "acessorio",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-15",
       "preco": 107
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 123
     }
   ],
   "nota": 4.8,
@@ -74,8 +78,8 @@
     "status": "ativo",
     "desde": "2026-12-05",
     "antes": 145,
-    "off": 26,
-    "parcelas": "4x R$ 26,82 sem juros",
+    "off": 15,
+    "parcelas": "4x R$ 30,81 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/capa-bag-para-pratos-de-bateria-acolchoada-3-divisorias-preto/p/MLB57363334"
   },

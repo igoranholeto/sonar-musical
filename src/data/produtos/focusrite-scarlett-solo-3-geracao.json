@@ -1,7 +1,7 @@
 {
   "nome": "Focusrite Scarlett Solo (3ª geração)",
   "meli": "https://meli.la/23unz1G",
-  "preco": 1098,
+  "preco": 1198,
   "precoEm": "2026-12-16",
   "categoria": "interface",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-11-24",
       "preco": 1098
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 1198
     }
   ],
   "imagem": "/images/produtos/focusrite-scarlett-solo-3-geracao.webp",
@@ -47,7 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-19",
-    "parcelas": "10x R$ 109,80 sem juros",
+    "parcelas": "10x R$ 119,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-focusrite-scarlett-solo-red-3-geracao/p/MLB19770634"
   },

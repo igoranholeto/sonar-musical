@@ -1,19 +1,26 @@
 {
   "nome": "Pandeiro Voik PV200 10\"",
   "meli": "https://meli.la/2AGrVUz",
-  "preco": 61,
-  "precoEm": "2026-12-14",
+  "preco": 65,
+  "precoEm": "2026-12-16",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-10",
       "preco": 61
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 65
     }
   ],
   "imagemAlt": "Pandeiro Voik PV200 10\"",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-15",
+    "status": "ativo",
+    "desde": "2026-12-16",
+    "antes": 171,
+    "off": 61,
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-profissional-10-polegadas-voik-pv200-cor-cristal-pele-abs-leve-12-platinelas-inox-samba-pagode-capoeira-master-series/p/MLB75065768"
   },
   "ficha": [

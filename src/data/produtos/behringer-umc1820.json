@@ -1,7 +1,7 @@
 {
   "nome": "Interface de áudio Behringer UMC1820",
   "meli": "https://meli.la/2C9JcNG",
-  "preco": 2292,
+  "preco": 2490,
   "precoEm": "2026-12-16",
   "categoria": "interface",
   "historico": [
@@ -39,7 +39,7 @@
     },
     {
       "data": "2026-12-16",
-      "preco": 2292
+      "preco": 2490
     }
   ],
   "nota": 4.9,
@@ -115,7 +115,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 229,20 sem juros",
+    "antes": 2767,
+    "off": 10,
+    "parcelas": "10x R$ 249,03 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-behringer-u-phoria-umc1820/p/MLB15397603"
   }

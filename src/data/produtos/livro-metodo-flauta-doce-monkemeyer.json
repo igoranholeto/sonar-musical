@@ -1,13 +1,17 @@
 {
   "nome": "Livro Método para Flauta Doce Soprano, de Hans Mönkemeyer",
   "meli": "https://meli.la/1K6Y5tR",
-  "preco": 60,
+  "preco": 57,
   "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 60
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 57
     }
   ],
   "nota": 5,
@@ -59,6 +63,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 60,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metodo-para-flauta-doce-soprano-correa-de-monkemeyer-h-editorial-ricordi-capa-mole-em-portugues/p/MLB49092776"
   }

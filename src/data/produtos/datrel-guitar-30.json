@@ -1,12 +1,12 @@
 {
   "nome": "Datrel Guitar 30 (cubo de guitarra 30 W)",
   "meli": "https://meli.la/1t4jEaD",
-  "preco": 672,
+  "preco": 673,
   "precoEm": "2026-12-16",
   "historico": [
     {
       "data": "2026-12-16",
-      "preco": 672
+      "preco": 673
     }
   ],
   "categoria": "amplificador",
@@ -14,6 +14,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
+    "antes": 744,
+    "off": 9,
+    "parcelas": "10x R$ 67,30 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-datrel-guitar-30-30w-rms-preto-classe-ab-guitarra/up/MLBU3548635175"
   },
   "ficha": [

@@ -1,7 +1,7 @@
 {
   "nome": "Violão Takamine GD71CE (tampo sólido)",
   "meli": "https://meli.la/12gonmY",
-  "preco": 4742,
+  "preco": 4425,
   "precoEm": "2026-12-16",
   "categoria": "violao",
   "historico": [
@@ -35,7 +35,7 @@
     },
     {
       "data": "2026-12-16",
-      "preco": 4742
+      "preco": 4425
     }
   ],
   "nota": 4.8,
@@ -111,7 +111,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 455,79",
+    "antes": 5900,
+    "off": 25,
+    "parcelas": "10x R$ 442,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-folk-takamine-gd71ce-aco-tampo-solido/p/MLB37649766"
   }

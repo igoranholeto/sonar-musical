@@ -1,7 +1,7 @@
 {
   "nome": "Livro Método Paulinho Nogueira para Violão",
   "meli": "https://meli.la/2ifLefe",
-  "preco": 45,
+  "preco": 52,
   "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 45
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 52
     }
   ],
   "nota": 4.9,

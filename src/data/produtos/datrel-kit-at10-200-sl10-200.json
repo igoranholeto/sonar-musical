@@ -1,12 +1,12 @@
 {
   "nome": "Kit Datrel AT10-200 + SL10-200 (ativa e passiva 10\")",
   "meli": "https://meli.la/2FiJAJC",
-  "preco": 1515,
+  "preco": 1452,
   "precoEm": "2026-12-16",
   "historico": [
     {
       "data": "2026-12-16",
-      "preco": 1515
+      "preco": 1452
     }
   ],
   "categoria": "estudio",
@@ -14,6 +14,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
+    "antes": 1990,
+    "off": 27,
+    "parcelas": "12x R$ 141,02",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-2-caixas-de-som-datrel-200w-ativa-e-passiva-10-pol-preto/p/MLB21859206"
   },
   "ficha": [

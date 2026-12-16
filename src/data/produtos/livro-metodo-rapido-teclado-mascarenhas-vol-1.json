@@ -1,7 +1,7 @@
 {
   "nome": "Livro Método Rápido para Tocar Teclado vol. 1, de Mário Mascarenhas",
   "meli": "https://meli.la/1i7ASsz",
-  "preco": 71,
+  "preco": 66,
   "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-14",
       "preco": 71
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 66
     }
   ],
   "nota": 4.7,
@@ -71,6 +75,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 76,
+    "off": 12,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metodo-rapido-para-tocar-teclado-volume-1-mascarenhas-mario-irmaos-vitale/p/MLB19404893"
   }

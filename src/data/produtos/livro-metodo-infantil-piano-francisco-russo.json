@@ -1,13 +1,17 @@
 {
   "nome": "Livro Método Infantil para Piano, de Francisco Russo",
   "meli": "https://meli.la/18zAXAt",
-  "preco": 48,
+  "preco": 45,
   "precoEm": "2026-12-16",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 48
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 45
     }
   ],
   "nota": 4.9,

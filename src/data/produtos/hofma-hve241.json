@@ -1,7 +1,7 @@
 {
   "nome": "Hofma HVE241 4/4 (by Eagle)",
   "meli": "https://meli.la/1bKUv7W",
-  "preco": 640,
+  "preco": 652,
   "precoEm": "2026-12-16",
   "categoria": "violino",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-11-28",
       "preco": 640
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 652
     }
   ],
   "nota": 4.9,
@@ -38,8 +42,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1199,
-    "off": 46,
-    "parcelas": "10x R$ 63,99 sem juros",
+    "off": 45,
+    "parcelas": "10x R$ 65,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-44-acustico-hofma-hve241-envernizado-c-case-e-arco/p/MLB34242847"
   },

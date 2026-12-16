@@ -1,7 +1,7 @@
 {
   "nome": "Flauta doce soprano Zaidans Tennessee",
   "meli": "https://meli.la/2UVW1ZZ",
-  "preco": 37,
+  "preco": 33,
   "precoEm": "2026-12-16",
   "categoria": "sopro",
   "historico": [
@@ -40,12 +40,18 @@
     {
       "data": "2026-12-13",
       "preco": 37
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 33
     }
   ],
   "imagemAlt": "Flauta doce soprano Zaidans Tennessee",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
+    "antes": 39,
+    "off": 15,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-doce-barroca-soprano-zaidans-tennessee-com-bag-e-vareta-de-limpeza-cor-bege/p/MLB28871303"
   },
