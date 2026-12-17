@@ -1,8 +1,8 @@
 {
   "nome": "Borne Impact Bass CB80 (30 W)",
   "meli": "https://meli.la/2uth9Jk",
-  "preco": 874,
-  "precoEm": "2026-12-16",
+  "preco": 872,
+  "precoEm": "2026-12-17",
   "categoria": "amplificador",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-16",
       "preco": 874
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 872
     }
   ],
   "nota": 4.6,
@@ -101,11 +105,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "antes": 1258,
-    "off": 30,
+    "antes": 948,
+    "off": 8,
     "pix": true,
-    "cartao": 930,
-    "parcelas": "10x R$ 93 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-borne-impact-bass-cb80-transistor-para-contrabaixo-de-30w-cor-preto/p/MLB6074943"
   },

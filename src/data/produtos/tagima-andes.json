@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Andes",
   "meli": "https://meli.la/2NZnNYS",
-  "preco": 864,
-  "precoEm": "2026-12-16",
+  "preco": 829,
+  "precoEm": "2026-12-17",
   "categoria": "violao",
   "historico": [
     {
@@ -92,15 +92,19 @@
     {
       "data": "2026-12-16",
       "preco": 864
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 829
     }
   ],
   "imagemAlt": "Tagima Andes",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 1799,
-    "off": 52,
-    "parcelas": "12x R$ 83,50",
+    "antes": 1340,
+    "off": 38,
+    "parcelas": "12x R$ 80,16",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-tagima-andes-vermelho-cor-candy-apple-satin-fosco-material-do-diapasao-okoume-orientacao-da-mao-destro/p/MLB26638441"
   },

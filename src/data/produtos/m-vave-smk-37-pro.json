@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave SMK-37 Pro",
   "meli": "https://meli.la/1pEL1io",
-  "preco": 730,
-  "precoEm": "2026-12-16",
+  "preco": 760,
+  "precoEm": "2026-12-17",
   "categoria": "controlador",
   "historico": [
     {
@@ -84,13 +84,17 @@
     {
       "data": "2026-12-16",
       "preco": 730
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 760
     }
   ],
   "imagemAlt": "M-Vave SMK-37 Pro",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 70,59",
+    "parcelas": "12x R$ 73,49",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controlador-midi-m-vave-smk-37-pro-com-almofada-de-bateria/p/MLB64904247"
   },

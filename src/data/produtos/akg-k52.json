@@ -1,8 +1,8 @@
 {
   "nome": "AKG K52",
   "meli": "https://meli.la/2u9CmB8",
-  "preco": 223,
-  "precoEm": "2026-12-16",
+  "preco": 219,
+  "precoEm": "2026-12-17",
   "categoria": "fone",
   "historico": [
     {
@@ -84,15 +84,19 @@
     {
       "data": "2026-12-16",
       "preco": 223
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 219
     }
   ],
   "imagemAlt": "AKG K52",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 449,
-    "off": 50,
-    "parcelas": "12x R$ 22,08",
+    "antes": 279,
+    "off": 21,
+    "parcelas": "12x R$ 21,68",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-over-ear-akg-k52-preto/p/MLB6344408"
   },

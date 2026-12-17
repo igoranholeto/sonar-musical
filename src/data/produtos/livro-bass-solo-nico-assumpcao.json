@@ -1,8 +1,8 @@
 {
   "nome": "Livro Bass Solo: Segredos da Improvisação, de Nico Assumpção",
   "meli": "https://meli.la/1XrrPmP",
-  "preco": 76,
-  "precoEm": "2026-12-16",
+  "preco": 71,
+  "precoEm": "2026-12-17",
   "categoria": "livro",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-15",
       "preco": 76
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 71
     }
   ],
   "nota": 5,
@@ -75,6 +79,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 81,
+    "off": 12,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bass-solo-segredos-da-improvisacao-assumpcao-nico-irmaos-vitale-capa-mole/p/MLB19446571"
   }

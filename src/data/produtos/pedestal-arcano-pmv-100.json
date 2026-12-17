@@ -1,8 +1,8 @@
 {
   "nome": "Pedestal reto Arcano PMV-100-PAC (tripé)",
   "meli": "https://meli.la/1vk4nBi",
-  "preco": 108,
-  "precoEm": "2026-12-16",
+  "preco": 121,
+  "precoEm": "2026-12-17",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-04",
       "preco": 108
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 121
     }
   ],
   "nota": 4.4,
@@ -49,7 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "antes": 120,
+    "antes": 135,
     "off": 10,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedestal-convencional-arcano-p-microfone-pmv-100-pac-preto/p/MLB79676140"

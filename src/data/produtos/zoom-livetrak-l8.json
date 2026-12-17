@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som e gravador Zoom LiveTrak L8",
   "meli": "https://meli.la/1povMrK",
-  "preco": 3420,
-  "precoEm": "2026-12-16",
+  "preco": 3287,
+  "precoEm": "2026-12-17",
   "categoria": "estudio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-16",
       "preco": 3420
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 3287
     }
   ],
   "nota": 4.9,
@@ -95,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 342 sem juros",
+    "antes": 3600,
+    "off": 8,
+    "parcelas": "12x R$ 315,98",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/zoom-mixer-livetrak-l8/p/MLB15979565"
   }

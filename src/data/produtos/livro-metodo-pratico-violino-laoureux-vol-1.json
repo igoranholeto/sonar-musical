@@ -1,8 +1,8 @@
 {
   "nome": "Livro Método Prático para Violino vol. 1, de Nicolas Laoureux",
   "meli": "https://meli.la/1vPoBNr",
-  "preco": 60,
-  "precoEm": "2026-12-16",
+  "preco": 64,
+  "precoEm": "2026-12-17",
   "categoria": "livro",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-16",
       "preco": 60
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 64
     }
   ],
   "nota": 4.9,

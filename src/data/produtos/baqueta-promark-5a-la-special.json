@@ -1,8 +1,8 @@
 {
   "nome": "Baqueta Promark LA Special 5A (hickory)",
   "meli": "https://meli.la/2ejk9NT",
-  "preco": 74,
-  "precoEm": "2026-12-16",
+  "preco": 85,
+  "precoEm": "2026-12-17",
   "categoria": "acessorio",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-14",
       "preco": 74
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 85
     }
   ],
   "nota": 4.7,
@@ -65,8 +69,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 99,
-    "off": 25,
+    "antes": 104,
+    "off": 18,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baqueta-promark-5a-la-special-hickory-ponta-de-madeira-bateria/p/MLB50888431"
   },

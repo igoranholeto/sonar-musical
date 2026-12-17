@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira HeadRush Core",
   "meli": "https://meli.la/2551rnz",
-  "preco": 6338,
-  "precoEm": "2026-12-16",
+  "preco": 6209,
+  "precoEm": "2026-12-17",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-16",
       "preco": 6338
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 6209
     }
   ],
   "nota": 4.9,
@@ -103,9 +107,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 8100,
-    "off": 21,
-    "parcelas": "10x R$ 633,80 sem juros",
+    "antes": 6899,
+    "off": 10,
+    "parcelas": "12x R$ 596,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-headrush-core-cor-preto/p/MLB30908652"
   }

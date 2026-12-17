@@ -1,8 +1,8 @@
 {
   "nome": "Tagima XB-21",
   "meli": "https://meli.la/2FcBjEN",
-  "preco": 1099,
-  "precoEm": "2026-12-16",
+  "preco": 1146,
+  "precoEm": "2026-12-17",
   "categoria": "baixo",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-12",
       "preco": 1099
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 1146
     }
   ],
   "nota": 4.9,
@@ -73,9 +77,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1500,
-    "off": 26,
-    "parcelas": "12x R$ 106,69",
+    "antes": 1295,
+    "off": 11,
+    "parcelas": "10x R$ 114,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-tagima-xb-21-passivo-de-4-cordas-metallic-deep-orange/p/MLB26525957"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Pedaleira Zoom G3Xn",
   "meli": "https://meli.la/2feLZka",
-  "preco": 2540,
-  "precoEm": "2026-12-16",
+  "preco": 2159,
+  "precoEm": "2026-12-17",
   "categoria": "pedaleira",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2540
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 2159
     }
   ],
   "nota": 4.9,
@@ -83,7 +87,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 254 sem juros",
+    "antes": 2540,
+    "off": 15,
+    "parcelas": "10x R$ 215,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-zoom-g3xn-preto/p/MLB17412855"
   }

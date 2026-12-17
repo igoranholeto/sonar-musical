@@ -1,8 +1,8 @@
 {
   "nome": "Caixa ativa O'Neal OPB-5060D (2 x 15\", 650 W)",
   "meli": "https://meli.la/1v21iEy",
-  "preco": 4130,
-  "precoEm": "2026-12-16",
+  "preco": 4351,
+  "precoEm": "2026-12-17",
   "categoria": "estudio",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-16",
       "preco": 4130
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 4351
     }
   ],
   "nota": 4.8,
@@ -101,7 +105,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "10x R$ 413 sem juros",
+    "antes": 5649,
+    "off": 22,
+    "parcelas": "10x R$ 435,14 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-ativa-profissional-oneal-opb-5060d-bluetooth/p/MLB26069990"
   },

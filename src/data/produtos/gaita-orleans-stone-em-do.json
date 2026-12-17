@@ -1,8 +1,8 @@
 {
   "nome": "Gaita Orleans Stone em Dó",
   "meli": "https://meli.la/1kQ93jX",
-  "preco": 46,
-  "precoEm": "2026-12-16",
+  "preco": 44,
+  "precoEm": "2026-12-17",
   "categoria": "sopro",
   "historico": [
     {
@@ -16,14 +16,16 @@
     {
       "data": "2026-12-16",
       "preco": 46
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 44
     }
   ],
   "imagemAlt": "Gaita Orleans Stone em Dó",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 75,
-    "off": 38,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/gaita-boca-harmonica-orleans-stone-diatonica-c-do-10-furos/p/MLB32026218"
   },

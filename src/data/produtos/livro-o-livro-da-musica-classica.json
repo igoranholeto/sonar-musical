@@ -1,8 +1,8 @@
 {
   "nome": "Livro O Livro da Música Clássica (Globo Livros)",
   "meli": "https://meli.la/29oJveL",
-  "preco": 61,
-  "precoEm": "2026-12-16",
+  "preco": 60,
+  "precoEm": "2026-12-17",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-16",
       "preco": 61
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 60
     }
   ],
   "nota": 4.9,
@@ -75,6 +79,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 95,
+    "off": 36,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/o-livro-da-musica-classica-varios-globo-livros-portugues-2019/p/MLB22820550"
   }

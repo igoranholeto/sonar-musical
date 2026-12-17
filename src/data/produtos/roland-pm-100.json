@@ -1,8 +1,8 @@
 {
   "nome": "Monitor para bateria eletrônica Roland PM-100",
   "meli": "https://meli.la/2dGdX7c",
-  "preco": 3106,
-  "precoEm": "2026-12-16",
+  "preco": 3999,
+  "precoEm": "2026-12-17",
   "categoria": "amplificador",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-15",
       "preco": 3106
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 3999
     }
   ],
   "nota": 5,
@@ -87,9 +91,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 3717,
-    "off": 16,
-    "parcelas": "10x R$ 310,64 sem juros",
+    "antes": 4499,
+    "off": 11,
+    "parcelas": "12x R$ 384,37",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-amplificador-para-bateria-eletronica-roland-pm-100-cor-preto/p/MLB15574193"
   }

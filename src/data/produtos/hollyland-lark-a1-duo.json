@@ -1,8 +1,8 @@
 {
   "nome": "Hollyland Lark A1 Duo USB-C",
   "meli": "https://meli.la/2az1P8x",
-  "preco": 320,
-  "precoEm": "2026-12-16",
+  "preco": 319,
+  "precoEm": "2026-12-17",
   "categoria": "microfone",
   "historico": [
     {
@@ -28,15 +28,19 @@
     {
       "data": "2026-12-16",
       "preco": 320
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 319
     }
   ],
   "imagemAlt": "Hollyland Lark A1 Duo USB-C",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "antes": 625,
-    "off": 48,
-    "parcelas": "12x R$ 31,29",
+    "antes": 500,
+    "off": 36,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-hollyland-lark-a1-duo-usb-c-cor-preto/p/MLB51856257"
   },

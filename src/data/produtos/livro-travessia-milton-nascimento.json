@@ -1,8 +1,8 @@
 {
   "nome": "Livro Travessia: A Vida de Milton Nascimento, de Maria Dolores",
   "meli": "https://meli.la/1ptNFwK",
-  "preco": 69,
-  "precoEm": "2026-12-16",
+  "preco": 73,
+  "precoEm": "2026-12-17",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-16",
       "preco": 69
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 73
     }
   ],
   "nota": 4.9,
@@ -67,8 +71,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 85,
-    "off": 18,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/travessia-a-vida-de-milton-nascimento-dolores-maria-grupo-editorial-record-capa-mole/p/MLB25310396"
   }

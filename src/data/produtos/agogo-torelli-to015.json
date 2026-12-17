@@ -1,8 +1,8 @@
 {
   "nome": "Agogô duplo Torelli TO015 médio (cromado)",
   "meli": "https://meli.la/1Qv4YWy",
-  "preco": 133,
-  "precoEm": "2026-12-16",
+  "preco": 141,
+  "precoEm": "2026-12-17",
   "categoria": "percussao",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-16",
       "preco": 133
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 141
     }
   ],
   "nota": 4.9,
@@ -59,7 +63,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "4x R$ 33,20 sem juros",
+    "antes": 178,
+    "off": 20,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/torelli-to-015-cromado/p/MLB27918654"
   }

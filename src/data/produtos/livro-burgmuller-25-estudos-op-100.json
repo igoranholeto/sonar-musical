@@ -1,13 +1,17 @@
 {
   "nome": "Livro 25 Estudos Op. 100, de Friedrich Burgmüller",
   "meli": "https://meli.la/2hGfnXA",
-  "preco": 46,
-  "precoEm": "2026-12-16",
+  "preco": 47,
+  "precoEm": "2026-12-17",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 46
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 47
     }
   ],
   "nota": 5,

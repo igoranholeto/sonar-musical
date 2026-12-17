@@ -1,13 +1,17 @@
 {
   "nome": "Kit rastilho e pestana (nut) para violão de nylon",
   "meli": "https://meli.la/2BvcxMs",
-  "preco": 19,
-  "precoEm": "2026-12-16",
+  "preco": 14,
+  "precoEm": "2026-12-17",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-12-11",
       "preco": 19
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 14
     }
   ],
   "nota": 4.7,
@@ -37,6 +41,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
+    "antes": 19,
+    "off": 26,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-rastilho-e-pestana-nut-para-violao-corda-nylon/p/MLB42923234"
   },

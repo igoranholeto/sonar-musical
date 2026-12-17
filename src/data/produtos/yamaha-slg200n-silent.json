@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha SLG200N Silent",
   "meli": "https://meli.la/2fgtjBR",
-  "preco": 5999,
-  "precoEm": "2026-12-16",
+  "preco": 5499,
+  "precoEm": "2026-12-17",
   "categoria": "violao",
   "historico": [
     {
@@ -84,13 +84,17 @@
     {
       "data": "2026-12-16",
       "preco": 5999
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 5499
     }
   ],
   "imagemAlt": "Yamaha SLG200N Silent",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 599,90 sem juros",
+    "parcelas": "10x R$ 549,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-yamaha-slg200n-para-destros-tobacco-brown-sunburst-mogno/p/MLB16044415"
   },

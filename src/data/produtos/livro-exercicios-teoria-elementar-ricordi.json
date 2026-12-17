@@ -1,13 +1,17 @@
 {
   "nome": "Livro Exercícios de Teoria Elementar da Música, de Osvaldo Lacerda",
   "meli": "https://meli.la/2FVDgMo",
-  "preco": 79,
-  "precoEm": "2026-12-16",
+  "preco": 75,
+  "precoEm": "2026-12-17",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 79
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 75
     }
   ],
   "nota": 4.9,
