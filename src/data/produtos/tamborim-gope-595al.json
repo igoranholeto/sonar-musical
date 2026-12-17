@@ -1,8 +1,8 @@
 {
   "nome": "Tamborim Gope 595AL 6\" de alumínio",
-  "meli": "https://meli.la/26v5BeE",
-  "preco": 159,
-  "precoEm": "2026-12-16",
+  "meli": "https://meli.la/2GrM6tT",
+  "preco": 120,
+  "precoEm": "2026-12-17",
   "categoria": "percussao",
   "historico": [
     {
@@ -20,10 +20,14 @@
     {
       "data": "2026-12-15",
       "preco": 159
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 120
     }
   ],
   "nota": 4.9,
-  "avaliacoes": 116,
+  "avaliacoes": 120,
   "imagemAlt": "Tamborim Gope 595AL 6\" de alumínio",
   "imagem": "/images/produtos/tamborim-gope-595al.webp",
   "ficha": [
@@ -65,8 +69,11 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-17",
-    "catalogo": "https://www.mercadolivre.com.br/tamborim-gope-6-pol-aluminio-profissional-original/p/MLB26215425"
+    "antes": 300,
+    "off": 59,
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/tamborim-gope-6-aluminio-frisado-cores-diversas/p/MLB28486602"
   }
 }
