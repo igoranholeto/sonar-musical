@@ -1,7 +1,7 @@
 {
   "nome": "Malibu 23S Concert",
   "meli": "https://meli.la/1TVWiaA",
-  "preco": 245,
+  "preco": 249,
   "precoEm": "2026-12-16",
   "categoria": "ukulele",
   "historico": [
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-11",
       "preco": 245
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 249
     }
   ],
   "imagem": "/images/produtos/malibu-23s-concert.webp",
@@ -81,9 +85,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 261,
+    "antes": 265,
     "off": 6,
-    "parcelas": "6x R$ 40,88 sem juros",
+    "parcelas": "12x R$ 24,65",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-malibu-concert-23-sapele-natural-com-bag/p/MLB28089960"
   },

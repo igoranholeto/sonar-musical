@@ -1,7 +1,7 @@
 {
   "nome": "Michael VNM40",
   "meli": "https://meli.la/1hbEbat",
-  "preco": 719,
+  "preco": 881,
   "precoEm": "2026-12-16",
   "categoria": "violino",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-09",
       "preco": 719
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 881
     }
   ],
   "nota": 4.8,
@@ -33,9 +37,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 999,
-    "off": 28,
-    "parcelas": "12x R$ 69,53",
+    "antes": 1009,
+    "off": 12,
+    "parcelas": "10x R$ 88,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-michael-44-vnm40-completo-com-estojo-arco-e-breu-cor-natural/p/MLB34698564"
   },

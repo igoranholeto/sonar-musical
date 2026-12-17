@@ -1,7 +1,7 @@
 {
   "nome": "Meteoro Space Double 35 (violão e teclado)",
   "meli": "https://meli.la/1fFzr53",
-  "preco": 810,
+  "preco": 749,
   "precoEm": "2026-12-16",
   "categoria": "amplificador",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-11",
       "preco": 810
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 749
     }
   ],
   "nota": 4.9,
@@ -86,7 +90,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "10x R$ 81 sem juros",
+    "antes": 810,
+    "off": 7,
+    "parcelas": "10x R$ 74,87 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-violao-meteoro-space-double-35w-cor-creme/p/MLB21875749"
   },

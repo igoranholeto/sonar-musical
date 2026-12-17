@@ -1,7 +1,7 @@
 {
   "nome": "Nobels ODR-1 BC",
   "meli": "https://meli.la/19EvTno",
-  "preco": 304,
+  "preco": 333,
   "precoEm": "2026-12-16",
   "categoria": "pedal",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-12",
       "preco": 304
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 333
     }
   ],
   "imagem": "/images/produtos/nobels-odr-1-bc.webp",
@@ -31,9 +35,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "antes": 350,
-    "off": 13,
-    "parcelas": "12x R$ 29,79",
+    "antes": 700,
+    "off": 52,
+    "parcelas": "12x R$ 32,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-overdrive-nobels-odr-1-bc-para-guitarra-com-bass-cut-9-18v/p/MLB62831483"
   },

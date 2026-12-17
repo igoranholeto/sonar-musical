@@ -1,7 +1,7 @@
 {
   "nome": "Borne Vorax 2200 Studio",
   "meli": "https://meli.la/324qwNJ",
-  "preco": 2440,
+  "preco": 2318,
   "precoEm": "2026-12-16",
   "categoria": "amplificador",
   "historico": [
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-13",
       "preco": 2440
+    },
+    {
+      "data": "2026-12-16",
+      "preco": 2318
     }
   ],
   "nota": 5,
@@ -91,7 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "10x R$ 244 sem juros",
+    "antes": 2440,
+    "off": 5,
+    "parcelas": "10x R$ 231,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-combo-borne-vorax-2200-studio-para-guitarra-120w/p/MLB24137281"
   }
