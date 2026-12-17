@@ -1,8 +1,8 @@
 {
   "nome": "Banco de bateria Voik B-1400 (selim)",
-  "meli": "https://meli.la/1Hhox7C",
-  "preco": 695,
-  "precoEm": "2026-12-16",
+  "meli": "https://meli.la/1kod2NC",
+  "preco": 405,
+  "precoEm": "2026-12-17",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-16",
       "preco": 695
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 405
     }
   ],
   "nota": 4.3,
@@ -55,9 +59,13 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-16",
-    "catalogo": "https://www.mercadolivre.com.br/banco-bateria-assento-regulavel-selim-voik-b-1400-aco-cor-london/p/MLB47794334"
+    "status": "ativo",
+    "desde": "2026-12-17",
+    "antes": 695,
+    "off": 41,
+    "parcelas": "12x R$ 39,13",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/banco-de-bateria-selim-voik-b-1400-couro-sintetico-caramelo-altura-ajustavel-ferragem-cromada-ate-130kg/p/MLB66042219"
   },
   "imagemAlt": "Banco de bateria Voik B-1400 com assento selim",
   "imagem": "/images/produtos/voik-b-1400-selim.webp"

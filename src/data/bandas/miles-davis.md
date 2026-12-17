@@ -28,9 +28,9 @@ integrantes:
       - tipo: Trompete
         original:
           nome: Martin Committee (trompete vintage)
-          preco: ~R$ 11.699
+          preco: ~R$ 11.999
           similar: "Yamaha YTR-4335 G2"
-          urlAfiliado: https://meli.la/1gYG17i
+          urlAfiliado: https://meli.la/2DidjBE
         low:
           nome: Yamaha YTR-2330
           preco: ~R$ 3.500

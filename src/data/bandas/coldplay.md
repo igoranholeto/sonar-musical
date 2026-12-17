@@ -64,9 +64,9 @@ integrantes:
       - tipo: Piano
         original:
           nome: Yamaha CP80 (piano elétrico de palco)
-          preco: ~R$ 20.499
+          preco: ~R$ 22.259
           similar: "Yamaha CP88"
-          urlAfiliado: https://meli.la/1EXczq4
+          urlAfiliado: https://meli.la/31zzaK7
         low:
           nome: Yamaha P-145
           preco: ~R$ 2.944

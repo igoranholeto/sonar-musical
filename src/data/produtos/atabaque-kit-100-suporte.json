@@ -1,70 +1,43 @@
 {
-  "nome": "Kit atabaque ATQ90 de 90 cm com suporte",
-  "meli": "https://meli.la/2VQoSNT",
-  "preco": 1159,
-  "precoEm": "2026-12-16",
+  "nome": "Atabaque Salles 90 cm com afinação por corda e suporte",
+  "meli": "https://meli.la/2xSAJ8c",
+  "preco": 731,
+  "precoEm": "2026-12-17",
   "categoria": "percussao",
   "historico": [
     {
-      "data": "2026-11-30",
-      "preco": 1145
-    },
-    {
-      "data": "2026-12-04",
-      "preco": 1205
-    },
-    {
-      "data": "2026-12-05",
-      "preco": 1205.9
-    },
-    {
-      "data": "2026-12-06",
-      "preco": 1205
-    },
-    {
-      "data": "2026-12-11",
-      "preco": 1453
-    },
-    {
-      "data": "2026-12-12",
-      "preco": 986.9
-    },
-    {
-      "data": "2026-12-15",
-      "preco": 1025
-    },
-    {
-      "data": "2026-12-16",
-      "preco": 1159
+      "data": "2026-12-17",
+      "preco": 731
     }
   ],
   "ficha": [
     [
-      "Modelo",
-      "ATQ90"
+      "Marca",
+      "Salles"
     ],
     [
       "Altura",
       "90 cm"
     ],
     [
-      "Pele",
-      "Couro animal"
+      "Casco",
+      "Pinus"
     ],
     [
       "Afinação",
-      "Presilhas"
+      "Corda"
     ],
     [
       "Inclui",
-      "Suporte tipo banquinho"
+      "Suporte"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-16",
-    "catalogo": "https://www.mercadolivre.com.br/kit-atabaque-90-cm-presilha-atq90-couro-animal-suporte/up/MLBU1999868161"
+    "status": "ativo",
+    "desde": "2026-12-17"
   },
-  "imagemAlt": "Kit atabaque ATQ90 de 90 cm com suporte",
-  "imagem": "/images/produtos/atabaque-kit-100-suporte.webp"
+  "imagemAlt": "Atabaque Salles de 90 cm com afinação por corda e suporte",
+  "imagem": "/images/produtos/atabaque-kit-100-suporte.webp",
+  "nota": 5,
+  "avaliacoes": 2
 }

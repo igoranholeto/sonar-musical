@@ -1,68 +1,45 @@
 {
-  "nome": "Atabaque de 80 cm com presilhas (pinus e peroba, couro animal)",
-  "meli": "https://meli.la/23bJgSi",
-  "preco": 1024,
-  "precoEm": "2026-12-16",
+  "nome": "Atabaque Salles Cedrinho 80 cm com tarraxas e suporte",
+  "meli": "https://meli.la/2URpMEF",
+  "preco": 742,
+  "precoEm": "2026-12-17",
   "categoria": "percussao",
   "historico": [
     {
-      "data": "2026-11-30",
-      "preco": 499
-    },
-    {
-      "data": "2026-12-09",
-      "preco": 785.9
-    },
-    {
-      "data": "2026-12-11",
-      "preco": 856
-    },
-    {
-      "data": "2026-12-12",
-      "preco": 893
-    },
-    {
-      "data": "2026-12-14",
-      "preco": 933
-    },
-    {
-      "data": "2026-12-15",
-      "preco": 1024
+      "data": "2026-12-17",
+      "preco": 742
     }
   ],
-  "nota": 5,
-  "avaliacoes": 1,
   "ficha": [
     [
       "Marca",
-      "Tanoaria Paulinho"
+      "Salles"
+    ],
+    [
+      "Modelo",
+      "Cedrinho"
     ],
     [
       "Altura",
-      "80 cm"
+      "80 cm (83 cm com o suporte)"
     ],
     [
       "Casco",
-      "Ripas de pinus e peroba, listrado"
-    ],
-    [
-      "Pele",
-      "Couro animal"
+      "Cedrinho"
     ],
     [
       "Afinação",
-      "Presilhas"
+      "Tarraxas"
     ],
     [
-      "Suporte",
-      "Não incluso"
+      "Inclui",
+      "Suporte"
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-16",
-    "catalogo": "https://www.mercadolivre.com.br/atabaque-80-cm-listrado-em-presilhas-couro-animal-atq90/up/MLBU2218876465"
+    "status": "ativo",
+    "desde": "2026-12-17"
   },
-  "imagemAlt": "Atabaque de 80 cm com presilhas (pinus e peroba, couro animal)",
+  "imagemAlt": "Atabaque Salles Cedrinho de 80 cm com tarraxas e suporte",
   "imagem": "/images/produtos/atabaque-80-couro-boi.webp"
 }

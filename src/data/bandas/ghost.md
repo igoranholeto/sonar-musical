@@ -110,9 +110,9 @@ integrantes:
       - tipo: Teclado
         original:
           nome: Moog Little Phatty
-          preco: ~R$ 8.779
-          similar: "Moog Messenger"
-          urlAfiliado: https://meli.la/1dpnJfd
+          preco: ~R$ 22.999
+          similar: "Moog Subsequent 37"
+          urlAfiliado: https://meli.la/2VBAzTH
         low:
           nome: Behringer Model D
           preco: ~R$ 8.942

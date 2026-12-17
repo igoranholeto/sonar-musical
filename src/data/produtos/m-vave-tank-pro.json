@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Tank Pro",
-  "meli": "https://meli.la/2ET7Ajw",
-  "preco": 609,
-  "precoEm": "2026-12-16",
+  "meli": "https://meli.la/1sTGceh",
+  "preco": 623,
+  "precoEm": "2026-12-17",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -12,13 +12,21 @@
     {
       "data": "2026-12-16",
       "preco": 609
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 623
     }
   ],
   "imagemAlt": "M-Vave Tank Pro",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-16",
-    "catalogo": "https://www.mercadolivre.com.br/pedaleira-m-vave-tank-pro-multi-effects-pedal-de-guitarra-preto/p/MLB81119020"
+    "status": "ativo",
+    "desde": "2026-12-17",
+    "antes": 760,
+    "off": 18,
+    "parcelas": "12x R$ 60,26",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/pedaleira-multi-effects-pedal-de-guitarra-m-vave-tank-pro/up/MLBU5738871476"
   },
   "ficha": [
     [
