@@ -4,6 +4,17 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import { lastmodSerializer } from './src/utils/lastmod.mjs';
+import fs from 'node:fs';
+
+/** A página gerada em dist/ tem meta robots noindex? */
+function paginaNoindex(url) {
+  const arq = `dist${new URL(url).pathname}index.html`;
+  try {
+    return /<meta name="robots" content="noindex/.test(fs.readFileSync(arq, 'utf8'));
+  } catch {
+    return false;
+  }
+}
 
 export default defineConfig({
   site: 'https://sonarmusical.com.br',
@@ -15,8 +26,12 @@ export default defineConfig({
     serialize: lastmodSerializer(),
     // Busca interna e páginas de retorno de formulário são noindex: não entram no sitemap.
     // '/alerta' cobre /alerta/* (alerta de preço) e /alertas/precos.json.
+    // Fora isso, qualquer página que saia com noindex no HTML (fichas /produto/ sem post e
+    // com ficha curta, ver fichaIndexavel) também fica fora: no sitemap ela virava
+    // "Excluída pela tag noindex" no GSC. O filtro roda no build:done, com o dist pronto.
     filter: (page) =>
-      !page.includes('/busca/') && !page.includes('/contato-enviado/') && !page.includes('/newsletter/') && !page.includes('/alerta'),
+      !page.includes('/busca/') && !page.includes('/contato-enviado/') && !page.includes('/newsletter/') && !page.includes('/alerta') &&
+      !paginaNoindex(page),
   })],
   compressHTML: true,
   build: {

@@ -5,7 +5,7 @@ import path from 'node:path';
 import { CREDITOS_CAPAS, CREDITOS_FOTOS, type CreditoCapa } from '../data/creditos';
 import { cardImg } from './image';
 import atribuicoesCapas from '../../covers-src/_fullbleed_attrib.json';
-import { SITE_URL } from './schema';
+import { ORG_ID, SITE_URL } from './schema';
 
 // Tipo do objeto por categoria do catálogo, para o alt dizer O QUE é a foto ("Fone de
 // ouvido AKG K52" em vez de só "AKG K52"). `termos` são palavras que, se já estiverem no
@@ -121,7 +121,16 @@ export function imageObjectCapa(opts: {
   arte?: boolean;
 }) {
   const { url, width, height, caption, credito, arte = true } = opts;
-  const autorConhecido = credito && !AUTOR_DESCONHECIDO.test(credito.autor.trim());
+  const autorConhecido = credito && !AUTOR_DESCONHECIDO.test(credito.autor.trim().replace(/\s*\(.*\)$/, ''));
+  // license: sem URL no crédito, domínio público aponta para o Public Domain Mark e o
+  // resto para a página do arquivo no Commons (onde estão os termos). Sem isso o GSC
+  // acusava "license não encontrado" em 45 capas (16/12).
+  const dominioPublico = credito && /dom[ií]nio p[uú]blico|public domain/i.test(credito.licenca);
+  const licenca = credito
+    ? (credito.licencaUrl?.trim().replace(/^http:\/\//, 'https://') ||
+      (dominioPublico ? 'https://creativecommons.org/publicdomain/mark/1.0/' : credito.fonteUrl))
+    : undefined;
+  const nomeAutor = autorConhecido ? credito!.autor : 'autor desconhecido';
   return {
     '@type': 'ImageObject',
     url,
@@ -131,11 +140,18 @@ export function imageObjectCapa(opts: {
     ...(caption ? { caption } : {}),
     ...(credito
       ? {
-          creditText: `Foto: ${autorConhecido ? credito.autor : 'autor desconhecido'}, ${credito.licenca}, via Wikimedia Commons${arte ? '. Arte: Sonar Musical' : ''}`,
-          ...(autorConhecido
-            ? { creator: { '@type': 'Person', name: credito.autor, ...(credito.autorUrl ? { url: credito.autorUrl } : {}) } }
-            : {}),
-          ...(credito.licencaUrl ? { license: credito.licencaUrl.replace(/^http:\/\//, 'https://') } : {}),
+          creditText: `Foto: ${nomeAutor}, ${credito.licenca}, via Wikimedia Commons${arte ? '. Arte: Sonar Musical' : ''}`,
+          // creator: o fotógrafo e, nas capas, o Sonar (autor da arte). Foto de autor
+          // desconhecido fica só com o Sonar; sem arte e sem autor, só com o Commons.
+          creator: [
+            ...(autorConhecido
+              ? [{ '@type': 'Person', name: credito.autor, ...(credito.autorUrl ? { url: credito.autorUrl } : {}) }]
+              : []),
+            ...(arte ? [{ '@id': ORG_ID }] : []),
+            ...(!autorConhecido && !arte ? [{ '@type': 'Organization', name: 'Wikimedia Commons', url: 'https://commons.wikimedia.org/' }] : []),
+          ],
+          copyrightNotice: `Foto: ${nomeAutor} (${credito.licenca})${arte ? '; arte: Sonar Musical' : ''}`,
+          license: licenca,
           acquireLicensePage: `${SITE_URL}/creditos/`,
           isBasedOn: credito.fonteUrl,
         }
