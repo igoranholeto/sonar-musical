@@ -404,7 +404,7 @@ const MAP = {
   'diferenca-entre-viola-e-violao': { kicker: 'VIOLÃO', l1: 'VIOLA', l2: 'OU VIOLÃO', q: 'viola caipira', prefer: /viola/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'escala-diminuta': { kicker: 'TÉCNICA E TEORIA', l1: 'ESCALA', l2: 'DIMINUTA', q: 'archtop guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'guitarras-mais-caras-do-mundo': { kicker: 'GUITARRA', l1: 'GUITARRAS MAIS', l2: 'CARAS DO MUNDO', q: 'guitar museum exhibit', prefer: /guitar/i, avoid: /logo|stamp|diagram|svg|png/i },
-  'como-aprender-teclado-sozinho': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'TECLADO SOZINHO', q: 'Yamaha PSR', prefer: /psr|keyboard/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|computer|typewriter|organ pipes/i },
+  'como-aprender-teclado-sozinho': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'TECLADO SOZINHO', q: 'Korg digital piano', prefer: /Korg digital piano/i, avoid: /watch|F-91|calculator|logo|stamp|painting|museum|diagram|svg|png|computer|typewriter|organ pipes/i },
   'como-aprender-cavaquinho': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'CAVAQUINHO', q: 'cavaquinho', prefer: /cavaquinho|cavaco/i, avoid: /logo|stamp|painting|museum|diagram|svg|png/i },
   'curso-de-violao-online': { kicker: 'APRENDER', l1: 'CURSO DE VIOLÃO', l2: 'ONLINE', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar/i },
 };

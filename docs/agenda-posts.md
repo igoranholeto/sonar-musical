@@ -126,7 +126,7 @@ Objetivo: pautas "como aprender X" (intenção de quem vai comprar curso), cada 
 1. `como-aprender-violao-sozinho` (hub violao): plano de 8 semanas com metas de BPM. Variações: "do zero", "em casa", "rápido".
 2. `como-aprender-a-cantar` (hub canto): 4 pilares, rotina de 15 min, extensão vocal pelo afinador. Variações: "sozinho", "em casa", "do zero".
 
-### Quarta, 17/12
+### Quarta, 17/12 (publicados)
 3. `como-aprender-teclado-sozinho` (hub piano-e-teclado): mão direita, acordes na esquerda, plano de 8 semanas; variação "sem teclado" (app/teclado de papel) e "teclado gospel".
 4. `como-aprender-cavaquinho` (hub cavaquinho): afinação Ré Sol Si Ré, primeiros acordes, batida de samba e pagode; linkar acordes-de-cavaquinho-para-iniciantes e /afinador/cavaquinho/.
 

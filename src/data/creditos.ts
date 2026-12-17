@@ -3201,6 +3201,20 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/30326769",
   },
   {
+    descricao: "Korg digital piano (post: como-aprender-teclado-sozinho)",
+    autor: "Bobbyshabangu",
+    licenca: "CC0",
+    licencaUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/141966857",
+  },
+  {
+    descricao: "Cavaquinho minhoto cropped (post: como-aprender-cavaquinho)",
+    autor: "User:TenIslands",
+    licenca: "CC0",
+    licencaUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/18084389",
+  },
+  {
     descricao: "Aria acoustic guitar type aw 77 rsb bridge (post: curso-de-violao-online)",
     autor: "Elmschrat",
     licenca: "CC BY-SA 4.0",
