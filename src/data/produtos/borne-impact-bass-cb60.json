@@ -1,7 +1,7 @@
 {
   "nome": "Borne Impact Bass CB60",
   "meli": "https://meli.la/1Mz6kr7",
-  "preco": 815,
+  "preco": 692,
   "precoEm": "2026-12-17",
   "categoria": "amplificador",
   "historico": [
@@ -104,6 +104,10 @@
     {
       "data": "2026-12-16",
       "preco": 815
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 692
     }
   ],
   "imagem": "/images/produtos/borne-impact-bass-cb60.webp",
@@ -111,7 +115,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
-    "parcelas": "10x R$ 81,52 sem juros",
+    "antes": 815,
+    "off": 15,
+    "parcelas": "10x R$ 69,23 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-de-baixo-borne-impact-bass-cb60-20w-nf-e-gtia/up/MLBU1779575078"
   },

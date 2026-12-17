@@ -1,13 +1,17 @@
 {
   "nome": "Amplificador de guitarra Yamaha GA-15",
   "meli": "https://meli.la/11vFYoo",
-  "preco": 1635,
+  "preco": 1553,
   "precoEm": "2026-12-17",
   "categoria": "amplificador",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 1635
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 1553
     }
   ],
   "nota": 4.9,
@@ -75,7 +79,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 163,58 sem juros",
+    "antes": 1635,
+    "off": 5,
+    "parcelas": "10x R$ 155,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-yamaha-ga-series-ga-15-transistor-para-guitarra-de-15w-cor-preto/p/MLB15164173"
   }
