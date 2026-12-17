@@ -1,9 +1,50 @@
 {
   "nome": "Alesis Turbo Max",
-  "meli": "https://meli.la/28994RF",
-  "preco": 1919,
+  "meli": "https://meli.la/2kiy3pq",
+  "preco": 1732,
   "precoEm": "2026-12-17",
   "categoria": "bateria",
+  "imagem": "/images/produtos/alesis-turbo-max.webp",
+  "imagemAlt": "Alesis Turbo Max",
+  "ficha": [
+    [
+      "Marca",
+      "Alesis"
+    ],
+    [
+      "Modelo",
+      "Turbo Max"
+    ],
+    [
+      "Quantidade de corpos",
+      "7"
+    ],
+    [
+      "Quantidade de sons",
+      "32"
+    ],
+    [
+      "Tipo de alimentação",
+      "9V"
+    ],
+    [
+      "Tipos de conexões",
+      "Bluetooth"
+    ],
+    [
+      "Itens inclusos",
+      "caixa, prato de condução, prato de ataque, surdo, pedais, baquetas, módulo de som"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-17",
+    "antes": 2987,
+    "off": 42,
+    "parcelas": "10x R$ 173,25 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-alesis-turbo-max-7-pecas-com-banco-preto/p/MLB67492605"
+  },
   "historico": [
     {
       "data": "2026-11-10",
@@ -88,47 +129,10 @@
     {
       "data": "2026-12-14",
       "preco": 1919
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 1732
     }
-  ],
-  "imagemAlt": "Alesis Turbo Max",
-  "imagem": "/images/produtos/alesis-turbo-max.webp",
-  "anuncio": {
-    "status": "ativo",
-    "desde": "2026-12-14",
-    "antes": 2399,
-    "off": 20,
-    "parcelas": "12x R$ 184,50",
-    "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-alesis-turbo-max-7-pecas-profissional/up/MLBU3882515360"
-  },
-  "ficha": [
-    [
-      "Marca",
-      "Alesis"
-    ],
-    [
-      "Modelo",
-      "Turbo Max"
-    ],
-    [
-      "Quantidade de corpos",
-      "7"
-    ],
-    [
-      "Quantidade de sons",
-      "32"
-    ],
-    [
-      "Tipo de alimentação",
-      "9V"
-    ],
-    [
-      "Tipos de conexões",
-      "Bluetooth"
-    ],
-    [
-      "Itens inclusos",
-      "caixa, prato de condução, prato de ataque, surdo, pedais, baquetas, módulo de som"
-    ]
   ]
 }
