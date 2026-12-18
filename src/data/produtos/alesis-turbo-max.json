@@ -1,7 +1,7 @@
 {
   "nome": "Alesis Turbo Max",
   "meli": "https://meli.la/2kiy3pq",
-  "preco": 1732,
+  "preco": 1583,
   "precoEm": "2026-12-18",
   "categoria": "bateria",
   "imagem": "/images/produtos/alesis-turbo-max.webp",
@@ -40,8 +40,8 @@
     "status": "ativo",
     "desde": "2026-12-17",
     "antes": 2987,
-    "off": 42,
-    "parcelas": "10x R$ 173,25 sem juros",
+    "off": 47,
+    "parcelas": "10x R$ 158,31 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-alesis-turbo-max-7-pecas-com-banco-preto/p/MLB67492605"
   },
@@ -133,6 +133,10 @@
     {
       "data": "2026-12-17",
       "preco": 1732
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 1583
     }
   ]
 }

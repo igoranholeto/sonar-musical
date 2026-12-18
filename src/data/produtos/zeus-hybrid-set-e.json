@@ -1,8 +1,8 @@
 {
   "nome": "Kit de pratos Zeus Hybrid Set E (5 pratos)",
   "meli": "https://meli.la/1QmWnhn",
-  "preco": 3019,
-  "precoEm": "2026-12-11",
+  "preco": 3208,
+  "precoEm": "2026-12-18",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-11",
       "preco": 3019
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 3208
     }
   ],
   "nota": 4.9,
@@ -61,8 +65,12 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-12",
+    "status": "ativo",
+    "desde": "2026-12-18",
+    "antes": 4490,
+    "off": 28,
+    "parcelas": "12x R$ 308,38",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-de-pratos-de-bateria-zeus-hybrid-set-e-com-5/p/MLB26397321"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Violão Cort MR710F",
   "meli": "https://meli.la/2SPqkCy",
-  "preco": 2812,
+  "preco": 2927,
   "precoEm": "2026-12-18",
   "categoria": "violao",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-14",
       "preco": 2812
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 2927
     }
   ],
   "nota": 5,
@@ -104,8 +108,8 @@
     "status": "ativo",
     "desde": "2026-12-13",
     "antes": 6999,
-    "off": 59,
-    "parcelas": "12x R$ 270,28",
+    "off": 58,
+    "parcelas": "10x R$ 292,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-cort-mr710f-destro-natural-acetinado-cordas-aco/p/MLB13834981"
   }
