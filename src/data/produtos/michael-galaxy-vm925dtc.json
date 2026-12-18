@@ -1,8 +1,8 @@
 {
   "nome": "Michael Galaxy VM925DTC",
   "meli": "https://meli.la/1nyvxY2",
-  "preco": 1109,
-  "precoEm": "2026-12-17",
+  "preco": 1051,
+  "precoEm": "2026-12-18",
   "categoria": "violao",
   "historico": [
     {
@@ -112,6 +112,10 @@
     {
       "data": "2026-12-16",
       "preco": 1109
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 1051
     }
   ],
   "nota": 4.8,
@@ -122,8 +126,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1999,
-    "off": 44,
-    "parcelas": "12x R$ 107,75",
+    "off": 47,
+    "parcelas": "12x R$ 102,08",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-michael-galaxy-vm925dtc-folk-sunburst-acetinado-para-destros/p/MLB15245617"
   },

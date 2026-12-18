@@ -1,8 +1,8 @@
 {
   "nome": "Metrônomo, afinador e diapasão Custom Sound CSMT40",
   "meli": "https://meli.la/1runA73",
-  "preco": 130,
-  "precoEm": "2026-12-17",
+  "preco": 115,
+  "precoEm": "2026-12-18",
   "categoria": "acessorio",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-17",
       "preco": 130
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 115
     }
   ],
   "nota": 4.9,
@@ -77,9 +81,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "antes": 137,
-    "off": 5,
-    "parcelas": "4x R$ 32,51 sem juros",
+    "antes": 175,
+    "off": 34,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metronomo-afinador-e-diapasao-digital-custom-sound-csmt40/p/MLB41273289"
   },

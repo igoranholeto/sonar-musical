@@ -1,8 +1,8 @@
 {
   "nome": "Malibu Abacaxi 23SP",
   "meli": "https://meli.la/24ughBK",
-  "preco": 251,
-  "precoEm": "2026-12-17",
+  "preco": 225,
+  "precoEm": "2026-12-18",
   "categoria": "ukulele",
   "historico": [
     {
@@ -56,15 +56,19 @@
     {
       "data": "2026-12-17",
       "preco": 251
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 225
     }
   ],
   "imagemAlt": "Malibu Abacaxi 23SP",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 275,
-    "off": 8,
-    "parcelas": "6x R$ 41,87 sem juros",
+    "antes": 265,
+    "off": 15,
+    "parcelas": "6x R$ 37,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-acustico-malibu-abacaxi-23sp-sapele-concerto-c-capa-cor-marrom/p/MLB50913111"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Gope PG635PEC 12\" de madeira (pele cristal)",
   "meli": "https://meli.la/1x1SGm9",
-  "preco": 292,
-  "precoEm": "2026-12-17",
+  "preco": 290,
+  "precoEm": "2026-12-18",
   "categoria": "percussao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-16",
       "preco": 292
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 290
     }
   ],
   "nota": 4.8,
@@ -67,7 +71,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "6x R$ 48,68 sem juros",
+    "antes": 355,
+    "off": 18,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-profissional-gope-12-pol-madeira-pele-cristal/p/MLB27820846"
   }

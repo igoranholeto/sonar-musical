@@ -1,8 +1,8 @@
 {
   "nome": "Livro Álbum para a Juventude Op. 68, de Robert Schumann",
   "meli": "https://meli.la/1zdAv8D",
-  "preco": 44,
-  "precoEm": "2026-12-17",
+  "preco": 45,
+  "precoEm": "2026-12-18",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-17",
       "preco": 44
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 45
     }
   ],
   "nota": 4.9,

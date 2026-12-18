@@ -1,8 +1,8 @@
 {
   "nome": "Casio Casiotone CT-S300",
   "meli": "https://meli.la/31rJVQs",
-  "preco": 1074,
-  "precoEm": "2026-12-17",
+  "preco": 965,
+  "precoEm": "2026-12-18",
   "categoria": "teclado",
   "historico": [
     {
@@ -116,6 +116,10 @@
     {
       "data": "2026-12-17",
       "preco": 1074
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 965
     }
   ],
   "nota": 4.9,
@@ -123,8 +127,14 @@
   "imagemAlt": "Casio Casiotone CT-S300",
   "imagem": "/images/produtos/casio-ct-s300.webp",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-17",
+    "status": "ativo",
+    "desde": "2026-12-18",
+    "antes": 1049,
+    "off": 8,
+    "pix": true,
+    "cartao": 1049,
+    "parcelas": "10x R$ 104,90 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-casio-casiotone-ct-s300-61-teclas-preto/p/MLB16109680"
   },
   "ficha": [

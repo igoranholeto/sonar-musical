@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Gretsch Electromatic G5222 Double Jet",
   "meli": "https://meli.la/2ZHyPkP",
-  "preco": 4659,
-  "precoEm": "2026-12-17",
+  "preco": 3754,
+  "precoEm": "2026-12-18",
   "categoria": "guitarra",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-16",
       "preco": 4659
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 3754
     }
   ],
   "nota": 4.8,
@@ -66,8 +70,8 @@
     "status": "ativo",
     "desde": "2026-12-16",
     "antes": 4905,
-    "off": 5,
-    "parcelas": "12x R$ 447,90",
+    "off": 23,
+    "parcelas": "12x R$ 360,82",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-gretsch-electromatic-g5222-mogno-aged-natural/p/MLB25910883"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Korg Pa700",
   "meli": "https://meli.la/1EUSGFJ",
-  "preco": 13738,
-  "precoEm": "2026-12-17",
+  "preco": 13999,
+  "precoEm": "2026-12-18",
   "categoria": "teclado",
   "historico": [
     {
@@ -40,15 +40,17 @@
     {
       "data": "2026-12-13",
       "preco": 13738
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 13999
     }
   ],
   "imagemAlt": "Korg Pa700",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "antes": 14461,
-    "off": 5,
-    "parcelas": "12x R$ 1.320",
+    "parcelas": "12x R$ 1.345",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-arranjador-korg-pa700-61-teclas-com-370-ritmos-preto/p/MLB21721230"
   },

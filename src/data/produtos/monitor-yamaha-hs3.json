@@ -1,8 +1,8 @@
 {
   "nome": "Monitor Yamaha HS3",
   "meli": "https://meli.la/1eSefw6",
-  "preco": 1439,
-  "precoEm": "2026-12-17",
+  "preco": 1478,
+  "precoEm": "2026-12-18",
   "categoria": "estudio",
   "historico": [
     {
@@ -76,13 +76,19 @@
     {
       "data": "2026-12-17",
       "preco": 1439
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 1478
     }
   ],
   "imagemAlt": "Monitor Yamaha HS3",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 143,90 sem juros",
+    "antes": 1777,
+    "off": 16,
+    "parcelas": "12x R$ 143,57",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/monitor-de-referencia-yamaha-hs3b-preto-52w-ativo-par/p/MLB29193467"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Crafter VL D-17CE Pro",
   "meli": "https://meli.la/1XFmnqF",
-  "preco": 3399,
-  "precoEm": "2026-12-17",
+  "preco": 3349,
+  "precoEm": "2026-12-18",
   "categoria": "violao",
   "historico": [
     {
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-16",
       "preco": 3399
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 3349
     }
   ],
   "nota": 5,
@@ -101,7 +105,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 326,74",
+    "antes": 6999,
+    "off": 52,
+    "parcelas": "12x R$ 321,89",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-folk-cutway-aco-crafter-vl-d-17ce-pro-cbag-vl-pro-natural/p/MLB35778478"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Livro A História da Música, de Otto Maria Carpeaux",
   "meli": "https://meli.la/19Lp8kp",
-  "preco": 60,
-  "precoEm": "2026-12-17",
+  "preco": 55,
+  "precoEm": "2026-12-18",
   "categoria": "livro",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-16",
       "preco": 60
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 55
     }
   ],
   "nota": 5,
@@ -87,6 +91,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 70,
+    "off": 20,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/a-historia-da-musica-carpeaux-otto-maria-faro-editorial-capa-mole/p/MLB23631258"
   }

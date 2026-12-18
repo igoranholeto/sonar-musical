@@ -1,28 +1,54 @@
 {
   "nome": "NIG NPB520 Fósforo Bronze .011",
   "meli": "https://meli.la/29iRsDj",
-  "preco": 37,
+  "preco": 38,
   "precoEm": "2026-12-18",
   "categoria": "cordas",
   "historico": [
-    { "data": "2026-12-18", "preco": 37 }
+    {
+      "data": "2026-12-18",
+      "preco": 38
+    }
   ],
   "imagem": "/images/produtos/nig-npb520-fosforo-bronze-011.webp",
   "imagemAlt": "Encordoamento NIG NPB520 para violão de aço",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-18",
+    "antes": 79,
+    "off": 52,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-violao-aco-nig-npb520-011-050-fosforo-bronze-tensao-media/p/MLB21410897"
   },
   "ficha": [
-    ["Marca", "NIG"],
-    ["Modelo", "NPB520"],
-    ["Instrumento recomendado", "Violão de aço"],
-    ["Calibres", ".011, .015, .023, .030, .039, .050"],
-    ["Bordões", "Fósforo bronze e bronze 85/15, alma hexagonal"],
-    ["Primas", "Aço carbono estanhado"],
-    ["Tensão", "Média"]
+    [
+      "Marca",
+      "NIG"
+    ],
+    [
+      "Modelo",
+      "NPB520"
+    ],
+    [
+      "Instrumento recomendado",
+      "Violão de aço"
+    ],
+    [
+      "Calibres",
+      ".011, .015, .023, .030, .039, .050"
+    ],
+    [
+      "Bordões",
+      "Fósforo bronze e bronze 85/15, alma hexagonal"
+    ],
+    [
+      "Primas",
+      "Aço carbono estanhado"
+    ],
+    [
+      "Tensão",
+      "Média"
+    ]
   ],
   "nota": 4.8,
   "avaliacoes": 297

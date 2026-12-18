@@ -1,8 +1,8 @@
 {
   "nome": "Cavaquinho Roos 054",
   "meli": "https://meli.la/2REeUbp",
-  "preco": 256,
-  "precoEm": "2026-12-17",
+  "preco": 253,
+  "precoEm": "2026-12-18",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -64,15 +64,19 @@
     {
       "data": "2026-12-11",
       "preco": 256
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 253
     }
   ],
   "imagemAlt": "Cavaquinho Roos 054",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 298,
-    "off": 14,
-    "parcelas": "12x R$ 25,07",
+    "antes": 269,
+    "off": 6,
+    "parcelas": "12x R$ 24,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-acustico-roos-054-preto-com-acabamento-fosco/p/MLB34489499"
   },

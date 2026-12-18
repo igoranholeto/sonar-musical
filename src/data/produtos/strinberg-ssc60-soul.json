@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg Soul SSC60 Nylon",
   "meli": "https://meli.la/2ey3dNL",
-  "preco": 1672,
-  "precoEm": "2026-12-17",
+  "preco": 1622,
+  "precoEm": "2026-12-18",
   "categoria": "violao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-09",
       "preco": 1672
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 1622
     }
   ],
   "imagem": "/images/produtos/strinberg-ssc60-soul.webp",
@@ -56,8 +60,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 2150,
-    "off": 22,
-    "parcelas": "12x R$ 160,74",
+    "off": 24,
+    "parcelas": "12x R$ 155,92",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-strinberg-soul-ssc60-mgs-nylon-marrom/p/MLB77301543"
   },

@@ -1,12 +1,16 @@
 {
   "nome": "Datrel AT10-200 (caixa ativa 10\", 200 W)",
   "meli": "https://meli.la/1tuQSnn",
-  "preco": 922,
-  "precoEm": "2026-12-17",
+  "preco": 909,
+  "precoEm": "2026-12-18",
   "historico": [
     {
       "data": "2026-12-16",
       "preco": 922
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 909
     }
   ],
   "categoria": "estudio",
@@ -15,8 +19,8 @@
     "status": "ativo",
     "desde": "2026-12-16",
     "antes": 1299,
-    "off": 29,
-    "parcelas": "12x R$ 89,53",
+    "off": 30,
+    "parcelas": "12x R$ 88,27",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-datrel-at10-200w-rms-bluetooth-para-eventos-e-karaoke/p/MLB22365784"
   },

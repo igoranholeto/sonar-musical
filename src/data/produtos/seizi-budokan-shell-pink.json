@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Seizi Vintage Fun Budokan HSS Shell Pink",
   "meli": "https://meli.la/28Mv2oK",
-  "preco": 1316,
-  "precoEm": "2026-12-17",
+  "preco": 1400,
+  "precoEm": "2026-12-18",
   "categoria": "guitarra",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-16",
       "preco": 1316
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 1400
     }
   ],
   "nota": 4.8,
@@ -69,9 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "antes": 1400,
-    "off": 6,
-    "pix": true,
+    "parcelas": "12x R$ 135,90",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-seizi-vintage-fun-budokan-hss-destro-shell-pink/p/MLB66090497"
   },
