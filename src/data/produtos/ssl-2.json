@@ -1,7 +1,7 @@
 {
   "nome": "SSL 2+",
   "meli": "https://meli.la/12Gis3d",
-  "preco": 2501,
+  "preco": 2299,
   "precoEm": "2026-12-17",
   "categoria": "interface",
   "historico": [
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-08",
       "preco": 2501
+    },
+    {
+      "data": "2026-12-17",
+      "preco": 2299
     }
   ],
   "imagem": "/images/produtos/ssl-2.webp",
@@ -71,9 +75,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3967,
-    "off": 36,
-    "parcelas": "12x R$ 240,41",
+    "parcelas": "12x R$ 220,97",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-solid-state-logic-ssl-2-mkii-2x4-usb-cor-cinza-escuro/p/MLB42367455"
   },

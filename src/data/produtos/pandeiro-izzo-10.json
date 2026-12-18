@@ -1,7 +1,7 @@
 {
   "nome": "Pandeiro Izzo 10\"",
   "meli": "https://meli.la/1fwfkGA",
-  "preco": 60,
+  "preco": 69,
   "precoEm": "2026-12-17",
   "categoria": "percussao",
   "historico": [
@@ -63,13 +63,15 @@
     },
     {
       "data": "2026-12-17",
-      "preco": 60
+      "preco": 69
     }
   ],
   "imagemAlt": "Pandeiro Izzo 10\"",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 81,
+    "off": 15,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-profissional-izzo-de-abs-com-pele-sintetica-preta-10/p/MLB26408339"
   },
