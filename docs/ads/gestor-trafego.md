@@ -39,8 +39,9 @@ Use o Chrome (ferramentas claude-in-chrome). Abra uma aba nova e feche no fim. S
    - Desça quando o grupo gastar sem gerar clique de saída.
 4. **Remanejar orçamento** entre C1 e C2, com a soma no máximo em **R$ 100/dia**.
 5. **Adicionar palavra-chave** em "frase" ou [exata] a partir de um termo de pesquisa que já gerou clique de saída.
-6. **Trocar a URL final** de um anúncio, sempre para uma página do sonarmusical.com.br que responda 200 e tenha o produto no CTA.
+6. **Trocar a URL final** de um anúncio, sempre para uma página do sonarmusical.com.br que responda 200 e tenha o produto no CTA. Prefira as páginas que já estão em `src/data/ads-landing.json`: nelas o build tira o nome do Mercado Livre do texto. Se a página nova não estiver na lista, acrescente-a ao arquivo e registre no diário que o Igor precisa publicar (você não faz commit).
 7. **Editar textos de anúncio** seguindo as regras de texto abaixo.
+8. **Ajustar lance por dispositivo, estado, horário ou segmento de público** (os segmentos estão em observação desde 17/12): +20% ou -20%, só com 30 ou mais cliques no recorte e taxa de clique de saída 50% acima ou abaixo da média da campanha. Nunca mudar a observação para segmentação.
 
 ## O que você NUNCA faz
 
@@ -49,6 +50,7 @@ Use o Chrome (ferramentas claude-in-chrome). Abra uma aba nova e feche no fim. S
 - Trocar para lance automático (Maximizar conversões, CPA desejado) antes de 15 conversões na conta.
 - Mexer nas ações de conversão ou no vínculo com o GA4.
 - Levar o anúncio direto para um link do ML ou de qualquer loja. O destino é sempre o sonar.
+- Mencionar o Mercado Livre na página de destino. Desde 18/12 as páginas dos anúncios só têm o link no botão; o texto fala em "loja" (pedido do Igor). Isso é feito no build por `src/integrations/sem-marca-loja.mjs`.
 - Escrever "mercado livre", ML ou meli em anúncio ou palavra-chave positiva. Pôr preço em título. Prometer o que o sonar não faz ("testamos").
 - Reativar uma campanha que o Igor pausou.
 
@@ -57,6 +59,10 @@ Use o Chrome (ferramentas claude-in-chrome). Abra uma aba nova e feche no fim. S
 - Título com até 30 caracteres, descrição com até 90.
 - Sem travessão (—), sem preço e sem "grátis".
 - Tom de guia independente: ficha técnica, comparação, o que vem no kit, presente de Natal.
+
+## Ordens pontuais do Igor
+
+- **(18/12, vale na rodada das 12h de 18/12)** Se uma campanha (C1 ou C2) chegar às 12h sem nenhum clique desde 17/12, otimize para ela começar a aparecer. O Igor autorizou, só para isso, subir o CPC máximo sem esperar clique de saída: +25% (de R$ 1,50 para R$ 1,87) nos grupos dela que tiveram impressão, e confira o diagnóstico das palavras-chave ("abaixo do lance da 1ª página", "volume de pesquisa baixo"). Grupos com 0 impressão e "lance abaixo da 1ª página" também sobem 25%. Respeite o teto de R$ 2,50, a soma de R$ 100/dia e o limite de 5 mudanças. Na C1 o caminho é este; na C2 (que já tem cliques) não se aplica.
 
 ## Rotina de cada rodada
 
@@ -101,3 +107,7 @@ Olhar na próxima: (1 linha)
 
 - Upload em massa na conta em português: decimal com vírgula ("1,50"). O tipo de correspondência vai no texto ("frase", [exata]), porque a coluna Criterion Type recusa Phrase e Exact. Negativas não passam pelo upload: crie na interface.
 - O upload em massa não define localização: confira /aw/locations depois de criar uma campanha.
+- (17/12) GA4 de set a dez: local, dispositivo, idade e sexo têm taxa de affiliate_click parecida (~17% no Google orgânico). O que separa é intenção e tíquete: vendas acima de R$ 1 mil são 18% dos pedidos e 63% da comissão. Ver analise-segmentacao-2026-12-17.md.
+- (18/12) Textos de anúncio com preço ("Até R$ 3.000", "até R$ 2.000") foram trocados em Piano 88 teclas, Violão tampo sólido e Sandor. A edição salva passa pela política na hora ("não encontrou problemas") e o anúncio segue Qualificada.
+- (18/12) Palavras-chave em massa: Palavras-chave > Criar > "Upload de palavras-chave", CSV com Campaign, Ad Group, Keyword e o tipo no texto ("frase", [exata]). Tem prévia com contagem de erros antes de aplicar. A lista de negativas fica em /aw/negativekeywordlistdetails (link pela aba Palavras-chave negativas).
+- (18/12) Palavras amplas adicionadas a pedido do Igor ("melhor piano digital", "piano digital para iniciante", [violão seizi]): se gastarem 25 cliques sem clique de saída, pause pela regra 2.

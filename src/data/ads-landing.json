@@ -1,0 +1,23 @@
+{
+  "_nota": "Páginas de destino dos anúncios do Google Ads (C1 e C2). Nelas o build tira o nome da loja do texto (ver src/integrations/sem-marca-loja.mjs): o link do botão continua igual. Ao trocar a URL final de um anúncio, acrescente a página nova aqui.",
+  "paginas": [
+    "/blog/guitarra-com-amplificador-kit-iniciante/",
+    "/blog/melhor-kit-violao-iniciante/",
+    "/blog/melhor-piano-digital-ate-3000-reais/",
+    "/blog/melhor-violao-eletroacustico-ate-2000-reais/",
+    "/blog/melhores-guitarras-eletricas-para-iniciantes-2026/",
+    "/blog/presente-de-natal-para-guitarrista/",
+    "/blog/presente-para-baterista/",
+    "/presentes/",
+    "/produto/alesis-turbo-max/",
+    "/produto/duonn-axios-12/",
+    "/produto/kit-guitarra-donner-dst-80/",
+    "/produto/kit-guitarra-sx-stl50-vintage/",
+    "/produto/kit-violao-seizi-akira-koa/",
+    "/produto/kit-violao-seizi-hiro/",
+    "/produto/kit-violao-seizi-ryu-koa/",
+    "/produto/kit-violao-tagima-swell-deluxe/",
+    "/produto/nux-dp-2000/",
+    "/produto/waldman-primestage-wps-88/"
+  ]
+}

@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import { lastmodSerializer } from './src/utils/lastmod.mjs';
+import semMarcaLoja from './src/integrations/sem-marca-loja.mjs';
 import fs from 'node:fs';
 
 /** A página gerada em dist/ tem meta robots noindex? */
@@ -22,7 +23,7 @@ export default defineConfig({
   // Astro). Consolida o sinal de SEO que o GSC mostrava dividido entre /rota e
   // /rota/. A Netlify (Pretty URLs) faz o 301 da versão sem barra.
   trailingSlash: 'always',
-  integrations: [mdx(), sitemap({
+  integrations: [mdx(), semMarcaLoja(), sitemap({
     serialize: lastmodSerializer(),
     // Busca interna e páginas de retorno de formulário são noindex: não entram no sitemap.
     // '/alerta' cobre /alerta/* (alerta de preço) e /alertas/precos.json.
