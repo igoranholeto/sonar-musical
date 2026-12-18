@@ -397,6 +397,7 @@ const MAP = {
   'modo-locrio': { kicker: 'TEORIA', l1: 'MODO', l2: 'LÓCRIO', q: 'metal guitarist', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'modo-jonio': { kicker: 'TEORIA', l1: 'MODO', l2: 'JÔNIO', q: 'folk guitarist', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'escala-menor-melodica': { kicker: 'TÉCNICA E TEORIA', l1: 'ESCALA MENOR', l2: 'MELÓDICA', q: 'jazz guitarist', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
+  'notas-do-baixo': { kicker: 'TEORIA', l1: 'NOTAS DO', l2: 'BAIXO', q: 'bassist playing bass guitar', prefer: /bass/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|double bass|contrabass|upright|spinning|magnesium|fish/i },
   'intervalos-musicais': { kicker: 'TÉCNICA E TEORIA', l1: 'INTERVALOS', l2: 'MUSICAIS', q: 'musical score', prefer: /score|music/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'acordes-diminutos': { kicker: 'TÉCNICA E TEORIA', l1: 'ACORDES', l2: 'DIMINUTOS', q: 'classical guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
   'acordes-suspensos': { kicker: 'TÉCNICA E TEORIA', l1: 'ACORDES', l2: 'SUSPENSOS', q: 'singer songwriter guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|spinning|magnesium/i },
@@ -406,6 +407,8 @@ const MAP = {
   'guitarras-mais-caras-do-mundo': { kicker: 'GUITARRA', l1: 'GUITARRAS MAIS', l2: 'CARAS DO MUNDO', q: 'guitar museum exhibit', prefer: /guitar/i, avoid: /logo|stamp|diagram|svg|png/i },
   'como-aprender-teclado-sozinho': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'TECLADO SOZINHO', q: 'Korg digital piano', prefer: /Korg digital piano/i, avoid: /watch|F-91|calculator|logo|stamp|painting|museum|diagram|svg|png|computer|typewriter|organ pipes/i },
   'como-aprender-cavaquinho': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'CAVAQUINHO', q: 'cavaquinho', prefer: /cavaquinho|cavaco/i, avoid: /logo|stamp|painting|museum|diagram|svg|png/i },
+  'como-tocar-pandeiro': { kicker: 'APRENDER', l1: 'COMO TOCAR', l2: 'PANDEIRO', q: 'pandeiro', prefer: /pandeiro|tambourine/i, avoid: /logo|stamp|painting|museum|diagram|svg|png/i },
+  'quanto-tempo-para-aprender-violao': { kicker: 'APRENDER', l1: 'QUANTO TEMPO PARA', l2: 'APRENDER VIOLÃO', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar|concert|stage/i },
   'curso-de-violao-online': { kicker: 'APRENDER', l1: 'CURSO DE VIOLÃO', l2: 'ONLINE', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar/i },
 };
 

@@ -3222,6 +3222,20 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/83092379",
   },
   {
+    descricao: "Pandeiro 30-09-07 (post: como-tocar-pandeiro)",
+    autor: "frenciscobcn",
+    licenca: "CC BY-SA 1.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/1.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/2836225",
+  },
+  {
+    descricao: "Older man plays acoustic guitar while sitting in a chair (post: quanto-tempo-para-aprender-violao)",
+    autor: "Shixart1985",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/186064987",
+  },
+  {
     descricao: "Guitar-1333353440ujZ (post: campo-harmonico-de-do-maior)",
     autor: "Anna Longova",
     licenca: "CC0",
@@ -3367,5 +3381,12 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licenca: "CC BY-SA 4.0",
     licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/49315026",
+  },
+  {
+    descricao: "'A bass guitar player in nature - Iranian bassist - Performer Aydin Karbalaei- Photographer Mostafa Meraji ـ Alamut Mountains in Iran' 01 (post: notas-do-baixo)",
+    autor: "Mostafameraji",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/172816061",
   },
 ];

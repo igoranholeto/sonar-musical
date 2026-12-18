@@ -1,8 +1,8 @@
 {
   "nome": "Microfone Fifine AM8 (USB e XLR)",
-  "meli": "https://meli.la/2YzRftw",
-  "preco": 429,
-  "precoEm": "2026-12-16",
+  "meli": "https://meli.la/26jyZ2A",
+  "preco": 370,
+  "precoEm": "2026-12-18",
   "categoria": "microfone",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-16",
       "preco": 429
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 370
     }
   ],
   "imagem": "/images/produtos/fifine-am8.webp",
@@ -113,8 +117,12 @@
   "nota": 5,
   "avaliacoes": 1,
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-17",
-    "catalogo": "https://www.mercadolivre.com.br/microfone-gamer-fifine-am8-usb-xlr-rgb-cardioide/up/MLBU5850980298"
+    "status": "ativo",
+    "desde": "2026-12-18",
+    "antes": 420,
+    "off": 11,
+    "parcelas": "12x R$ 36,19",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/microfone-fifine-am8-dinamico-cardioide-usb-xlr-gamer-preto-preto/p/MLB83517963"
   }
 }

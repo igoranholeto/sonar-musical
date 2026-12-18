@@ -1,8 +1,8 @@
 {
   "nome": "Bateria infantil Toy King TK-1423 (5 tambores)",
-  "meli": "https://meli.la/2qDm7av",
-  "preco": 56,
-  "precoEm": "2026-12-17",
+  "meli": "https://meli.la/2eVW7gN",
+  "preco": 55,
+  "precoEm": "2026-12-18",
   "categoria": "bateria",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-14",
       "preco": 56
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 55
     }
   ],
   "nota": 4.4,
@@ -75,8 +79,11 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-17",
+    "status": "ativo",
+    "desde": "2026-12-18",
+    "antes": 58,
+    "off": 5,
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-infantil-toy-king-tk-1423-5-tambores-azul-com-baquetas-e-banco/p/MLB23535491"
   },
   "imagem": "/images/produtos/toy-king-tk-1423.webp",

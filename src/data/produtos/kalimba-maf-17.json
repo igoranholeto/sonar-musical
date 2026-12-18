@@ -1,8 +1,8 @@
 {
-  "nome": "Kalimba MAF 17 teclas de mogno (com bolsa e martelo)",
-  "meli": "https://meli.la/1m8emSW",
-  "preco": 105,
-  "precoEm": "2026-12-17",
+  "nome": "Kalimba AGM Mahogany 17 teclas de mogno",
+  "meli": "https://meli.la/1NmvzVt",
+  "preco": 120,
+  "precoEm": "2026-12-18",
   "categoria": "percussao",
   "historico": [
     {
@@ -28,38 +28,38 @@
     {
       "data": "2026-12-17",
       "preco": 105
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 120
     }
   ],
-  "nota": 4.9,
-  "avaliacoes": 740,
-  "imagemAlt": "Kalimba MAF 17 teclas de mogno",
+  "nota": 5,
+  "avaliacoes": 1,
+  "imagemAlt": "Kalimba AGM de 17 teclas com corpo de mogno",
   "imagem": "/images/produtos/kalimba-maf-17.webp",
   "ficha": [
     [
       "Marca",
-      "MAF"
+      "AGM"
+    ],
+    [
+      "Modelo",
+      "Mahogany"
     ],
     [
       "Teclas",
-      "17, de aço, afinação em Dó"
+      "17, de alumínio, escala diatônica"
     ],
     [
       "Corpo",
       "Mogno"
-    ],
-    [
-      "Medidas",
-      "18,5 x 13 cm"
-    ],
-    [
-      "Acompanha",
-      "Bolsa, martelo de afinação, protetores de dedo, adesivos e flanela"
     ]
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-15",
+    "desde": "2026-12-18",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/kalimba-17-chaves-piano-dedo-instrumento-percussao/up/MLBU1740549887"
+    "catalogo": "https://www.mercadolivre.com.br/kalimba-mahogany-17-teclas-piano-de-dedo/up/MLBU1105176767"
   }
 }

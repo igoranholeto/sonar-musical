@@ -1,8 +1,8 @@
 {
   "nome": "Violino elétrico Auro Brazolim Lys (4 cordas)",
-  "meli": "https://meli.la/2TZxkpw",
-  "preco": 4439,
-  "precoEm": "2026-12-17",
+  "meli": "https://meli.la/2NxwoeB",
+  "preco": 4260,
+  "precoEm": "2026-12-18",
   "categoria": "violino",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-10",
       "preco": 4439
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 4260
     }
   ],
   "ficha": [
@@ -69,9 +73,11 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-17",
-    "catalogo": "https://www.mercadolivre.com.br/violino-eletrico-auro-brazolim-lys-4-cordas-branco/up/MLBU3849388873"
+    "status": "ativo",
+    "desde": "2026-12-18",
+    "parcelas": "10x R$ 426 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violino-eletrico-auro-lys-4-cordas/up/MLBU3231490566"
   },
   "imagem": "/images/produtos/auro-brazolim-lys-4.webp",
   "imagemAlt": "Violino elétrico Auro Brazolim Lys (4 cordas)"
