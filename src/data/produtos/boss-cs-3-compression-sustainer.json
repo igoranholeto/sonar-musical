@@ -1,7 +1,7 @@
 {
   "nome": "Boss CS-3 Compression Sustainer",
   "meli": "https://meli.la/2BMtYj4",
-  "preco": 850,
+  "preco": 808,
   "precoEm": "2026-12-18",
   "categoria": "pedal",
   "historico": [
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-17",
       "preco": 850
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 808
     }
   ],
   "imagem": "/images/produtos/boss-cs-3-compression-sustainer.webp",
@@ -91,7 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 82,19",
+    "antes": 1049,
+    "off": 23,
+    "parcelas": "12x R$ 78,11",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-compression-sustainer-cs-3-azul/p/MLB17436049"
   },

@@ -109,9 +109,12 @@
     }
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-18",
-    "catalogo": "https://www.mercadolivre.com.br/encordoamento-guitarra-elixir-cordas-010-light-optiweb/p/MLB21350709"
+    "antes": 179,
+    "off": 23,
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/conjunto-de-cordas-para-guitarra-eletrica-optiweb-light-10-46-19052/p/MLB35542250"
   },
   "ficha": [
     [

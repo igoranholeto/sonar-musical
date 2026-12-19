@@ -1,7 +1,7 @@
 {
   "nome": "Livro Curso de Piano vol. 2, de Mário Mascarenhas",
   "meli": "https://meli.la/1aR7eMo",
-  "preco": 68,
+  "preco": 67,
   "precoEm": "2026-12-18",
   "categoria": "livro",
   "historico": [
@@ -15,7 +15,7 @@
     },
     {
       "data": "2026-12-18",
-      "preco": 68
+      "preco": 67
     }
   ],
   "nota": 4.8,
@@ -63,8 +63,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 77,
-    "off": 11,
+    "antes": 81,
+    "off": 16,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/curso-de-piano-2-volume-mascarenhas-mario-irmaos-vitale/p/MLB19403748"
   }

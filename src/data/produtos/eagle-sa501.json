@@ -1,7 +1,7 @@
 {
   "nome": "Saxofone alto Eagle SA501",
   "meli": "https://meli.la/2JsRyzV",
-  "preco": 5299,
+  "preco": 5075,
   "precoEm": "2026-12-18",
   "categoria": "sopro",
   "historico": [
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-17",
       "preco": 5299
+    },
+    {
+      "data": "2026-12-18",
+      "preco": 5075
     }
   ],
   "nota": 4.9,
@@ -103,9 +107,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 5668,
+    "antes": 5398,
     "off": 6,
-    "parcelas": "10x R$ 530 sem juros",
+    "parcelas": "12x R$ 487,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-eagle-sa-501-laqueado-mib-sa501/p/MLB32463732"
   }
