@@ -1,8 +1,8 @@
 {
   "nome": "Suporte para teclado Stay Slim 1100 (com bag)",
-  "meli": "https://meli.la/1XSJDdJ",
-  "preco": 583,
-  "precoEm": "2026-12-17",
+  "meli": "https://meli.la/2FDUyR4",
+  "preco": 739,
+  "precoEm": "2026-12-19",
   "categoria": "acessorio",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-12",
       "preco": 583
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 739
     }
   ],
   "nota": 4.9,
@@ -51,9 +55,13 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-18",
-    "catalogo": "https://www.mercadolivre.com.br/suporte-teclado-musical-estante-slim-1100-1-base-c-bag-stay-cor-vermelho/p/MLB70622822"
+    "status": "ativo",
+    "desde": "2026-12-19",
+    "antes": 821,
+    "off": 10,
+    "parcelas": "10x R$ 73,90 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/estante-suporte-teclado-stay-slim-110001-preta-com-capa/p/MLB27363313"
   },
   "imagem": "/images/produtos/suporte-teclado-stay-slim-1100.webp",
   "imagemAlt": "Suporte para teclado Stay Slim 1100 (com bag)"

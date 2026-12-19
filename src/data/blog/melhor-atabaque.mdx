@@ -1,6 +1,6 @@
 ---
 title: "Melhor Atabaque (2026): 5 Opções de 45 cm a 1 m, com Couro de Boi"
-description: "Melhor atabaque em 2026: Jair de 1 m, Salles de 90 cm com suporte, Salles Cedrinho de 80 cm, Salles de 60 cm e ATQ45 de 45 cm, com preço."
+description: "Melhor atabaque em 2026: Salles de 90 cm com suporte, Salles Cedrinho de 80 cm, Salles de 60 cm e ATQ45 de 45 cm, com preço."
 pubDate: 2026-11-30T08:20:00-03:00
 updatedDate: 2026-12-18
 formato: "decisao"
@@ -21,17 +21,16 @@ import FaixaOrcamento from '../../components/FaixaOrcamento.astro';
 import BarraCompra from '../../components/BarraCompra.astro';
 
 <TopEscolhas
-  veredito="O melhor atabaque para a maioria é o <strong>Jair de 1 metro</strong>: couro de boi, tarraxas metálicas, entregue montado e nota 5,0 em 19 avaliações, por cerca de R$ 899. O mais em conta entre os grandes é o <strong>Salles de 90 cm</strong>, com afinação por corda e suporte, por cerca de R$ 731. E quem quer tarraxas e suporte tem o <strong>Salles Cedrinho de 80 cm</strong>, por cerca de R$ 742."
+  veredito="O melhor atabaque para a maioria é o <strong>Salles de 90 cm</strong>: afinação por corda, suporte incluso e nota 5,0 em 2 avaliações, por cerca de R$ 731. Quem prefere tarraxas tem o <strong>Salles Cedrinho de 80 cm</strong>, com suporte, por cerca de R$ 742. E para tocar sentado ou com pouco espaço, o <strong>Salles de 60 cm</strong>, por cerca de R$ 600."
   itens={[
-    { id: "atabaque-jair-100", rotulo: "Melhor geral" },
-    { id: "atabaque-kit-100-suporte", rotulo: "Mais em conta" },
+    { id: "atabaque-kit-100-suporte", rotulo: "Melhor geral" },
     { id: "atabaque-80-couro-boi", rotulo: "Tarraxas e suporte" },
+    { id: "atabaque-juvenil-60-paulinho", rotulo: "60 cm" },
   ]}
 />
 
 <FaixaOrcamento itens={[
-  { rotulo: "Até R$ 800", href: "#salles-90-cm-com-suporte-o-mais-em-conta" },
-  { rotulo: "Melhor geral", href: "#jair-1-metro-o-melhor-geral" },
+  { rotulo: "Até R$ 800", href: "#salles-90-cm-com-suporte-o-melhor-geral" },
   { rotulo: "Tarraxas e suporte", href: "#salles-cedrinho-80-cm-com-tarraxas-e-suporte" },
   { rotulo: "Infantil", href: "#paulinho-atq45-o-infantil" },
 ]} />
@@ -40,10 +39,10 @@ import BarraCompra from '../../components/BarraCompra.astro';
 
 O atabaque é o tambor alto de madeira, tocado com as mãos (ou com varetas, em alguns toques), que está no centro do candomblé, da umbanda e da roda de capoeira, e que também aparece no samba de roda e na música popular. O corpo é feito de ripas de madeira presas por aros, e a pele, quase sempre de **couro de boi**, é afinada por tarraxas, presilhas ou, nos modelos tradicionais, por cordas e cunhas.
 
-Separamos cinco atabaques com preço conferido no Mercado Livre em 17/12/2026, de R$ 499 a R$ 1.145. A análise se baseia na ficha de cada anúncio e na nota de quem comprou, não em teste em mãos.
+Separamos quatro atabaques com preço conferido no Mercado Livre em 17/12/2026, de R$ 600 a R$ 885. O Jair de 1 m, que liderava esta lista, ficou com o anúncio pausado em 19/12/2026. A análise se baseia na ficha de cada anúncio e na nota de quem comprou, não em teste em mãos.
 
 <QuickAnswer pergunta="Qual o melhor atabaque?">
-O **melhor atabaque** para a maioria é o **Jair de 1 m** (cerca de R$ 899): **couro de boi**, **tarraxas metálicas**, entregue montado e **nota 5,0 em 19 avaliações**. O mais em conta é o **atabaque de 80 cm com presilhas** (cerca de R$ 1.024), em couro animal. Já com suporte, o **kit ATQ90 de 90 cm** (cerca de R$ 1.159). Para criança, o **Paulinho de 45 cm** (cerca de R$ 535).
+O **melhor atabaque** para a maioria é o **Salles de 90 cm** (cerca de R$ 731): afinação por **corda**, **suporte incluso** e **nota 5,0 em 2 avaliações**. Quem prefere **tarraxas** tem o **Salles Cedrinho de 80 cm** (cerca de R$ 742), também com suporte. Para tocar sentado, o **Salles de 60 cm** (cerca de R$ 600). Para criança, o **Paulinho ATQ45 de 45 cm** (cerca de R$ 885).
 </QuickAnswer>
 
 ## Comparativo rápido
@@ -51,10 +50,9 @@ O **melhor atabaque** para a maioria é o **Jair de 1 m** (cerca de R$ 899): **c
 <ComparativoProdutos
   colunas={["Atabaque", "Altura", "Afinação", "Nota no ML", "Preço"]}
   linhas={[
-    { celulas: ["Salles 90 cm com suporte", "90 cm", "Corda, com suporte", "5,0 (2)", "R$ 731"], badge: "Mais em conta" },
+    { celulas: ["Salles 90 cm com suporte", "90 cm", "Corda, com suporte", "5,0 (2)", "R$ 731"], destaque: true, badge: "Melhor geral" },
     { celulas: ["Paulinho ATQ45", "45 cm", "Presilhas", "Sem notas", "R$ 885"], badge: "Infantil" },
     { celulas: ["Salles 60 cm", "60 cm", "Tarraxas, com suporte", "5,0 (1)", "R$ 600"] },
-    { celulas: ["Jair 1 m", "1 m", "Tarraxas", "5,0 (19)", "R$ 899"], destaque: true, badge: "Melhor geral" },
     { celulas: ["Salles Cedrinho 80 cm", "80 cm", "Tarraxas, com suporte", "Sem notas", "R$ 742"], badge: "Tarraxas e suporte" },
   ]}
 />
@@ -79,26 +77,15 @@ Não existe uma medida oficial: cada casa tem a sua tradição, e o rum costuma 
 
 ## Os melhores atabaques
 
-### Salles 90 cm com suporte, o mais em conta
+### Salles 90 cm com suporte, o melhor geral
 
 O atabaque de **90 cm** da **Salles** tem casco de **pinus**, afinação **por corda** (o sistema tradicional, com cunhas de madeira) e vem **com suporte**. **Nota 5,0 em 2 avaliações**, por cerca de **R$ 731**, o menor preço entre os atabaques grandes desta lista. A afinação por corda pede mais prática que a de tarraxa, mas é a mais usada em terreiro e roda de capoeira. Os atabaques de 80 e 90 cm com presilhas da Tanoaria Paulinho, que ocupavam estes lugares, saíram do Mercado Livre em 17/12/2026.
 
 <AfiliadoCTA
   id="atabaque-kit-100-suporte"
   descricao="Atabaque Salles de 90 cm em pinus, afinação por corda e suporte"
-  badge="Mais em conta"
-  destaques={["Nota 5,0 com 2 avaliações", "Suporte incluso", "Cerca de R$ 731"]}
-/>
-
-### Jair 1 metro, o melhor geral
-
-O **Jair de 1 m** tem casco de **ripas de pinus envernizadas**, pele de **couro de boi** e afinação por **tarraxas metálicas**, e chega **montado, com o couro instalado**. Não vem com suporte. O anúncio o apresenta como tamanho de rumpi. O Jair de 90 cm, que vinha com suporte e liderava esta lista, saiu de estoque em 12/12/2026. **Nota 5,0 em 19 avaliações**, por cerca de **R$ 899**. Para quem precisa de um som mais grave ou vai completar um trio.
-
-<AfiliadoCTA
-  id="atabaque-jair-100"
-  descricao="Atabaque de 1 metro com couro de boi e tarraxas metálicas"
   badge="Melhor geral"
-  destaques={["Nota 5,0 com 19 avaliações", "Entregue montado", "Cerca de R$ 899"]}
+  destaques={["Nota 5,0 com 2 avaliações", "Suporte incluso", "Cerca de R$ 731"]}
 />
 
 ### Salles Cedrinho 80 cm, com tarraxas e suporte
@@ -143,16 +130,15 @@ Da percussão do Nordeste, veja também a [melhor zabumba](/blog/melhor-zabumba/
 
 1. **Quer um atabaque grande com suporte, gastando pouco?** Salles de 90 cm, com afinação por corda.
 2. **Prefere tarraxas e suporte?** Salles Cedrinho de 80 cm.
-3. **Precisa de 1 metro?** Jair de 1 m.
-4. **Toca sentado ou tem pouco espaço?** Salles de 60 cm.
-5. **É para criança?** Paulinho de 45 cm.
+3. **Toca sentado ou tem pouco espaço?** Salles de 60 cm.
+4. **É para criança?** Paulinho de 45 cm.
 
 Para completar a percussão, veja o [pandeiro](/blog/melhor-pandeiro/), o [tantã para pagode](/blog/melhor-tanta-para-pagode/), o [surdo](/blog/melhor-surdo/) e o [repique de mão](/blog/melhor-repique-de-mao/). Se é para criança, o guia de [instrumento musical para criança](/blog/instrumento-musical-para-crianca/) tem outras ideias.
 
-<BarraCompra id="atabaque-jair-100" rotulo="Melhor atabaque" />
+<BarraCompra id="atabaque-kit-100-suporte" rotulo="Melhor atabaque" />
 
 <FAQ items={[
-  { question: "Qual o melhor atabaque?", answer: "Para a maioria, o Jair de 1 m, por cerca de R$ 899 em 12/12/2026, com couro de boi, tarraxas metálicas e nota 5,0 em 19 avaliações no Mercado Livre. Já com suporte, o Salles de 90 cm custa cerca de R$ 731 em 17/12/2026." },
+  { question: "Qual o melhor atabaque?", answer: "Para a maioria, o Salles de 90 cm, por cerca de R$ 731 em 17/12/2026, com afinação por corda, suporte incluso e nota 5,0 em 2 avaliações no Mercado Livre. Com tarraxas, o Salles Cedrinho de 80 cm custa cerca de R$ 742." },
   { question: "Qual a diferença entre rum, rumpi e lê?", answer: "São os três atabaques do candomblé: o rum é o maior e mais grave, o rumpi é o do meio e o lê é o menor e mais agudo. As medidas variam de casa para casa." },
   { question: "Qual atabaque comprar para a umbanda?", answer: "Pergunte antes ao pai ou à mãe de santo, porque muitas casas têm regras sobre tamanho, madeira e preparo. Sem regra definida, um atabaque de 80 a 90 cm em couro de boi é o tamanho mais versátil." },
   { question: "Qual o atabaque mais barato que vale a pena?", answer: "O Salles de 90 cm com afinação por corda, que já vem com suporte, por cerca de R$ 731 em 17/12/2026. Com tarraxas, o Salles Cedrinho de 80 cm custa cerca de R$ 742." },

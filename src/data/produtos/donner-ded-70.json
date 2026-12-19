@@ -1,8 +1,8 @@
 {
   "nome": "Donner DED-70 (completa, com banco e fone)",
-  "meli": "https://meli.la/2jKhPmE",
-  "preco": 1749,
-  "precoEm": "2026-12-17",
+  "meli": "https://meli.la/2H5feLH",
+  "preco": 1789,
+  "precoEm": "2026-12-19",
   "categoria": "bateria",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-03",
       "preco": 1749
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 1789
     }
   ],
   "nota": 4.7,
@@ -31,8 +35,10 @@
   "imagemAlt": "Donner DED-70 (completa, com banco e fone)",
   "imagem": "/images/produtos/donner-ded-70.webp",
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-18",
+    "status": "ativo",
+    "desde": "2026-12-19",
+    "parcelas": "10x R$ 178,90 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-ded70-mesh-completa-c-banco-fone-donner-preto/p/MLB47917343"
   },
   "ficha": [
