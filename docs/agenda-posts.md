@@ -134,7 +134,7 @@ Objetivo: pautas "como aprender X" (intenção de quem vai comprar curso), cada 
 5. `como-tocar-pandeiro` (hub percussao): segurar, os 4 toques (polegar, ponta, base, tapa), levada de samba e pagode; variações "iniciante", "na igreja".
 6. `quanto-tempo-para-aprender-violao` (hub violao): marcos por mês (1ª música, pestana, solo), o que acelera e o que atrasa; não canibalizar `quanto-tempo-aprender-guitarra`.
 
-### Sexta, 19/12
+### Sexta, 19/12 (publicados)
 7. `como-ler-partitura` (hub teoria-musical): pauta, claves, figuras e tempo, exercícios; variações por instrumento (piano, violão, bateria) como seções.
 8. `como-produzir-musica-em-casa` (hub producao-musical): DAW grátis × paga, interface, monitor, primeiro beat; seção "com IA" (demanda forte no autocompletar), sem prometer resultado.
 

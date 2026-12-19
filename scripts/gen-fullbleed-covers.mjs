@@ -409,6 +409,8 @@ const MAP = {
   'como-aprender-cavaquinho': { kicker: 'APRENDER', l1: 'COMO APRENDER', l2: 'CAVAQUINHO', q: 'cavaquinho', prefer: /cavaquinho|cavaco/i, avoid: /logo|stamp|painting|museum|diagram|svg|png/i },
   'como-tocar-pandeiro': { kicker: 'APRENDER', l1: 'COMO TOCAR', l2: 'PANDEIRO', q: 'pandeiro', prefer: /pandeiro|tambourine/i, avoid: /logo|stamp|painting|museum|diagram|svg|png/i },
   'quanto-tempo-para-aprender-violao': { kicker: 'APRENDER', l1: 'QUANTO TEMPO PARA', l2: 'APRENDER VIOLÃO', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar|concert|stage/i },
+  'como-ler-partitura': { kicker: 'APRENDER', l1: 'COMO LER', l2: 'PARTITURA', q: 'sheet music', prefer: /sheet|music|score/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|djvu|manuscript|tif/i },
+  'como-produzir-musica-em-casa': { kicker: 'APRENDER', l1: 'PRODUZIR MÚSICA', l2: 'EM CASA', q: 'home recording', prefer: /recording|studio/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|wright|house|building/i },
   'curso-de-violao-online': { kicker: 'APRENDER', l1: 'CURSO DE VIOLÃO', l2: 'ONLINE', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar/i },
 };
 

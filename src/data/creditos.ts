@@ -3389,4 +3389,18 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/172816061",
   },
+  {
+    descricao: "Nabucco, score, 2014 (post: como-ler-partitura)",
+    autor: "Gerarus",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/98568760",
+  },
+  {
+    descricao: "Percussion recording - BOSS BR-1180CD (post: como-produzir-musica-em-casa)",
+    autor: "EJ Posselius from Boulder, USA",
+    licenca: "CC BY-SA 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/17661540",
+  },
 ];
