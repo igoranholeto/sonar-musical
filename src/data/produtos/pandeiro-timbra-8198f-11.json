@@ -1,13 +1,17 @@
 {
   "nome": "Pandeiro Timbra 8198F 11\" de madeira (pele leitosa, com bag)",
   "meli": "https://meli.la/19nnJhC",
-  "preco": 338.53,
+  "preco": 349,
   "precoEm": "2026-12-19",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-12-04",
       "preco": 338.53
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 349
     }
   ],
   "nota": 4.8,
@@ -52,8 +56,8 @@
     "status": "ativo",
     "desde": "2026-12-04",
     "antes": 500,
-    "off": 32,
-    "parcelas": "12x R$ 33,12",
+    "off": 30,
+    "parcelas": "12x R$ 34,14",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-profissional-11-pol-madeira-pele-leitosa-bag-timbra-cor-natural/p/MLB26443232"
   }

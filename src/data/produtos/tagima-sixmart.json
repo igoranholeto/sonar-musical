@@ -1,7 +1,7 @@
 {
   "nome": "Tagima Sixmart",
   "meli": "https://meli.la/2hp8125",
-  "preco": 979,
+  "preco": 1101,
   "precoEm": "2026-12-19",
   "categoria": "guitarra",
   "historico": [
@@ -96,15 +96,19 @@
     {
       "data": "2026-12-18",
       "preco": 979
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 1101
     }
   ],
   "imagemAlt": "Tagima Sixmart",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-18",
-    "antes": 3199,
-    "off": 69,
-    "parcelas": "10x R$ 97,90 sem juros",
+    "antes": 1730,
+    "off": 36,
+    "parcelas": "12x R$ 106,88",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-tagima-sixmart-com-efeitos-cor-metallic-deep-silver-orientacao-da-mao-destro/p/MLB52063129"
   },

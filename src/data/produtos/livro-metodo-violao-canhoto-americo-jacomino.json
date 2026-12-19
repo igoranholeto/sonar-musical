@@ -1,7 +1,7 @@
 {
   "nome": "Livro Método Prático Violão Canhoto, de Américo Jacomino",
   "meli": "https://meli.la/2ZB9PEX",
-  "preco": 35,
+  "preco": 32,
   "precoEm": "2026-12-19",
   "categoria": "livro",
   "historico": [
@@ -27,7 +27,7 @@
     },
     {
       "data": "2026-12-19",
-      "preco": 35
+      "preco": 32
     }
   ],
   "nota": 4.9,
@@ -75,8 +75,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 37,
-    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metodo-violao-pratico-canhoto-americo-jacomino-de-americo-jacomino-serie-1-vol-1-editora-cn-ricordi-capa-mole-edicao-1-em-portugues/p/MLB23228355"
   }

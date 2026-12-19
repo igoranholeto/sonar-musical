@@ -1,7 +1,7 @@
 {
   "nome": "Giannini NF-14 Start Flat (nylon)",
   "meli": "https://meli.la/26g6Hoj",
-  "preco": 487,
+  "preco": 580,
   "precoEm": "2026-12-19",
   "categoria": "violao",
   "historico": [
@@ -120,15 +120,19 @@
     {
       "data": "2026-12-17",
       "preco": 487
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 580
     }
   ],
   "imagemAlt": "Giannini NF-14 Start Flat (nylon)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1199,
-    "off": 59,
-    "pix": true,
+    "antes": 850,
+    "off": 31,
+    "parcelas": "10x R$ 58 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletrico-giannini-nf-14-start-flat-nailon-44/p/MLB16041597"
   },

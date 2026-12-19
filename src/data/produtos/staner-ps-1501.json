@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa Staner PS 1501 (15\", 200 W)",
   "meli": "https://meli.la/1TaWuMu",
-  "preco": 1603,
+  "preco": 1458,
   "precoEm": "2026-12-19",
   "categoria": "estudio",
   "historico": [
@@ -59,7 +59,7 @@
     },
     {
       "data": "2026-12-19",
-      "preco": 1603
+      "preco": 1458
     }
   ],
   "nota": 4.8,
@@ -113,7 +113,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "12x R$ 154,08",
+    "antes": 1603,
+    "off": 9,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-ativa-staner-ps-1501-preta-bluetooth-200w-som-profissional-portatil/p/MLB16008381"
   },

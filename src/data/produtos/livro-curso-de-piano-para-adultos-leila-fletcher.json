@@ -1,7 +1,7 @@
 {
   "nome": "Livro Curso de Piano para Adultos, de Leila Fletcher",
   "meli": "https://meli.la/2UnhXxu",
-  "preco": 99,
+  "preco": 105,
   "precoEm": "2026-12-19",
   "categoria": "livro",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-18",
       "preco": 99
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 105
     }
   ],
   "nota": 4.8,
