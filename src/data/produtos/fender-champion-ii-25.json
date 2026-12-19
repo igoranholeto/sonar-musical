@@ -1,8 +1,8 @@
 {
   "nome": "Amplificador de guitarra Fender Champion II 25",
   "meli": "https://meli.la/1QGotqz",
-  "preco": 1664,
-  "precoEm": "2026-12-18",
+  "preco": 1683,
+  "precoEm": "2026-12-19",
   "categoria": "amplificador",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-18",
       "preco": 1664
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 1683
     }
   ],
   "nota": 5,
@@ -97,7 +101,7 @@
     "desde": "2026-12-08",
     "antes": 1980,
     "off": 15,
-    "parcelas": "12x R$ 160",
+    "parcelas": "12x R$ 161,78",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-de-guitarra-fender-110v-champion-ii-25/p/MLB45049743"
   }

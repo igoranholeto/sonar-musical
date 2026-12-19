@@ -1,13 +1,17 @@
 {
   "nome": "Gibson ES-335 '60s Cherry",
   "meli": "https://meli.la/11p24ca",
-  "preco": 37161,
-  "precoEm": "2026-12-18",
+  "preco": 40122,
+  "precoEm": "2026-12-19",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-12",
       "preco": 37161
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 40122
     }
   ],
   "ficha": [
@@ -51,9 +55,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "antes": 41290,
-    "off": 9,
-    "parcelas": "10x R$ 3.716 sem juros",
+    "antes": 44581,
+    "off": 10,
+    "parcelas": "10x R$ 4.012 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-gibson-es-335-60s-cherry-destra-de-pau-rosa/p/MLB37438675"
   },

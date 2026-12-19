@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Konig Si Bemol",
   "meli": "https://meli.la/1M7fUF4",
-  "preco": 566,
-  "precoEm": "2026-12-18",
+  "preco": 629,
+  "precoEm": "2026-12-19",
   "categoria": "sopro",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-18",
       "preco": 566
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 629
     }
   ],
   "imagemAlt": "Trompete Konig Si Bemol",
@@ -59,8 +63,8 @@
     "status": "ativo",
     "desde": "2026-12-17",
     "antes": 899,
-    "off": 37,
-    "pix": true,
+    "off": 30,
+    "parcelas": "12x R$ 60,83",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-konig-laqueado-si-bemol/p/MLB68373080"
   },

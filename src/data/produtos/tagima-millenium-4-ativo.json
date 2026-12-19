@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Millenium 4 (ativo)",
   "meli": "https://meli.la/1kofAwP",
-  "preco": 1506,
-  "precoEm": "2026-12-18",
+  "preco": 1431,
+  "precoEm": "2026-12-19",
   "categoria": "baixo",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-18",
       "preco": 1506
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 1431
     }
   ],
   "nota": 4.9,
@@ -74,8 +78,8 @@
     "status": "ativo",
     "desde": "2026-12-17",
     "antes": 2151,
-    "off": 30,
-    "parcelas": "12x R$ 144,79",
+    "off": 33,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-tagima-millenium-4-cordas-preto-metalico-ativo/p/MLB23214427"
   },

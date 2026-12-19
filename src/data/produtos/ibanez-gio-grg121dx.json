@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez GIO GRG121DX",
   "meli": "https://meli.la/1A8fwN1",
-  "preco": 2088,
-  "precoEm": "2026-12-18",
+  "preco": 2399,
+  "precoEm": "2026-12-19",
   "categoria": "guitarra",
   "imagem": "/images/produtos/ibanez-gio-grg121dx.webp",
   "imagemAlt": "Ibanez GIO GRG121DX",
@@ -110,14 +110,16 @@
     {
       "data": "2026-12-18",
       "preco": 2088
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 2399
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2714,
-    "off": 23,
-    "parcelas": "12x R$ 200,69",
+    "parcelas": "10x R$ 239,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-ibanez-grg121dx-bkf-rg-gio-black/p/MLB17469494"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Sennheiser e835-S",
   "meli": "https://meli.la/2oSJXd2",
-  "preco": 899,
-  "precoEm": "2026-12-18",
+  "preco": 986,
+  "precoEm": "2026-12-19",
   "categoria": "microfone",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-17",
       "preco": 899
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 986
     }
   ],
   "ficha": [
@@ -59,7 +63,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-15",
-    "parcelas": "12x R$ 86,93",
+    "antes": 1095,
+    "off": 10,
+    "parcelas": "10x R$ 98,55 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-sennheiser-e835-s-com-botao-on-off-nfiscal/p/MLB24062073"
   },

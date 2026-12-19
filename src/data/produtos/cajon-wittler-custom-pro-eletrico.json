@@ -1,8 +1,8 @@
 {
   "nome": "Cajon Wittler Custom Pro elétrico",
   "meli": "https://meli.la/2e2c9fF",
-  "preco": 320.09,
-  "precoEm": "2026-12-18",
+  "preco": 413,
+  "precoEm": "2026-12-19",
   "categoria": "percussao",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-14",
       "preco": 320.09
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 413
     }
   ],
   "imagemAlt": "Cajon Wittler Custom Pro elétrico",
@@ -39,8 +43,8 @@
     "status": "ativo",
     "desde": "2026-12-14",
     "antes": 453,
-    "off": 29,
-    "parcelas": "12x R$ 31,31",
+    "off": 8,
+    "parcelas": "12x R$ 39,94",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cajon-wd-custom-eletrico-profissional-p-preto/up/MLBU3527578104"
   },

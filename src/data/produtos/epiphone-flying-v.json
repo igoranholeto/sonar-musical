@@ -1,8 +1,8 @@
 {
   "nome": "Epiphone Flying V",
   "meli": "https://meli.la/1nPxaem",
-  "preco": 8935,
-  "precoEm": "2026-12-18",
+  "preco": 9641,
+  "precoEm": "2026-12-19",
   "categoria": "guitarra",
   "imagem": "/images/produtos/epiphone-flying-v.webp",
   "imagemAlt": "Epiphone Flying V",
@@ -22,14 +22,18 @@
     {
       "data": "2026-11-18",
       "preco": 8935
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 9641
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 9927,
+    "antes": 10712,
     "off": 9,
-    "parcelas": "10x R$ 893,50 sem juros",
+    "parcelas": "10x R$ 964,13 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-flying-v-black-black/p/MLB36855397"
   },

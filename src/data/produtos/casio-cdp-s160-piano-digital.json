@@ -1,8 +1,8 @@
 {
   "nome": "Casio CDP-S160 (piano digital)",
   "meli": "https://meli.la/2eFXPQ9",
-  "preco": 2684,
-  "precoEm": "2026-12-18",
+  "preco": 2825,
+  "precoEm": "2026-12-19",
   "categoria": "piano",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-16",
       "preco": 2684
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 2825
     }
   ],
   "imagemAlt": "Casio CDP-S160 (piano digital)",
@@ -47,8 +51,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 3829,
-    "off": 29,
-    "pix": true,
+    "off": 26,
+    "parcelas": "12x R$ 271,56",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-casio-cdp-s160-de-88-teclas-com-suporte-pedal-e-midi-preto/p/MLB27369214"
   },

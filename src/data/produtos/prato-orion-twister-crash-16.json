@@ -1,8 +1,8 @@
 {
   "nome": "Prato crash Orion Twister 16\" (TWP16C)",
   "meli": "https://meli.la/1znZFAr",
-  "preco": 302,
-  "precoEm": "2026-12-18",
+  "preco": 305,
+  "precoEm": "2026-12-19",
   "categoria": "acessorio",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-18",
       "preco": 302
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 305
     }
   ],
   "nota": 4.7,
@@ -70,8 +74,8 @@
     "status": "ativo",
     "desde": "2026-11-30",
     "antes": 320,
-    "off": 5,
-    "parcelas": "6x R$ 50,33 sem juros",
+    "off": 4,
+    "parcelas": "12x R$ 29,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/prato-bateria-orion-crash-twister-16-polegadas-ataque-dourado/p/MLB24363077"
   },

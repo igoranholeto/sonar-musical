@@ -1,8 +1,8 @@
 {
   "nome": "Michael VNM49",
   "meli": "https://meli.la/19WCT1a",
-  "preco": 1267,
-  "precoEm": "2026-12-18",
+  "preco": 1395,
+  "precoEm": "2026-12-19",
   "categoria": "violino",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-15",
       "preco": 1267
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 1395
     }
   ],
   "nota": 4.9,
@@ -61,9 +65,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1950,
-    "off": 35,
-    "parcelas": "10x R$ 126,75 sem juros",
+    "antes": 1860,
+    "off": 25,
+    "parcelas": "12x R$ 135,42",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-acustico-michael-vnm49-44-spruce-ebano-estojo-arcos/p/MLB35093824"
   },

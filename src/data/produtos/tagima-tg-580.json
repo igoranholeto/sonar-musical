@@ -1,8 +1,8 @@
 {
   "nome": "Tagima TG-580",
   "meli": "https://meli.la/2tRrGiR",
-  "preco": 1226,
-  "precoEm": "2026-12-18",
+  "preco": 1140,
+  "precoEm": "2026-12-19",
   "categoria": "guitarra",
   "historico": [
     {
@@ -76,13 +76,19 @@
     {
       "data": "2026-12-18",
       "preco": 1226
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 1140
     }
   ],
   "imagemAlt": "Tagima TG-580",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 119,04",
+    "antes": 1226,
+    "off": 7,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-2s-1-h-roasted-maple-escudo-awh-tg-580-ow/p/MLB60294817"
   },

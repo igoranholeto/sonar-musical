@@ -1,8 +1,8 @@
 {
   "nome": "Correia Ernie Ball Polypro",
   "meli": "https://meli.la/2dGHYAU",
-  "preco": 97,
-  "precoEm": "2026-12-18",
+  "preco": 70,
+  "precoEm": "2026-12-19",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-18",
       "preco": 97
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 70
     }
   ],
   "nota": 4.9,
@@ -49,6 +53,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
+    "antes": 79,
+    "off": 11,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/correia-ernie-ball-polypro-para-guitarra-violao-ou-baixo-cor-preta/p/MLB42694885"
   },

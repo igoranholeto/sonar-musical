@@ -1,8 +1,8 @@
 {
   "nome": "Gibson Les Paul Standard '60s",
   "meli": "https://meli.la/2iWtCWH",
-  "preco": 31350,
-  "precoEm": "2026-12-18",
+  "preco": 31271,
+  "precoEm": "2026-12-19",
   "categoria": "guitarra",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-04",
       "preco": 31350
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 31271
     }
   ],
   "imagem": "/images/produtos/gibson-les-paul-standard-60s.webp",
@@ -47,9 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 34833,
-    "off": 9,
-    "parcelas": "10x R$ 3.135 sem juros",
+    "parcelas": "12x R$ 3.005",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-gibson-les-paul-standard-60s-bourbon-burst/p/MLB27311912"
   },

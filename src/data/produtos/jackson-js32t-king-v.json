@@ -1,8 +1,8 @@
 {
   "nome": "Jackson JS32T King V",
   "meli": "https://meli.la/1AwZcwA",
-  "preco": 2323,
-  "precoEm": "2026-12-18",
+  "preco": 3589,
+  "precoEm": "2026-12-19",
   "categoria": "guitarra",
   "imagem": "/images/produtos/jackson-js32t-king-v.webp",
   "imagemAlt": "Jackson JS32T King V",
@@ -46,14 +46,18 @@
     {
       "data": "2026-12-18",
       "preco": 2323
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 3589
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 4222,
-    "off": 44,
-    "parcelas": "12x R$ 223,34",
+    "off": 15,
+    "parcelas": "12x R$ 344,99",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-jackson-js32t-king-v-amaranth-fingerboard-29101355/p/MLB48603856"
   },

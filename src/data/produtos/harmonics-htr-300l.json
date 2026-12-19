@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Harmonics HTR-300L (laqueado)",
   "meli": "https://meli.la/2VJ3vpk",
-  "preco": 850,
-  "precoEm": "2026-12-18",
+  "preco": 765,
+  "precoEm": "2026-12-19",
   "categoria": "sopro",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-03",
       "preco": 850
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 765
     }
   ],
   "nota": 4.8,
@@ -54,8 +58,8 @@
     "status": "ativo",
     "desde": "2026-12-11",
     "antes": 1999,
-    "off": 57,
-    "parcelas": "12x R$ 82,19",
+    "off": 61,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-harmonics-htr-300l-laqueado-inclui-estojo-cor-laqueado/p/MLB34147328"
   },

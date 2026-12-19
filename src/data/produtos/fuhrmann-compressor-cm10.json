@@ -1,8 +1,8 @@
 {
   "nome": "Fuhrmann Compressor CM10",
   "meli": "https://meli.la/2UiNeN9",
-  "preco": 322,
-  "precoEm": "2026-12-18",
+  "preco": 328,
+  "precoEm": "2026-12-19",
   "categoria": "pedal",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-11",
       "preco": 322
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 328
     }
   ],
   "imagem": "/images/produtos/fuhrmann-compressor-cm10.webp",
@@ -39,9 +43,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 350,
-    "off": 8,
-    "parcelas": "6x R$ 55,33 sem juros",
+    "antes": 447,
+    "off": 26,
+    "parcelas": "6x R$ 54,67 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-fuhrmann-compressor-cm10-azul-escuro/p/MLB17938281"
   },

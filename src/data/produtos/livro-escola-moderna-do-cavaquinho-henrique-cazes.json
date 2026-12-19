@@ -1,8 +1,8 @@
 {
   "nome": "Livro Escola Moderna do Cavaquinho, de Henrique Cazes",
   "meli": "https://meli.la/2bMKuVt",
-  "preco": 75,
-  "precoEm": "2026-12-18",
+  "preco": 100,
+  "precoEm": "2026-12-19",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-16",
       "preco": 75
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 100
     }
   ],
   "nota": 4.7,

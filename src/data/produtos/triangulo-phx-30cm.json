@@ -1,8 +1,8 @@
 {
   "nome": "Triângulo PHX cromado 30 cm x 10 mm (com baqueta)",
   "meli": "https://meli.la/2dARomi",
-  "preco": 39,
-  "precoEm": "2026-12-18",
+  "preco": 41,
+  "precoEm": "2026-12-19",
   "categoria": "percussao",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-18",
       "preco": 39
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 41
     }
   ],
   "nota": 4.7,
@@ -51,8 +55,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
-    "antes": 47,
-    "off": 16,
+    "antes": 57,
+    "off": 28,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/triangulo-musical-phx-cromado-30cm-x-10mm/p/MLB24693846"
   }

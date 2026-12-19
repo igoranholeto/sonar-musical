@@ -1,8 +1,8 @@
 {
   "nome": "Tamborim de estudo Torelli TTE291 (pele muda)",
   "meli": "https://meli.la/2AWrKQs",
-  "preco": 102,
-  "precoEm": "2026-12-18",
+  "preco": 114,
+  "precoEm": "2026-12-19",
   "categoria": "percussao",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-17",
       "preco": 102
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 114
     }
   ],
   "nota": 4.8,
@@ -67,7 +71,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "4x R$ 25,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/tamborim-torelli-pele-muda-tte-291-com-baqueta/p/MLB25546132"
   }

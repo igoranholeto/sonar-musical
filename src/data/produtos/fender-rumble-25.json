@@ -1,8 +1,8 @@
 {
   "nome": "Fender Rumble 25",
   "meli": "https://meli.la/1nJYMCV",
-  "preco": 1839,
-  "precoEm": "2026-12-18",
+  "preco": 1813,
+  "precoEm": "2026-12-19",
   "categoria": "amplificador",
   "historico": [
     {
@@ -132,6 +132,10 @@
     {
       "data": "2026-12-18",
       "preco": 1839
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 1813
     }
   ],
   "imagem": "/images/produtos/fender-rumble-25.webp",
@@ -140,8 +144,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1970,
-    "off": 6,
-    "parcelas": "10x R$ 183,90 sem juros",
+    "off": 7,
+    "parcelas": "10x R$ 181,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-fender-rumble-series-25-para-baixo-de-25w-cor-pretoprata/p/MLB16026277"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Flauta doce Yamaha YRS-23G",
   "meli": "https://meli.la/2AxX8nU",
-  "preco": 40,
-  "precoEm": "2026-12-18",
+  "preco": 41,
+  "precoEm": "2026-12-19",
   "categoria": "sopro",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-18",
       "preco": 40
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 41
     }
   ],
   "imagemAlt": "Flauta doce Yamaha YRS-23G",
@@ -95,7 +99,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 43,
-    "off": 7,
+    "off": 4,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-doce-yamaha-soprano-germanica-yrs23g-cor-bege/p/MLB26237155"
   },

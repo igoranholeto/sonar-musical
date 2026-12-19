@@ -1,8 +1,8 @@
 {
   "nome": "Meteoro Space Junior 35GS",
   "meli": "https://meli.la/2RqXrTp",
-  "preco": 539,
-  "precoEm": "2026-12-18",
+  "preco": 490,
+  "precoEm": "2026-12-19",
   "categoria": "amplificador",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-18",
       "preco": 539
+    },
+    {
+      "data": "2026-12-19",
+      "preco": 490
     }
   ],
   "imagem": "/images/produtos/meteoro-space-junior-35gs.webp",
@@ -83,6 +87,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 539,
+    "off": 9,
+    "pix": true,
+    "cartao": 539,
     "parcelas": "10x R$ 53,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-combo-meteoro-space-junior-35gs-35-w-2-canais-preto/p/MLB19971068"
