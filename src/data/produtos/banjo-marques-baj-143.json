@@ -1,8 +1,8 @@
 {
   "nome": "Banjo Marquês BAJ-143PUEQ (eletroacústico ativo)",
-  "meli": "https://meli.la/2qZuJA3",
-  "preco": 1347,
-  "precoEm": "2026-12-19",
+  "meli": "https://meli.la/1BwexuU",
+  "preco": 1428,
+  "precoEm": "2026-12-20",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-11",
       "preco": 1347
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 1428
     }
   ],
   "ficha": [
@@ -65,9 +69,11 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-19",
-    "catalogo": "https://www.mercadolivre.com.br/banjo-marques-baj-143pueq-badi-eletroacustico-ativo-eq-roxo/up/MLBU5063940291"
+    "status": "ativo",
+    "desde": "2026-12-20",
+    "parcelas": "10x R$ 142,80 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/banjo-eletroacustico-marques-baj-143-preto-ativo/up/MLBU3638670574"
   },
   "imagemAlt": "Banjo Marquês BAJ-143PUEQ (eletroacústico ativo)",
   "imagem": "/images/produtos/banjo-marques-baj-143.webp"

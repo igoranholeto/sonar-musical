@@ -53,6 +53,7 @@ const ids = fs.readdirSync(CAT)
 // Exceções conferidas de olho na montagem; o critério do recorte está em scripts/lib/recorte.mjs.
 // Produto que o recorte não separa bem do fundo: vai inteiro, com o fundo branco.
 const INTEIRAS = [
+  'seven-sgt-207-lh', // guitarra ao lado da bag em fundo cinza
   'boss-tu-3-afinador-cromatico',      // pedal branco em fundo cinza-claro: o fundo come o pedal
   'guitarra-infantil-com-microfone',   // fundo com notas musicais desenhadas
 ];

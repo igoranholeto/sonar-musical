@@ -1,8 +1,8 @@
 {
   "nome": "DiMarzio Super Distortion DP100",
-  "meli": "https://meli.la/2Wai1ZT",
+  "meli": "https://meli.la/1j6wrjD",
   "preco": 1295,
-  "precoEm": "2026-12-19",
+  "precoEm": "2026-12-20",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,14 +20,20 @@
     {
       "data": "2026-11-26",
       "preco": 1295
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 1295
     }
   ],
   "imagem": "/images/produtos/dimarzio-super-distortion-dp100.webp",
   "imagemAlt": "DiMarzio Super Distortion DP100",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-19",
-    "catalogo": "https://www.mercadolivre.com.br/dimarzio-dp100-super-distortion-std-spaced-black-usa/up/MLBU5875451682"
+    "status": "ativo",
+    "desde": "2026-12-20",
+    "parcelas": "12x R$ 125,71",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/dimarzio-dp100-super-distortion-std-spaced-zebra-polos-black/up/MLBU1967303459"
   },
   "ficha": [
     [
