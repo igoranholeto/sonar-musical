@@ -1,7 +1,7 @@
 {
   "nome": "Livro Uma Breve História da Música, de Roy Bennett",
   "meli": "https://meli.la/2vj5j84",
-  "preco": 61,
+  "preco": 63,
   "precoEm": "2026-12-19",
   "categoria": "livro",
   "historico": [
@@ -27,7 +27,7 @@
     },
     {
       "data": "2026-12-19",
-      "preco": 61
+      "preco": 63
     }
   ],
   "nota": 4.9,
@@ -83,8 +83,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 80,
-    "off": 24,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/uma-breve-historia-da-musica-bennett-roy-companhia-das-letras-capa-mole/p/MLB19297142"
   },
