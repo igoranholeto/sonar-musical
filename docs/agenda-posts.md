@@ -130,7 +130,7 @@ Objetivo: pautas "como aprender X" (intenção de quem vai comprar curso), cada 
 3. `como-aprender-teclado-sozinho` (hub piano-e-teclado): mão direita, acordes na esquerda, plano de 8 semanas; variação "sem teclado" (app/teclado de papel) e "teclado gospel".
 4. `como-aprender-cavaquinho` (hub cavaquinho): afinação Ré Sol Si Ré, primeiros acordes, batida de samba e pagode; linkar acordes-de-cavaquinho-para-iniciantes e /afinador/cavaquinho/.
 
-### Quinta, 18/12
+### Quinta, 18/12 (publicados em 20/12)
 5. `como-tocar-pandeiro` (hub percussao): segurar, os 4 toques (polegar, ponta, base, tapa), levada de samba e pagode; variações "iniciante", "na igreja".
 6. `quanto-tempo-para-aprender-violao` (hub violao): marcos por mês (1ª música, pestana, solo), o que acelera e o que atrasa; não canibalizar `quanto-tempo-aprender-guitarra`.
 
