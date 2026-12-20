@@ -1,7 +1,7 @@
 {
   "nome": "Captadores Ronsani Strato Alnico V (set com 3)",
   "meli": "https://meli.la/2Mf2MyL",
-  "preco": 280,
+  "preco": 266,
   "precoEm": "2026-12-20",
   "categoria": "acessorio",
   "ficha": [
@@ -25,7 +25,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "parcelas": "12x R$ 27,38",
+    "antes": 280,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-de-captadores-para-guitarra-eletrica-ronsani-strato-alnico-v-branco/p/MLB28719892"
   },
@@ -53,6 +55,10 @@
     {
       "data": "2026-12-18",
       "preco": 280
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 266
     }
   ],
   "imagem": "/images/produtos/captadores-ronsani-strato-alnico.webp",

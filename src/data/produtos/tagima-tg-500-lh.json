@@ -1,7 +1,7 @@
 {
   "nome": "Guitarra canhota Tagima TG-500 LH",
   "meli": "https://meli.la/1rLBxKR",
-  "preco": 1000,
+  "preco": 950,
   "precoEm": "2026-12-20",
   "categoria": "guitarra",
   "imagem": "/images/produtos/tagima-tg-500-lh.webp",
@@ -57,14 +57,16 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-20",
-    "parcelas": "12x R$ 97,05",
+    "antes": 1000,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-canhoto-tagima-tg-500-preta-22-trastes-diapasao-madeira-tecnica/p/MLB28138222"
   },
   "historico": [
     {
       "data": "2026-12-20",
-      "preco": 1000
+      "preco": 950
     }
   ]
 }

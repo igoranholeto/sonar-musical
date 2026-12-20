@@ -1,7 +1,7 @@
 {
   "nome": "Clarinete Konig em Si bemol (17 chaves)",
   "meli": "https://meli.la/2tG1Eci",
-  "preco": 527,
+  "preco": 555,
   "precoEm": "2026-12-20",
   "categoria": "sopro",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-18",
       "preco": 527
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 555
     }
   ],
   "nota": 4.8,
@@ -58,8 +62,8 @@
     "status": "ativo",
     "desde": "2026-12-11",
     "antes": 790,
-    "off": 33,
-    "pix": true,
+    "off": 29,
+    "parcelas": "12x R$ 53,67",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-em-si-bemol-17-chaves-niquelada-ccb-konig/up/MLBU2276488536"
   },
