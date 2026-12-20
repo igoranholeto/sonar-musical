@@ -75,3 +75,46 @@ Mudanças:
 - Site: as 18 páginas de destino dos anúncios saem do build sem o nome do Mercado Livre (só o link no botão). Lista em src/data/ads-landing.json. Falta o Igor publicar (commit e push).
 Por quê: pedido do Igor. As palavras novas vieram do Planejador (volume e lance de 18/12): só as de intenção de compra e com página de destino que já mostra o produto, todas com lance de topo de página até R$ 1,66. Ficaram de fora as amplas ou sem página certa: "mesa de som digital" (10 mil a 100 mil buscas, público misturado), "sample pad", "alesis turbo mesh" (outro modelo), "melhor bateria eletrônica" e "bateria eletrônica para iniciante" (nenhum grupo leva a um comparativo de bateria).
 Olhar na próxima: termos de pesquisa das palavras novas (principalmente "melhor piano digital", "piano digital para iniciante" e "violão seizi", as mais amplas); negativar o que vier de fora. Na rodada das 12h, aplicar a ordem pontual do manual se a C1 seguir sem clique.
+
+## 2026-12-19 07h (rodada das 21h de 18/12, atrasada)
+**ALERTA: o Google pediu "Confirme sua identidade" ao salvar o orçamento da C2. Cancelei e parei de mexer no Ads. O Igor precisa confirmar e então subir a C2 de R$ 40 para R$ 60/dia (hoje a soma está em R$ 80/dia, C1 R$ 40 + C2 R$ 40).**
+**ALERTA: gasto de 18/12 passou de R$ 110 (R$ 117,34: C2 R$ 80,00 com o dobro do orçamento, C1 R$ 37,34).**
+**ALERTA: ROI negativo depois de ~48 h. Ads R$ 130,49 e nenhum pedido da musicstbr nem de produto anunciado. Sugestão: se até a rodada de 19/12 21h não aparecer venda de produto anunciado, pausar a C1 (32 cliques, 0 clique de saída). A decisão é do Igor.**
+Hoje (19/12 até ~7h): R$ 13,15 gastos, 9 cliques, 238 impressões, CTR 3,8%, CPC R$ 1,46, 0 cliques de saída
+Desde 17/12: R$ 130,49, 91 cliques, 2.628 impr., CTR 3,46%, CPC R$ 1,43, 7 cliques de saída (todos da C2: Piano 88 teclas 3, Presente musico 2, Presente baterista 1, Presente guitarrista 1) | ML 17 a 19/12: 11 pedidos, R$ 180,16 de comissão estimada, todos orgânicos (cordas, teclado Yamaha PSR-F52 em venda indireta, caixa Waldman, itens fora do nicho); nenhum da musicstbr
+Mudanças:
+- Piano 88 teclas (C2): CPC máx. R$ 1,50 para R$ 1,87 (+25%). Taxa de clique de saída 7,9% (3 em 38) e 40,7% de impressões perdidas por classificação.
+- Presente musico (C2): CPC máx. R$ 1,50 para R$ 1,87 (+25%). Taxa 25% (2 em 8) e 30,4% perdidas por classificação.
+- Axios 12 (C1): CPC máx. R$ 1,50 para R$ 1,13 (-25%). 10 cliques, R$ 14,83, 0 clique de saída; metade dos termos era da Axios 24/Atrium (outro produto).
+- Orçamento da C1: R$ 60 para R$ 40/dia. A troca da C2 para R$ 60 travou na verificação de identidade (ver ALERTA).
+- Não feito (parei no ALERTA): negativar na lista "Negativas sonar" os termos de outro modelo vistos hoje: "axios 24", atrium, demo, atualização, "alesis nitro", "alesis dm5", "dm 6", "turbo mesh".
+Por quê: a C2 tem 7 cliques de saída em 59 cliques (11,9%) e a C1 nenhum em 32. As fichas /produto/ da C1 respondem 200 e têm o botão com data-bloco="ficha-produto", então o rastreio está igual ao da C2: o problema é a intenção (quem busca modelo pela marca compra direto na loja). Pedido do Igor nesta rodada: "otimize o necessário para ter mais conversões".
+Olhar na próxima: se o Igor confirmou a identidade e subiu a C2; aplicar as negativas acima; SX (9 cliques, 0) e Alesis Turbo Max (5, 0) se chegarem a 15 cliques sem saída, baixar CPC; venda de produto anunciado no painel do ML (atraso de até 1 dia).
+
+## 2026-12-19 07h30 (continuação, Igor confirmou a identidade)
+Hoje e desde 17/12: sem mudança relevante desde a entrada anterior (C2 R$ 85,95 no período)
+Mudanças:
+- Orçamento da C2: R$ 40 para R$ 60/dia, salvo depois que o Igor confirmou a identidade. Soma: C1 R$ 40 + C2 R$ 60 = R$ 100/dia. Resolve o primeiro ALERTA da entrada anterior.
+- Lista "Negativas sonar" de 51 para 59: "axios 24", atrium, demo, atualização, "alesis nitro", dm5, "dm 6", "turbo mesh" (frase nas de duas palavras).
+Por quê: completar a rodada das 7h. Contando como uma mudança só, o orçamento da C1 e da C2 dá 5 mudanças na rodada: 3 CPCs, orçamento e negativas.
+Olhar na próxima: se a C2 com R$ 60 e o CPC de R$ 1,87 aumenta os cliques de saída; venda de produto anunciado no painel do ML; C1 sem clique de saída até a rodada das 21h de 19/12 vira sugestão de pausa para o Igor.
+
+## 2026-12-20 09h30
+**ALERTA: o Google pediu de novo "Confirme sua identidade", desta vez ao salvar o orçamento da C2 (R$ 60 para R$ 70/dia). Cancelei e parei a rodada. A redução da C1 para R$ 30 ficou salva (a tela recarregada ainda mostrava R$ 40, mas às 10h aparecia R$ 30). Resolvido às ~10h15: o Igor confirmou a identidade e a C2 foi salva em R$ 70. Soma: C1 R$ 30 + C2 R$ 70 = R$ 100/dia.**
+Obs.: as rodadas das 21h de 19/12 e das 9h de 20/12 não ficaram registradas; esta é a primeira desde 19/12 07h30. O Chrome demorou a conectar no início desta.
+Hoje (20/12 até ~9h30): R$ 25,60 gastos, 16 cliques, 248 impr., CTR 6,5%, CPC R$ 1,60, 1 clique de saída (C2)
+Ontem (19/12): R$ 102,19 (C2 R$ 63,12 com 7 cliques de saída em 36 cliques; C1 R$ 39,07 com 2 em 27). Abaixo do alerta de R$ 110.
+Desde 17/12: R$ 245,13, 161 cliques, 4.397 impr., CTR 3,66%, CPC R$ 1,52, 17 cliques de saída (C2 15 em 104 = 14,4%, R$ 10,85 cada; C1 2 em 57 = 3,5%, R$ 41,16 cada) | ML: não checado (rodada parou no ALERTA). Saldo estimado: cerca de R$ 355 dos R$ 600.
+Grupos: Piano 88 teclas 69 cliques, 10 saídas (14,5%), 24,9% de impr. perdidas por classificação; Presente musico 12/2; Violão tampo sólido 11/1; Presente baterista 3/1; SX 16/1; NUX DP-2000 4/1; Axios 12 12/0 (CPC já em R$ 1,13); Alesis Turbo Max 9/0; Seizi Ryu 5/0; Kit guitarra 5/0. Todos os anúncios Qualificada. C2 com status "Limitada pelo orçamento".
+Mudanças:
+- Orçamento da C1: R$ 40 para R$ 30/dia (salvo).
+- Orçamento da C2: R$ 60 para R$ 70/dia (salvo depois da confirmação de identidade do Igor; foi preciso salvar de novo após confirmar).
+Por quê: a C2 custa R$ 10,85 por clique de saída e está limitada pelo orçamento; a C1 custa R$ 41,16. Passar R$ 10/dia da C1 para a C2 compra mais clique de saída pelo mesmo gasto total. Não subi o CPC do Piano 88 teclas porque a C2 já está travada no orçamento: lance maior só encareceria o clique.
+Olhar na próxima: conferir se a C2 ficou em R$ 70 (soma R$ 100); Alesis Turbo Max (9 cliques, 0 saída) baixar CPC para R$ 1,13; negativar "nitromax" (passa pela negativa "alesis nitro"); "piano digital" (17 cliques, 0 saída no termo) se chegar a 25 sem saída; conferir o painel do ML.
+
+## 2026-12-20 10h15 (pedido do Igor: recomendações do Google)
+Mudanças:
+- 6 sitelinks no nível da conta (valem para C1 e C2), todos para posts comparativos que já estão em ads-landing.json e respondem 200: Pianos Digitais 88 Teclas (melhor-piano-digital-ate-3000-reais), Violão Eletroacústico (melhor-violao-eletroacustico-ate-2000-reais), Kit Guitarra Iniciante (guitarra-com-amplificador-kit-iniciante), Kit Violão Iniciante (melhor-kit-violao-iniciante), Presente para Guitarrista (presente-de-natal-para-guitarrista), Presente para Baterista (presente-para-baterista). Todos "Qualificada". Pontuação de otimização de 73,4% para 76,7%.
+Recusadas: Maximizar conversões (as 17 conversões são cliques de saída, não vendas, e o aprendizado não termina antes de 22/12); Otimizar orçamentos (+R$ 203/semana, passa de R$ 100/dia); Merchant Center/Performance Max (campanha nova, o sonar não é loja); parceiros de pesquisa e Inclusão da Rede de Display (proibidos no manual); lista de clientes (não há lista); remover palavras-chave redundantes (só arruma a conta, não muda resultado); melhorar anúncios responsivos (o Google não trouxe texto e o anúncio do Piano 88 teclas é o que mais converte); logo da empresa (pode pedir verificação do anunciante, fica para o Igor).
+Por quê: o sitelink ocupa mais espaço no resultado (mais CTR) e, na C1, dá a quem busca o modelo uma saída para os comparativos, que convertem 4 vezes mais que as fichas /produto/.
+Olhar na próxima: cliques e conversões por sitelink (Recursos > Sitelinks).

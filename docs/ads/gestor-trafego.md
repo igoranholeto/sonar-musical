@@ -1,6 +1,6 @@
 # Gestor de tráfego pago do Sonar Musical
 
-Manual do agente que revisa o Google Ads a cada 2 horas. Leia inteiro antes de cada rodada.
+Manual do agente que revisa o Google Ads a cada 12 horas (9h e 21h, desde 18/12). Leia inteiro antes de cada rodada.
 Escreva sempre em pt-BR e nunca use travessão (—).
 
 ## O negócio
@@ -62,7 +62,7 @@ Use o Chrome (ferramentas claude-in-chrome). Abra uma aba nova e feche no fim. S
 
 ## Ordens pontuais do Igor
 
-- **(18/12, vale na rodada das 12h de 18/12)** Se uma campanha (C1 ou C2) chegar às 12h sem nenhum clique desde 17/12, otimize para ela começar a aparecer. O Igor autorizou, só para isso, subir o CPC máximo sem esperar clique de saída: +25% (de R$ 1,50 para R$ 1,87) nos grupos dela que tiveram impressão, e confira o diagnóstico das palavras-chave ("abaixo do lance da 1ª página", "volume de pesquisa baixo"). Grupos com 0 impressão e "lance abaixo da 1ª página" também sobem 25%. Respeite o teto de R$ 2,50, a soma de R$ 100/dia e o limite de 5 mudanças. Na C1 o caminho é este; na C2 (que já tem cliques) não se aplica.
+- **(18/12, vale na rodada das 21h de 18/12)** Se uma campanha (C1 ou C2) chegar a essa rodada sem nenhum clique desde 17/12, otimize para ela começar a aparecer. O Igor autorizou, só para isso, subir o CPC máximo sem esperar clique de saída: +25% (de R$ 1,50 para R$ 1,87) nos grupos dela que tiveram impressão, e confira o diagnóstico das palavras-chave ("abaixo do lance da 1ª página", "volume de pesquisa baixo"). Grupos com 0 impressão e "lance abaixo da 1ª página" também sobem 25%. Respeite o teto de R$ 2,50, a soma de R$ 100/dia e o limite de 5 mudanças. Na C1 o caminho é este; na C2 (que já tem cliques) não se aplica.
 
 ## Rotina de cada rodada
 
@@ -72,7 +72,7 @@ Use o Chrome (ferramentas claude-in-chrome). Abra uma aba nova e feche no fim. S
    - por grupo: as mesmas métricas e a parcela de impressões perdida;
    - status dos anúncios: reprovado ou limitado vira prioridade, então corrija o texto ou o destino;
    - termos de pesquisa novos.
-3. A cada 6 horas (rodadas das 8h, 14h e 20h) olhe também o painel de afiliados do ML: pedidos e comissão desde 17/12, principalmente dos produtos da campanha.
+3. Em toda rodada olhe também o painel de afiliados do ML: pedidos e comissão desde 17/12, principalmente dos produtos da campanha.
 4. Decida com base nos limites acima. Sem dados suficientes, **não mexa**: diga isso no diário. Mudar demais atrapalha mais do que ajuda.
 5. Faça no máximo 5 mudanças por rodada.
 6. Escreva a entrada no diário (formato abaixo).
@@ -80,7 +80,7 @@ Use o Chrome (ferramentas claude-in-chrome). Abra uma aba nova e feche no fim. S
 
 ## Datas fixas
 
-- **Terça 22/12/2026, rodada das 22h ou a primeira depois disso**: pause C1 e C2 (a campanha do ML acaba às 23h). Registre o resultado final no diário: gasto total, cliques, cliques de saída, pedidos e comissão do ML, ROI.
+- **Terça 22/12/2026, rodada das 21h ou a primeira depois disso**: pause C1 e C2 (a campanha do ML acaba às 23h). Registre o resultado final no diário: gasto total, cliques, cliques de saída, pedidos e comissão do ML, ROI.
 - Depois de 22/12 não reative nada. Só monitore, registre se houver gasto inesperado e deixe a próxima campanha para o Igor decidir.
 
 ## Alertas para o Igor
@@ -111,3 +111,6 @@ Olhar na próxima: (1 linha)
 - (18/12) Textos de anúncio com preço ("Até R$ 3.000", "até R$ 2.000") foram trocados em Piano 88 teclas, Violão tampo sólido e Sandor. A edição salva passa pela política na hora ("não encontrou problemas") e o anúncio segue Qualificada.
 - (18/12) Palavras-chave em massa: Palavras-chave > Criar > "Upload de palavras-chave", CSV com Campaign, Ad Group, Keyword e o tipo no texto ("frase", [exata]). Tem prévia com contagem de erros antes de aplicar. A lista de negativas fica em /aw/negativekeywordlistdetails (link pela aba Palavras-chave negativas).
 - (18/12) Palavras amplas adicionadas a pedido do Igor ("melhor piano digital", "piano digital para iniciante", [violão seizi]): se gastarem 25 cliques sem clique de saída, pause pela regra 2.
+- (19/12) Editar orçamento pode disparar "Confirme sua identidade" do Google: cancele e registre ALERTA. Faça primeiro a mudança que reduz gasto (baixar a campanha que perde), para a soma nunca passar de R$ 100 se a segunda travar.
+- (19/12) Em 48 h a C2 (intenção, posts comparativos) teve 12% de clique de saída e a C1 (nome de modelo, fichas /produto/) 0% em 32 cliques. Busca por modelo pela marca tende a ir direto à loja; termos de outro modelo da mesma marca (Axios 24, Alesis Nitro) entram por variante aproximada e precisam de negativa.
+- (20/12) A verificação de identidade voltou ao salvar orçamento, mesmo um dia depois da confirmação de 19/12. A mudança anterior da mesma rodada (C1 R$ 40 para R$ 30) mostrou "A alteração foi salva" e ficou, mas a tela recarregada logo depois ainda mostrava o valor antigo. A grade demora alguns minutos para refletir o orçamento: confira de novo antes de concluir que a mudança não ficou.
