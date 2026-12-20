@@ -1,8 +1,8 @@
 {
   "nome": "Boss GT-1",
   "meli": "https://meli.la/2fdF8Ad",
-  "preco": 1823,
-  "precoEm": "2026-12-19",
+  "preco": 1829,
+  "precoEm": "2026-12-20",
   "categoria": "pedaleira",
   "imagem": "/images/produtos/boss-gt-1.webp",
   "imagemAlt": "Pedaleira Boss GT-1",
@@ -34,14 +34,18 @@
     {
       "data": "2026-12-19",
       "preco": 1823
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 1829
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "antes": 2399,
-    "off": 24,
-    "parcelas": "12x R$ 175,24",
+    "antes": 1999,
+    "off": 8,
+    "parcelas": "12x R$ 175,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-jefe-gt1-com-processador-multiefeitos/p/MLB37475983"
   },

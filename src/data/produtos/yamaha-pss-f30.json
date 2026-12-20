@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha PSS-F30 (37 mini teclas)",
   "meli": "https://meli.la/1QmhSb6",
-  "preco": 732,
-  "precoEm": "2026-12-19",
+  "preco": 576,
+  "precoEm": "2026-12-20",
   "categoria": "teclado",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-18",
       "preco": 732
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 576
     }
   ],
   "nota": 4.9,
@@ -81,9 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-18",
-    "antes": 813,
-    "off": 10,
-    "parcelas": "10x R$ 73,16 sem juros",
+    "parcelas": "12x R$ 55,70",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-preto-portatil-yamaha-pss-f30/p/MLB43953313"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Start N-14 (nylon)",
   "meli": "https://meli.la/18y2PqQ",
-  "preco": 420,
-  "precoEm": "2026-12-19",
+  "preco": 450,
+  "precoEm": "2026-12-20",
   "categoria": "violao",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-19",
       "preco": 420
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 450
     }
   ],
   "nota": 4.8,
@@ -97,9 +101,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-13",
-    "antes": 849,
-    "off": 50,
-    "parcelas": "8x R$ 52,50 sem juros",
+    "parcelas": "12x R$ 43,52",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-giannini-n-14-natural-tampo-sabina-verniz-brilhante-com-cordas-de-nylon/p/MLB16038230"
   },

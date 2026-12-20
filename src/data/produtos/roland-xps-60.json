@@ -1,8 +1,8 @@
 {
   "nome": "Sintetizador Roland XPS-60",
   "meli": "https://meli.la/2rUTujd",
-  "preco": 7403,
-  "precoEm": "2026-12-19",
+  "preco": 7739,
+  "precoEm": "2026-12-20",
   "categoria": "teclado",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-19",
       "preco": 7403
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 7739
     }
   ],
   "nota": 4.7,
@@ -95,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 711,55",
+    "antes": 10639,
+    "off": 27,
+    "parcelas": "10x R$ 773,99 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sintetizador-roland-xps-60/p/MLB47519263"
   }

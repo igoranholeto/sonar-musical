@@ -1,8 +1,8 @@
 {
   "nome": "Audio-Technica AT2020",
   "meli": "https://meli.la/1xUBS2M",
-  "preco": 820,
-  "precoEm": "2026-12-19",
+  "preco": 900,
+  "precoEm": "2026-12-20",
   "categoria": "microfone",
   "historico": [
     {
@@ -16,13 +16,17 @@
     {
       "data": "2026-11-28",
       "preco": 820
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 900
     }
   ],
   "imagemAlt": "Audio-Technica AT2020",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 79,28",
+    "parcelas": "10x R$ 89,97 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-condensador-preto-audio-technica-at2020/p/MLB57768998"
   },

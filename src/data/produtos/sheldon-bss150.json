@@ -1,8 +1,8 @@
 {
   "nome": "Sheldon BSS150 (15 W, baixo)",
   "meli": "https://meli.la/1x4PMNL",
-  "preco": 393,
-  "precoEm": "2026-12-19",
+  "preco": 398,
+  "precoEm": "2026-12-20",
   "categoria": "amplificador",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-16",
       "preco": 393
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 398
     }
   ],
   "nota": 4.7,
@@ -69,9 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "antes": 892,
-    "off": 55,
-    "parcelas": "12x R$ 38,45",
+    "parcelas": "12x R$ 38,93",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-para-baixo-bss150-sheldon-preto-15w/p/MLB20683619"
   },

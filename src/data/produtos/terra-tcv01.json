@@ -1,8 +1,8 @@
 {
   "nome": "Terra TCV01",
   "meli": "https://meli.la/2PwXRcb",
-  "preco": 523,
-  "precoEm": "2026-12-19",
+  "preco": 541,
+  "precoEm": "2026-12-20",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-16",
       "preco": 523
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 541
     }
   ],
   "imagem": "/images/produtos/terra-tcv01.webp",
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "parcelas": "10x R$ 52,32 sem juros",
+    "parcelas": "12x R$ 52,34",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-acustico-terra-tcv-01-mh-mahogany/p/MLB26231849"
   },

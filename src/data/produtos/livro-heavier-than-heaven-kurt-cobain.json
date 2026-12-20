@@ -1,8 +1,8 @@
 {
   "nome": "Livro Heavier Than Heaven (Kurt Cobain), de Charles R. Cross",
   "meli": "https://meli.la/1CHEsLf",
-  "preco": 62,
-  "precoEm": "2026-12-19",
+  "preco": 59,
+  "precoEm": "2026-12-20",
   "categoria": "livro",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-19",
       "preco": 62
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 59
     }
   ],
   "nota": 4.9,
@@ -83,6 +87,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 80,
+    "off": 26,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/heavier-than-heaven-mais-pesado-que-o-ceu-cross-charles-r-globo-livros-capa-mole/p/MLB19278308"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Tagima TG-510",
   "meli": "https://meli.la/2okmTrf",
-  "preco": 945,
-  "precoEm": "2026-12-19",
+  "preco": 898,
+  "precoEm": "2026-12-20",
   "categoria": "guitarra",
   "historico": [
     {
@@ -104,6 +104,10 @@
     {
       "data": "2026-12-19",
       "preco": 945
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 898
     }
   ],
   "imagem": "/images/produtos/tagima-tg-510.webp",
@@ -112,8 +116,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1399,
-    "off": 32,
-    "parcelas": "12x R$ 91,74",
+    "off": 35,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-tg-510-stratocaster-violeta-c-alavanca/p/MLB17453007"
   },
