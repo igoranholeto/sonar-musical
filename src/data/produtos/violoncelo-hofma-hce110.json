@@ -1,7 +1,7 @@
 {
   "nome": "Violoncelo Hofma HCE 110 4/4",
   "meli": "https://meli.la/246Tu27",
-  "preco": 2479,
+  "preco": 2285,
   "precoEm": "2026-12-20",
   "categoria": "violino",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-17",
       "preco": 2479
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 2285
     }
   ],
   "ficha": [
@@ -75,9 +79,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "antes": 3100,
-    "off": 20,
-    "parcelas": "10x R$ 248 sem juros",
+    "antes": 2688,
+    "off": 15,
+    "parcelas": "10x R$ 228,56 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-hofma-hce-110-44/p/MLB2054438125"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Livro Surrender, de Bono",
   "meli": "https://meli.la/1XreqtM",
-  "preco": 44,
+  "preco": 41,
   "precoEm": "2026-12-20",
   "categoria": "livro",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-19",
       "preco": 44
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 41
     }
   ],
   "nota": 4.9,

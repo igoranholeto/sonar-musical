@@ -1,7 +1,7 @@
 {
   "nome": "Livro Procure e Ache Gigante: A Música em Cena!",
   "meli": "https://meli.la/1ikACkh",
-  "preco": 117,
+  "preco": 111,
   "precoEm": "2026-12-20",
   "categoria": "livro",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-19",
       "preco": 117
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 111
     }
   ],
   "nota": 5,
@@ -96,7 +100,7 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 160,
-    "off": 26,
+    "off": 30,
     "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/procure-e-ache-gigante-a-musica-em-cena-catapulta-editores-ltda-capa-dura/p/MLB35427973"

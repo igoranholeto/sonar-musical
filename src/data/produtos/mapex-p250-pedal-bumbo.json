@@ -1,7 +1,7 @@
 {
   "nome": "Pedal de Bumbo Mapex P250",
   "meli": "https://meli.la/2MPgTXM",
-  "preco": 269,
+  "preco": 271,
   "precoEm": "2026-12-20",
   "categoria": "acessorio",
   "historico": [
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-07",
       "preco": 269
+    },
+    {
+      "data": "2026-12-20",
+      "preco": 271
     }
   ],
   "imagem": "/images/produtos/mapex-p250-pedal-bumbo.webp",
@@ -67,7 +71,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
-    "parcelas": "6x R$ 44,83 sem juros",
+    "parcelas": "6x R$ 45,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-bumbo-bateria-mapex-p250-simples-serie-250/p/MLB37937362"
   }
