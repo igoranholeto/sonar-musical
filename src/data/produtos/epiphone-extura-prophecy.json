@@ -1,7 +1,7 @@
 {
   "nome": "Epiphone Extura Prophecy",
   "meli": "https://meli.la/2ew8YdQ",
-  "preco": 15716,
+  "preco": 14459,
   "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "historico": [
@@ -23,7 +23,7 @@
     },
     {
       "data": "2026-12-21",
-      "preco": 15716
+      "preco": 14459
     }
   ],
   "imagem": "/images/produtos/epiphone-extura-prophecy.webp",
@@ -31,7 +31,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-18",
-    "parcelas": "10x R$ 1.571 sem juros",
+    "antes": 15716,
+    "off": 7,
+    "parcelas": "10x R$ 1.445 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-extura-prophecy-yellow-tiger-aged-gloss/up/MLBU5277340710"
   },

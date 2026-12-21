@@ -1,7 +1,7 @@
 {
   "nome": "Epiphone SG Muse",
   "meli": "https://meli.la/2B8VN92",
-  "preco": 6157,
+  "preco": 5664,
   "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "historico": [
@@ -15,14 +15,16 @@
     },
     {
       "data": "2026-12-21",
-      "preco": 6157
+      "preco": 5664
     }
   ],
   "imagemAlt": "Guitarra Epiphone SG Muse Smoked Almond Metallic",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-15",
-    "parcelas": "10x R$ 615,72 sem juros",
+    "antes": 6157,
+    "off": 8,
+    "parcelas": "10x R$ 566,47 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-epiphone-sg-muse-modern-mogno-humbucker-almond-metallic/p/MLB17844036"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Livro Guia Teórico-Prático partes 1 e 2, de Ettore Pozzoli",
   "meli": "https://meli.la/1imCr88",
-  "preco": 29,
+  "preco": 35,
   "precoEm": "2026-12-21",
   "categoria": "livro",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-19",
       "preco": 29
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 35
     }
   ],
   "nota": 4.9,
@@ -79,8 +83,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 33,
-    "off": 12,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pozzoli-guia-teorico-e-pratico-parte-i-e-ii/p/MLB21167789"
   }

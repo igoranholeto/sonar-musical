@@ -2,7 +2,7 @@
   "nome": "Kit guitarra SX SST Swamp Ash",
   "meli": "https://meli.la/1WEG2Sw",
   "preco": 1325,
-  "precoEm": "2026-12-20",
+  "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "imagem": "/images/produtos/kit-guitarra-sx-sst-swamp-ash.webp",
   "imagemAlt": "Kit guitarra SX SST Swamp Ash",
@@ -41,8 +41,12 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
+    "status": "ativo",
     "desde": "2026-12-21",
+    "antes": 1657,
+    "off": 20,
+    "parcelas": "10x R$ 132,56 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-guitarra-sx-sst-swamp-ash-azul-translucido-cabo-palheta/up/MLBU6228579636"
   },
   "historico": [

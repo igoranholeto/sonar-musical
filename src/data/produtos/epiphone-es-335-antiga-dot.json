@@ -1,7 +1,7 @@
 {
   "nome": "Epiphone ES-335 (antiga Dot)",
   "meli": "https://meli.la/1ckVH6v",
-  "preco": 10116,
+  "preco": 9307,
   "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "imagem": "/images/produtos/epiphone-es-335-antiga-dot.webp",
@@ -33,13 +33,15 @@
     },
     {
       "data": "2026-12-21",
-      "preco": 10116
+      "preco": 9307
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 1.011 sem juros",
+    "antes": 10116,
+    "off": 7,
+    "parcelas": "10x R$ 930,71 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-es335-semi-acustica-vintage-sunburst/up/MLBU3912708047"
   },

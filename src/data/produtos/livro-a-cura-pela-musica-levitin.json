@@ -1,7 +1,7 @@
 {
   "nome": "Livro A Cura pela Música, de Daniel J. Levitin",
   "meli": "https://meli.la/1bokWrW",
-  "preco": 72,
+  "preco": 77,
   "precoEm": "2026-12-21",
   "categoria": "livro",
   "historico": [
@@ -23,7 +23,7 @@
     },
     {
       "data": "2026-12-21",
-      "preco": 72
+      "preco": 77
     }
   ],
   "nota": 4.9,
@@ -83,8 +83,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 100,
-    "off": 27,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/a-cura-pela-musica-levitin-daniel-j-objetiva-capa-mole/p/MLB60118558"
   }

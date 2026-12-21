@@ -1,7 +1,7 @@
 {
   "nome": "Violoncelo Alan AL-1210 4/4",
   "meli": "https://meli.la/2kQryFS",
-  "preco": 1553,
+  "preco": 1627,
   "precoEm": "2026-12-21",
   "categoria": "violino",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 1553
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1627
     }
   ],
   "nota": 4.6,
@@ -45,7 +49,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "parcelas": "10x R$ 155,30 sem juros",
+    "parcelas": "10x R$ 162,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-al-1210-44-alan/p/MLB25267184"
   },

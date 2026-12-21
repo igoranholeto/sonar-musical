@@ -1,7 +1,7 @@
 {
   "nome": "Michael Mystictone GMS150",
   "meli": "https://meli.la/1oYqfqr",
-  "preco": 1677,
+  "preco": 1543,
   "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "historico": [
@@ -15,7 +15,7 @@
     },
     {
       "data": "2026-12-21",
-      "preco": 1677
+      "preco": 1543
     }
   ],
   "nota": 4,
@@ -25,7 +25,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 167,72 sem juros",
+    "antes": 1677,
+    "off": 8,
+    "parcelas": "10x R$ 154,31 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-michael-mystictone-gms150-sub-ssh-al-destro-sunburst-roasted-maple/p/MLB75235371"
   },

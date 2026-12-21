@@ -1,7 +1,7 @@
 {
   "nome": "Kit Strinberg Rockwave RGK50",
   "meli": "https://meli.la/1CW9YA8",
-  "preco": 891,
+  "preco": 846,
   "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "historico": [
@@ -27,7 +27,7 @@
     },
     {
       "data": "2026-12-21",
-      "preco": 891
+      "preco": 846
     }
   ],
   "imagem": "/images/produtos/kit-strinberg-rockwave-rgk50.webp",
@@ -36,7 +36,9 @@
     "status": "ativo",
     "desde": "2026-12-18",
     "antes": 989,
-    "off": 9,
+    "off": 14,
+    "pix": true,
+    "cartao": 891,
     "parcelas": "10x R$ 89,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-rockwave-rgk50-classic-series-com-acessorios/p/MLB35357465"

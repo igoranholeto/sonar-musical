@@ -59,8 +59,10 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
+    "status": "ativo",
     "desde": "2026-12-21",
+    "parcelas": "12x R$ 17,75",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/correia-guitarra-black-pleasant-pheasant-jacquard-ernie-ball/p/MLB45797819"
   },
   "imagem": "/images/produtos/correia-ernie-ball-jacquard.webp",
