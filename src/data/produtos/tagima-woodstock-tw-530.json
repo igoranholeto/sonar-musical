@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Woodstock TW-530",
   "meli": "https://meli.la/1b3E3cB",
-  "preco": 869,
-  "precoEm": "2026-12-20",
+  "preco": 896,
+  "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "historico": [
     {
@@ -120,15 +120,19 @@
     {
       "data": "2026-12-20",
       "preco": 869
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 896
     }
   ],
   "imagemAlt": "Tagima Woodstock TW-530",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1999,
-    "off": 56,
-    "parcelas": "12x R$ 84,03",
+    "antes": 1399,
+    "off": 35,
+    "parcelas": "10x R$ 89,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-tagima-tw530-woodstock-tw-530-strato-cor-black-material-do-diapasao-bordo-orientacao-da-mao-destro/p/MLB25332585"
   },

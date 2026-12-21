@@ -1,8 +1,8 @@
 {
   "nome": "Livro Duas Mãozinhas no Teclado, de Mário Mascarenhas",
   "meli": "https://meli.la/1DaGftV",
-  "preco": 60,
-  "precoEm": "2026-12-20",
+  "preco": 68,
+  "precoEm": "2026-12-21",
   "categoria": "livro",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-16",
       "preco": 60
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 68
     }
   ],
   "nota": 4.9,

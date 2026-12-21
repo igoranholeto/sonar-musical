@@ -1,8 +1,8 @@
 {
   "nome": "Pedestal girafa para microfone D-Stands PMS100",
   "meli": "https://meli.la/1UrVNge",
-  "preco": 87,
-  "precoEm": "2026-12-20",
+  "preco": 78,
+  "precoEm": "2026-12-21",
   "categoria": "acessorio",
   "imagem": "/images/produtos/pedestal-roxtone-pms100.webp",
   "imagemAlt": "Pedestal girafa para microfone D-Stands PMS100",
@@ -36,8 +36,8 @@
     "status": "ativo",
     "desde": "2026-12-17",
     "antes": 213,
-    "off": 59,
-    "parcelas": "3x R$ 29,11 sem juros",
+    "off": 63,
+    "parcelas": "3x R$ 25,87 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedestal-roxtone-pms100/up/MLBU5797640208"
   },
@@ -45,6 +45,10 @@
     {
       "data": "2026-12-17",
       "preco": 87
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 78
     }
   ]
 }

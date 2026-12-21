@@ -1,8 +1,8 @@
 {
   "nome": "Pedal looper e bateria Boss RC-10R",
   "meli": "https://meli.la/2M7bo6c",
-  "preco": 2962,
-  "precoEm": "2026-12-20",
+  "preco": 2521,
+  "precoEm": "2026-12-21",
   "categoria": "pedal",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-20",
       "preco": 2962
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 2521
     }
   ],
   "nota": 4.9,
@@ -119,7 +123,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 296,29 sem juros",
+    "antes": 3323,
+    "off": 24,
+    "parcelas": "12x R$ 242,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-rhythm-loop-station-rc-10r-vermelho/p/MLB17382360"
   }

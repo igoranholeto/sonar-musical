@@ -1,8 +1,8 @@
 {
   "nome": "Livro 25 Estudos Op. 100, de Friedrich Burgmüller",
   "meli": "https://meli.la/2hGfnXA",
-  "preco": 42,
-  "precoEm": "2026-12-20",
+  "preco": 44,
+  "precoEm": "2026-12-21",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-17",
       "preco": 42
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 44
     }
   ],
   "nota": 5,
@@ -63,6 +67,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 47,
+    "off": 6,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/livro-25-estudos-op-100-de-burgmuller-friedrich-editorial-irmaos-vitale-editores-ltda-tapa-mole-en-portugues-1963/p/MLB19393719"
   }

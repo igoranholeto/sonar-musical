@@ -1,8 +1,8 @@
 {
   "nome": "Fender California Redondo-CE",
   "meli": "https://meli.la/1VKE5pd",
-  "preco": 1349,
-  "precoEm": "2026-12-20",
+  "preco": 1469,
+  "precoEm": "2026-12-21",
   "categoria": "violao",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-09",
       "preco": 1349
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1469
     }
   ],
   "nota": 4.8,
@@ -53,7 +57,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "12x R$ 130,95",
+    "antes": 1849,
+    "off": 20,
+    "parcelas": "12x R$ 142,60",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-fender-california-debut-redondo-ce-0974010506-black/p/MLB50080097"
   },

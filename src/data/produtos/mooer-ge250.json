@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Mooer GE250",
   "meli": "https://meli.la/1zAuuyr",
-  "preco": 2889,
-  "precoEm": "2026-12-20",
+  "preco": 2688,
+  "precoEm": "2026-12-21",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 2889
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 2688
     }
   ],
   "nota": 4.8,
@@ -92,8 +96,8 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 4012,
-    "off": 28,
-    "parcelas": "12x R$ 277,68",
+    "off": 33,
+    "parcelas": "12x R$ 258,40",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-multi-efeitos-mooer-ge250-digital-para-guitarra-com-180-efeitos/p/MLB17789951"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Encordoamento São Gonçalo para cavaquinho (kit com 3)",
   "meli": "https://meli.la/2apZySw",
-  "preco": 22,
-  "precoEm": "2026-12-20",
+  "preco": 23,
+  "precoEm": "2026-12-21",
   "categoria": "cordas",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-20",
       "preco": 22
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 23
     }
   ],
   "nota": 4.9,
@@ -111,8 +115,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
-    "antes": 32,
-    "off": 31,
+    "antes": 33,
+    "off": 28,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-3-encordoamento-sao-goncalo-cordas-p-cavaco-com-bolinha/p/MLB22628605"
   }

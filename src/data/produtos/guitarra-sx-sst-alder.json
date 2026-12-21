@@ -10,7 +10,7 @@
       "preco": 1470.21
     }
   ],
-  "nota": 5.0,
+  "nota": 5,
   "avaliacoes": 1,
   "ficha": [
     [
@@ -52,7 +52,12 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-21"
+    "desde": "2026-12-21",
+    "antes": 1729,
+    "off": 15,
+    "parcelas": "12x R$ 142,72",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-sx-alder-series-sst-alder-natural/up/MLBU4564371811"
   },
   "imagemAlt": "Guitarra SX SST Alder natural com escala de bordo",
   "imagem": "/images/produtos/guitarra-sx-sst-alder.webp"

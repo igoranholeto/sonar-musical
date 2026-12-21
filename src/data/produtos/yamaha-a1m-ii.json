@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha A1M II",
   "meli": "https://meli.la/2MZsX2z",
-  "preco": 5333,
-  "precoEm": "2026-12-20",
+  "preco": 5926,
+  "precoEm": "2026-12-21",
   "categoria": "violao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-19",
       "preco": 5333
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 5926
     }
   ],
   "ficha": [
@@ -67,9 +71,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 5926,
-    "off": 10,
-    "parcelas": "10x R$ 533,37 sem juros",
+    "parcelas": "10x R$ 592,63 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-yamaha-a1m-ii-nt-natural/up/MLBU4068912001"
   },

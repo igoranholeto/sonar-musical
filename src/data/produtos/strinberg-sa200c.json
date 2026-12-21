@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg SA200C",
   "meli": "https://meli.la/1bqLD4Z",
-  "preco": 1020,
-  "precoEm": "2026-12-20",
+  "preco": 1050,
+  "precoEm": "2026-12-21",
   "categoria": "violao",
   "historico": [
     {
@@ -136,6 +136,10 @@
     {
       "data": "2026-12-20",
       "preco": 1020
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1050
     }
   ],
   "imagem": "/images/produtos/strinberg-sa200c.webp",
@@ -143,7 +147,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 102,03 sem juros",
+    "parcelas": "10x R$ 105,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-strinberg-sa200c-black-cordas-metal-fosco/p/MLB15561686"
   },

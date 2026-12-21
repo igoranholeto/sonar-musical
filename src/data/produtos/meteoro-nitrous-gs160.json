@@ -1,13 +1,17 @@
 {
   "nome": "Amplificador de guitarra Meteoro Nitrous GS160",
   "meli": "https://meli.la/1BKsKdz",
-  "preco": 3745,
-  "precoEm": "2026-12-20",
+  "preco": 4990,
+  "precoEm": "2026-12-21",
   "categoria": "amplificador",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3745
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 4990
     }
   ],
   "nota": 4.9,
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 374,60 sem juros",
+    "parcelas": "10x R$ 499 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-combo-meteoro-nitrous-gs-160-cor-preto/p/MLB6074915"
   }

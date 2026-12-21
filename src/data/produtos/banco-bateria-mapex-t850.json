@@ -1,8 +1,8 @@
 {
   "nome": "Banco de bateria Mapex T850 (série 800)",
   "meli": "https://meli.la/2HYaNZG",
-  "preco": 1044,
-  "precoEm": "2026-12-20",
+  "preco": 1141,
+  "precoEm": "2026-12-21",
   "categoria": "acessorio",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-18",
       "preco": 1044
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1141
     }
   ],
   "nota": 4.9,
@@ -77,9 +81,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 1161,
-    "off": 10,
-    "parcelas": "12x R$ 101,43",
+    "antes": 1587,
+    "off": 28,
+    "parcelas": "10x R$ 114,10 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banco-para-bateria-mapex-serie-800-t850-preto/p/MLB25902678"
   },

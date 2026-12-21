@@ -1,8 +1,8 @@
 {
   "nome": "Livro Método de Divisão Musical, de Paschoal Bona",
   "meli": "https://meli.la/2K8ZXLZ",
-  "preco": 30,
-  "precoEm": "2026-12-20",
+  "preco": 31,
+  "precoEm": "2026-12-21",
   "categoria": "livro",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-20",
       "preco": 30
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 31
     }
   ],
   "nota": 5,
@@ -87,8 +91,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 32,
-    "off": 7,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/livro-bona-paschoal-bona-revisado-por-yves-schmidt-editorial-irmaos-vitale-editores-ltda-tapa-mole-en-portugues-1996/p/MLB19393771"
   }

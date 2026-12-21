@@ -1,8 +1,8 @@
 {
   "nome": "Elixir Nanoweb 14077 para baixo",
   "meli": "https://meli.la/2DoJSgv",
-  "preco": 249,
-  "precoEm": "2026-12-20",
+  "preco": 250,
+  "precoEm": "2026-12-21",
   "categoria": "cordas",
   "historico": [
     {
@@ -104,14 +104,16 @@
     {
       "data": "2026-12-18",
       "preco": 249
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 250
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 399,
-    "off": 37,
-    "parcelas": "12x R$ 24,65",
+    "parcelas": "12x R$ 24,74",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-para-contrabaixo-4-cordas-elixir-nanoweb-045-105/p/MLB22412335"
   },

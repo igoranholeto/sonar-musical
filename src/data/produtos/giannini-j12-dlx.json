@@ -1,8 +1,8 @@
 {
   "nome": "Giannini Performance J12 DLX 12 cordas",
   "meli": "https://meli.la/2nkegmr",
-  "preco": 1750,
-  "precoEm": "2026-12-20",
+  "preco": 1857,
+  "precoEm": "2026-12-21",
   "categoria": "violao",
   "historico": [
     {
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-20",
       "preco": 1750
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1857
     }
   ],
   "nota": 4.9,
@@ -101,7 +105,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 168,26",
+    "antes": 2480,
+    "off": 25,
+    "parcelas": "12x R$ 178,50",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-aco-eletroacustico-12-cordas-giannini-performance-deluxe-j12-dlx/p/MLB44196014"
   },

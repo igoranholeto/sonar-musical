@@ -1,13 +1,17 @@
 {
   "nome": "NIG N475 Nylon Tensão Média",
   "meli": "https://meli.la/28Jt36p",
-  "preco": 36,
-  "precoEm": "2026-12-20",
+  "preco": 33,
+  "precoEm": "2026-12-21",
   "categoria": "cordas",
   "historico": [
     {
       "data": "2026-12-18",
       "preco": 36
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 33
     }
   ],
   "imagem": "/images/produtos/nig-n475-nylon-tensao-media.webp",
@@ -15,6 +19,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-18",
+    "antes": 42,
+    "off": 21,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-violao-nylon-nig-n475-tensao-media-bolinha-28-43/p/MLB21734950"
   },

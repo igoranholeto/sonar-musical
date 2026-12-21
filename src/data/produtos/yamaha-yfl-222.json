@@ -1,8 +1,8 @@
 {
   "nome": "Flauta transversal Yamaha YFL-222",
   "meli": "https://meli.la/1jYkhAf",
-  "preco": 4626,
-  "precoEm": "2026-12-20",
+  "preco": 4799,
+  "precoEm": "2026-12-21",
   "categoria": "sopro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-19",
       "preco": 4626
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 4799
     }
   ],
   "nota": 5,
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 462,60 sem juros",
+    "parcelas": "12x R$ 461,36",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-transversal-yamaha-yfl222-color-prateado-/p/MLB28498349"
   }

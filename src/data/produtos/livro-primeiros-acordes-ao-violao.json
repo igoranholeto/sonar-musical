@@ -1,8 +1,8 @@
 {
   "nome": "Livro Primeiros Acordes ao Violão, de Othon G. da Rocha Filho",
   "meli": "https://meli.la/2Jw2EFM",
-  "preco": 76,
-  "precoEm": "2026-12-20",
+  "preco": 69,
+  "precoEm": "2026-12-21",
   "categoria": "livro",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-20",
       "preco": 76
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 69
     }
   ],
   "nota": 4.7,
@@ -107,6 +111,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 81,
+    "off": 15,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/primeiros-acordes-ao-violao-rocha-filho-othon-g-da-irmaos-vitale-capa-mole/p/MLB19408166"
   }

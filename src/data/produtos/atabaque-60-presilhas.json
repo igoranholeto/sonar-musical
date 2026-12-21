@@ -2,7 +2,7 @@
   "nome": "Atabaque Tanoaria Paulinho ATQ60 60 cm (presilhas)",
   "meli": "https://meli.la/1SPm15U",
   "preco": 664,
-  "precoEm": "2026-12-07",
+  "precoEm": "2026-12-21",
   "categoria": "percussao",
   "historico": [
     {
@@ -47,8 +47,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-07",
+    "status": "ativo",
+    "desde": "2026-12-21",
+    "parcelas": "12x R$ 64,20",
+    "freteGratis": false,
     "catalogo": "https://www.mercadolivre.com.br/atabaque-60-cm-afinacao-em-presilhas-atq60-aro-confortavel/up/MLBU1729069244"
   },
   "imagemAlt": "Atabaque Tanoaria Paulinho ATQ60 60 cm (presilhas)",

@@ -1,8 +1,8 @@
 {
   "nome": "Gibson SG Standard",
   "meli": "https://meli.la/2Jdi8bf",
-  "preco": 20655,
-  "precoEm": "2026-12-20",
+  "preco": 22951,
+  "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-19",
       "preco": 20655
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 22951
     }
   ],
   "imagem": "/images/produtos/gibson-sg-standard.webp",
@@ -35,9 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 22951,
-    "off": 10,
-    "parcelas": "10x R$ 2.065 sem juros",
+    "parcelas": "10x R$ 2.295 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-gibson-sg-standard-classic-white/up/MLBU3911725558"
   },

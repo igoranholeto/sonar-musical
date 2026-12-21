@@ -1,8 +1,8 @@
 {
   "nome": "Squier Affinity Telecaster",
   "meli": "https://meli.la/2dWJXKX",
-  "preco": 3399,
-  "precoEm": "2026-12-20",
+  "preco": 3390,
+  "precoEm": "2026-12-21",
   "categoria": "guitarra",
   "historico": [
     {
@@ -108,6 +108,10 @@
     {
       "data": "2026-12-16",
       "preco": 3399
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 3390
     }
   ],
   "imagem": "/images/produtos/squier-affinity-telecaster.webp",
@@ -115,7 +119,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 339,90 sem juros",
+    "parcelas": "10x R$ 339 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-affinity-telecaster-cuo-color-2-cores-sunburst-maple-fingerboard-material-orientacao-direita/p/MLB25909840"
   },

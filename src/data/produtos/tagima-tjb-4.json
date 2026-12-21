@@ -1,8 +1,8 @@
 {
   "nome": "Tagima TJB-4",
   "meli": "https://meli.la/2ZdvuHE",
-  "preco": 1487,
-  "precoEm": "2026-12-20",
+  "preco": 1636,
+  "precoEm": "2026-12-21",
   "categoria": "baixo",
   "historico": [
     {
@@ -100,6 +100,10 @@
     {
       "data": "2026-12-19",
       "preco": 1487
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1636
     }
   ],
   "nota": 5,
@@ -109,7 +113,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 148,70 sem juros",
+    "antes": 2241,
+    "off": 27,
+    "parcelas": "10x R$ 163,66 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-tagima-tjb4-s-4-cordas-jazz-bass-owh-cor-olympic-white-orientacao-da-mao-destro/p/MLB24874275"
   },

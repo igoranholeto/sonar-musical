@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som Voik VMX-08",
   "meli": "https://meli.la/2qMAXqz",
-  "preco": 389,
-  "precoEm": "2026-12-20",
+  "preco": 377,
+  "precoEm": "2026-12-21",
   "categoria": "estudio",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-08",
       "preco": 389
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 377
     }
   ],
   "imagemAlt": "Mesa de som Voik VMX-08",
@@ -39,8 +43,8 @@
     "status": "ativo",
     "desde": "2026-12-03",
     "antes": 816,
-    "off": 52,
-    "parcelas": "12x R$ 38,05",
+    "off": 53,
+    "parcelas": "12x R$ 36,91",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-interface-8-canais-bluetooth-usb-voik-vmx-08/up/MLBU3683286360"
   },

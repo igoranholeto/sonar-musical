@@ -1,8 +1,8 @@
 {
   "nome": "Kit violão eletroacústico Sandor Garrano Spruce",
   "meli": "https://meli.la/2gBcaK3",
-  "preco": 1579,
-  "precoEm": "2026-12-20",
+  "preco": 1951,
+  "precoEm": "2026-12-21",
   "categoria": "violao",
   "imagem": "/images/produtos/kit-violao-sandor-garrano-spruce.webp",
   "imagemAlt": "Kit violão eletroacústico Sandor Garrano Spruce",
@@ -44,8 +44,8 @@
     "status": "ativo",
     "desde": "2026-12-17",
     "antes": 3097,
-    "off": 49,
-    "parcelas": "10x R$ 157,93 sem juros",
+    "off": 37,
+    "parcelas": "10x R$ 195,11 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletroacustico-sandor-garrano-spruce-bag-cabo/up/MLBU6301198884"
   },
@@ -53,6 +53,10 @@
     {
       "data": "2026-12-17",
       "preco": 1579
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1951
     }
   ]
 }

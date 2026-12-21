@@ -1,12 +1,16 @@
 {
   "nome": "Kit Datrel AT15-300 + DA15-300 (ativa e passiva 15\", 600 W)",
   "meli": "https://meli.la/2VR7Lti",
-  "preco": 3338,
-  "precoEm": "2026-12-20",
+  "preco": 3070,
+  "precoEm": "2026-12-21",
   "historico": [
     {
       "data": "2026-12-16",
       "preco": 3338
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 3070
     }
   ],
   "categoria": "estudio",
@@ -14,7 +18,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "10x R$ 333,88 sem juros",
+    "antes": 4689,
+    "off": 34,
+    "parcelas": "10x R$ 307 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-e-passiva-datrel-15-600w-rms-com-bluetooth-e-usb/p/MLB29353175"
   },

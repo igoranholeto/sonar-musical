@@ -1,8 +1,8 @@
 {
   "nome": "Livro Novo Método para Piano 1ª parte, de A. Schmoll",
   "meli": "https://meli.la/2CajHzH",
-  "preco": 45,
-  "precoEm": "2026-12-20",
+  "preco": 40,
+  "precoEm": "2026-12-21",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-16",
       "preco": 45
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 40
     }
   ],
   "nota": 5,

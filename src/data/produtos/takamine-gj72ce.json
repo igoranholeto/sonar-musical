@@ -1,8 +1,8 @@
 {
   "nome": "Violão Takamine GJ72CE (jumbo)",
   "meli": "https://meli.la/2P7thT5",
-  "preco": 4549,
-  "precoEm": "2026-12-20",
+  "preco": 4479,
+  "precoEm": "2026-12-21",
   "categoria": "violao",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-14",
       "preco": 4549
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 4479
     }
   ],
   "nota": 4.9,
@@ -95,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 437,23",
+    "antes": 6999,
+    "off": 36,
+    "parcelas": "12x R$ 430,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-takamine-gj72ce-para-destros-natural/p/MLB14061952"
   }

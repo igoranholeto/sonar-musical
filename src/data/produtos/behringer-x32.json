@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som digital Behringer X32 (32 canais)",
   "meli": "https://meli.la/2ncVRfJ",
-  "preco": 23500,
-  "precoEm": "2026-12-20",
+  "preco": 23997,
+  "precoEm": "2026-12-21",
   "categoria": "estudio",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-20",
       "preco": 23500
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 23997
     }
   ],
   "nota": 5,
@@ -123,9 +127,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 23759,
-    "off": 1,
-    "parcelas": "10x R$ 2.350 sem juros",
+    "parcelas": "10x R$ 2.399 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-digital-x32-behringer-profissional-32-canais-16-saidas/p/MLB15963205"
   }

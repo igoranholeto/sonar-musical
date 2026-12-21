@@ -1,8 +1,8 @@
 {
   "nome": "Módulo de bateria Yamaha EAD10",
   "meli": "https://meli.la/1zg3np7",
-  "preco": 4798,
-  "precoEm": "2026-12-20",
+  "preco": 5283,
+  "precoEm": "2026-12-21",
   "categoria": "bateria",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-18",
       "preco": 4798
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 5283
     }
   ],
   "nota": 4.9,
@@ -103,7 +107,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 479,80 sem juros",
+    "parcelas": "10x R$ 528,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/modulo-de-bateria-com-interface-usb-p-gravacao-yamaha-ead10/p/MLB44803891"
   }
