@@ -1,11 +1,11 @@
 {
-  "nome": "Kit violão eletroacústico Seizi Hiro Open Pore",
-  "meli": "https://meli.la/2WhKXGa",
-  "preco": 1434,
-  "precoEm": "2026-12-20",
+  "nome": "Violão eletroacústico Seizi Hiro Open Pore (com bag)",
+  "meli": "https://meli.la/2aD5Pio",
+  "preco": 1990,
+  "precoEm": "2026-12-21",
   "categoria": "violao",
   "imagem": "/images/produtos/kit-violao-seizi-hiro.webp",
-  "imagemAlt": "Kit violão eletroacústico Seizi Hiro Open Pore",
+  "imagemAlt": "Violão eletroacústico Seizi Hiro Open Pore preto",
   "ficha": [
     [
       "Marca",
@@ -13,19 +13,19 @@
     ],
     [
       "Modelo",
-      "Originals Hiro Open Pore Black"
+      "Hiro Open Pore Black"
     ],
     [
       "Formato",
-      "Orchestra (OM)"
+      "Auditorium"
     ],
     [
-      "Tampo",
-      "Mogno laminado"
+      "Tampo, fundo e laterais",
+      "Mogno"
     ],
     [
-      "Nut e rastilho",
-      "Osso"
+      "Ponte",
+      "Ébano"
     ],
     [
       "Equalizador",
@@ -37,18 +37,26 @@
     ],
     [
       "Inclui",
-      "Bag Deluxe, cabo 5 m, correia, capotraste, palheta e encordoamento reserva"
+      "Bag"
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-20",
-    "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletroacustico-seizi-hiro-preto-open-pore-bag/up/MLBU6322120680"
+    "status": "ativo",
+    "desde": "2026-12-21",
+    "parcelas": "10x R$ 199 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violao-seizi-hiro-open-pore-black-com-bag-10360451/p/MLB39567166"
   },
   "historico": [
     {
       "data": "2026-12-17",
       "preco": 1434
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 1990
     }
-  ]
+  ],
+  "nota": 5.0,
+  "avaliacoes": 2
 }

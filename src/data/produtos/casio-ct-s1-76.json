@@ -1,8 +1,8 @@
 {
   "nome": "Casio Casiotone CT-S1-76 (76 teclas)",
-  "meli": "https://meli.la/2oLX7ed",
-  "preco": 2217,
-  "precoEm": "2026-12-20",
+  "meli": "https://meli.la/1Ywir9h",
+  "preco": 2642,
+  "precoEm": "2026-12-21",
   "categoria": "teclado",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-02",
       "preco": 2217
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 2642
     }
   ],
   "nota": 4.8,
@@ -56,9 +60,13 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-20",
-    "catalogo": "https://www.mercadolivre.com.br/teclado-musical-casio-casiotone-ct-s1-com-76-teclas-preto/p/MLB45652996"
+    "status": "ativo",
+    "desde": "2026-12-21",
+    "antes": 2781,
+    "off": 5,
+    "parcelas": "12x R$ 254",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/teclado-casio-ct-s1-76-bk-com-adaptador-midi-bluetooth/up/MLBU3215592055"
   },
   "imagem": "/images/produtos/casio-ct-s1-76.webp"
 }

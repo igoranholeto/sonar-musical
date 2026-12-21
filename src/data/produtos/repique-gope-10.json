@@ -1,8 +1,8 @@
 {
   "nome": "Repique de mão Gope LAL3010RM 10\" x 30 cm (alumínio)",
-  "meli": "https://meli.la/1wQ8GhQ",
-  "preco": 408,
-  "precoEm": "2026-12-20",
+  "meli": "https://meli.la/1RnADKz",
+  "preco": 458,
+  "precoEm": "2026-12-21",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-20",
       "preco": 408
+    },
+    {
+      "data": "2026-12-21",
+      "preco": 458
     }
   ],
   "nota": 5,
@@ -44,10 +48,12 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-02",
-    "parcelas": "8x R$ 50,97 sem juros",
+    "desde": "2026-12-21",
+    "antes": 492,
+    "off": 7,
+    "parcelas": "9x R$ 50,84 sem juros",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-gope-lal3010rm-aluminio-30cmx10-5-afinadores/up/MLBU3897719121"
+    "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-gope-10-pol-30cm-aluminio-lal3010rm/up/MLBU732013183"
   },
   "imagemAlt": "Repique de mão Gope LAL3010RM 10\" x 30 cm (alumínio)",
   "imagem": "/images/produtos/repique-gope-10.webp"
