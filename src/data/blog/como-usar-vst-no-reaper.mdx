@@ -1,0 +1,113 @@
+---
+title: "Como Usar VST no Reaper: Instalar, Achar e Abrir Plugins"
+description: "Como usar VST no Reaper: onde instalar o plugin no Windows e no Mac, como fazer o Reaper achar, abrir na faixa e o que fazer se o plugin não aparece."
+pubDate: 2026-12-28T08:00:00-03:00
+category: "Home Studio"
+image: "/images/blog/como-usar-vst-no-reaper.jpg"
+imageAlt: "Computador com software de gravação aberto em um home studio"
+tags: ["como usar vst no reaper", "vst no reaper", "instalar plugin reaper", "plugin não aparece no reaper", "reaper como usar", "vst3 reaper"]
+featured: false
+author: "Igor Silva Anholeto"
+---
+
+import AfiliadoCTA from '../../components/AfiliadoCTA.astro';
+import FAQ from '../../components/FAQ.astro';
+import QuickAnswer from '../../components/QuickAnswer.astro';
+
+O Reaper é a DAW mais usada em home studio no Brasil: leve, barata e com teste de 60 dias. Mas quem instala o primeiro plugin costuma travar em duas perguntas: onde o arquivo vai e por que ele não aparece. Este é o passo a passo completo.
+
+<QuickAnswer pergunta="Como usar VST no Reaper?">
+Instale o plugin na pasta padrão de VST3 do sistema, abra o Reaper em **Options > Preferences > Plug-ins > VST**, confira se a pasta está na lista e clique em **Re-scan**. Depois, na faixa, clique no botão **FX** e procure o plugin pelo nome.
+</QuickAnswer>
+
+## 1. Instale o plugin na pasta certa
+
+A maioria dos plugins hoje vem com instalador, que já coloca os arquivos no lugar. As pastas padrão são:
+
+| Sistema | Formato | Pasta |
+|---|---|---|
+| Windows | VST3 | `C:\Program Files\Common Files\VST3` |
+| Windows | VST2 (.dll) | a pasta que você escolher na instalação |
+| macOS | VST3 | `/Library/Audio/Plug-Ins/VST3` |
+| macOS | AU | `/Library/Audio/Plug-Ins/Components` |
+
+Prefira sempre **VST3** quando o plugin oferecer. Se ele vier só em zip, copie o arquivo `.vst3` para a pasta da tabela.
+
+## 2. Mande o Reaper procurar
+
+1. Abra **Options > Preferences** (atalho Ctrl+P no Windows, Cmd+, no Mac).
+2. No menu da esquerda, vá em **Plug-ins > VST**.
+3. Em "VST plug-in paths", confira se a pasta onde o plugin está aparece na lista. Se não, clique em **Edit path list** e adicione.
+4. Clique em **Re-scan** (ou "Clear cache/re-scan" se o plugin ainda não aparecer).
+
+No Mac, os plugins AU são encontrados automaticamente.
+
+## 3. Abra o plugin na faixa
+
+1. Crie uma faixa (Ctrl+T).
+2. Clique no botão **FX** da faixa.
+3. Na janela que abre, digite o nome do plugin no campo de busca e dê dois cliques.
+
+A ordem importa: na guitarra, por exemplo, use o compressor e os pedais antes do amp, e o delay e o reverb depois. Arraste os plugins na lista para mudar a ordem.
+
+## 4. Grave com o plugin ligado
+
+1. Em **Options > Preferences > Audio > Device**, escolha o driver **ASIO** da sua interface (no Windows). Sem isso, o atraso fica grande.
+2. Na faixa, escolha a entrada onde a guitarra está ligada (Input 1 ou 2, mono).
+3. Clique no botão vermelho de gravação da faixa e ligue o **monitoramento** (o ícone de alto-falante ao lado).
+4. Toque: o som já sai com o plugin. Grave com Ctrl+R.
+
+Um bom tamanho de buffer para tocar com plugin é 128 ou 256 amostras. O passo a passo completo do setup está em [como gravar guitarra no computador](/blog/como-gravar-guitarra-no-computador/).
+
+## Plugin não aparece no Reaper: o que fazer
+
+- **Formato errado:** um plugin de 32 bits não abre no Reaper de 64 bits sem ponte. Baixe a versão 64 bits.
+- **Pasta fora da lista:** confira o caminho em Preferences > Plug-ins > VST e faça o Re-scan.
+- **Plugin travou no scan:** o Reaper marca plugins que falharam. Em Preferences > Plug-ins > VST, use "Clear cache/re-scan".
+- **Instalou só o AAX:** AAX é para Pro Tools. Instale também o VST3.
+- **Mac bloqueou:** em plugins não assinados, o macOS pode bloquear. Veja em Ajustes do Sistema > Privacidade e Segurança.
+
+## Plugins grátis para começar
+
+Para testar o passo a passo, use plugins grátis e sem cadastro, como os da Odd Duck: amp, fuzz, oitavador, chorus e delay, todos em VST3. A lista está em [plugins de guitarra grátis](/blog/plugins-de-guitarra-gratis/), e os amps grátis estão comparados em [simulador de amplificador de guitarra](/blog/simulador-de-amplificador-de-guitarra/). Também temos listas de [reverb](/blog/plugin-de-reverb-gratis/), [delay](/blog/plugin-de-delay-gratis/) e [compressor](/blog/plugin-compressor-gratis/) grátis.
+
+Se você quiser um amp completo, o [Humble Duck](/blog/humble-duck-amplifier/) custa US$ 9 e roda 7 dias grátis.
+
+> **Cupom de 25%:** o código **SONARMUSICAL** dá 25% de desconto nos plugins pagos da <a href="https://oddduckaudio.com/?utm_medium=affiliate&utm_campaign=aff-sonarmusical" rel="sponsored noopener" target="_blank">Odd Duck Audio</a>. Ganho comissão se você comprar com o meu código.
+
+## A interface faz diferença
+
+Sem uma interface com driver ASIO, o plugin responde com atraso e tocar fica difícil:
+
+<AfiliadoCTA
+  id="behringer-umc22"
+  descricao="Interface de entrada com driver ASIO e entrada de instrumento: o mínimo para tocar guitarra com plugin no Reaper sem atraso."
+  badge="Mais em conta"
+  destaques={["Driver ASIO no Windows", "Entrada Hi-Z para guitarra", "Alimentação pelo USB"]}
+/>
+
+<AfiliadoCTA
+  id="focusrite-scarlett-solo-4-geracao"
+  descricao="Latência baixa e driver estável: a interface mais indicada para gravar com plugins no Reaper."
+  badge="Mais recomendada"
+  destaques={["USB-C, 24 bit / 192 kHz", "Entrada de instrumento de alta qualidade", "Grava voz com phantom power"]}
+/>
+
+<FAQ items={[
+  {
+    question: "Onde fica a pasta de VST do Reaper?",
+    answer: "O Reaper usa as pastas padrão do sistema: no Windows, C:\\Program Files\\Common Files\\VST3; no Mac, /Library/Audio/Plug-Ins/VST3. Você confere e adiciona pastas em Options > Preferences > Plug-ins > VST."
+  },
+  {
+    question: "Por que o plugin não aparece no Reaper?",
+    answer: "Geralmente porque está numa pasta fora da lista, é de 32 bits ou travou no scan. Confira o caminho em Preferences > Plug-ins > VST e clique em Clear cache/re-scan."
+  },
+  {
+    question: "O Reaper é grátis?",
+    answer: "O Reaper tem 60 dias de avaliação completa, sem limitar recursos. Depois disso pede a compra da licença, que é barata para uso pessoal."
+  },
+  {
+    question: "Reaper abre plugin AAX?",
+    answer: "Não. AAX é o formato do Pro Tools. No Reaper, use VST3, VST2, CLAP ou, no Mac, AU."
+  },
+]} />
