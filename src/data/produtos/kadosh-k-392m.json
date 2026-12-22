@@ -1,8 +1,8 @@
 {
   "nome": "Kadosh K-392M (2 microfones de mão sem fio)",
   "meli": "https://meli.la/1uiHSem",
-  "preco": 392,
-  "precoEm": "2026-12-21",
+  "preco": 452,
+  "precoEm": "2026-12-22",
   "categoria": "microfone",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-21",
       "preco": 392
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 452
     }
   ],
   "nota": 4.7,
@@ -91,7 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "7x R$ 56 sem juros",
+    "antes": 599,
+    "off": 24,
+    "parcelas": "12x R$ 43,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-kadosh-s-fio-k392m-duplo-bastao-igreja-palco/p/MLB33316754"
   }

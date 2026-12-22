@@ -1,8 +1,8 @@
 {
   "nome": "Elixir 80/20 Bronze Custom Light .011",
   "meli": "https://meli.la/2VGdkmg",
-  "preco": 159,
-  "precoEm": "2026-12-21",
+  "preco": 147,
+  "precoEm": "2026-12-22",
   "categoria": "cordas",
   "historico": [
     {
@@ -136,6 +136,10 @@
     {
       "data": "2026-12-21",
       "preco": 159
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 147
     }
   ],
   "imagem": "/images/produtos/elixir-80-20-bronze-custom-light-011.webp",
@@ -143,6 +147,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "parcelas": "4x R$ 36,75 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cordas-violao-011-aco-custom-light-bronze-nanoweb-elixir/p/MLB22230892"
   },

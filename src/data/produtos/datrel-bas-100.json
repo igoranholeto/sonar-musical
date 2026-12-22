@@ -1,8 +1,8 @@
 {
   "nome": "Datrel BAS-100",
   "meli": "https://meli.la/19txxVm",
-  "preco": 1329,
-  "precoEm": "2026-12-21",
+  "preco": 1386,
+  "precoEm": "2026-12-22",
   "categoria": "amplificador",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-20",
       "preco": 1329
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 1386
     }
   ],
   "imagem": "/images/produtos/datrel-bas-100.webp",
@@ -83,9 +87,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "antes": 1399,
+    "antes": 1459,
     "off": 5,
     "pix": true,
+    "cartao": 1459,
+    "parcelas": "10x R$ 145,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-baixo-datrel-10-100-wrms-bas100-cor-preto-voltagem/p/MLB24059031"
   },
