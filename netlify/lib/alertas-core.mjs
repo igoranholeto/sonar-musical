@@ -22,6 +22,12 @@ export const DIAS_VALIDADE = 180;
 export const DIAS_GUARDAR_DISPARADO = 30;
 export const MAX_POR_EMAIL = 30;
 export const MAX_POR_IP_DIA = 15;
+// Teto de alertas novos por dia no site inteiro. O normal é 1 ou 2 por semana; em 12/2026
+// um robô cadastrou e-mails de terceiros (subscription bombing) de IPs variados, e este
+// teto é o que limita o estrago se ele passar pelos outros filtros.
+export const MAX_NOVOS_DIA = 12;
+// Tempo mínimo entre a página abrir e o envio (o form manda em `js`, em ms).
+export const MIN_MS_NA_PAGINA = 2500;
 export const MAX_ENVIOS_POR_RODADA = 60;
 const MIN_REENVIO_MS = 10 * 60 * 1000;
 const DIA = 24 * 60 * 60 * 1000;
@@ -94,7 +100,9 @@ const dataBr = (iso) => (iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : '');
 // --------------------------------------------------------------------------- links
 const utm = (c) => `utm_source=alerta&utm_medium=email&utm_campaign=${c}`;
 export const links = (token, id) => ({
-  confirmar: `${SITE}/api/alerta/confirmar?t=${token}`,
+  // Confirma só no botão da página (POST): antivírus de e-mail corporativo abre os links
+  // sozinho e confirmava alertas que ninguém pediu.
+  confirmar: `${SITE}/alerta/gerenciar/?a=confirmar&t=${token}`,
   cancelar: `${SITE}/alerta/gerenciar/?a=cancelar&t=${token}`,
   reativar: `${SITE}/alerta/gerenciar/?a=reativar&t=${token}`,
   umClique: `${SITE}/api/alerta/cancelar?t=${token}`,
@@ -253,6 +261,30 @@ export async function contarIp(store, ip, agora = new Date()) {
   return true;
 }
 
+/** Conta um alerta novo no dia (site inteiro); false se passou do teto. Fica em ip/ para a
+ * limpeza diária dos contadores apagar os dias anteriores. */
+export async function contarDia(store, agora = new Date()) {
+  const dia = agora.toISOString().slice(0, 10);
+  const k = `ip/dia-${dia}`;
+  const atual = (await store.get(k, { type: 'json' })) ?? { dia, n: 0 };
+  if (atual.n >= MAX_NOVOS_DIA) return false;
+  await store.setJSON(k, { dia, n: atual.n + 1 });
+  return true;
+}
+
+/**
+ * Sinais de robô no pedido, antes de qualquer e-mail sair. Devolve o motivo ou null.
+ * Quem cai aqui recebe "deu certo" e nada acontece, para o robô não aprender o filtro.
+ */
+export function motivoRobo(dados, pais) {
+  if (dados['bot-field']) return 'honeypot';
+  const ms = Number(dados.js);
+  if (!Number.isFinite(ms) || ms < MIN_MS_NA_PAGINA) return 'sem-js-ou-rapido';
+  // Site só para o Brasil; sem geolocalização (dev local) passa.
+  if (pais && pais !== 'BR') return `pais-${pais}`;
+  return null;
+}
+
 /**
  * Cria o alerta pendente e manda o e-mail de confirmação.
  * Devolve { ok, erro?, reaproveitado? }.
@@ -266,6 +298,10 @@ export async function criarAlerta({ store, produtos, dados, ip, chave, agora = n
   const existentes = await alertasDoEmail(store, email);
   const recente = existentes.find((a) => a.id === id && a.status === 'pendente' && agora - new Date(a.criadoEm) < MIN_REENVIO_MS);
   if (recente) return { ok: true, reaproveitado: true };
+  if (!(await contarDia(store, agora))) {
+    console.error('alerta: teto diário de alertas novos atingido');
+    return { ok: false, codigo: 'limite-dia', erro: 'Recebemos muitos pedidos hoje. Tente de novo amanhã.' };
+  }
   if (existentes.filter((a) => a.status === 'pendente' || a.status === 'ativo').length >= MAX_POR_EMAIL) {
     return { ok: false, codigo: 'limite-email', erro: `Este e-mail já tem ${MAX_POR_EMAIL} alertas. Cancele algum pelo link dos e-mails antes de criar outro.` };
   }

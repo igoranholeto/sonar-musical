@@ -1,8 +1,8 @@
 ---
 // "Me avise quando baixar": alerta de preço por e-mail na ficha /produto/<id>/.
-// Envia para /api/alerta (netlify/functions/alerta-preco.mts); sem JavaScript o form
-// funciona como POST comum e cai em /alerta/confirme/. Com anúncio fora do ar, o alerta
-// vira "me avise quando voltar".
+// Envia para /api/alerta (netlify/functions/alerta-preco.mts). O envio leva `js` (ms desde
+// que a página abriu): sem ele, ou rápido demais, a API trata como robô e descarta calada.
+// Com anúncio fora do ar, o alerta vira "me avise quando voltar".
 import { reais } from '../utils/ofertas';
 import { emBlackFriday } from '../utils/temporada';
 
@@ -100,6 +100,7 @@ const uid = `alerta-${id}`;
       e.preventDefault();
       const dados = new FormData(form);
       if (dados.get('tipo') !== 'alvo') dados.delete('alvo');
+      dados.set('js', String(Math.round(performance.now())));
       const email = String(dados.get('email') ?? '').trim();
       if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email)) return erro('Confira o e-mail: parece incompleto.');
       if (dados.get('tipo') === 'alvo') {

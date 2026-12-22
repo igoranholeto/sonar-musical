@@ -1,6 +1,7 @@
 // API do alerta de preço (regras em netlify/lib/alertas-core.mjs):
 //   POST /api/alerta              cria o alerta pendente e manda o e-mail de confirmação
-//   GET  /api/alerta/confirmar?t= clique do e-mail: ativa e leva para /alerta/ativado/
+//   POST /api/alerta/confirmar    botão "Confirmar alerta" de /alerta/gerenciar/?a=confirmar
+//   GET  /api/alerta/confirmar?t= links de e-mails antigos: manda para a página do botão
 //   POST /api/alerta/cancelar     cancela (página /alerta/gerenciar/ e List-Unsubscribe de um clique)
 //   POST /api/alerta/reativar     "continuar acompanhando" depois do aviso
 // Cancelar e reativar são POST de propósito: robôs que abrem links de e-mail (antivírus,
@@ -43,17 +44,23 @@ export default async (req: Request, context: Context) => {
   try {
     if (!acao && req.method === 'POST') {
       const dados = await lerCorpo(req);
-      // Campo invisível preenchido = robô: finge que deu certo e não faz nada.
-      if (dados['bot-field']) return querJson(req) ? json({ ok: true }) : ir(origem, '/alerta/confirme/');
+      // Robô (campo invisível, sem JavaScript, rápido demais ou fora do Brasil): finge que
+      // deu certo e não faz nada.
+      const robo = core.motivoRobo(dados, context.geo?.country?.code);
+      if (robo) {
+        console.log(`alerta: pedido descartado (${robo})`);
+        return querJson(req) ? json({ ok: true }) : ir(origem, '/alerta/confirme/');
+      }
       const produtos = await produtosDe(origem);
       const r = await core.criarAlerta({ store, produtos, dados, ip: context.ip, chave });
       if (querJson(req)) return json(r, r.ok ? 200 : 400);
       return ir(origem, r.ok ? '/alerta/confirme/' : `/alerta/erro/?c=${encodeURIComponent(r.codigo ?? '')}`);
     }
 
-    if (acao === 'confirmar' && req.method === 'GET') {
-      const r = await core.confirmarAlerta({ store, token: url.searchParams.get('t'), chave });
-      return ir(origem, r.ok ? `/alerta/ativado/?p=${encodeURIComponent(r.id)}` : '/alerta/link-invalido/');
+    if (acao === 'confirmar' && req.method === 'POST') {
+      const dados = await lerCorpo(req);
+      const r = await core.confirmarAlerta({ store, token: dados.t, chave });
+      return json(r, r.ok ? 200 : 400);
     }
 
     if (acao === 'cancelar' && req.method === 'POST') {
@@ -69,8 +76,8 @@ export default async (req: Request, context: Context) => {
       return json(r, r.ok ? 200 : 400);
     }
 
-    // GET em cancelar/reativar (link colado no navegador): manda para a página com o botão.
-    if ((acao === 'cancelar' || acao === 'reativar') && req.method === 'GET') {
+    // GET em confirmar/cancelar/reativar (link de e-mail ou colado no navegador): manda para a página com o botão.
+    if ((acao === 'confirmar' || acao === 'cancelar' || acao === 'reativar') && req.method === 'GET') {
       const t = url.searchParams.get('t') ?? '';
       return ir(origem, `/alerta/gerenciar/?a=${acao}&t=${encodeURIComponent(t)}`);
     }
