@@ -2720,6 +2720,20 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/17960643",
   },
   {
+    descricao: "HDBB recording studio in the living room (post: plugins-de-guitarra-gratis)",
+    autor: "pedronchi",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/14678443",
+  },
+  {
+    descricao: "Xlr-connectors (post: tipos-de-cabos-de-audio)",
+    autor: "Mxp (via Wikimedia Commons)",
+    licenca: "CC BY-SA 3.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/175843",
+  },
+  {
     descricao: "Guitar effects pedals arranged on a pedalboard in a music studio (post: boss-gt-1-app-vibe-station)",
     autor: "Shixart1985",
     licenca: "CC BY 2.0",
