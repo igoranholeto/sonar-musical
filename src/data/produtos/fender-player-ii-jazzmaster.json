@@ -1,0 +1,41 @@
+{
+  "nome": "Guitarra Fender Player II Jazzmaster (preta)",
+  "meli": "https://meli.la/2Gqv3Eu",
+  "preco": 8754,
+  "precoEm": "2026-12-22",
+  "categoria": "guitarra",
+  "historico": [
+    {
+      "data": "2026-12-22",
+      "preco": 8754
+    }
+  ],
+  "ficha": [
+    [
+      "Marca",
+      "Fender"
+    ],
+    [
+      "Modelo",
+      "Player II Jazzmaster"
+    ],
+    [
+      "Diapasão",
+      "Pau-rosa"
+    ],
+    [
+      "Captadores",
+      "2 single coil Player Series"
+    ],
+    [
+      "Ponte",
+      "Tremolo flutuante"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-22"
+  },
+  "imagemAlt": "Guitarra Fender Player II Jazzmaster preta",
+  "imagem": "/images/produtos/fender-player-ii-jazzmaster.webp"
+}

@@ -434,6 +434,16 @@ const MAP = {
   'como-ler-partitura': { kicker: 'APRENDER', l1: 'COMO LER', l2: 'PARTITURA', q: 'sheet music', prefer: /sheet|music|score/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|djvu|manuscript|tif/i },
   'como-produzir-musica-em-casa': { kicker: 'APRENDER', l1: 'PRODUZIR MÚSICA', l2: 'EM CASA', q: 'home recording', prefer: /recording|studio/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|wright|house|building/i },
   'curso-de-violao-online': { kicker: 'APRENDER', l1: 'CURSO DE VIOLÃO', l2: 'ONLINE', q: 'acoustic guitar', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|navy|crowd|electric guitar/i },
+  'guitarra-phoenix-e-boa': { kicker: 'GUITARRA', l1: 'GUITARRA', l2: 'PHOENIX', q: 'Category:Electric guitars', prefer: /guitar/i, avoid: /fender|gibson|ibanez|logo|stamp|painting|museum|diagram|svg|png|bass/i },
+  'boya-by-mm1-e-bom': { kicker: 'MICROFONE', l1: 'BOYA', l2: 'BY-MM1', q: 'Category:Shotgun microphones', prefer: /microphone|mic/i, avoid: /logo|stamp|painting|museum|diagram|svg|png/i },
+  'ukulele-makanu-e-bom': { kicker: 'UKULELE', l1: 'UKULELE', l2: 'MAKANU', q: 'Category:Ukulele players', prefer: /ukulele/i, avoid: /boy|portrait|logo|stamp|painting|museum|diagram|svg|png/i },
+  'clarinete-vogga-e-bom': { kicker: 'SOPRO', l1: 'CLARINETE', l2: 'VOGGA', q: 'Category:Clarinetists', prefer: /clarinet/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass clarinet/i },
+  'guitarra-jazzmaster': { kicker: 'GUITARRA', l1: 'GUITARRA', l2: 'JAZZMASTER', q: 'Category:Fender Jazzmaster', prefer: /jazzmaster/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
+  'tagima-sixmart-e-boa': { kicker: 'GUITARRA', l1: 'TAGIMA', l2: 'SIXMART', q: 'Category:Electric guitars', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
+  'violao-eletrico': { kicker: 'VIOLÃO', l1: 'VIOLÃO', l2: 'ELÉTRICO', q: 'Category:Acoustic guitars', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
+  'tipos-de-violao': { kicker: 'VIOLÃO', l1: 'TIPOS DE', l2: 'VIOLÃO', q: 'Category:Classical guitars', prefer: /guitars/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|electric|bass/i },
+  'tamanho-da-guitarra': { kicker: 'GUITARRA', l1: 'TAMANHO DA', l2: 'GUITARRA', q: 'Category:Guitar shops', prefer: /guitars/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
+  'madeiras-de-guitarra': { kicker: 'GUITARRA', l1: 'MADEIRAS DE', l2: 'GUITARRA', q: 'Category:Luthiers', prefer: /guitar|body|luthier/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|violin|bass/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).
@@ -514,7 +524,11 @@ const NONFREE = /(fair use|non[\s-]?free|copyright|all rights)/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function searchCommons(q) {
-  const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=${encodeURIComponent('filetype:bitmap ' + q)}&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|extmetadata|mime|size&iiurlwidth=1280`;
+  // 'Category:X' lista os arquivos da categoria (não depende da busca do Commons, que às vezes cai).
+  const gen = q.startsWith('Category:')
+    ? `generator=categorymembers&gcmtitle=${encodeURIComponent(q)}&gcmtype=file&gcmlimit=60`
+    : `generator=search&gsrsearch=${encodeURIComponent('filetype:bitmap ' + q)}&gsrnamespace=6&gsrlimit=25`;
+  const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&${gen}&prop=imageinfo&iiprop=url|extmetadata|mime|size&iiurlwidth=1280`;
   let res;
   for (let attempt = 0; attempt < 5; attempt++) {
     res = await fetch(url, { headers: { 'User-Agent': 'SonarMusical-cover-bot/1.0 (contato via site sonarmusical.com.br)' } });

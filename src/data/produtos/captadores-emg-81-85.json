@@ -1,8 +1,8 @@
 {
-  "nome": "Captadores EMG 81 + 85 (ativos, par)",
-  "meli": "https://meli.la/2eoi3pJ",
-  "preco": 1869,
-  "precoEm": "2026-12-20",
+  "nome": "Captadores EMG 81 + 85 Zakk Wylde (ativos, par)",
+  "meli": "https://meli.la/2tifNFu",
+  "preco": 1721,
+  "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -27,16 +27,22 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-21",
-    "catalogo": "https://www.mercadolivre.com.br/par-de-captadores-emg-ativos-81-85-black-made-in-usa/up/MLBU2375850430"
+    "status": "ativo",
+    "desde": "2026-12-22",
+    "parcelas": "12x R$ 165,42",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/set-de-captadores-emg-ativo-zakk-wylde-black/up/MLBU776871558"
   },
   "historico": [
     {
       "data": "2026-11-26",
       "preco": 1869
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 1721
     }
   ],
   "imagem": "/images/produtos/captadores-emg-81-85.webp",
-  "imagemAlt": "Captadores EMG 81 + 85 (ativos, par)"
+  "imagemAlt": "Captadores EMG 81 + 85 Zakk Wylde (ativos, par)"
 }

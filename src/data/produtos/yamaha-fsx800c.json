@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha FSX830C",
-  "meli": "https://meli.la/2UFtv3K",
-  "preco": 4797,
-  "precoEm": "2026-12-20",
+  "meli": "https://meli.la/2vCtUpo",
+  "preco": 5007,
+  "precoEm": "2026-12-22",
   "categoria": "violao",
   "historico": [
     {
@@ -36,14 +36,22 @@
     {
       "data": "2026-12-16",
       "preco": 4797
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 5007
     }
   ],
   "imagemAlt": "Violão eletroacústico Yamaha FSX830C sunburst com cutaway",
   "imagem": "/images/produtos/yamaha-fsx800c.webp",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-21",
-    "catalogo": "https://www.mercadolivre.com.br/yamaha-violao-fsx830c-bs-destro-sunburst/up/MLBU5355298412"
+    "status": "ativo",
+    "desde": "2026-12-22",
+    "antes": 5162,
+    "off": 2,
+    "parcelas": "10x R$ 500,76 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violao-yamaha-fsx830c-bs-concert-eletroacustico-aco/p/MLB28804380"
   },
   "ficha": [
     [
