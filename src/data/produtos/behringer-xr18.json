@@ -1,7 +1,7 @@
 {
   "nome": "Mixer Digital Behringer XR18 X Air",
   "meli": "https://meli.la/2Q8VAzF",
-  "preco": 4355,
+  "preco": 4390,
   "precoEm": "2026-12-22",
   "categoria": "estudio",
   "historico": [
@@ -135,14 +135,16 @@
     },
     {
       "data": "2026-12-22",
-      "preco": 4355
+      "preco": 4390
     }
   ],
   "imagemAlt": "Mixer Digital Behringer XR18 X Air",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "10x R$ 435,50 sem juros",
+    "antes": 7990,
+    "off": 45,
+    "parcelas": "10x R$ 439 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mixer-behringer-xr18-x-air/p/MLB15915004"
   },

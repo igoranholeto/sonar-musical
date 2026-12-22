@@ -1,7 +1,7 @@
 {
   "nome": "Datrel BAS300 (cubo de baixo 300 W)",
   "meli": "https://meli.la/1TypEhj",
-  "preco": 1725,
+  "preco": 1656,
   "precoEm": "2026-12-22",
   "categoria": "amplificador",
   "historico": [
@@ -76,15 +76,19 @@
     {
       "data": "2026-12-17",
       "preco": 1725
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 1656
     }
   ],
   "imagemAlt": "Datrel BAS300 (cubo de baixo 300 W)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "antes": 2500,
-    "off": 31,
-    "parcelas": "10x R$ 172,50 sem juros",
+    "antes": 2300,
+    "off": 28,
+    "parcelas": "12x R$ 159,17",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-de-baixo-datrel-300w-falante-15-aluminio-profissional-preto/p/MLB20963398"
   },

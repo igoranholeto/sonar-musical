@@ -1,7 +1,7 @@
 {
   "nome": "Meteoro Space Júnior 35BS",
   "meli": "https://meli.la/2U8sB3G",
-  "preco": 636,
+  "preco": 699,
   "precoEm": "2026-12-22",
   "categoria": "amplificador",
   "historico": [
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-21",
       "preco": 636
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 699
     }
   ],
   "imagem": "/images/produtos/meteoro-space-junior-35bs.webp",
@@ -99,10 +103,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 699,
-    "off": 9,
-    "pix": true,
-    "cartao": 699,
     "parcelas": "10x R$ 69,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-contra-baixo-meteoro-space-junior-35bs-35w-cor-preto/p/MLB19861462"

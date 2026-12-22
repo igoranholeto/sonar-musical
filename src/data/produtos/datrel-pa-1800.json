@@ -1,7 +1,7 @@
 {
   "nome": "Datrel PA-1.800 (amplificador de potência 300 W)",
   "meli": "https://meli.la/331RMoc",
-  "preco": 998,
+  "preco": 763,
   "precoEm": "2026-12-22",
   "historico": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "data": "2026-12-22",
-      "preco": 998
+      "preco": 763
     }
   ],
   "categoria": "amplificador",
@@ -22,7 +22,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "10x R$ 99,83 sem juros",
+    "antes": 950,
+    "off": 19,
+    "parcelas": "12x R$ 73,82",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-de-potencia-datrel-pa1800-300w-rms/p/MLB22939598"
   },
