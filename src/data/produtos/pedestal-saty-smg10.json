@@ -1,19 +1,25 @@
 {
   "nome": "Pedestal reto Saty SMG-10 (tripé)",
   "meli": "https://meli.la/1rSHDKp",
-  "preco": 79,
+  "preco": 70,
   "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-12-10",
       "preco": 79
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 70
     }
   ],
   "imagemAlt": "Pedestal reto Saty SMG-10 (tripé)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
+    "antes": 79,
+    "off": 11,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedestal-microfone-saty-smg-10-preto/p/MLB26855145"
   },

@@ -10,7 +10,7 @@
       "preco": 895
     }
   ],
-  "nota": 5.0,
+  "nota": 5,
   "avaliacoes": 8,
   "ficha": [
     [
@@ -52,7 +52,10 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "parcelas": "12x R$ 86,55",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-strato-phx-st-1pr-ch-premium-creme-orientacao-da-mao-destro/p/MLB21022180"
   },
   "imagemAlt": "Guitarra PHX ST-1 Premium creme com escudo preto",
   "imagem": "/images/produtos/guitarra-phx-st-1-premium.webp"

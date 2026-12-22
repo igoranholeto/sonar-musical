@@ -48,7 +48,12 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "antes": 1799,
+    "off": 16,
+    "parcelas": "10x R$ 149,90 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-stato-phx-st-2-vintage-sunset-cor-sunburst-material-do-diapasao-madeira-tecnica-orientacao-da-mao-destro/p/MLB37923801"
   },
   "imagemAlt": "Guitarra PHX ST-2 Vintage sunburst",
   "imagem": "/images/produtos/guitarra-phx-st-2-vintage.webp"

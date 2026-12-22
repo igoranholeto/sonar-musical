@@ -1,7 +1,7 @@
 {
   "nome": "Mosky Golden Horse",
   "meli": "https://meli.la/2kUQ5xy",
-  "preco": 181,
+  "preco": 180,
   "precoEm": "2026-12-22",
   "categoria": "pedal",
   "historico": [
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-21",
       "preco": 181
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 180
     }
   ],
   "imagem": "/images/produtos/mosky-golden-horse.webp",
@@ -43,9 +47,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "antes": 207,
-    "off": 12,
-    "parcelas": "6x R$ 30,14 sem juros",
+    "antes": 200,
+    "off": 9,
+    "parcelas": "12x R$ 17,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-overdrive-mosky-golden-horse-klon-centaur-clone-guitarra/p/MLB23239814"
   },

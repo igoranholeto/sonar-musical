@@ -64,7 +64,12 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "antes": 2999,
+    "off": 61,
+    "parcelas": "12x R$ 111,54",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-tagima-sixmart-com-efeitos-cor-metallic-deep-silver-orientacao-da-mao-destro/p/MLB52063129"
   },
   "imagemAlt": "Guitarra Tagima Sixmart Strato prata",
   "imagem": "/images/produtos/tagima-sixmart-strato-prata.webp"

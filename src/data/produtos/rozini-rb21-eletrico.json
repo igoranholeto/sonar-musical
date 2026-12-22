@@ -1,7 +1,7 @@
 {
   "nome": "Bandolim Rozini Estudante RB21 Eletrificado",
   "meli": "https://meli.la/1b9TzfL",
-  "preco": 1657,
+  "preco": 1639,
   "precoEm": "2026-12-22",
   "categoria": "bandolim",
   "historico": [
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-18",
       "preco": 1657
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 1639
     }
   ],
   "nota": 5,
@@ -69,7 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 159,36",
+    "parcelas": "10x R$ 163,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bandolim-rozini-estudante-eletrificado-verniz-fosco-imbuia/p/MLB27359631"
   },

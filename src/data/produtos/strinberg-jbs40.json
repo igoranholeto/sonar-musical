@@ -1,7 +1,7 @@
 {
   "nome": "Strinberg JBS40 Jazz Bass",
   "meli": "https://meli.la/2PmSk7v",
-  "preco": 947,
+  "preco": 985,
   "precoEm": "2026-12-22",
   "categoria": "baixo",
   "historico": [
@@ -128,6 +128,10 @@
     {
       "data": "2026-12-20",
       "preco": 947
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 985
     }
   ],
   "nota": 4.8,
@@ -137,9 +141,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1189,
-    "off": 20,
-    "parcelas": "12x R$ 91,92",
+    "parcelas": "10x R$ 98,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-jazz-bass-strinberg-jbs40bk-4-cordas-passivo/p/MLB22939675"
   },

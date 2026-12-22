@@ -52,7 +52,12 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "antes": 1699,
+    "off": 37,
+    "parcelas": "10x R$ 106,60 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-phx-vega-tl-1-alv-bk-telecaster-de-amieiro-preta-verniz-brilhante-com-diapasao-de-pau-rosa/p/MLB18987612"
   },
   "imagemAlt": "Guitarra PHX Vega TL-1 Telecaster preta",
   "imagem": "/images/produtos/guitarra-phx-vega-tl-1.webp"

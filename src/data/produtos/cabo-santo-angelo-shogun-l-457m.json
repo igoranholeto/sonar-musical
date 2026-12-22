@@ -1,19 +1,46 @@
 {
   "nome": "Cabo Santo Angelo Shogun P10 x P10 L (4,57 m)",
   "meli": "https://meli.la/1we8zN7",
-  "preco": 227,
+  "preco": 228,
   "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "historico": [
-    { "data": "2026-12-22", "preco": 227 }
+    {
+      "data": "2026-12-22",
+      "preco": 228
+    }
   ],
   "imagem": "/images/produtos/cabo-santo-angelo-shogun-l-457m.webp",
   "imagemAlt": "Cabo de instrumento Santo Angelo Shogun com plugue em L",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-22",
+    "antes": 268,
+    "off": 15,
+    "parcelas": "12x R$ 22,55",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB82668816"
+    "catalogo": "https://www.mercadolivre.com.br/cabo-shogun-santo-angelo-p10-ts-x-p10-ts-90-457m-15ft-para-instrumento-musical-guitarra-baixo-violao-cobre-ofhc-18-awg-g75-conectores-p10-banhados-a-ouro-18k-com-plug-em-l-90-palheta-groover/p/MLB82668816"
   },
-  "ficha": [["Marca","Santo Angelo"],["Linha","Shogun (Premium)"],["Conectores","P10 reto x P10 em L, banhados a ouro 18K"],["Condutor","Cobre OFHC 18 AWG"],["Comprimento","4,57 m"]]
+  "ficha": [
+    [
+      "Marca",
+      "Santo Angelo"
+    ],
+    [
+      "Linha",
+      "Shogun (Premium)"
+    ],
+    [
+      "Conectores",
+      "P10 reto x P10 em L, banhados a ouro 18K"
+    ],
+    [
+      "Condutor",
+      "Cobre OFHC 18 AWG"
+    ],
+    [
+      "Comprimento",
+      "4,57 m"
+    ]
+  ]
 }

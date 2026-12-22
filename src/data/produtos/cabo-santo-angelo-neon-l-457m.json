@@ -5,17 +5,42 @@
   "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "historico": [
-    { "data": "2026-12-22", "preco": 177 }
+    {
+      "data": "2026-12-22",
+      "preco": 177
+    }
   ],
   "imagem": "/images/produtos/cabo-santo-angelo-neon-l-457m.webp",
   "imagemAlt": "Cabo de instrumento Santo Angelo Neon verde com plugue em L",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-22",
+    "parcelas": "5x R$ 35,40 sem juros",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB26074288"
+    "catalogo": "https://www.mercadolivre.com.br/cabo-p10-para-p10l-santo-angelo-neon-l-verde-de-457m/p/MLB26074288"
   },
-  "ficha": [["Marca","Santo Angelo"],["Linha","Neon (Premium)"],["Conectores","P10 x P10 em L"],["Condutor","0,50 mm (20 AWG)"],["Comprimento","4,57 m"]],
+  "ficha": [
+    [
+      "Marca",
+      "Santo Angelo"
+    ],
+    [
+      "Linha",
+      "Neon (Premium)"
+    ],
+    [
+      "Conectores",
+      "P10 x P10 em L"
+    ],
+    [
+      "Condutor",
+      "0,50 mm (20 AWG)"
+    ],
+    [
+      "Comprimento",
+      "4,57 m"
+    ]
+  ],
   "nota": 4.7,
   "avaliacoes": 36
 }

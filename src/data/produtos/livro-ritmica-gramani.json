@@ -1,7 +1,7 @@
 {
   "nome": "Livro Rítmica, de José Eduardo Gramani",
   "meli": "https://meli.la/1byuXMJ",
-  "preco": 100,
+  "preco": 102,
   "precoEm": "2026-12-22",
   "categoria": "livro",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-18",
       "preco": 100
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 102
     }
   ],
   "nota": 4.9,
@@ -59,7 +63,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "3x R$ 33,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ritmica-gramani-jose-eduardo-perspectiva-capa-mole/p/MLB25701605"
   }

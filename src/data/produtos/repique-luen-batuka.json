@@ -1,7 +1,7 @@
 {
   "nome": "Repique de mão Luen 24001 (alumínio, 10 x 30 cm)",
   "meli": "https://meli.la/2yt4uZ7",
-  "preco": 303.99,
+  "preco": 310,
   "precoEm": "2026-12-22",
   "categoria": "percussao",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-09",
       "preco": 303.99
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 310
     }
   ],
   "ficha": [
@@ -47,7 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-09",
-    "parcelas": "12x R$ 29,74",
+    "parcelas": "12x R$ 30,32",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-luen-30x10-alum-4-afin-fer-cromado-24001/up/MLBU3800220129"
   },

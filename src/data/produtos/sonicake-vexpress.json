@@ -1,13 +1,17 @@
 {
   "nome": "Pedal Sonicake Vexpress (volume e expressão)",
   "meli": "https://meli.la/1x5kmxs",
-  "preco": 342,
+  "preco": 355,
   "precoEm": "2026-12-22",
   "categoria": "pedal",
   "historico": [
     {
       "data": "2026-11-27",
       "preco": 342
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 355
     }
   ],
   "nota": 4.8,
@@ -41,9 +45,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 380,
+    "antes": 395,
     "off": 10,
-    "parcelas": "12x R$ 33,45",
+    "parcelas": "7x R$ 50,75 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-expressao-e-volume-sonicake-vexpress-para-baixo-e-guitarra/p/MLB21792231"
   },

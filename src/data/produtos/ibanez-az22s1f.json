@@ -1,7 +1,7 @@
 {
   "nome": "Ibanez AZ22S1F",
   "meli": "https://meli.la/18muMvm",
-  "preco": 5600,
+  "preco": 5490,
   "precoEm": "2026-12-22",
   "categoria": "guitarra",
   "historico": [
@@ -64,13 +64,17 @@
     {
       "data": "2026-12-19",
       "preco": 5600
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 5490
     }
   ],
   "imagemAlt": "Ibanez AZ22S1F",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 560 sem juros",
+    "parcelas": "10x R$ 549 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-ibanez-az-az22s1f-txb-transparent-turquoise-burst/p/MLB54892353"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Microfone de lapela sem fio Zcco J6 duplo",
   "meli": "https://meli.la/17E6Z1T",
-  "preco": 98,
+  "preco": 114,
   "precoEm": "2026-12-22",
   "categoria": "microfone",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-15",
       "preco": 98
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 114
     }
   ],
   "nota": 4.8,
@@ -54,6 +58,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
+    "antes": 159,
+    "off": 28,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-zcco-j6-duplo-lapela-anti-ruido-2interface-preto/p/MLB64102825"
   },

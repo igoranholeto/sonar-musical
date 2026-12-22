@@ -10,7 +10,7 @@
       "preco": 1051
     }
   ],
-  "nota": 5.0,
+  "nota": 5,
   "avaliacoes": 9,
   "ficha": [
     [
@@ -44,7 +44,10 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "parcelas": "10x R$ 105,10 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-tw-62-mdsv-jazzmaster-para-destros/p/MLB60529178"
   },
   "imagemAlt": "Guitarra Tagima TW-62 Jazzmaster cinza",
   "imagem": "/images/produtos/tagima-tw-62.webp"

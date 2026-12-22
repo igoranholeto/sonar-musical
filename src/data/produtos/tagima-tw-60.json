@@ -10,7 +10,7 @@
       "preco": 920
     }
   ],
-  "nota": 5.0,
+  "nota": 5,
   "avaliacoes": 111,
   "ficha": [
     [
@@ -48,7 +48,12 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "antes": 1840,
+    "off": 50,
+    "parcelas": "10x R$ 92 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-jazz-master-2s-mdsvs-tw-60/p/MLB35961961"
   },
   "imagemAlt": "Guitarra Tagima TW-60 Jazzmaster prata",
   "imagem": "/images/produtos/tagima-tw-60.webp"

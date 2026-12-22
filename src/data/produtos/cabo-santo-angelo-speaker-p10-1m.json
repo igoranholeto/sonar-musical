@@ -5,7 +5,10 @@
   "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "historico": [
-    { "data": "2026-12-22", "preco": 112 }
+    {
+      "data": "2026-12-22",
+      "preco": 112
+    }
   ],
   "imagem": "/images/produtos/cabo-santo-angelo-speaker-p10-1m.webp",
   "imagemAlt": "Cabo de caixa Santo Angelo Speaker P10 para cabeçote",
@@ -13,9 +16,34 @@
     "status": "ativo",
     "desde": "2026-12-22",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB22343648"
+    "catalogo": "https://www.mercadolivre.com.br/cabo-santo-angelo-speaker-p10-x-p10-1m-cobre-ofhc-14awg/p/MLB22343648"
   },
-  "ficha": [["Marca","Santo Angelo"],["Linha","Speaker"],["Uso","Cabeçote ou amplificador para caixa"],["Condutor","Cobre OFHC 14 AWG"],["Conectores","P10 x P10"],["Comprimento","1 m"]],
+  "ficha": [
+    [
+      "Marca",
+      "Santo Angelo"
+    ],
+    [
+      "Linha",
+      "Speaker"
+    ],
+    [
+      "Uso",
+      "Cabeçote ou amplificador para caixa"
+    ],
+    [
+      "Condutor",
+      "Cobre OFHC 14 AWG"
+    ],
+    [
+      "Conectores",
+      "P10 x P10"
+    ],
+    [
+      "Comprimento",
+      "1 m"
+    ]
+  ],
   "nota": 4.9,
   "avaliacoes": 306
 }

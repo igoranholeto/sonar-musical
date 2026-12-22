@@ -1,7 +1,7 @@
 {
   "nome": "Pedaleira Zoom G11",
   "meli": "https://meli.la/2GwSE9b",
-  "preco": 5115,
+  "preco": 4893,
   "precoEm": "2026-12-22",
   "categoria": "pedaleira",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-20",
       "preco": 5115
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 4893
     }
   ],
   "nota": 4.8,
@@ -115,9 +119,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 6090,
-    "off": 16,
-    "parcelas": "10x R$ 511,56 sem juros",
+    "antes": 5690,
+    "off": 14,
+    "parcelas": "12x R$ 470,34",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-zoom-g11-preto/p/MLB17939822"
   }

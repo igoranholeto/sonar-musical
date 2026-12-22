@@ -70,7 +70,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 21,64",
+    "antes": 331,
+    "off": 33,
+    "parcelas": "12x R$ 21,68",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-shelby-soprano-su21m-natural-fosco-by-eagle-cor-marrom/p/MLB27975348"
   },

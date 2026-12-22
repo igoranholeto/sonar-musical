@@ -1,7 +1,7 @@
 {
   "nome": "Kit cavaquinho Giannini CS14 (preto)",
   "meli": "https://meli.la/2B4taL1",
-  "preco": 410,
+  "preco": 432,
   "precoEm": "2026-12-22",
   "categoria": "cavaquinho",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-17",
       "preco": 410
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 432
     }
   ],
   "nota": 4.9,
@@ -81,9 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 432,
-    "off": 5,
-    "parcelas": "12x R$ 39,69",
+    "parcelas": "12x R$ 41,77",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-cavaquinho-giannini-cs-14-black-cavaco-acustico-acabamento-brilhante-preto-palheta-e-capa-groover/p/MLB63646343"
   },

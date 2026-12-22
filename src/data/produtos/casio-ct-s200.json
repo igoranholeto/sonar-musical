@@ -114,9 +114,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "antes": 1099,
-    "off": 32,
+    "antes": 829,
+    "off": 10,
     "pix": true,
+    "cartao": 829,
+    "parcelas": "10x R$ 82,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-casio-casiotone-ct-s200-61-teclas-vermelho/p/MLB16107364"
   },

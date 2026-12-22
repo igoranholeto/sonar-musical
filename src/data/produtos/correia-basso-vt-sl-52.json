@@ -1,7 +1,7 @@
 {
   "nome": "Correia de couro Basso VT SL 52",
   "meli": "https://meli.la/1vEb51S",
-  "preco": 113.62,
+  "preco": 124,
   "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 113.62
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 124
     }
   ],
   "nota": 4.9,
@@ -45,10 +49,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-13",
-    "antes": 124,
-    "off": 8,
-    "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/basso-vt-sl-52-correia-floral-preto/up/MLBU5457839118"
+    "freteGratis": false,
+    "catalogo": "https://produto.mercadolivre.com.br/MLB-5360068427-basso-vt-sl-52-correia-floral-preto-preto-_JM"
   },
   "imagem": "/images/produtos/correia-basso-vt-sl-52.webp",
   "imagemAlt": "Correia de couro Basso VT SL 52"

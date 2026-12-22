@@ -1,7 +1,7 @@
 {
   "nome": "Ibanez SR255E (5 cordas)",
   "meli": "https://meli.la/2rTktKS",
-  "preco": 2992,
+  "preco": 3999,
   "precoEm": "2026-12-22",
   "categoria": "baixo",
   "historico": [
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-14",
       "preco": 2992
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 3999
     }
   ],
   "imagemAlt": "Ibanez SR255E (5 cordas)",
@@ -51,9 +55,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 4099,
-    "off": 27,
-    "parcelas": "12x R$ 287,63",
+    "parcelas": "10x R$ 399,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-ibanez-sr255e-tkf-5-cordas-ativo-destro-5/p/MLB79684768"
   },

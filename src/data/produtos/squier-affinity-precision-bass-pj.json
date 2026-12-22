@@ -1,7 +1,7 @@
 {
   "nome": "Squier Affinity Precision Bass PJ",
   "meli": "https://meli.la/16ALw1L",
-  "preco": 3701,
+  "preco": 3885,
   "precoEm": "2026-12-22",
   "categoria": "baixo",
   "historico": [
@@ -124,6 +124,10 @@
     {
       "data": "2026-12-21",
       "preco": 3701
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 3885
     }
   ],
   "imagem": "/images/produtos/squier-affinity-precision-bass-pj.webp",
@@ -131,7 +135,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 370,19 sem juros",
+    "parcelas": "10x R$ 388,55 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-4-cordas-squier-affinity-precision-bass-ow-destro-olympic-white-gloss-4/p/MLB32127619"
   },

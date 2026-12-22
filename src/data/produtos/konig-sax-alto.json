@@ -1,7 +1,7 @@
 {
   "nome": "Sax Alto Konig (Mi bemol)",
   "meli": "https://meli.la/1WT2K2z",
-  "preco": 1336,
+  "preco": 1269,
   "precoEm": "2026-12-22",
   "categoria": "sopro",
   "historico": [
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-21",
       "preco": 1336
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 1269
     }
   ],
   "imagemAlt": "Sax Alto Konig (Mi bemol)",
@@ -63,8 +67,8 @@
     "status": "ativo",
     "desde": "2026-11-13",
     "antes": 2484,
-    "off": 46,
-    "parcelas": "12x R$ 129,75",
+    "off": 48,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sax-alto-konig-eb-dourado-completo-com-estojo-boquilha/up/MLBU3019553509"
   },

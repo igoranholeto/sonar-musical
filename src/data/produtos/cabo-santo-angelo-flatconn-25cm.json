@@ -1,11 +1,14 @@
 {
   "nome": "Cabo de pedal Santo Angelo Flatconn (25 cm)",
   "meli": "https://meli.la/2FZK8Zx",
-  "preco": 32,
+  "preco": 33,
   "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "historico": [
-    { "data": "2026-12-22", "preco": 32 }
+    {
+      "data": "2026-12-22",
+      "preco": 33
+    }
   ],
   "imagem": "/images/produtos/cabo-santo-angelo-flatconn-25cm.webp",
   "imagemAlt": "Cabo de pedal Santo Angelo Flatconn",
@@ -13,9 +16,30 @@
     "status": "ativo",
     "desde": "2026-12-22",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB22509048"
+    "catalogo": "https://www.mercadolivre.com.br/cabo-p10-flatconn-santo-angelo-de-25cm-para-pedal/p/MLB22509048"
   },
-  "ficha": [["Marca","Santo Angelo"],["Linha","Flatconn"],["Uso","Ligação entre pedais"],["Conectores","P10 x P10 compactos"],["Comprimento","25 cm"]],
+  "ficha": [
+    [
+      "Marca",
+      "Santo Angelo"
+    ],
+    [
+      "Linha",
+      "Flatconn"
+    ],
+    [
+      "Uso",
+      "Ligação entre pedais"
+    ],
+    [
+      "Conectores",
+      "P10 x P10 compactos"
+    ],
+    [
+      "Comprimento",
+      "25 cm"
+    ]
+  ],
   "nota": 4.9,
   "avaliacoes": 71
 }

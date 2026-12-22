@@ -1,7 +1,7 @@
 {
   "nome": "Casio CT-X3000",
   "meli": "https://meli.la/29L59Lk",
-  "preco": 2029,
+  "preco": 2076,
   "precoEm": "2026-12-22",
   "categoria": "teclado",
   "historico": [
@@ -92,15 +92,19 @@
     {
       "data": "2026-12-21",
       "preco": 2029
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 2076
     }
   ],
   "imagemAlt": "Casio CT-X3000",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "antes": 2429,
-    "off": 16,
-    "parcelas": "12x R$ 195,02",
+    "antes": 2595,
+    "off": 20,
+    "parcelas": "10x R$ 207,60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-casio-alta-gama-ct-x3000-61-teclas-preto/p/MLB16117899"
   },

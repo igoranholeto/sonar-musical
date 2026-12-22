@@ -1,16 +1,16 @@
 {
   "nome": "Guitarra Tagima Sixmart Wind (assinatura Whindersson Nunes)",
   "meli": "https://meli.la/1HAn2us",
-  "preco": 1100,
+  "preco": 1099,
   "precoEm": "2026-12-22",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-22",
-      "preco": 1100
+      "preco": 1099
     }
   ],
-  "nota": 5.0,
+  "nota": 5,
   "avaliacoes": 27,
   "ficha": [
     [
@@ -56,6 +56,11 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "antes": 1686,
+    "off": 34,
+    "parcelas": "10x R$ 110 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-sixmart-wind-signature-whindersson-nunes-azul/p/MLB54221708"
   }
 }

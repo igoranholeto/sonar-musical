@@ -1,7 +1,7 @@
 {
   "nome": "M-Audio M-Track Solo",
   "meli": "https://meli.la/2xWkB9V",
-  "preco": 504,
+  "preco": 473,
   "precoEm": "2026-12-22",
   "categoria": "interface",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-21",
       "preco": 504
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 473
     }
   ],
   "nota": 4.8,
@@ -69,9 +73,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 900,
-    "off": 44,
-    "parcelas": "12x R$ 48,74",
+    "antes": 529,
+    "off": 10,
+    "parcelas": "12x R$ 45,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-som-audio-mtracksolo-m-audio-profissional-2-canais-cor-preto/p/MLB20619418"
   },

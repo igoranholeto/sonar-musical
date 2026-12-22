@@ -1,7 +1,7 @@
 {
   "nome": "Fuhrmann Bass Compressor",
   "meli": "https://meli.la/2PkLAz1",
-  "preco": 323,
+  "preco": 330,
   "precoEm": "2026-12-22",
   "categoria": "pedal",
   "historico": [
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-14",
       "preco": 323
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 330
     }
   ],
   "imagem": "/images/produtos/fuhrmann-bass-compressor.webp",
@@ -76,8 +80,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 442,
-    "off": 26,
-    "parcelas": "6x R$ 53,83 sem juros",
+    "off": 25,
+    "parcelas": "6x R$ 57,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeitos-bass-compressor-fuhrmann/p/MLB17511222"
   },

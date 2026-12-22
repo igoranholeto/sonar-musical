@@ -1,7 +1,7 @@
 {
   "nome": "Boss Katana Mini",
   "meli": "https://meli.la/31wZdZ4",
-  "preco": 1448,
+  "preco": 1470,
   "precoEm": "2026-12-22",
   "categoria": "amplificador",
   "historico": [
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-18",
       "preco": 1448
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 1470
     }
   ],
   "imagem": "/images/produtos/boss-katana-mini.webp",
@@ -99,9 +103,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1841,
-    "off": 21,
-    "parcelas": "12x R$ 140,66",
+    "parcelas": "12x R$ 142,70",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-para-guitarra-katana-mini-boss-cor-preto/p/MLB26038511"
   },

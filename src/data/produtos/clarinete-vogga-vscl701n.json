@@ -44,7 +44,12 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22"
+    "desde": "2026-12-22",
+    "antes": 1383,
+    "off": 41,
+    "parcelas": "12x R$ 77,89",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/clarinete-si-bemol-vogga-vscl701n-boehm-17-chaves-resina-abs/p/MLB53218215"
   },
   "imagemAlt": "Clarinete Vogga VSCL701N preto com estojo",
   "imagem": "/images/produtos/clarinete-vogga-vscl701n.webp"
