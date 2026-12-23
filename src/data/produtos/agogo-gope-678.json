@@ -1,7 +1,7 @@
 {
   "nome": "Agogô duplo Gope 678 (ferro, com baqueta)",
   "meli": "https://meli.la/2y9sXdT",
-  "preco": 180,
+  "preco": 173,
   "precoEm": "2026-12-23",
   "categoria": "percussao",
   "historico": [
@@ -27,7 +27,7 @@
     },
     {
       "data": "2026-12-23",
-      "preco": 180
+      "preco": 173
     }
   ],
   "nota": 4.9,
@@ -63,7 +63,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "12x R$ 17,75",
+    "antes": 196,
+    "off": 11,
+    "parcelas": "12x R$ 17,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/agogo-duplo-gope-profissional-preto-678-com-baqueta/p/MLB27919002"
   }

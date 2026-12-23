@@ -1,7 +1,7 @@
 {
   "nome": "Tagima T-640 HSS",
   "meli": "https://meli.la/11EEjy9",
-  "preco": 1637,
+  "preco": 1799,
   "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "historico": [
@@ -96,15 +96,17 @@
     {
       "data": "2026-12-22",
       "preco": 1637
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1799
     }
   ],
   "imagemAlt": "Tagima T-640 HSS",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-22",
-    "antes": 2599,
-    "off": 37,
-    "parcelas": "12x R$ 157,38",
+    "parcelas": "12x R$ 172,91",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-stratocaster-tagima-t-640-hss-roasted-maple-olympic-white/p/MLB42812251"
   },

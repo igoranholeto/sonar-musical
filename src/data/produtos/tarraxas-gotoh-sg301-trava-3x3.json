@@ -1,8 +1,8 @@
 {
   "nome": "Tarraxas Gotoh SG301 com trava (3+3)",
   "meli": "https://meli.la/2qgr15t",
-  "preco": 674,
-  "precoEm": "2026-12-22",
+  "preco": 699,
+  "precoEm": "2026-12-23",
   "categoria": "acessorio",
   "ficha": [
     [
@@ -27,8 +27,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-23",
+    "parcelas": "12x R$ 67,59",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/tarraxas-gotoh-sg301-04-mgt-com-trava-magnum-lock-3x3-cromadas-para-guitarra/p/MLB75234203"
   },
   "historico": [
@@ -43,6 +45,10 @@
     {
       "data": "2026-12-11",
       "preco": 674
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 699
     }
   ],
   "imagem": "/images/produtos/tarraxas-gotoh-sg301-trava-3x3.webp",

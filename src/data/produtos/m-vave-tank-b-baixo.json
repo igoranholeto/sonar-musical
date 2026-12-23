@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Tank-B (baixo)",
   "meli": "https://meli.la/2pon4vV",
-  "preco": 399,
-  "precoEm": "2026-12-20",
+  "preco": 630,
+  "precoEm": "2026-12-23",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -28,12 +28,18 @@
     {
       "data": "2026-12-20",
       "preco": 399
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 630
     }
   ],
   "imagemAlt": "M-Vave Tank-B (baixo)",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-21",
+    "status": "ativo",
+    "desde": "2026-12-23",
+    "parcelas": "10x R$ 62,99 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-multi-efeitos-cuvave-tank-b-para-baixo-c-36-efeitos-e-bluetooth/p/MLB40550778"
   },
   "ficha": [

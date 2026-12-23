@@ -1,7 +1,7 @@
 {
   "nome": "Cavaquinho Giannini Start CS-14 EP",
   "meli": "https://meli.la/18jKQST",
-  "preco": 379,
+  "preco": 420,
   "precoEm": "2026-12-23",
   "categoria": "cavaquinho",
   "historico": [
@@ -80,13 +80,19 @@
     {
       "data": "2026-12-22",
       "preco": 379
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 420
     }
   ],
   "imagemAlt": "Cavaquinho Giannini Start CS-14 EP",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 37,08",
+    "antes": 700,
+    "off": 40,
+    "parcelas": "12x R$ 40,61",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-eletroacustico-giannini-cs14-ep-bk-preto-verniz-brilhante/p/MLB45047377"
   },

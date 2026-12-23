@@ -2,7 +2,7 @@
   "nome": "Triângulo Zaidan's cromado 30 cm x 10 mm (com baqueta)",
   "meli": "https://meli.la/2JCGqih",
   "preco": 47.4,
-  "precoEm": "2026-12-22",
+  "precoEm": "2026-12-23",
   "categoria": "percussao",
   "historico": [
     {
@@ -33,8 +33,11 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-22",
+    "status": "ativo",
+    "desde": "2026-12-23",
+    "antes": 65,
+    "off": 27,
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/triangulo-musical-aluminio-cromado-profissional-forro-xote-30cm-10mm-espessura-com-batedor-instrumento-musical-resistente-zaidans/p/MLB48993887"
   }
 }

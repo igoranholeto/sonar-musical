@@ -1,7 +1,7 @@
 {
   "nome": "Saxofone tenor Yamaha YTS-26",
   "meli": "https://meli.la/2ufgGic",
-  "preco": 11534,
+  "preco": 11187,
   "precoEm": "2026-12-23",
   "categoria": "sopro",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-16",
       "preco": 11534
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 11187
     }
   ],
   "nota": 5,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-12-11",
     "antes": 19999,
-    "off": 42,
-    "parcelas": "10x R$ 1.153 sem juros",
+    "off": 44,
+    "parcelas": "10x R$ 1.118 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sax-tenor-yamaha-yts26id-yts-26id-laqueado-chaves-niquelado/p/MLB24576719"
   },

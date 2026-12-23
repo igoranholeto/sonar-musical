@@ -1,13 +1,17 @@
 {
   "nome": "Bateria eletrônica Aroma TDX-18S (kit com banco e fone)",
   "meli": "https://meli.la/165DTeh",
-  "preco": 3899,
+  "preco": 2729,
   "precoEm": "2026-12-23",
   "categoria": "bateria",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 3899
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 2729
     }
   ],
   "nota": 4.9,
@@ -83,7 +87,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 389,90 sem juros",
+    "antes": 3899,
+    "off": 30,
+    "parcelas": "10x R$ 272,93 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-bateria-eletronica-aroma-tdx-18s-banco-fone-baquetas/p/MLB74892178"
   }
