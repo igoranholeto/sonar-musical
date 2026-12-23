@@ -132,7 +132,7 @@ const MAP = {
   'violao-memphis-e-bom':           { kicker: 'VIOLÕES · REVIEW', l1: 'VIOLÃO', l2: 'MEMPHIS', q: 'It is Time for Music', prefer: /It is Time for Music/i },
   'baixo-strinberg-e-bom':          { kicker: 'BAIXOS · REVIEW', l1: 'BAIXO', l2: 'STRINBERG', q: 'MataoArtistBass Black 2 tone', prefer: /MataoArtistBass Black 2 tone-rear 2/i },
   'baixo-ibanez-e-bom':             { kicker: 'BAIXOS · REVIEW', l1: 'BAIXO', l2: 'IBANEZ', q: 'Ibanez SR Bass SRC6', prefer: /Ibanez SR Bass and Ibanez SRC6/i },
-  'spark-mini-e-bom':               { kicker: 'AMPLIFICADORES · REVIEW', l1: 'SPARK', l2: 'MINI', q: 'guitar amplifier', prefer: /Marathon mini guitar amplifier/i, avoid: /bass|logo|marshall|vox|orange|museum|stack|mesa|peavey|boss|katana|concert|stage|festival|fender/i },
+  'spark-mini-e-bom':               { kicker: 'AMPLIFICADORES · REVIEW', l1: 'SPARK', l2: 'MINI', q: 'Category:Marshall amplifiers', prefer: /amp|marshall/i, avoid: /bass|logo|marshall|vox|orange|museum|stack|mesa|peavey|boss|katana|concert|stage|festival|fender/i },
   // Lote 2026-11-10 (pautas top 3)
   'melhores-marcas-de-violao':      { kicker: 'VIOLÕES · 2026', l1: 'MARCAS DE', l2: 'VIOLÃO', q: 'Acoustic guitars in store 20180625', prefer: /Acoustic guitars in store 20180625/i },
   'melhor-teclado-para-iniciantes': { kicker: 'TECLADOS · 2026', l1: 'TECLADO', l2: 'INICIANTE', q: 'Casio CTK-496 keyboard', prefer: /Casio CTK-496 keyboard/i },
@@ -222,7 +222,7 @@ const MAP = {
   'presente-para-musico':           { kicker: 'PRESENTES · NATAL 2026', l1: 'PRESENTE', l2: 'PARA MÚSICO', q: 'musical instruments collection', prefer: /instrument/i, avoid: /logo|museum|stamp|child|kid|girl|boy/i },
   'amigo-secreto-musico':           { kicker: 'PRESENTES · NATAL 2026', l1: 'AMIGO SECRETO', l2: 'PARA MÚSICO', q: 'guitar capo', prefer: /capo/i, avoid: /logo|child|kid|girl|boy|cape|verde/i },
   'presente-para-tecladista':       { kicker: 'TECLADOS · PRESENTES', l1: 'PRESENTE PARA', l2: 'TECLADISTA', q: 'electronic keyboard instrument', prefer: /keyboard|synth/i, avoid: /computer|logo|typewriter|child|kid/i },
-  'presente-para-baixista':         { kicker: 'BAIXOS · PRESENTES', l1: 'PRESENTE PARA', l2: 'BAIXISTA', q: 'electric bass guitar', prefer: /bass/i, avoid: /logo|fish|double bass|contrabass|upright|drum/i },
+  'presente-para-baixista':         { kicker: 'BAIXOS · PRESENTES', l1: 'PRESENTE PARA', l2: 'BAIXISTA', q: 'Category:Fender Precision Bass', prefer: /bass/i, avoid: /logo|fish|double bass|contrabass|upright|drum/i },
   'presente-para-quem-toca-violao': { kicker: 'VIOLÕES · PRESENTES', l1: 'PRESENTE PARA', l2: 'QUEM TOCA VIOLÃO', q: 'acoustic guitar soundhole', prefer: /soundhole|sound hole|acoustic guitar/i, avoid: /rig|bass|logo|ukulele|violin|cello|electric|label|museum|signed|player|concert|couple|person|people|woman|man|playing|girl|boy|recording|singer|band/i },
   'instrumento-musical-para-crianca': { kicker: 'INFANTIL · GUIA 2026', l1: 'INSTRUMENTO', l2: 'PARA CRIANÇA', q: 'xylophone', prefer: /xylophone|glockenspiel|metallophone/i, avoid: /logo|child|kid|girl|boy|stamp/i },
   'melhor-teclado-ate-1000-reais':  { kicker: 'TECLADOS · GUIA 2026', l1: 'TECLADO', l2: 'ATÉ R$ 1.000', q: 'Casiotone keyboard', prefer: /casiotone|keyboard|CT-/i, avoid: /logo|calculator|watch|F-91|wrist|computer|child|kid/i },
@@ -447,6 +447,16 @@ const MAP = {
   'boya-by-mm1-e-bom': { kicker: 'MICROFONE', l1: 'BOYA', l2: 'BY-MM1', q: 'Category:Shotgun microphones', prefer: /microphone|mic/i, avoid: /logo|stamp|painting|museum|diagram|svg|png/i },
   'ukulele-makanu-e-bom': { kicker: 'UKULELE', l1: 'UKULELE', l2: 'MAKANU', q: 'Category:Ukulele players', prefer: /ukulele/i, avoid: /boy|portrait|logo|stamp|painting|museum|diagram|svg|png/i },
   'clarinete-vogga-e-bom': { kicker: 'SOPRO', l1: 'CLARINETE', l2: 'VOGGA', q: 'Category:Clarinetists', prefer: /clarinet/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass clarinet/i },
+  'roland-e-x10-e-bom': { kicker: 'TECLADO', l1: 'ROLAND', l2: 'E-X10', q: 'Category:Electronic keyboards', prefer: /Electronickeyboard|Donniewittkeyboard|Digital Keyboard/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'yamaha-psr-e383-e-bom': { kicker: 'TECLADO', l1: 'YAMAHA', l2: 'PSR-E383', q: 'Category:Electronic keyboards', prefer: /PSR-E303/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'casio-ct-s300-e-bom': { kicker: 'TECLADO', l1: 'CASIO', l2: 'CT-S300', q: 'Category:Casiotone', prefer: /CTK 2200|CTK-7200 .2012. - 2015/i, avoid: /calculator|watch|logo|stamp|museum|diagram|svg|png|pdf/i },
+  'yamaha-p-45-e-bom': { kicker: 'PIANO DIGITAL', l1: 'YAMAHA', l2: 'P-45', q: 'File:Pianoles.JPG', prefer: /./i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'yamaha-p-225-e-bom': { kicker: 'PIANO DIGITAL', l1: 'YAMAHA', l2: 'P-225', q: 'Category:Digital pianos', prefer: /Motevaseli pianist|Digital piano and player/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'casio-cdp-s110-e-bom': { kicker: 'PIANO DIGITAL', l1: 'CASIO', l2: 'CDP-S110', q: 'Category:Casio digital pianos', prefer: /casio|privia|piano/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'pioneer-ddj-flx4-e-boa': { kicker: 'DJ', l1: 'PIONEER', l2: 'DDJ-FLX4', q: 'File:Pioneer DDJ-SX, 2x MacBook Pro, and Arturia Minilab (2015-05-22 16.00.21 by Jan-Willem Reusin).jpg', prefer: /./i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'soundcraft-ui24r-ou-behringer-xr18': { kicker: 'MESA DIGITAL', l1: 'UI24R', l2: 'OU XR18', q: 'Category:Mixing consoles', prefer: /COMIDAY|Midas au/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'fender-rumble-25-ou-100': { kicker: 'AMPLIFICADOR', l1: 'RUMBLE 25', l2: 'OU 100', q: 'Category:Bass guitarists', prefer: /Bass guitar player on stage|Edmond Gilmore/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
+  'nux-dm-210-e-boa': { kicker: 'BATERIA', l1: 'NUX', l2: 'DM-210', q: 'Category:Electronic drum kits', prefer: /drum/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf|harpsichord|organ pipes/i },
   'guitarra-jazzmaster': { kicker: 'GUITARRA', l1: 'GUITARRA', l2: 'JAZZMASTER', q: 'Category:Fender Jazzmaster', prefer: /jazzmaster/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
   'tagima-sixmart-e-boa': { kicker: 'GUITARRA', l1: 'TAGIMA', l2: 'SIXMART', q: 'Category:Electric guitars', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
   'violao-eletrico': { kicker: 'VIOLÃO', l1: 'VIOLÃO', l2: 'ELÉTRICO', q: 'Category:Acoustic guitars', prefer: /guitar/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
@@ -534,7 +544,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function searchCommons(q) {
   // 'Category:X' lista os arquivos da categoria (não depende da busca do Commons, que às vezes cai).
-  const gen = q.startsWith('Category:')
+  // 'File:X' usa aquele arquivo direto.
+  const gen = q.startsWith('File:') ? `titles=${encodeURIComponent(q)}`
+    : q.startsWith('Category:')
     ? `generator=categorymembers&gcmtitle=${encodeURIComponent(q)}&gcmtype=file&gcmlimit=60`
     : `generator=search&gsrsearch=${encodeURIComponent('filetype:bitmap ' + q)}&gsrnamespace=6&gsrlimit=25`;
   const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&${gen}&prop=imageinfo&iiprop=url|extmetadata|mime|size&iiurlwidth=1280`;
