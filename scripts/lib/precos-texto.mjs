@@ -23,7 +23,9 @@
 // - o valor antigo só é trocado numa linha que cita o produto (modelo ou nome), ou, se o
 //   valor não for redondo (ex.: R$ 1.899), em qualquer linha do post que cita o produto;
 // - valores que também são preço (atual ou antigo) de OUTRO produto do mesmo post ficam
-//   de fora e aparecem no relatório para revisão manual;
+//   só são trocados quando o produto citado logo antes do preço, sem outro preço nem outro
+//   nome em negrito no meio, é ele; os demais aparecem no relatório para revisão manual;
+// - dentro do AfiliadoCTA o "Cerca de R$ ..." é sempre do produto daquele id;
 // - limites de faixa ("até R$ 1.000", "abaixo de", "a partir de", "menos de", "mais de",
 //   "acima de") e valores com centavos (R$ 92,99) não são tocados;
 // - tabela com preço muito diferente do catálogo (mais de 25%) e que nunca foi preço do
@@ -43,6 +45,7 @@ const BLOG = 'src/data/blog';
 
 // Nomes que o texto usa e que não saem do nome do catálogo (id -> lista de termos).
 const APELIDOS = {
+  'kit-cavaquinho-giannini-cs14': ['Kit Giannini CS-14', 'kit Giannini CS-14'],
   'boss-tu-02-afinador-clip': ['TU-02'],
   'boss-tu-3-afinador-cromatico': ['TU-3'],
   'epiphone-les-paul-standard-50s': ['Les Paul Standard', "'50s", '50s'],
@@ -160,6 +163,11 @@ const DIFERENCAS = [
 // Valor que identifica o produto sozinho (não é número redondo nem preço pequeno genérico).
 const distintivo = (v) => v >= 100 && v % 50 !== 0;
 
+// "Cerca de R$ 750" nos destaques do CTA (sem data, diferença nem faixa ao lado).
+const PRECO_NO_CTA = /([Cc]erca de )R\$ (\d{1,3}(?:\.\d{3})*)(?![\d,]|\.\d)(?!\s+(?:a mais|a menos|mais |acima|abaixo|ou |e |a R\$|cada|por |em |no ))/g;
+// Entre o nome do produto e o preço dele não pode haver outro preço nem outro nome em negrito.
+const OUTRO_NOME = /R\$|\*\*(?!\s*(?:R\$|cerca|nota|\d|[,.;:)(]|\s|$))/i;
+
 function frases(l) {
   const out = [];
   let ini = 0;
@@ -220,8 +228,44 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
       return bloco.replace(/\s*\bpreco="[^"]*"/, '');
     });
 
+    // Destaques do CTA: o preço é do produto do id, mesmo que outro produto do post já tenha
+    // custado o mesmo. Anúncio fora do ar guarda o último preço e fica como está.
+    const semVelhos = semFixo.replace(/<AfiliadoCTA\b[\s\S]*?\/>/g, (bloco) => {
+      const id = bloco.match(/\bid="([^"]+)"/)?.[1];
+      const p = cat.get(id);
+      if (!alvo.includes(id) || !(p.preco > 0) || (p.anuncio && p.anuncio.status !== 'ativo')) return bloco;
+      return bloco.replace(PRECO_NO_CTA, (m, a, v) => {
+        const de = valorDe(v);
+        if (atuaisDe(id).has(de)) return m;
+        relatorio.trocas.push(`${slug} CTA [${id}] ${fmtPreco(de)} -> ${fmtPreco(p.preco)}`);
+        anota(id, de);
+        mudou = true;
+        return a + fmtPreco(p.preco);
+      });
+    });
+
+    // Dono do preço: o último produto do post citado antes dele na linha.
+    const donoAntes = (l, pos) => {
+      let melhor = null;
+      const antes = l.slice(0, pos).toLowerCase();
+      for (const o of doPost) {
+        for (const t of citados.includes(o) ? termosDe(o) : (ind.codigos.get(o) ?? [])) {
+          const k = antes.lastIndexOf(t.toLowerCase());
+          if (k < 0) continue;
+          const fim = k + t.length;
+          if (/[\p{L}\p{N}]/u.test(antes[fim] ?? '') || /[\p{L}\p{N}]/u.test(antes[k - 1] ?? '')) continue;
+          if (!melhor || fim > melhor.fim || (fim === melhor.fim && t.length > melhor.tam)) melhor = { ids: new Set([o]), fim, tam: t.length };
+          else if (fim === melhor.fim && t.length === melhor.tam) melhor.ids.add(o);
+        }
+      }
+      if (!melhor || melhor.ids.size !== 1 || pos - melhor.fim > 200) return null;
+      // O fecho do próprio negrito ("**P-225** (cerca de") não conta como outro nome.
+      const meio = l.slice(melhor.fim, pos).replace(/^[^*]{0,40}\*\*/, '');
+      return OUTRO_NOME.test(meio) ? null : [...melhor.ids][0];
+    };
+
     // Linhas com o fim de linha original de cada uma (há arquivos com CRLF e LF misturados).
-    const partes = semFixo.split(/(\r?\n)/);
+    const partes = semVelhos.split(/(\r?\n)/);
     let linhas = partes.filter((_, i) => i % 2 === 0);
     const quebras = partes.filter((_, i) => i % 2 === 1);
 
@@ -279,17 +323,17 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
           if (!l.includes(velho)) return l;
           const citaProduto = cita(id, l);
           if (menc && !citaProduto) return l;
-          if (outro) {
-            relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} pode ser de ${id} ou de ${outro}`);
-            return l;
-          }
-          if (!citaProduto && !distintivo(v)) return l;
+          // Os destaques do CTA já saíram certos lá em cima, pelo id do próprio botão.
+          if (/^\s*destaques=\{/.test(l)) return l;
+          // O valor é o preço de hoje de outro produto que a linha também cita: já está certo.
+          if (doPost.some((o) => o !== id && atuaisDe(o).has(v) && cita(o, l))) return l;
+          if (!outro && !citaProduto && !distintivo(v)) return l;
           // Linha de tabela (uma linha = um produto) que nomeia outro produto do post e não
           // este: o valor era erro daquela linha (já houve Epiphone com o preço da Squier).
           // Fica para revisão. Em prosa não vale: o texto cita produtos por apelido curto
           // ("Debut", "Afterglow") e a regra virava falso alarme.
           const linhaTabela = /celulas:\s*\[/.test(l) || /^\s*\|/.test(l);
-          if (!citaProduto && linhaTabela && citados.some((o) => o !== id && termosDe(o).some((t) => inclui(l, t)))) {
+          if (!outro && !citaProduto && linhaTabela && citados.some((o) => o !== id && termosDe(o).some((t) => inclui(l, t)))) {
             relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} de ${id} está numa linha de outro produto (atual ${novo})`);
             return l;
           }
@@ -298,6 +342,19 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
             const antes = l.slice(0, pos);
             const depois = l.slice(pos + m.length);
             if (LIMITE.test(antes) || FAIXA_ANTES.test(antes) || FAIXA_DEPOIS.test(depois)) return m;
+            if (/\bentre\s+R\$\s*[\d.]+\s+e\s*$/i.test(antes) || (/\bentre\s*$/i.test(antes) && /^\s+e\s+R\$/.test(depois))) return m;
+            const dono = donoAntes(l, pos);
+            if (dono !== id && (outro || dono)) {
+              relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} pode ser de ${id} ou de ${dono ?? outro} (preço logo depois de ${dono ?? 'nenhum produto'})`);
+              return m;
+            }
+            // Registro com data ("Em 03/12/2026, a A custava X e a B, cerca de Y").
+            const [fa, fb] = frases(l).find(([a, b]) => pos >= a && pos < b) ?? [0, l.length];
+            const frase = semRodape(l.slice(fa, fb));
+            if (DATA.test(frase) && PASSADO.test(frase)) {
+              relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} de ${id} está com data ou no passado (atual ${novo})`);
+              return m;
+            }
             // Produto sem CTA: só o preço escrito logo depois do código dele.
             if (menc) {
               const cauda = antes.slice(-45).toLowerCase();
