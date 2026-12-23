@@ -3760,4 +3760,11 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by/2.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/10193468",
   },
+  {
+    descricao: "Cavaquinho (post: melhores-marcas-de-cavaquinho)",
+    autor: "Alno (via Wikimedia Commons)",
+    licenca: "CC BY-SA 3.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/1557582",
+  },
 ];

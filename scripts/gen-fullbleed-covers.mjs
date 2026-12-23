@@ -463,6 +463,7 @@ const MAP = {
   'tipos-de-violao': { kicker: 'VIOLÃO', l1: 'TIPOS DE', l2: 'VIOLÃO', q: 'Category:Classical guitars', prefer: /guitars/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|electric|bass/i },
   'tamanho-da-guitarra': { kicker: 'GUITARRA', l1: 'TAMANHO DA', l2: 'GUITARRA', q: 'Category:Guitar shops', prefer: /guitars/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
   'madeiras-de-guitarra': { kicker: 'GUITARRA', l1: 'MADEIRAS DE', l2: 'GUITARRA', q: 'Category:Luthiers', prefer: /guitar|body|luthier/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|violin|bass/i },
+  'melhores-marcas-de-cavaquinho': { kicker: 'CAVAQUINHO · 2026', l1: 'MARCAS DE', l2: 'CAVAQUINHO', q: 'File:Cavaquinho2.JPG', prefer: /cavaquinho/i, avoid: /logo/i },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).
