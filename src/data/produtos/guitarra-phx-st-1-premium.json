@@ -1,13 +1,13 @@
 {
   "nome": "Guitarra PHX ST-1 Premium (creme)",
   "meli": "https://meli.la/16CCxVW",
-  "preco": 850,
+  "preco": 895,
   "precoEm": "2026-12-22",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-22",
-      "preco": 850
+      "preco": 895
     }
   ],
   "nota": 5,
@@ -53,9 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-22",
-    "antes": 895,
-    "off": 5,
-    "pix": true,
+    "parcelas": "12x R$ 86,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-strato-phx-st-1pr-ch-premium-creme-orientacao-da-mao-destro/p/MLB21022180"
   },

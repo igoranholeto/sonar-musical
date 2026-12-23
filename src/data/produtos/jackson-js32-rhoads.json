@@ -1,7 +1,7 @@
 {
   "nome": "Jackson JS32 Rhoads",
   "meli": "https://meli.la/1J4N4QW",
-  "preco": 4132,
+  "preco": 4218,
   "precoEm": "2026-12-22",
   "categoria": "guitarra",
   "historico": [
@@ -71,7 +71,7 @@
     },
     {
       "data": "2026-12-22",
-      "preco": 4132
+      "preco": 4218
     }
   ],
   "imagem": "/images/produtos/jackson-js32-rhoads.webp",
@@ -79,7 +79,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "12x R$ 397,21",
+    "antes": 5197,
+    "off": 18,
+    "parcelas": "12x R$ 405,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-jackson-js-series-rhoads-js32-de-choupo-ivory-brilhante-com-diapasao-de-amaranto/p/MLB17932227"
   },

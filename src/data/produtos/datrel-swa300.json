@@ -1,7 +1,7 @@
 {
   "nome": "Datrel SWA-300 (subwoofer ativo 12\", 300 W)",
   "meli": "https://meli.la/2SmbiU2",
-  "preco": 1741,
+  "preco": 1611,
   "precoEm": "2026-12-22",
   "historico": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "data": "2026-12-22",
-      "preco": 1741
+      "preco": 1611
     }
   ],
   "categoria": "estudio",
@@ -30,7 +30,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "10x R$ 174,10 sem juros",
+    "antes": 2302,
+    "off": 30,
+    "parcelas": "12x R$ 154,91",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/subwoofer-grave-12-pol-300w-datrel-swa300-preto-uso-profissional-igreja-eventos/p/MLB23163659"
   },

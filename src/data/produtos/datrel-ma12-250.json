@@ -1,7 +1,7 @@
 {
   "nome": "Datrel MA12-250 (monitor de retorno ativo 12\", 250 W)",
   "meli": "https://meli.la/2AmqWN5",
-  "preco": 1293,
+  "preco": 1201,
   "precoEm": "2026-12-22",
   "historico": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "data": "2026-12-22",
-      "preco": 1293
+      "preco": 1201
     }
   ],
   "categoria": "estudio",
@@ -34,7 +34,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "12x R$ 125,52",
+    "antes": 1971,
+    "off": 39,
+    "parcelas": "12x R$ 116,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-monitor-retorno-ativo-250w-12-datrel-show-igreja-cor-preto/p/MLB37135100"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Kit de pratos Zildjian K (hi-hat 15, crash 17 e 19, ride)",
   "meli": "https://meli.la/1oQFfxi",
-  "preco": 7746,
+  "preco": 9499,
   "precoEm": "2026-12-22",
   "categoria": "acessorio",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 7746
+    },
+    {
+      "data": "2026-12-22",
+      "preco": 9499
     }
   ],
   "nota": 5,
@@ -51,9 +55,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 9113,
-    "off": 15,
-    "parcelas": "12x R$ 744,58",
+    "parcelas": "12x R$ 913,01",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-pratos-zildjian-light-ride-k-series-serie-k-hihat-15-crash-17-e-19-ride-22-bag/p/MLB28743982"
   }
