@@ -1,8 +1,8 @@
 {
   "nome": "Behringer U-Phoria UMC404HD",
   "meli": "https://meli.la/18AHnMW",
-  "preco": 1381,
-  "precoEm": "2026-12-22",
+  "preco": 1384,
+  "precoEm": "2026-12-23",
   "categoria": "interface",
   "historico": [
     {
@@ -132,15 +132,17 @@
     {
       "data": "2026-12-22",
       "preco": 1381
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1384
     }
   ],
   "imagemAlt": "Behringer U-Phoria UMC404HD",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 2090,
-    "off": 33,
-    "parcelas": "10x R$ 138,10 sem juros",
+    "parcelas": "10x R$ 138,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-behringer-u-phoria-umc404hd-2-geracao/p/MLB15396034"
   },

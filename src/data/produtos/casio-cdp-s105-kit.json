@@ -1,13 +1,17 @@
 {
   "nome": "Piano digital Casio CDP-S105 (kit com estante)",
   "meli": "https://meli.la/2S3auAK",
-  "preco": 2582,
-  "precoEm": "2026-12-22",
+  "preco": 3327,
+  "precoEm": "2026-12-23",
   "categoria": "piano",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2582
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 3327
     }
   ],
   "nota": 5,
@@ -79,10 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-18",
-    "antes": 3327,
-    "off": 22,
-    "parcelas": "10x R$ 258,20 sem juros",
-    "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/kit-piano-digital-casio-cdp-s105-88estante-ap-mobile-ep150/p/MLB49566886"
+    "freteGratis": false,
+    "catalogo": "https://produto.mercadolivre.com.br/MLB-5384187628-kit-piano-digital-casio-cdp-s105-88estante-ap-mobile-ep160-_JM"
   }
 }

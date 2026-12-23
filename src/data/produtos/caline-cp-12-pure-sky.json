@@ -1,8 +1,8 @@
 {
   "nome": "Caline CP-12 Pure Sky",
   "meli": "https://meli.la/2Jrpy5Q",
-  "preco": 176,
-  "precoEm": "2026-12-22",
+  "preco": 162,
+  "precoEm": "2026-12-23",
   "categoria": "pedal",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-22",
       "preco": 176
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 162
     }
   ],
   "imagem": "/images/produtos/caline-cp-12-pure-sky.webp",
@@ -35,9 +39,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
-    "antes": 220,
-    "off": 20,
-    "parcelas": "12x R$ 17,39",
+    "antes": 210,
+    "off": 22,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-overdrive-caline-cp-12-pure-sky-guitarra-baixo-digital/p/MLB24835849"
   },

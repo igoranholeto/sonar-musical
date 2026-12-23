@@ -1,8 +1,8 @@
 {
   "nome": "Meu Primeiro Pandeiro Buba",
   "meli": "https://meli.la/1ND4HH9",
-  "preco": 43,
-  "precoEm": "2026-12-22",
+  "preco": 44,
+  "precoEm": "2026-12-23",
   "categoria": "percussao",
   "historico": [
     {
@@ -28,12 +28,18 @@
     {
       "data": "2026-12-18",
       "preco": 43
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 44
     }
   ],
   "imagemAlt": "Meu Primeiro Pandeiro Buba",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
+    "antes": 150,
+    "off": 70,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/brinquedo-musical-meu-primeiro-pandeiro-buba/p/MLB34783927"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Bateria Acústica RMV Flow (bumbo 20\")",
   "meli": "https://meli.la/1GveoHf",
-  "preco": 1827,
-  "precoEm": "2026-12-22",
+  "preco": 1923,
+  "precoEm": "2026-12-23",
   "categoria": "bateria",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-16",
       "preco": 1827
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1923
     }
   ],
   "imagemAlt": "Bateria Acústica RMV Flow (bumbo 20\")",
@@ -35,8 +39,8 @@
     "status": "ativo",
     "desde": "2026-12-16",
     "antes": 2060,
-    "off": 11,
-    "pix": true,
+    "off": 6,
+    "parcelas": "12x R$ 184,93",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-rmv-flow-completa-com-bumbo-20-e-prato-cor-cinza/p/MLB67663351"
   },

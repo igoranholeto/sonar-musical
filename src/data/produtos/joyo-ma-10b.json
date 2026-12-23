@@ -1,8 +1,8 @@
 {
   "nome": "Joyo MA-10B (10 W, baixo)",
   "meli": "https://meli.la/1auMwSJ",
-  "preco": 461,
-  "precoEm": "2026-12-22",
+  "preco": 450,
+  "precoEm": "2026-12-23",
   "categoria": "amplificador",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-22",
       "preco": 461
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 450
     }
   ],
   "nota": 4.6,
@@ -103,9 +107,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "antes": 495,
-    "off": 6,
-    "parcelas": "12x R$ 44,55",
+    "antes": 610,
+    "off": 26,
+    "parcelas": "12x R$ 43,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-contrabaixo-joyo-ma-10b-10w-transistor-brancopreto-2-canais/p/MLB16102361"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra canhota Squier Affinity Telecaster LH",
   "meli": "https://meli.la/1oS5R7W",
-  "preco": 2803,
-  "precoEm": "2026-12-22",
+  "preco": 2606,
+  "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "imagem": "/images/produtos/squier-affinity-telecaster-lh.webp",
   "imagemAlt": "Guitarra canhota Squier Affinity Telecaster LH",
@@ -54,7 +54,9 @@
     "status": "ativo",
     "desde": "2026-12-20",
     "antes": 3725,
-    "off": 24,
+    "off": 30,
+    "pix": true,
+    "cartao": 2803,
     "parcelas": "10x R$ 280,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-canhota-squier-telecaster-affinity-series-maple-fingerboard-material-orientacao-mao-cor-esquerda-nude/p/MLB24241726"
@@ -63,6 +65,10 @@
     {
       "data": "2026-12-20",
       "preco": 2803
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 2606
     }
   ]
 }

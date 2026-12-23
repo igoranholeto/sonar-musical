@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Jazz 1900 (Vintage Sunburst)",
   "meli": "https://meli.la/1YTugub",
-  "preco": 4059,
-  "precoEm": "2026-12-22",
+  "preco": 4023,
+  "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-22",
       "preco": 4059
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 4023
     }
   ],
   "ficha": [
@@ -71,7 +75,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
-    "parcelas": "10x R$ 405,90 sem juros",
+    "parcelas": "10x R$ 402,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-semi-acustica-tagima-jazz-1900-vintage-sunburst-marrom-22-trastes/p/MLB28475246"
   },

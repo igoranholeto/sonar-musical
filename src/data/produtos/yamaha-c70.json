@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha C70II",
   "meli": "https://meli.la/2Sq4jE9",
-  "preco": 1052,
-  "precoEm": "2026-12-22",
+  "preco": 1105,
+  "precoEm": "2026-12-23",
   "categoria": "violao",
   "historico": [
     {
@@ -60,13 +60,19 @@
     {
       "data": "2026-12-19",
       "preco": 1052
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1105
     }
   ],
   "imagemAlt": "Yamaha C70II",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 102,12",
+    "antes": 1329,
+    "off": 16,
+    "parcelas": "12x R$ 107,27",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-yamaha-c70ii-c70-acustico-nylon-natural/p/MLB25239228"
   },

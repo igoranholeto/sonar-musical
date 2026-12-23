@@ -1,8 +1,8 @@
 {
   "nome": "Baquetas Liverpool Nirvana 7A",
   "meli": "https://meli.la/1ssDrin",
-  "preco": 20,
-  "precoEm": "2026-12-22",
+  "preco": 21,
+  "precoEm": "2026-12-23",
   "categoria": "acessorio",
   "historico": [
     {
@@ -40,14 +40,18 @@
     {
       "data": "2026-12-22",
       "preco": 20
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 21
     }
   ],
   "imagemAlt": "Baquetas Liverpool Nirvana 7A",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 26,
-    "off": 20,
+    "antes": 23,
+    "off": 11,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baquetas-liverpool-eco-bio-nirvana-7a-p-madeira/p/MLB27406667"
   },

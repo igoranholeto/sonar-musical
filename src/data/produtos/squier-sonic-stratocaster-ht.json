@@ -1,8 +1,8 @@
 {
   "nome": "Squier Sonic Stratocaster HT",
   "meli": "https://meli.la/1WB3rVe",
-  "preco": 1955,
-  "precoEm": "2026-12-22",
+  "preco": 1985,
+  "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-21",
       "preco": 1955
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1985
     }
   ],
   "nota": 4.8,
@@ -113,7 +117,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 195,50 sem juros",
+    "parcelas": "10x R$ 198,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-sonic-stratocaster-ht-arctic-white-brilhante-com-diapasao-de-bordo/p/MLB24122741"
   },

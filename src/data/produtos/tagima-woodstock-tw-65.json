@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Woodstock TW-65",
   "meli": "https://meli.la/1fGJ7WK",
-  "preco": 1389,
-  "precoEm": "2026-12-22",
+  "preco": 1383,
+  "precoEm": "2026-12-23",
   "categoria": "baixo",
   "historico": [
     {
@@ -76,13 +76,17 @@
     {
       "data": "2026-12-17",
       "preco": 1389
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1383
     }
   ],
   "imagemAlt": "Tagima Woodstock TW-65",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 134,84",
+    "parcelas": "10x R$ 138,35 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-tagima-woodstock-tw-65-branco-vintage-4-cordas-2-captadores/p/MLB22939674"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Line 6 HX Stomp",
   "meli": "https://meli.la/345DNHz",
-  "preco": 7399,
-  "precoEm": "2026-12-22",
+  "preco": 4929,
+  "precoEm": "2026-12-23",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -28,13 +28,17 @@
     {
       "data": "2026-12-15",
       "preco": 7399
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 4929
     }
   ],
   "imagemAlt": "Line 6 HX Stomp",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "12x R$ 711,17",
+    "parcelas": "10x R$ 492,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-multiefeitos-line-6-hx-stomp-preto-226-efeitos-guitarra-baixo/p/MLB25446108"
   },

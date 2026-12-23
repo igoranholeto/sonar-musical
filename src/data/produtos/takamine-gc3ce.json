@@ -1,8 +1,8 @@
 {
   "nome": "Violão clássico Takamine GC3CE (nylon)",
   "meli": "https://meli.la/1vXy733",
-  "preco": 3490,
-  "precoEm": "2026-12-22",
+  "preco": 3503,
+  "precoEm": "2026-12-23",
   "categoria": "violao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-21",
       "preco": 3490
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 3503
     }
   ],
   "nota": 4.8,
@@ -119,7 +123,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 349 sem juros",
+    "parcelas": "12x R$ 336,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-takamine-gc3ce-para-destros-natural/p/MLB16062888"
   }

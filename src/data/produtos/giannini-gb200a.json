@@ -1,8 +1,8 @@
 {
   "nome": "Giannini GB200A",
   "meli": "https://meli.la/1zHRWmn",
-  "preco": 1073,
-  "precoEm": "2026-12-22",
+  "preco": 1096,
+  "precoEm": "2026-12-23",
   "categoria": "baixo",
   "historico": [
     {
@@ -64,15 +64,17 @@
     {
       "data": "2026-12-22",
       "preco": 1073
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1096
     }
   ],
   "imagemAlt": "Giannini GB200A",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2229,
-    "off": 51,
-    "parcelas": "10x R$ 107,30 sem juros",
+    "parcelas": "10x R$ 109,69 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-eletrico-giannini-gb200a-ativo-de-4-cordas-transparent-blue/p/MLB24045634"
   },
