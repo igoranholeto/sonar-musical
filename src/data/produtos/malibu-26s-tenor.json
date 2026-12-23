@@ -1,8 +1,8 @@
 {
   "nome": "Malibu 26S Tenor",
-  "meli": "https://meli.la/2Gn38QD",
+  "meli": "https://meli.la/2LnvHST",
   "preco": 261,
-  "precoEm": "2026-12-22",
+  "precoEm": "2026-12-23",
   "categoria": "ukulele",
   "historico": [
     {
@@ -44,12 +44,16 @@
     {
       "data": "2026-12-17",
       "preco": 261
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 261
     }
   ],
   "imagemAlt": "Malibu 26S Tenor",
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22",
+    "desde": "2026-12-23",
     "antes": 281,
     "off": 7,
     "parcelas": "6x R$ 43,49 sem juros",

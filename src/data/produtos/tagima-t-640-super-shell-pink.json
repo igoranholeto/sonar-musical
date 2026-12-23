@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Tagima T-640 Super Shell Pink (HSS)",
-  "meli": "https://meli.la/1dCumDN",
-  "preco": 2535,
-  "precoEm": "2026-12-22",
+  "meli": "https://meli.la/2XrLGDo",
+  "preco": 2370,
+  "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-16",
       "preco": 2535
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 2370
     }
   ],
   "nota": 4.7,
@@ -63,8 +67,10 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-22",
+    "status": "ativo",
+    "desde": "2026-12-23",
+    "parcelas": "12x R$ 227,86",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/tagima-guitarra-t-640-super-shpk-stratocaster-2s-1h-cor-shell-pink-material-do-diapasao-madeira-de-bordo-orientacao-da-mao-destro/p/MLB43326707"
   },
   "imagemAlt": "Guitarra Tagima T-640 Super Shell Pink (HSS)",

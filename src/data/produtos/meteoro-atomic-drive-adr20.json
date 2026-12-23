@@ -1,8 +1,8 @@
 {
   "nome": "Meteoro Atomic Drive ADR20",
-  "meli": "https://meli.la/2CTtmnB",
-  "preco": 1275,
-  "precoEm": "2026-12-22",
+  "meli": "https://meli.la/19LwFuE",
+  "preco": 1445,
+  "precoEm": "2026-12-23",
   "categoria": "amplificador",
   "historico": [
     {
@@ -28,14 +28,20 @@
     {
       "data": "2026-12-22",
       "preco": 1275
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1445
     }
   ],
   "imagem": "/images/produtos/meteoro-atomic-drive-adr20.webp",
   "imagemAlt": "Meteoro Atomic Drive ADR20",
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-22",
-    "catalogo": "https://www.mercadolivre.com.br/amplificador-meteoro-atomic-drive-adr-20w-rms-reverb/p/MLB35050342"
+    "status": "ativo",
+    "desde": "2026-12-23",
+    "parcelas": "10x R$ 144,50 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-meteoro-atomic-drive-adr20/p/MLB37129551"
   },
   "ficha": [
     [

@@ -1,8 +1,8 @@
 {
   "nome": "Kit 3 berimbaus de biriba: gunga, médio e viola",
-  "meli": "https://meli.la/1bf9cgW",
-  "preco": 1453,
-  "precoEm": "2026-12-22",
+  "meli": "https://meli.la/2fVGRpL",
+  "preco": 645.51,
+  "precoEm": "2026-12-23",
   "categoria": "percussao",
   "historico": [
     {
@@ -52,35 +52,38 @@
     {
       "data": "2026-12-22",
       "preco": 1453
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 645.51
     }
   ],
-  "nota": 4,
-  "avaliacoes": 12,
+  "nota": 4.7,
   "imagemAlt": "Kit 3 berimbaus de biriba: gunga, médio e viola",
   "imagem": "/images/produtos/kit-berimbau-trio-biriba.webp",
   "ficha": [
     [
       "Marca",
-      "Artesanal"
+      "Capoeira Cultural"
     ],
     [
       "Verga",
-      "Biriba"
+      "Biriba envernizada"
     ],
     [
       "Altura",
-      "161 cm"
+      "160 cm"
     ],
     [
       "Inclui",
-      "3 berimbaus (gunga, médio e viola)"
+      "3 berimbaus (gunga, médio e viola), cada um com caxixi, baqueta e dobrão"
     ]
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-06",
-    "parcelas": "10x R$ 145,39 sem juros",
-    "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/kit-berimbau-biriba-original-cabaca-viola-media-gunga-3-un/up/MLBU1720675527"
-  }
+    "desde": "2026-12-23",
+    "parcelas": "10x R$ 64,55 sem juros",
+    "catalogo": "https://www.mercadolivre.com.br/trio-de-berimbau-profissional-envernizado-biriba-160-cm/up/MLBU731237061"
+  },
+  "avaliacoes": 6
 }

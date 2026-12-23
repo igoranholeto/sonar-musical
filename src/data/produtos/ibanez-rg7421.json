@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez RG7421",
-  "meli": "https://meli.la/1ihDDTi",
-  "preco": 4570,
-  "precoEm": "2026-12-22",
+  "meli": "https://meli.la/2YCE4UE",
+  "preco": 5699,
+  "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "historico": [
     {
@@ -28,14 +28,20 @@
     {
       "data": "2026-12-10",
       "preco": 4570
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 5699
     }
   ],
   "imagem": "/images/produtos/ibanez-rg7421.webp",
   "imagemAlt": "Ibanez RG7421",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-22",
-    "catalogo": "https://www.mercadolivre.com.br/guitarra-7-cordas-super-strato-ibanez-rg7421-wnf-walnut-flat/up/MLBU3046290020"
+    "status": "ativo",
+    "desde": "2026-12-23",
+    "parcelas": "12x R$ 547,83",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-ibanez-7-cordas-rg-rg7421ex-bkf/up/MLBU2729123779"
   },
   "ficha": [
     [
