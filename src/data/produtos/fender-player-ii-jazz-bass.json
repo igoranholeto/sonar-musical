@@ -1,8 +1,8 @@
 {
   "nome": "Fender Player II Jazz Bass",
-  "meli": "https://meli.la/2q8VYYb",
-  "preco": 8219,
-  "precoEm": "2026-12-22",
+  "meli": "https://meli.la/1FSECe8",
+  "preco": 7750,
+  "precoEm": "2026-12-24",
   "categoria": "baixo",
   "historico": [
     {
@@ -16,14 +16,22 @@
     {
       "data": "2026-12-09",
       "preco": 8219
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 7750
     }
   ],
   "imagemAlt": "Fender Player II Jazz Bass",
   "imagem": "/images/produtos/fender-player-ii-jazz-bass.webp",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-23",
-    "catalogo": "https://www.mercadolivre.com.br/baixo-fender-player-ii-jazz-bass-rosewood-aquatone-blue/up/MLBU5898284958"
+    "status": "ativo",
+    "desde": "2026-12-24",
+    "antes": 9115,
+    "off": 14,
+    "parcelas": "10x R$ 775,08 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/baixo-4-cordas-fender-player-ii-jazz-bass-coral-red/p/MLB69195846"
   },
   "ficha": [
     [

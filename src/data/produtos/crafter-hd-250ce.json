@@ -1,8 +1,8 @@
 {
   "nome": "Crafter HD-250CE",
-  "meli": "https://meli.la/1adyUUa",
-  "preco": 2829,
-  "precoEm": "2026-12-23",
+  "meli": "https://meli.la/1JjktSf",
+  "preco": 2103,
+  "precoEm": "2026-12-24",
   "categoria": "violao",
   "historico": [
     {
@@ -16,16 +16,24 @@
     {
       "data": "2026-11-15",
       "preco": 2829
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 2103
     }
   ],
-  "nota": 5,
-  "avaliacoes": 2,
+  "nota": 4.8,
+  "avaliacoes": 77,
   "imagemAlt": "Crafter HD-250CE",
   "imagem": "/images/produtos/crafter-hd-250ce.webp",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-23",
-    "catalogo": "https://www.mercadolivre.com.br/violao-crafter-hd-250ce-aco-folk-cutaway-equalizador-natural/up/MLBU3450775050"
+    "status": "ativo",
+    "desde": "2026-12-24",
+    "antes": 2629,
+    "off": 20,
+    "parcelas": "12x R$ 202,19",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/violao-crafter-hd-250ce-aco-folk-cutaway-equalizador-pl-t-nv-orientacao-da-mao-destro-cor-natural/p/MLB24101603"
   },
   "ficha": [
     [

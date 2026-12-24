@@ -30,8 +30,8 @@ integrantes:
         original:
           nome: ESP Snakebyte James Hetfield
           preco: ~R$ 11.865
-          similar: "ESP LTD EC-1000 (captadores ativos Fishman)"
-          urlAfiliado: https://meli.la/2UrQA9N
+          similar: "ESP LTD EC-1000 Piezo"
+          urlAfiliado: https://meli.la/1Auc57m
         low:
           nome: LTD Snakebyte (Signature Series)
           preco: ~R$ 1.969

@@ -1,8 +1,8 @@
 {
   "nome": "Kalimba Voik KBL220 (21 teclas)",
-  "meli": "https://meli.la/2kzYZp7",
-  "preco": 243,
-  "precoEm": "2026-12-22",
+  "meli": "https://meli.la/2wx1n2L",
+  "preco": 234,
+  "precoEm": "2026-12-24",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-13",
       "preco": 243
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 234
     }
   ],
   "nota": 4.9,
@@ -39,9 +43,11 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-23",
-    "catalogo": "https://www.mercadolivre.com.br/kalimba-instrumento-21-teclas-em-madeira-voik-kbl220/up/MLBU4096440011"
+    "status": "ativo",
+    "desde": "2026-12-24",
+    "parcelas": "12x R$ 23,13",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/kalimba-instrumento-21-teclas-em-madeira-voik-kbl220/up/MLBU2899158842"
   },
   "imagemAlt": "Kalimba Voik KBL220 (21 teclas)",
   "imagem": "/images/produtos/kalimba-voik-kbl220.webp"

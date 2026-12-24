@@ -62,13 +62,23 @@ for (const f of fs.readdirSync('src/data/bandas').filter((f) => /\.mdx?$/.test(f
   });
 }
 
-const resultado = [];
-for (const [url, l] of links) {
+// 4 links por vez (um por um levava mais de 20 min com ~1.500 links). O que não vier OK é
+// conferido de novo, um por um, para uma falha de rede não passar por anúncio encerrado.
+const PARALELOS = 4;
+const entradas = [...links];
+const resultado = new Array(entradas.length);
+async function checar(i) {
+  const [url, l] = entradas[i];
   const d = await destino(url);
   const { fim, titulo, card } = d;
   const status = statusDoDestino(d);
-  resultado.push({ status, url, produtos: [...l.produtos].join(' / '), ids: [...l.ids], ml: status === 'OK' || status === 'PAUSADO' || status === 'INTERNACIONAL' ? titulo : '', origem: d.internacional || undefined, card, fim, onde: [...l.onde] });
+  resultado[i] = { status, url, produtos: [...l.produtos].join(' / '), ids: [...l.ids], ml: status === 'OK' || status === 'PAUSADO' || status === 'INTERNACIONAL' ? titulo : '', origem: d.internacional || undefined, card, fim, onde: [...l.onde] };
 }
+let proximo = 0;
+await Promise.all(Array.from({ length: PARALELOS }, async () => {
+  while (proximo < entradas.length) await checar(proximo++);
+}));
+for (let i = 0; i < resultado.length; i++) if (resultado[i].status !== 'OK') await checar(i);
 
 const quebrados = resultado.filter((r) => r.status !== 'OK');
 const mostrar = process.argv.includes('--all') ? resultado : quebrados;

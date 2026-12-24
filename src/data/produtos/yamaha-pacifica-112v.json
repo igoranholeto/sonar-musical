@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha Pacifica 112V",
-  "meli": "https://meli.la/2Jdukv1",
-  "preco": 3828,
-  "precoEm": "2026-12-22",
+  "meli": "https://meli.la/1K5PU3j",
+  "preco": 3499,
+  "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "imagem": "/images/produtos/yamaha-pacifica-112v.webp",
   "imagemAlt": "Yamaha Pacifica 112V",
@@ -51,14 +51,20 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-23",
+    "status": "ativo",
+    "desde": "2026-12-24",
+    "parcelas": "10x R$ 349,90 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-yamaha-pacifica-112v-de-amieiro-vintage-white-brilhante-com-diapasao-de-pau-rosa/p/MLB17517052"
   },
   "historico": [
     {
       "data": "2026-12-20",
       "preco": 3828
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 3499
     }
   ]
 }
