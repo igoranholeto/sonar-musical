@@ -1,8 +1,8 @@
 {
   "nome": "Novation Launchkey Mini 25 MK4",
   "meli": "https://meli.la/2cWZkLy",
-  "preco": 1184,
-  "precoEm": "2026-12-23",
+  "preco": 1187,
+  "precoEm": "2026-12-24",
   "categoria": "controlador",
   "historico": [
     {
@@ -80,13 +80,17 @@
     {
       "data": "2026-12-23",
       "preco": 1184
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 1187
     }
   ],
   "imagemAlt": "Novation Launchkey Mini 25 MK4",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "parcelas": "12x R$ 114,97",
+    "parcelas": "12x R$ 115,23",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-controlador-midi-novation-launchkey-mini-25-mk4-com-25-teclas-e-pads-rgb/p/MLB44028359"
   },

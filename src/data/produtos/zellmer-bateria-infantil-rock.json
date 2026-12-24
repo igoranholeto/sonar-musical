@@ -1,8 +1,8 @@
 {
   "nome": "Bateria infantil Zellmer Rock (com chimbal)",
   "meli": "https://meli.la/1XiXtus",
-  "preco": 878,
-  "precoEm": "2026-12-23",
+  "preco": 999,
+  "precoEm": "2026-12-24",
   "categoria": "bateria",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-22",
       "preco": 878
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 999
     }
   ],
   "nota": 4.9,
@@ -73,9 +77,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "antes": 999,
-    "off": 12,
-    "parcelas": "10x R$ 87,77 sem juros",
+    "parcelas": "10x R$ 99,87 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-infantil-rock-zellmer-completa-c-chimbal-adesivos-azul/p/MLB78289185"
   },

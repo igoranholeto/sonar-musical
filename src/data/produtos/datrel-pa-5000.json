@@ -1,8 +1,8 @@
 {
   "nome": "Datrel PA-5.000 (amplificador de potência 600 W)",
   "meli": "https://meli.la/2SQrn3u",
-  "preco": 1057,
-  "precoEm": "2026-12-23",
+  "preco": 973,
+  "precoEm": "2026-12-24",
   "historico": [
     {
       "data": "2026-12-16",
@@ -27,6 +27,10 @@
     {
       "data": "2026-12-23",
       "preco": 1057
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 973
     }
   ],
   "categoria": "amplificador",
@@ -35,8 +39,10 @@
     "status": "ativo",
     "desde": "2026-12-16",
     "antes": 1240,
-    "off": 14,
-    "parcelas": "10x R$ 105,79 sem juros",
+    "off": 21,
+    "pix": true,
+    "cartao": 1058,
+    "parcelas": "10x R$ 105,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-potencia-profissional-600w-datrel-pa-5000-igreja-cor-preto/p/MLB37844242"
   },

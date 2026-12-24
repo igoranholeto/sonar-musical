@@ -1,8 +1,8 @@
 {
   "nome": "Violoncelo Eagle CE200 4/4 (com capa)",
   "meli": "https://meli.la/2zToZeg",
-  "preco": 4037,
-  "precoEm": "2026-12-23",
+  "preco": 3719,
+  "precoEm": "2026-12-24",
   "categoria": "violino",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-23",
       "preco": 4037
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 3719
     }
   ],
   "nota": 4.8,
@@ -59,7 +63,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 403,70 sem juros",
+    "antes": 5999,
+    "off": 37,
+    "parcelas": "10x R$ 372 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-eagle-ce200-44-cello-violoncello-com-capa/p/MLB25444623"
   }

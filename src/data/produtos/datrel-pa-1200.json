@@ -1,8 +1,8 @@
 {
   "nome": "Datrel PA-1.200 (amplificador de potência 200 W)",
   "meli": "https://meli.la/1tY79Zk",
-  "preco": 722,
-  "precoEm": "2026-12-23",
+  "preco": 674,
+  "precoEm": "2026-12-24",
   "historico": [
     {
       "data": "2026-12-16",
@@ -11,6 +11,10 @@
     {
       "data": "2026-12-23",
       "preco": 722
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 674
     }
   ],
   "categoria": "amplificador",
@@ -18,7 +22,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "12x R$ 69,82",
+    "antes": 750,
+    "off": 10,
+    "parcelas": "12x R$ 65,17",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-potencia-de-som-datrel-200w-4-ohms-2-canais-profissional-e-igreja/p/MLB22269915"
   },

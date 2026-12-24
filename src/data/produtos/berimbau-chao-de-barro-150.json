@@ -1,8 +1,8 @@
 {
   "nome": "Berimbau Chão de Barro 1,50 m completo (caxixi, baqueta e dobrão)",
   "meli": "https://meli.la/1mEANi4",
-  "preco": 323,
-  "precoEm": "2026-12-23",
+  "preco": 340,
+  "precoEm": "2026-12-24",
   "categoria": "percussao",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-22",
       "preco": 323
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 340
     }
   ],
   "imagemAlt": "Berimbau Chão de Barro 1,50 m completo",
@@ -41,9 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
-    "antes": 340,
-    "off": 5,
-    "parcelas": "12x R$ 31,60",
+    "parcelas": "12x R$ 33,26",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/berimbau-profissional-150-completo-caxixi-baqueta-metres/up/MLBU5219189644"
   }

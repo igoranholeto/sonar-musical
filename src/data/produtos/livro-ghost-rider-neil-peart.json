@@ -1,8 +1,8 @@
 {
   "nome": "Livro Ghost Rider, de Neil Peart",
   "meli": "https://meli.la/2beAaJj",
-  "preco": 128,
-  "precoEm": "2026-12-23",
+  "preco": 124,
+  "precoEm": "2026-12-24",
   "categoria": "livro",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-23",
       "preco": 128
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 124
     }
   ],
   "nota": 4.8,
@@ -99,6 +103,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 134,
+    "off": 7,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ghost-rider-peart-neil-editora-belas-letras-capa-mole/p/MLB19272145"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Livro A Orquestra: Descobrindo a Música (Usborne)",
   "meli": "https://meli.la/1AVBiTD",
-  "preco": 89,
-  "precoEm": "2026-12-23",
+  "preco": 90,
+  "precoEm": "2026-12-24",
   "categoria": "livro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-22",
       "preco": 89
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 90
     }
   ],
   "nota": 5,
@@ -88,7 +92,7 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 130,
-    "off": 31,
+    "off": 30,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/a-orquestra-descobrindo-a-musica-taplin-sam-usborne-capa-dura/p/MLB54115009"
   }

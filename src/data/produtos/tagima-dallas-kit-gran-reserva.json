@@ -1,8 +1,8 @@
 {
   "nome": "Kit Violão Tagima Dallas Gran Reserva (Mahogany)",
   "meli": "https://meli.la/2ELNBQS",
-  "preco": 1136,
-  "precoEm": "2026-12-23",
+  "preco": 1201,
+  "precoEm": "2026-12-24",
   "categoria": "violao",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-23",
       "preco": 1136
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 1201
     }
   ],
   "nota": 5,
@@ -70,8 +74,8 @@
     "status": "ativo",
     "desde": "2026-12-20",
     "antes": 1666,
-    "off": 31,
-    "parcelas": "10x R$ 113,70 sem juros",
+    "off": 27,
+    "parcelas": "10x R$ 120,15 sem juros",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-3693495443-kit-violo-tagima-dallas-eletrico-gran-reserva-acessorios-_JM"
   },

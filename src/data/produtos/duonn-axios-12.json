@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som digital Duonn Axios 12",
   "meli": "https://meli.la/321y5Bj",
-  "preco": 2814,
-  "precoEm": "2026-12-23",
+  "preco": 2962,
+  "precoEm": "2026-12-24",
   "categoria": "estudio",
   "imagem": "/images/produtos/duonn-axios-12.webp",
   "imagemAlt": "Mesa de som digital Duonn Axios 12",
@@ -43,9 +43,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 2962,
-    "off": 5,
-    "parcelas": "12x R$ 270,51",
+    "parcelas": "12x R$ 284,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-digital-duonn-axios-12-canais-gravacao-usb/up/MLBU6322071630"
   },
@@ -53,6 +51,10 @@
     {
       "data": "2026-12-17",
       "preco": 2814
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 2962
     }
   ]
 }

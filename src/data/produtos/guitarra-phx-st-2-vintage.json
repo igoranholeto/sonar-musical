@@ -1,13 +1,17 @@
 {
   "nome": "Guitarra PHX ST-2 Vintage (sunburst)",
   "meli": "https://meli.la/27eWTvi",
-  "preco": 1499,
-  "precoEm": "2026-12-23",
+  "preco": 1799,
+  "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-22",
       "preco": 1499
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 1799
     }
   ],
   "nota": 4.7,
@@ -49,9 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-22",
-    "antes": 1799,
-    "off": 16,
-    "parcelas": "10x R$ 149,90 sem juros",
+    "parcelas": "10x R$ 179,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-stato-phx-st-2-vintage-sunset-cor-sunburst-material-do-diapasao-madeira-tecnica-orientacao-da-mao-destro/p/MLB37923801"
   },

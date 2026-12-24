@@ -1,8 +1,8 @@
 {
   "nome": "Meteoro Nitrous NK30 (amplificador para teclado)",
   "meli": "https://meli.la/1mfStzs",
-  "preco": 1549,
-  "precoEm": "2026-12-23",
+  "preco": 1206,
+  "precoEm": "2026-12-24",
   "categoria": "amplificador",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-21",
       "preco": 1549
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 1206
     }
   ],
   "nota": 4.9,
@@ -70,7 +74,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "parcelas": "10x R$ 154,90 sem juros",
+    "parcelas": "10x R$ 120,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-para-teclados-meteoro-nitrous-nk-30-30w/p/MLB20253622"
   },

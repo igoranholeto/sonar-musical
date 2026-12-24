@@ -1,8 +1,8 @@
 {
   "nome": "Squier Bullet Stratocaster",
   "meli": "https://meli.la/27cqMU6",
-  "preco": 2754,
-  "precoEm": "2026-12-23",
+  "preco": 2899,
+  "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "imagem": "/images/produtos/squier-bullet-stratocaster-2.webp",
   "imagemAlt": "Squier Bullet Stratocaster",
@@ -42,14 +42,16 @@
     {
       "data": "2026-12-16",
       "preco": 2754
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 2899
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2899,
-    "off": 5,
-    "parcelas": "10x R$ 275,41 sem juros",
+    "parcelas": "10x R$ 289,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fender-squier-bullet-guitarra-strato-novo-mostruario/up/MLBU1113091891"
   },

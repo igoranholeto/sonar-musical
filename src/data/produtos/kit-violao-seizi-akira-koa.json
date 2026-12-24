@@ -1,8 +1,8 @@
 {
   "nome": "Kit violão eletroacústico Seizi Akira Koa",
   "meli": "https://meli.la/13Kf3fC",
-  "preco": 1942,
-  "precoEm": "2026-12-23",
+  "preco": 2590,
+  "precoEm": "2026-12-24",
   "categoria": "violao",
   "imagem": "/images/produtos/kit-violao-seizi-akira-koa.webp",
   "imagemAlt": "Kit violão eletroacústico Seizi Akira Koa",
@@ -43,9 +43,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 2590,
-    "off": 25,
-    "parcelas": "10x R$ 194,26 sem juros",
+    "parcelas": "10x R$ 259,01 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletroacustico-seizi-akira-half-cutaway-koa-bag/up/MLBU6322150692"
   },
@@ -53,6 +51,10 @@
     {
       "data": "2026-12-17",
       "preco": 1942
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 2590
     }
   ]
 }

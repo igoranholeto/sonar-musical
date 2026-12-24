@@ -1,8 +1,8 @@
 {
   "nome": "Bag para pratos Log Bags (4 divisórias)",
   "meli": "https://meli.la/2fpjkPS",
-  "preco": 342,
-  "precoEm": "2026-12-23",
+  "preco": 380,
+  "precoEm": "2026-12-24",
   "categoria": "acessorio",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-22",
       "preco": 342
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 380
     }
   ],
   "nota": 5,
@@ -69,9 +73,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-25",
-    "antes": 380,
-    "off": 10,
-    "parcelas": "6x R$ 56,98 sem juros",
+    "parcelas": "7x R$ 54,27 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bag-capa-pratos-bateria-4-divisorias-semi-case-profissional/up/MLBU3485296419"
   },

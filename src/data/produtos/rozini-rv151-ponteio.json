@@ -1,8 +1,8 @@
 {
   "nome": "Viola Caipira Rozini Ponteio RV151 (acústica)",
   "meli": "https://meli.la/2au4cQk",
-  "preco": 1241,
-  "precoEm": "2026-12-23",
+  "preco": 1171,
+  "precoEm": "2026-12-24",
   "categoria": "viola",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-22",
       "preco": 1241
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 1171
     }
   ],
   "nota": 5,
@@ -65,7 +69,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 124,19 sem juros",
+    "antes": 1402,
+    "off": 16,
+    "parcelas": "12x R$ 113,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/viola-caipira-ponteio-natural-rv151acn-rozini/p/MLB34372268"
   },

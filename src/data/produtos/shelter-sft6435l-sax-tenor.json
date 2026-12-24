@@ -1,8 +1,8 @@
 {
   "nome": "Saxofone tenor Shelter SFT6435L",
   "meli": "https://meli.la/13MiuXb",
-  "preco": 4599,
-  "precoEm": "2026-12-23",
+  "preco": 4899,
+  "precoEm": "2026-12-24",
   "categoria": "sopro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-18",
       "preco": 4599
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 4899
     }
   ],
   "nota": 4.7,
@@ -49,9 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 4899,
-    "off": 6,
-    "parcelas": "10x R$ 459,90 sem juros",
+    "parcelas": "10x R$ 489,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-tenor-shelter-laqueado-sft6435l-com-case-cor-dourado/p/MLB25820634"
   },

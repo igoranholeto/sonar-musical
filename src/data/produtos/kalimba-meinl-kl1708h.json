@@ -1,8 +1,8 @@
 {
   "nome": "Kalimba Meinl Sonic Energy KL1708H (17 teclas)",
   "meli": "https://meli.la/1Q3PDEY",
-  "preco": 497,
-  "precoEm": "2026-12-23",
+  "preco": 523,
+  "precoEm": "2026-12-24",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-17",
       "preco": 497
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 523
     }
   ],
   "ficha": [
@@ -43,9 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 523,
-    "off": 5,
-    "parcelas": "12x R$ 48,08",
+    "parcelas": "12x R$ 50,61",
     "freteGratis": false,
     "catalogo": "https://www.mercadolivre.com.br/kalimba-meinl-sonic-energy-17-notes-kl1708h-mahogany-matte-natural-color/p/MLB37694514"
   },

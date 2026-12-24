@@ -1,8 +1,8 @@
 {
   "nome": "Livro Método Moderno de Guitarra Berklee, de William Leavitt",
   "meli": "https://meli.la/1YYRt1c",
-  "preco": 260,
-  "precoEm": "2026-12-23",
+  "preco": 245,
+  "precoEm": "2026-12-24",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-11",
       "preco": 260
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 245
     }
   ],
   "nota": 4.7,
@@ -51,7 +55,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "6x R$ 43,33 sem juros",
+    "antes": 260,
+    "off": 5,
+    "parcelas": "6x R$ 40,82 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metodo-moderno-de-guitarra-berklee-123-portuguesaudio/p/MLB20680249"
   }

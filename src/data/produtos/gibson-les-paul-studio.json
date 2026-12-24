@@ -1,8 +1,8 @@
 {
   "nome": "Gibson Les Paul Studio",
   "meli": "https://meli.la/1PAkAN3",
-  "preco": 26599,
-  "precoEm": "2026-12-23",
+  "preco": 27999,
+  "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-16",
       "preco": 26599
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 27999
     }
   ],
   "imagem": "/images/produtos/gibson-les-paul-studio.webp",
@@ -47,9 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "antes": 27999,
-    "off": 5,
-    "parcelas": "10x R$ 2.659 sem juros",
+    "parcelas": "10x R$ 2.799 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/gibson-les-paul-studio-cherry-burst-guitarra-novo-mostruario/up/MLBU4141985425"
   },

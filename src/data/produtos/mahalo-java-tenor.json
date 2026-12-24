@@ -1,8 +1,8 @@
 {
   "nome": "Mahalo Java Tenor",
   "meli": "https://meli.la/1gHNkvN",
-  "preco": 192,
-  "precoEm": "2026-12-23",
+  "preco": 198,
+  "precoEm": "2026-12-24",
   "categoria": "ukulele",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-18",
       "preco": 192
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 198
     }
   ],
   "imagemAlt": "Mahalo Java Tenor",
@@ -35,8 +39,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 289,
-    "off": 33,
-    "parcelas": "12x R$ 18,97",
+    "off": 31,
+    "parcelas": "12x R$ 19,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-tenor-acustico-mahalo-java-4-cordas-cor-marrom/p/MLB35576465"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Kit violão eletroacústico Tagima Swell Deluxe",
   "meli": "https://meli.la/2TwceGD",
-  "preco": 1576,
-  "precoEm": "2026-12-23",
+  "preco": 2159,
+  "precoEm": "2026-12-24",
   "categoria": "violao",
   "imagem": "/images/produtos/kit-violao-tagima-swell-deluxe.webp",
   "imagemAlt": "Kit violão eletroacústico Tagima Swell Deluxe",
@@ -47,9 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 2159,
-    "off": 27,
-    "parcelas": "10x R$ 157,65 sem juros",
+    "parcelas": "10x R$ 215,96 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletroacustico-tagima-swell-deluxe-natural-bag/up/MLBU6322151668"
   },
@@ -57,6 +55,10 @@
     {
       "data": "2026-12-17",
       "preco": 1576
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 2159
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Squier Classic Vibe '50s Stratocaster",
   "meli": "https://meli.la/2VZtKm5",
-  "preco": 4797,
+  "preco": 4499,
   "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "historico": [
@@ -35,7 +35,7 @@
     },
     {
       "data": "2026-12-24",
-      "preco": 4797
+      "preco": 4499
     }
   ],
   "imagem": "/images/produtos/squier-classic-vibe-50s-stratocaster.webp",
@@ -43,7 +43,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-24",
-    "parcelas": "12x R$ 461,12",
+    "antes": 4797,
+    "off": 6,
+    "parcelas": "12x R$ 432,52",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-squier-classic-vibe-50s-stratocaster-mn-2-co-destro-sunburst-2-color/p/MLB25343096"
   },

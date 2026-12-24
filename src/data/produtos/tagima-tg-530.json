@@ -1,8 +1,8 @@
 {
   "nome": "Tagima TG-530",
   "meli": "https://meli.la/2WxhG4W",
-  "preco": 875,
-  "precoEm": "2026-12-23",
+  "preco": 889,
+  "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "historico": [
     {
@@ -128,6 +128,10 @@
     {
       "data": "2026-12-23",
       "preco": 875
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 889
     }
   ],
   "nota": 4.9,
@@ -137,9 +141,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1290,
-    "off": 32,
-    "parcelas": "10x R$ 87,50 sem juros",
+    "antes": 1218,
+    "off": 27,
+    "parcelas": "12x R$ 86,01",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-tg-530-sunburst-stratocaster-6-cordas-tremolo/p/MLB38920161"
   },

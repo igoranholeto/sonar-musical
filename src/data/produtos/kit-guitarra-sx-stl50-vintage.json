@@ -1,8 +1,8 @@
 {
   "nome": "Kit guitarra SX STL50 Vintage 1950",
   "meli": "https://meli.la/2wYDoTf",
-  "preco": 1878,
-  "precoEm": "2026-12-23",
+  "preco": 3567,
+  "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "imagem": "/images/produtos/kit-guitarra-sx-stl50-vintage.webp",
   "imagemAlt": "Kit guitarra SX STL50 Vintage 1950",
@@ -39,9 +39,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 3567,
-    "off": 47,
-    "parcelas": "10x R$ 187,80 sem juros",
+    "parcelas": "10x R$ 356,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-guitarra-sx-stl50-vintage-1950-tl-sunburst-bag-cabo/up/MLBU6166468309"
   },
@@ -49,6 +47,10 @@
     {
       "data": "2026-12-17",
       "preco": 1878
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 3567
     }
   ]
 }

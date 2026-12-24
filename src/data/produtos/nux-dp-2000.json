@@ -1,8 +1,8 @@
 {
   "nome": "Sample pad NUX DP-2000",
   "meli": "https://meli.la/1GJXY26",
-  "preco": 2489,
-  "precoEm": "2026-12-23",
+  "preco": 2761,
+  "precoEm": "2026-12-24",
   "categoria": "percussao",
   "nota": 5,
   "avaliacoes": 20,
@@ -38,8 +38,8 @@
     "status": "ativo",
     "desde": "2026-12-20",
     "antes": 3199,
-    "off": 22,
-    "parcelas": "10x R$ 249 sem juros",
+    "off": 13,
+    "parcelas": "10x R$ 276,17 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sample-pad-nux-dp-2000-percussao-eletronica-8-pads-usb-midi/p/MLB39380930"
   },
@@ -51,6 +51,10 @@
     {
       "data": "2026-12-20",
       "preco": 2489
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 2761
     }
   ]
 }

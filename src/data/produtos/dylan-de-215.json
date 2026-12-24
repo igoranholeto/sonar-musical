@@ -1,8 +1,8 @@
 {
   "nome": "Fone in-ear Dylan DE-215",
   "meli": "https://meli.la/1vvFQ8M",
-  "preco": 103,
-  "precoEm": "2026-12-23",
+  "preco": 110,
+  "precoEm": "2026-12-24",
   "categoria": "fone",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-14",
       "preco": 103
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 110
     }
   ],
   "nota": 4.8,
@@ -66,7 +70,7 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 137,
-    "off": 24,
+    "off": 19,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-ouvido-in-ear-dylan-de-215-monitor-palco-cor-branco/p/MLB31404444"
   },

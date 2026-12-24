@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de Bumbo Mapex P410",
   "meli": "https://meli.la/2EJURQs",
-  "preco": 398,
-  "precoEm": "2026-12-23",
+  "preco": 409,
+  "precoEm": "2026-12-24",
   "categoria": "acessorio",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-21",
       "preco": 398
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 409
     }
   ],
   "imagem": "/images/produtos/mapex-p410-pedal-bumbo.webp",
@@ -91,9 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
-    "antes": 677,
-    "off": 41,
-    "parcelas": "7x R$ 56,86 sem juros",
+    "antes": 589,
+    "off": 30,
+    "parcelas": "12x R$ 39,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-bumbo-simples-mapex-p410-com-corrente/p/MLB29180573"
   }

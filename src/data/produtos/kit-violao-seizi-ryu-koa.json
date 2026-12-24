@@ -1,8 +1,8 @@
 {
   "nome": "Kit violão eletroacústico Seizi Ryu Koa com tampo sólido",
   "meli": "https://meli.la/1tzLG2G",
-  "preco": 2330,
-  "precoEm": "2026-12-23",
+  "preco": 3106,
+  "precoEm": "2026-12-24",
   "categoria": "violao",
   "imagem": "/images/produtos/kit-violao-seizi-ryu-koa.webp",
   "imagemAlt": "Kit violão eletroacústico Seizi Ryu Koa com tampo sólido",
@@ -47,9 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 3106,
-    "off": 25,
-    "parcelas": "10x R$ 233 sem juros",
+    "parcelas": "10x R$ 310,67 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletroacustico-seizi-ryu-koa-burst-tampo-solido/up/MLBU6258512295"
   },
@@ -57,6 +55,10 @@
     {
       "data": "2026-12-17",
       "preco": 2330
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 3106
     }
   ]
 }

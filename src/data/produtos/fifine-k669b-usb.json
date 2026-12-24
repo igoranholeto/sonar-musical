@@ -1,8 +1,8 @@
 {
   "nome": "Fifine K669B (USB)",
   "meli": "https://meli.la/31EBP6H",
-  "preco": 223,
-  "precoEm": "2026-12-23",
+  "preco": 203,
+  "precoEm": "2026-12-24",
   "categoria": "microfone",
   "historico": [
     {
@@ -112,15 +112,19 @@
     {
       "data": "2026-12-23",
       "preco": 223
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 203
     }
   ],
   "imagemAlt": "Fifine K669B (USB)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 230,
-    "off": 3,
-    "parcelas": "6x R$ 37,18 sem juros",
+    "antes": 220,
+    "off": 7,
+    "parcelas": "12x R$ 20,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-condensador-fifine-k669b-usb-cardioide-preto-para-pc/p/MLB23016755"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Kokko KMF1",
   "meli": "https://meli.la/1w2w2sF",
-  "preco": 540,
-  "precoEm": "2026-12-23",
+  "preco": 427,
+  "precoEm": "2026-12-24",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -72,13 +72,19 @@
     {
       "data": "2026-12-23",
       "preco": 540
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 427
     }
   ],
   "imagemAlt": "Kokko KMF1",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-13",
-    "parcelas": "12x R$ 52,22",
+    "antes": 540,
+    "off": 21,
+    "parcelas": "12x R$ 41,25",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kokko-processador-multiefeitos-de-guitarra-pedal-59-efeitos-cor-preto/p/MLB55754450"
   },
