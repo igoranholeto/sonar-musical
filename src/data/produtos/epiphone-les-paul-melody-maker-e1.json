@@ -1,7 +1,7 @@
 {
   "nome": "Epiphone Les Paul Melody Maker E1",
   "meli": "https://meli.la/2BHPrj7",
-  "preco": 1500,
+  "preco": 1424,
   "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "historico": [
@@ -20,13 +20,17 @@
     {
       "data": "2026-12-16",
       "preco": 1500
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1424
     }
   ],
   "imagemAlt": "Epiphone Les Paul Melody Maker E1",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "10x R$ 150 sem juros",
+    "parcelas": "10x R$ 142,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-epiphone-les-paul-melody-maker-e1-turquoise-diapasao-pau-rosa/p/MLB17473753"
   },

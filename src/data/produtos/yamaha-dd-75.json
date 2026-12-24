@@ -1,7 +1,7 @@
 {
   "nome": "Bateria digital portátil Yamaha DD-75",
   "meli": "https://meli.la/1fTv5Gn",
-  "preco": 2669,
+  "preco": 2611,
   "precoEm": "2026-12-23",
   "categoria": "bateria",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-22",
       "preco": 2669
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 2611
     }
   ],
   "nota": 4.9,
@@ -107,7 +111,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 266,90 sem juros",
+    "antes": 3130,
+    "off": 16,
+    "parcelas": "12x R$ 250,97",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-yamaha-dd-75-portatil-dd-75-cor-preto/p/MLB28106505"
   }

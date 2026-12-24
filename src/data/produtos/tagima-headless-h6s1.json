@@ -1,7 +1,7 @@
 {
   "nome": "Tagima Headless H6S1",
   "meli": "https://meli.la/1dWRxmQ",
-  "preco": 1847,
+  "preco": 1976,
   "precoEm": "2026-12-23",
   "categoria": "guitarra",
   "historico": [
@@ -72,15 +72,19 @@
     {
       "data": "2026-12-18",
       "preco": 1847
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 1976
     }
   ],
   "imagemAlt": "Tagima Headless H6S1",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 2463,
-    "off": 25,
-    "parcelas": "12x R$ 177,56",
+    "antes": 2567,
+    "off": 23,
+    "parcelas": "10x R$ 197,69 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-headless-tagima-h6s1-2h-6-cordas-escala-escura-natural-satin/p/MLB48959107"
   },

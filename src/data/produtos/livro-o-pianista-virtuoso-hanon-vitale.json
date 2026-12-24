@@ -1,7 +1,7 @@
 {
   "nome": "Livro O Pianista Virtuoso, de Hanon (Irmãos Vitale)",
   "meli": "https://meli.la/1K5JKSa",
-  "preco": 79,
+  "preco": 62,
   "precoEm": "2026-12-23",
   "categoria": "livro",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-17",
       "preco": 79
+    },
+    {
+      "data": "2026-12-23",
+      "preco": 62
     }
   ],
   "nota": 4.9,
