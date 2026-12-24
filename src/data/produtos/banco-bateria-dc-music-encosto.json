@@ -1,7 +1,7 @@
 {
   "nome": "Banco de bateria DC Music com encosto (selim)",
   "meli": "https://meli.la/1WSCrVk",
-  "preco": 540,
+  "preco": 630,
   "precoEm": "2026-12-24",
   "categoria": "acessorio",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-20",
       "preco": 540
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 630
     }
   ],
   "nota": 4.8,
@@ -61,9 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 631,
-    "off": 14,
-    "parcelas": "10x R$ 54 sem juros",
+    "parcelas": "10x R$ 63 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banco-selim-preto-para-bateria-com-encosto-assento-confortavel-dc-music/p/MLB32280322"
   },
