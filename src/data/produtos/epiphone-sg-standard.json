@@ -1,8 +1,8 @@
 {
   "nome": "Epiphone SG Standard",
-  "meli": "https://meli.la/2QVYGGb",
-  "preco": 6577,
-  "precoEm": "2026-12-24",
+  "meli": "https://meli.la/2WpS6uM",
+  "preco": 5490,
+  "precoEm": "2026-12-25",
   "categoria": "guitarra",
   "historico": [
     {
@@ -36,14 +36,20 @@
     {
       "data": "2026-12-15",
       "preco": 6577
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 5490
     }
   ],
   "imagem": "/images/produtos/epiphone-sg-standard.webp",
   "imagemAlt": "Epiphone SG Standard",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-24",
-    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-epiphone-inspired-by-gibson-sg-standard-mogno-ebony/p/MLB17462945"
+    "status": "ativo",
+    "desde": "2026-12-25",
+    "parcelas": "12x R$ 527,68",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-epiphone-sg-standard-ebony-com-bag/up/MLBU5954361457"
   },
   "ficha": [
     [

@@ -1,8 +1,8 @@
 {
   "nome": "Clarinete Eagle CL04N em Si bemol",
-  "meli": "https://meli.la/2BMdRae",
-  "preco": 1149,
-  "precoEm": "2026-12-16",
+  "meli": "https://meli.la/2bNsKJK",
+  "preco": 1162,
+  "precoEm": "2026-12-25",
   "categoria": "sopro",
   "historico": [
     {
@@ -20,10 +20,14 @@
     {
       "data": "2026-12-11",
       "preco": 1149
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 1162
     }
   ],
   "nota": 4.8,
-  "avaliacoes": 510,
+  "avaliacoes": 534,
   "ficha": [
     [
       "Marca",
@@ -52,10 +56,10 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-11-28",
-    "antes": 2399,
-    "off": 52,
-    "parcelas": "10x R$ 114,99 sem juros",
+    "desde": "2026-12-25",
+    "antes": 3299,
+    "off": 64,
+    "parcelas": "10x R$ 116,21 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-eagle-cl-04n-niquelagem-preto/p/MLB27805314"
   },
