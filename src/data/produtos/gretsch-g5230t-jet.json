@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Gretsch Electromatic G5230T Jet FT (Bigsby)",
   "meli": "https://meli.la/2yp3bNe",
-  "preco": 5450,
-  "precoEm": "2026-12-24",
+  "preco": 6296,
+  "precoEm": "2026-12-25",
   "categoria": "guitarra",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-21",
       "preco": 5450
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 6296
     }
   ],
   "nota": 4.9,
@@ -65,9 +69,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 6296,
-    "off": 13,
-    "parcelas": "12x R$ 523,84",
+    "parcelas": "12x R$ 605,19",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-gretsch-electromatic-g5230t-jet-mogno-preta-brilhante/p/MLB17462934"
   },

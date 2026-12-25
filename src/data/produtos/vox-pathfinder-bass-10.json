@@ -1,8 +1,8 @@
 {
   "nome": "Vox Pathfinder Bass 10",
   "meli": "https://meli.la/11janJN",
-  "preco": 970,
-  "precoEm": "2026-12-24",
+  "preco": 921,
+  "precoEm": "2026-12-25",
   "categoria": "amplificador",
   "historico": [
     {
@@ -12,12 +12,20 @@
     {
       "data": "2026-12-04",
       "preco": 970
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 921
     }
   ],
   "imagemAlt": "Vox Pathfinder Bass 10",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
+    "antes": 970,
+    "off": 5,
+    "pix": true,
+    "cartao": 970,
     "parcelas": "10x R$ 96,97 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-caixa-amplificador-contra-baixo-vox-pathfinder-bass-10w-preto/p/MLB22997691"

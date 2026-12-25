@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha PSR-SX620",
   "meli": "https://meli.la/1N6RQmj",
-  "preco": 6496,
-  "precoEm": "2026-12-24",
+  "preco": 6848,
+  "precoEm": "2026-12-25",
   "categoria": "teclado",
   "historico": [
     {
@@ -112,13 +112,19 @@
     {
       "data": "2026-12-24",
       "preco": 6496
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 6848
     }
   ],
   "imagemAlt": "Yamaha PSR-SX620",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 624,44",
+    "antes": 8599,
+    "off": 20,
+    "parcelas": "12x R$ 658,23",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-yamaha-psr-sx620-61-teclas-preto/p/MLB78920861"
   },

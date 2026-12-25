@@ -1,8 +1,8 @@
 {
   "nome": "Taramps T0202",
   "meli": "https://meli.la/13Kb9zu",
-  "preco": 201,
-  "precoEm": "2026-12-24",
+  "preco": 212,
+  "precoEm": "2026-12-25",
   "categoria": "interface",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-20",
       "preco": 201
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 212
     }
   ],
   "nota": 4.7,
@@ -77,9 +81,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-15",
-    "antes": 212,
-    "off": 5,
-    "pix": true,
+    "parcelas": "12x R$ 20,94",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-interface-de-audio-stereo-usb-taramps-t0202/p/MLB63048927"
   },

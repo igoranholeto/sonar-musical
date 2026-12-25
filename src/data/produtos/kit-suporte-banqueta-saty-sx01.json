@@ -1,8 +1,8 @@
 {
   "nome": "Kit suporte e banqueta em X Saty SX01",
   "meli": "https://meli.la/23EMGSh",
-  "preco": 222,
-  "precoEm": "2026-12-24",
+  "preco": 219,
+  "precoEm": "2026-12-25",
   "categoria": "acessorio",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-23",
       "preco": 222
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 219
     }
   ],
   "nota": 4.8,
@@ -135,7 +139,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "parcelas": "6x R$ 36,94 sem juros",
+    "parcelas": "12x R$ 21,68",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-suporte-e-banqueta-em-x-para-teclado-saty-sx01-regulavel/p/MLB42059174"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "D'Addario EJ16 Phosphor Bronze .012",
   "meli": "https://meli.la/1UhPcEy",
-  "preco": 85,
-  "precoEm": "2026-12-24",
+  "preco": 86,
+  "precoEm": "2026-12-25",
   "categoria": "cordas",
   "historico": [
     {
@@ -120,6 +120,10 @@
     {
       "data": "2026-12-24",
       "preco": 85
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 86
     }
   ],
   "imagem": "/images/produtos/daddario-ej16-phosphor-bronze-012.webp",
@@ -128,7 +132,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 89,
-    "off": 4,
+    "off": 3,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-violao-aco-012-daddario-phosphor-bronze-ej16/p/MLB21714846"
   },

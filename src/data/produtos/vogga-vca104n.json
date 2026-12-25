@@ -1,8 +1,8 @@
 {
   "nome": "Vogga VCA104N (38\", nylon)",
   "meli": "https://meli.la/2AtZQxm",
-  "preco": 309,
-  "precoEm": "2026-12-24",
+  "preco": 337,
+  "precoEm": "2026-12-25",
   "categoria": "violao",
   "historico": [
     {
@@ -96,6 +96,10 @@
     {
       "data": "2026-12-24",
       "preco": 309
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 337
     }
   ],
   "nota": 4.7,
@@ -105,9 +109,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-15",
-    "antes": 339,
-    "off": 8,
-    "parcelas": "12x R$ 30,23",
+    "antes": 383,
+    "off": 12,
+    "parcelas": "12x R$ 32,93",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-acustico-iniciante-vogga-vca104n-capa/p/MLB35976481"
   },

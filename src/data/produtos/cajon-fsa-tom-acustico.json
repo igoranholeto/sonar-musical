@@ -1,8 +1,8 @@
 {
   "nome": "Cajon FSA Tom+ acústico",
   "meli": "https://meli.la/1n8Pqbj",
-  "preco": 299,
-  "precoEm": "2026-12-24",
+  "preco": 284,
+  "precoEm": "2026-12-25",
   "categoria": "percussao",
   "historico": [
     {
@@ -40,13 +40,19 @@
     {
       "data": "2026-12-24",
       "preco": 299
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 284
     }
   ],
   "imagemAlt": "Cajon FSA Tom+ acústico",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 29,25",
+    "antes": 299,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cajon-fsa-tom-profissional-acustico/p/MLB37411086"
   },

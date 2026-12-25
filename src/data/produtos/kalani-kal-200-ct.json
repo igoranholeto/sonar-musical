@@ -1,8 +1,8 @@
 {
   "nome": "Kalani KAL 200 CT Concert",
   "meli": "https://meli.la/345wRL2",
-  "preco": 333,
-  "precoEm": "2026-12-24",
+  "preco": 351,
+  "precoEm": "2026-12-25",
   "categoria": "ukulele",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-24",
       "preco": 333
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 351
     }
   ],
   "nota": 4.9,
@@ -49,9 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 351,
-    "off": 5,
-    "parcelas": "12x R$ 32,61",
+    "parcelas": "12x R$ 34,33",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-kalani-concerto-24-kal-200-ct-acustico-sapele-tabaco-com-bag/p/MLB28069952"
   },

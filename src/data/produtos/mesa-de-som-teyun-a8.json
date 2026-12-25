@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som digital Teyun A8",
   "meli": "https://meli.la/2yRdREf",
-  "preco": 360,
-  "precoEm": "2026-12-23",
+  "preco": 375,
+  "precoEm": "2026-12-25",
   "categoria": "estudio",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-11",
       "preco": 360
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 375
     }
   ],
   "imagemAlt": "Mesa de som digital Teyun A8",
@@ -75,8 +79,8 @@
     "status": "ativo",
     "desde": "2026-11-12",
     "antes": 750,
-    "off": 52,
-    "parcelas": "12x R$ 35,22",
+    "off": 50,
+    "parcelas": "12x R$ 36,68",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-digital-teyun-a8-8-canais-bluetooth-usb-phantom-48v/p/MLB28570150"
   },

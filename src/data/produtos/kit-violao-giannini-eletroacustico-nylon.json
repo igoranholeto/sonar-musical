@@ -1,8 +1,8 @@
 {
   "nome": "Kit Violão Giannini Eletroacústico (nylon)",
   "meli": "https://meli.la/19CAMn6",
-  "preco": 686,
-  "precoEm": "2026-12-24",
+  "preco": 645,
+  "precoEm": "2026-12-25",
   "categoria": "violao",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-24",
       "preco": 686
+    },
+    {
+      "data": "2026-12-25",
+      "preco": 645
     }
   ],
   "imagem": "/images/produtos/kit-violao-giannini-eletroacustico-nylon.webp",
@@ -88,8 +92,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 999,
-    "off": 31,
-    "parcelas": "12x R$ 66,32",
+    "off": 35,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletrico-giannini-nf14-nylon-acessorios-completo/up/MLBU4163545197"
   },
