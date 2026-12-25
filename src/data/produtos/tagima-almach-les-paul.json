@@ -1,7 +1,7 @@
 {
   "nome": "Tagima Almach Les Paul",
   "meli": "https://meli.la/2xc1zMG",
-  "preco": 1369,
+  "preco": 1405,
   "precoEm": "2026-12-24",
   "categoria": "guitarra",
   "historico": [
@@ -96,12 +96,20 @@
     {
       "data": "2026-12-23",
       "preco": 1369
+    },
+    {
+      "data": "2026-12-24",
+      "preco": 1405
     }
   ],
   "imagemAlt": "Tagima Almach Les Paul",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-24",
+    "antes": 1899,
+    "off": 26,
+    "parcelas": "12x R$ 136,48",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-les-paul-tagima-almach-6-cordas-preto-fosco/p/MLB49694159"
   },
   "ficha": [
