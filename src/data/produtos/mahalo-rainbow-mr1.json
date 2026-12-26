@@ -1,7 +1,7 @@
 {
   "nome": "Mahalo Rainbow MR1 Soprano",
   "meli": "https://meli.la/1Dp5jYY",
-  "preco": 309.91,
+  "preco": 319,
   "precoEm": "2026-12-26",
   "categoria": "ukulele",
   "historico": [
@@ -12,13 +12,17 @@
     {
       "data": "2026-12-16",
       "preco": 309.91
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 319
     }
   ],
   "imagemAlt": "Ukulele soprano Mahalo Rainbow MR1 vermelho brilhante",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "6x R$ 51,65 sem juros",
+    "parcelas": "6x R$ 53,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-acustico-mahalo-rainbow-soprano-laranja-com-capa/p/MLB27937701"
   },

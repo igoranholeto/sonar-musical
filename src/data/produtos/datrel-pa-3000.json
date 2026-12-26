@@ -1,7 +1,7 @@
 {
   "nome": "Datrel PA-3.000 (amplificador de potência 400 W)",
   "meli": "https://meli.la/1KYMQQp",
-  "preco": 1029,
+  "preco": 1074,
   "precoEm": "2026-12-26",
   "historico": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "data": "2026-12-26",
-      "preco": 1029
+      "preco": 1074
     }
   ],
   "categoria": "amplificador",
@@ -46,7 +46,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "12x R$ 99,93",
+    "antes": 1099,
+    "off": 2,
+    "parcelas": "10x R$ 107,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-de-potencia-datrel-pa-3000-400w-2-canais-para-audio-profissional/p/MLB37313075"
   },

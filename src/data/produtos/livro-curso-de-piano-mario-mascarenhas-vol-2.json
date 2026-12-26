@@ -1,7 +1,7 @@
 {
   "nome": "Livro Curso de Piano vol. 2, de Mário Mascarenhas",
   "meli": "https://meli.la/1aR7eMo",
-  "preco": 67,
+  "preco": 66,
   "precoEm": "2026-12-26",
   "categoria": "livro",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-24",
       "preco": 67
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 66
     }
   ],
   "nota": 4.8,

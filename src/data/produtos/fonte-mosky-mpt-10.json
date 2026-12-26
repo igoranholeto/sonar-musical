@@ -34,7 +34,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-26",
-    "catalogo": "https://www.mercadolivre.com.br/up/MLBU3255092516"
+    "antes": 256,
+    "off": 12,
+    "parcelas": "6x R$ 37,32 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/fonte-isolada-10-pedais-power-supply-mosky-mpt-10-usb/up/MLBU3255092516"
   },
   "precoEm": "2026-12-26",
   "historico": [

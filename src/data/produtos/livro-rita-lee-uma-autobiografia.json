@@ -1,7 +1,7 @@
 {
   "nome": "Livro Rita Lee: Uma Autobiografia",
   "meli": "https://meli.la/1boeUHb",
-  "preco": 53,
+  "preco": 50,
   "precoEm": "2026-12-26",
   "categoria": "livro",
   "historico": [
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-23",
       "preco": 53
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 50
     }
   ],
   "nota": 4.9,
@@ -111,8 +115,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 75,
-    "off": 29,
+    "antes": 56,
+    "off": 9,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/rita-lee-lee-rita-globo-livros-capa-mole/p/MLB24046111"
   },

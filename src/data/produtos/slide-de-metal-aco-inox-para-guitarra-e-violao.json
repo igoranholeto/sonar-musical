@@ -1,7 +1,7 @@
 {
   "nome": "Slide de Metal Aço Inox para Guitarra e Violão",
   "meli": "https://meli.la/11mBnS3",
-  "preco": 36,
+  "preco": 27,
   "precoEm": "2026-12-26",
   "categoria": "acessorio",
   "historico": [
@@ -20,13 +20,19 @@
     {
       "data": "2026-12-24",
       "preco": 36
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 27
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 36,
+    "off": 25,
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/slide-de-metal-para-guitarra-e-violaoaco-inox/p/MLB2137783308"
+    "catalogo": "https://www.mercadolivre.com.br/slide-de-metal-aco-inox-acessorio-para-guitarra-e-violao/p/MLB2137783308"
   },
   "ficha": [
     [

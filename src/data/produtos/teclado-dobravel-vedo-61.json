@@ -42,7 +42,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-26",
-    "catalogo": "https://www.mercadolivre.com.br/up/MLBU3928078086"
+    "antes": 760,
+    "off": 42,
+    "parcelas": "12x R$ 42,55",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/vedo-piano-digital-portatil-dobravel-de-61-teclas-com-pedais/up/MLBU3928078086"
   },
   "precoEm": "2026-12-26",
   "historico": [

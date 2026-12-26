@@ -1,7 +1,7 @@
 {
   "nome": "Bateria acústica Michael Trinity DMT320 (bumbo 20)",
   "meli": "https://meli.la/2fokX5n",
-  "preco": 3396,
+  "preco": 3439,
   "precoEm": "2026-12-26",
   "categoria": "bateria",
   "historico": [
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-24",
       "preco": 3396
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 3439
     }
   ],
   "nota": 4.9,
@@ -119,7 +123,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 326,41",
+    "antes": 4246,
+    "off": 19,
+    "parcelas": "12x R$ 330,61",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-michael-trinity-dmt320-mmh-bumbo-20/p/MLB33582461"
   }

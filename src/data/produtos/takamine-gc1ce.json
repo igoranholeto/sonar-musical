@@ -1,7 +1,7 @@
 {
   "nome": "Takamine GC1CE (nylon)",
   "meli": "https://meli.la/1XwNZJ7",
-  "preco": 2697,
+  "preco": 2563,
   "precoEm": "2026-12-26",
   "categoria": "violao",
   "historico": [
@@ -123,7 +123,7 @@
     },
     {
       "data": "2026-12-26",
-      "preco": 2697
+      "preco": 2563
     }
   ],
   "nota": 4.8,
@@ -133,7 +133,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-23",
-    "parcelas": "12x R$ 259,32",
+    "antes": 2697,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-takamine-g-series-gc1ce-n-gc1ce-n-para-destros-natural-ebano/p/MLB16044324"
   },
