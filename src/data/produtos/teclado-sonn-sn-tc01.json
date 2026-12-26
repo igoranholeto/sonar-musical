@@ -1,8 +1,8 @@
 {
   "nome": "Teclado SONN SN-TC01",
   "meli": "https://meli.la/1Npk9YL",
-  "preco": 375,
-  "precoEm": "2026-12-25",
+  "preco": 366,
+  "precoEm": "2026-12-26",
   "categoria": "teclado",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-24",
       "preco": 375
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 366
     }
   ],
   "nota": 4.9,
@@ -115,7 +119,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "parcelas": "7x R$ 53,57 sem juros",
+    "antes": 375,
+    "off": 2,
+    "parcelas": "12x R$ 35,80",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-sonn-sn-tc01-de-61-teclas-para-iniciantes-com-300-timbres-e-ritmos/p/MLB60839381"
   }

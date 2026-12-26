@@ -1,8 +1,8 @@
 {
   "nome": "Microfone Fifine K688 (dinâmico, USB e XLR)",
   "meli": "https://meli.la/26mWhkG",
-  "preco": 451,
-  "precoEm": "2026-12-25",
+  "preco": 415,
+  "precoEm": "2026-12-26",
   "categoria": "microfone",
   "historico": [
     {
@@ -96,6 +96,10 @@
     {
       "data": "2026-12-23",
       "preco": 451
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 415
     }
   ],
   "nota": 4.9,
@@ -133,9 +137,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "antes": 700,
-    "off": 35,
-    "parcelas": "12x R$ 43,60",
+    "antes": 540,
+    "off": 23,
+    "parcelas": "12x R$ 40,14",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-dinamico-fifine-k688-usb-xlr-gravacao-podcast/p/MLB25832574"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez SR300E",
-  "meli": "https://meli.la/19FR5v8",
-  "preco": 3773,
-  "precoEm": "2026-12-25",
+  "meli": "https://meli.la/2BnQ82t",
+  "preco": 3843,
+  "precoEm": "2026-12-26",
   "categoria": "baixo",
   "historico": [
     {
@@ -28,14 +28,18 @@
     {
       "data": "2026-12-23",
       "preco": 3773
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 3843
     }
   ],
   "imagemAlt": "Ibanez SR300E",
   "imagem": "/images/produtos/ibanez-sr300e.webp",
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-25",
-    "catalogo": "https://www.mercadolivre.com.br/baixo-ibanez-4c-sr300e-svm-sky-veil-matte/up/MLBU2077238245"
+    "status": "ativo",
+    "desde": "2026-12-26",
+    "catalogo": "https://www.mercadolivre.com.br/p/MLB24082398"
   },
   "ficha": [
     [
@@ -48,7 +52,15 @@
     ],
     [
       "Modelo",
-      "SR300E MGB"
+      "SR300E PW"
+    ],
+    [
+      "Cor",
+      "Pearl White"
+    ],
+    [
+      "Cordas",
+      "4"
     ]
   ]
 }

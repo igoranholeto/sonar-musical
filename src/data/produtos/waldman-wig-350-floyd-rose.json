@@ -1,8 +1,8 @@
 {
   "nome": "Waldman WIG-350 (Floyd Rose)",
   "meli": "https://meli.la/2RGXV27",
-  "preco": 2117,
-  "precoEm": "2026-12-25",
+  "preco": 2325,
+  "precoEm": "2026-12-26",
   "categoria": "guitarra",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-16",
       "preco": 2117
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 2325
     }
   ],
   "imagem": "/images/produtos/waldman-wig-350-floyd-rose.webp",
@@ -95,9 +99,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 4999,
-    "off": 57,
-    "parcelas": "12x R$ 203,52",
+    "parcelas": "10x R$ 232,57 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-waldman-wig350-bk-6-cordas-corpo-solist-preto/p/MLB40961148"
   },

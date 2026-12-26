@@ -1,8 +1,8 @@
 {
   "nome": "Behringer UM2",
   "meli": "https://meli.la/2QkAmHU",
-  "preco": 498,
-  "precoEm": "2026-12-25",
+  "preco": 422,
+  "precoEm": "2026-12-26",
   "categoria": "interface",
   "historico": [
     {
@@ -148,13 +148,17 @@
     {
       "data": "2026-12-25",
       "preco": 498
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 422
     }
   ],
   "imagemAlt": "Behringer UM2",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "9x R$ 55,33 sem juros",
+    "parcelas": "12x R$ 40,81",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-behringer-u-phoria-um2-preta/p/MLB21643134"
   },

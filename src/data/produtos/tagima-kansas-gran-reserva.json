@@ -3,8 +3,8 @@
   "imagem": "/images/produtos/tagima-kansas-gran-reserva.webp",
   "imagemAlt": "Violão Tagima Kansas Gran Reserva folk com cutaway",
   "meli": "https://meli.la/247awXs",
-  "preco": 1180,
-  "precoEm": "2026-12-25",
+  "preco": 1087,
+  "precoEm": "2026-12-26",
   "categoria": "violao",
   "historico": [
     {
@@ -42,6 +42,10 @@
     {
       "data": "2026-12-25",
       "preco": 1180
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 1087
     }
   ],
   "nota": 5,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-11-17",
     "antes": 1413,
-    "off": 16,
-    "parcelas": "12x R$ 114,55",
+    "off": 23,
+    "parcelas": "12x R$ 105,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-gran-reserva-kansas-folk-cutaway-dkmop/p/MLB68437504"
   },

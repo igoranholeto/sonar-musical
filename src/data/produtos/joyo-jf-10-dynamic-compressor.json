@@ -1,8 +1,8 @@
 {
   "nome": "Joyo JF-10 Dynamic Compressor",
   "meli": "https://meli.la/21BXiRt",
-  "preco": 260,
-  "precoEm": "2026-12-25",
+  "preco": 306,
+  "precoEm": "2026-12-26",
   "categoria": "pedal",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-11-28",
       "preco": 260
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 306
     }
   ],
   "imagem": "/images/produtos/joyo-jf-10-dynamic-compressor.webp",
@@ -51,9 +55,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "antes": 360,
-    "off": 27,
-    "parcelas": "12x R$ 25,43",
+    "antes": 340,
+    "off": 10,
+    "parcelas": "12x R$ 29,93",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-compressor-analogo-joyo-vintage-dynamic-jf-10-verde-guitarra-violino/p/MLB17771194"
   },

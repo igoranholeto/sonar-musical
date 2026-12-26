@@ -1,8 +1,8 @@
 {
   "nome": "Hofma HMF290 Folk",
   "meli": "https://meli.la/2uX7o5V",
-  "preco": 809,
-  "precoEm": "2026-12-25",
+  "preco": 743,
+  "precoEm": "2026-12-26",
   "categoria": "violao",
   "historico": [
     {
@@ -60,15 +60,17 @@
     {
       "data": "2026-12-25",
       "preco": 809
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 743
     }
   ],
   "imagemAlt": "Hofma HMF290 Folk",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-20",
-    "antes": 899,
-    "off": 10,
-    "parcelas": "10x R$ 80,91 sem juros",
+    "parcelas": "12x R$ 71,85",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-hofma-hmf290-folk-cutaway-bege/p/MLB38293439"
   },

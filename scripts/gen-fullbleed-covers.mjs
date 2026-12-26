@@ -462,6 +462,16 @@ const MAP = {
   'sony-mdr-7506-e-bom': { kicker: 'FONE DE ESTÚDIO', l1: 'SONY', l2: 'MDR-7506', q: 'Category:Sony MDR-7506', prefer: /20100706|7615|headphones/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf/i },
   'casio-ct-s100-ou-ct-s200': { kicker: 'TECLADO CASIO', l1: 'CT-S100', l2: 'OU CT-S200', q: 'Category:Casiotone', prefer: /CTK-7200 .2012. - 2015|WK-200/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf/i },
   'arturia-keylab-essential-61-e-bom': { kicker: 'CONTROLADOR', l1: 'ARTURIA', l2: 'KEYLAB 61', q: 'Category:Arturia', prefer: /Laboratory keyboards holded|KeyLab/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf/i },
+  'shure-sm7b-vale-a-pena': { kicker: 'MICROFONE', l1: 'SHURE', l2: 'SM7B', q: 'File:Studio A broadcast area (4039602492).jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'yamaha-apx600-e-bom': { kicker: 'VIOLÃO', l1: 'YAMAHA', l2: 'APX600', q: 'File:Yamaha APX series headstock with small trademark - Stay awhile and listen (2013-11-06 20.55.56 by Johan Larsson).jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'roland-e-x20a-e-bom': { kicker: 'TECLADO', l1: 'ROLAND', l2: 'E-X20A', q: 'File:Johnny Rodrigues - foto ministração teclado.jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'donner-ded-70-e-boa': { kicker: 'BATERIA ELETRÔNICA', l1: 'DONNER', l2: 'DED-70', q: "File:V-Drums (drvinay's studio).jpg", crop: [0, 0, 0.86, 0.6], prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'boss-me-90-vale-a-pena': { kicker: 'PEDALEIRA', l1: 'BOSS', l2: 'ME-90', q: 'File:Guitar player using effects pedal.jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'm-vave-tank-b-e-boa': { kicker: 'PEDALEIRA DE BAIXO', l1: 'M-VAVE', l2: 'TANK-B', q: 'File:Rob Derhak moe. pedalboard Feb 2024.jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'behringer-umc404hd-e-boa': { kicker: 'INTERFACE', l1: 'BEHRINGER', l2: 'UMC404HD', q: 'File:Drum recording setup, Toot Toot in Mankku Studio.jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'tagima-tw-61-e-boa': { kicker: 'GUITARRA', l1: 'TAGIMA', l2: 'TW-61', q: 'File:A.J. Haynes & her Jazzmaster.jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'yamaha-mg12xu-ou-mg16xu': { kicker: 'MESA DE SOM', l1: 'MG12XU OU', l2: 'MG16XU', q: 'File:Yamaha MG20XU.jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
+  'squier-debut-e-boa': { kicker: 'GUITARRA', l1: 'SQUIER', l2: 'DEBUT', q: 'File:Fender, Squier, and others @ SHG30.jpg', prefer: /./i, avoid: /logo|stamp|painting|diagram|svg|pdf/i },
   'yamaha-hs5-vale-a-pena': { kicker: 'MONITOR', l1: 'YAMAHA', l2: 'HS5', q: 'File:Ocean Way and Yamaha NS-10 Monitors at Audio Mix House, Studio B (13430242813).jpg', prefer: /Yamaha NS-10 Monitors/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf/i },
   'm-vave-cube-baby-e-boa': { kicker: 'PEDALEIRA', l1: 'M-VAVE', l2: 'CUBE BABY', q: 'File:Bogner pedals - new pedals - 2014 NAMM Show.jpg', prefer: /Bogner/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf/i },
   'soundcraft-ui16-e-boa': { kicker: 'MESA DIGITAL', l1: 'SOUNDCRAFT', l2: 'UI16', q: 'Category:Soundcraft', prefer: /engineer tweaking|FOH/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|pdf/i },
@@ -656,7 +666,13 @@ for (const [slug, cfg] of Object.entries(WORK)) {
     }
     if (!pick) throw new Error('download da foto ' + img.status);
     usedTitles.add(pick.title);
-    const buf = Buffer.from(await img.arrayBuffer());
+    let buf = Buffer.from(await img.arrayBuffer());
+    // crop: [x, y, largura, altura] em fração da foto (ex.: tirar o logo de outra marca)
+    if (cfg.crop) {
+      const { width: w, height: h } = await sharp(buf).metadata();
+      const [x, y, cw, ch] = cfg.crop;
+      buf = await sharp(buf).extract({ left: Math.round(x * w), top: Math.round(y * h), width: Math.round(cw * w), height: Math.round(ch * h) }).toBuffer();
+    }
     const cachePath = path.join(CACHE, slug + '.img');
     fs.writeFileSync(cachePath, buf);
     const base = await sharp(buf, { failOn: 'none' }).resize(1200, 675, { fit: 'cover', position: 'attention' }).toBuffer();

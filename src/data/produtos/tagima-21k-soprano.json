@@ -1,8 +1,8 @@
 {
   "nome": "Tagima 21K Soprano",
   "meli": "https://meli.la/1i4iEHj",
-  "preco": 329,
-  "precoEm": "2026-12-25",
+  "preco": 309,
+  "precoEm": "2026-12-26",
   "categoria": "ukulele",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-23",
       "preco": 329
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 309
     }
   ],
   "imagem": "/images/produtos/tagima-21k-soprano.webp",
@@ -57,7 +61,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "6x R$ 54,83 sem juros",
+    "parcelas": "12x R$ 30,23",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-acustico-soprano-tagima-21k-madeira-mahogany-fosco/p/MLB34832747"
   },

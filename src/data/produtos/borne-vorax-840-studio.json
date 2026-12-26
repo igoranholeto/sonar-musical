@@ -1,8 +1,8 @@
 {
   "nome": "Borne Vorax 840 Studio",
   "meli": "https://meli.la/2fKfLDL",
-  "preco": 853,
-  "precoEm": "2026-12-25",
+  "preco": 849,
+  "precoEm": "2026-12-26",
   "categoria": "amplificador",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-25",
       "preco": 853
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 849
     }
   ],
   "imagem": "/images/produtos/borne-vorax-840-studio.webp",
@@ -71,9 +75,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
-    "antes": 880,
-    "off": 3,
-    "parcelas": "12x R$ 82,49",
+    "parcelas": "12x R$ 82,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-guitarra-borne-vorax-840-studio-c-interface-cor-pretodourado/p/MLB14998584"
   },

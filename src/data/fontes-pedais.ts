@@ -197,6 +197,12 @@ export const FONTES: FonteDados[] = [
     obs: 'Fonte de um pedal só (9 V, 200 mA), a original da Boss.',
   },
   {
+    id: 'fonte-mosky-mpt-10',
+    curto: 'Mosky MPT-10',
+    isolada: true,
+    saidas: [...s(6, v9(100)), ...s(1, v9(300)), ...s(1, v9(500)), ...s(1, [{ v: 18, ma: 100 }]), ...s(1, [{ v: 9, ma: 100 }, { v: 12, ma: 100 }])],
+  },
+  {
     id: 'fonte-caline-cp-204',
     curto: 'Caline CP-204',
     isolada: true,

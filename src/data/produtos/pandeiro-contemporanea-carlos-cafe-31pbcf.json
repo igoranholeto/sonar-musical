@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Contemporânea Carlos Café 31PBCF 10\"",
   "meli": "https://meli.la/15z5sx8",
-  "preco": 779,
-  "precoEm": "2026-12-25",
+  "preco": 875,
+  "precoEm": "2026-12-26",
   "categoria": "percussao",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-24",
       "preco": 779
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 875
     }
   ],
   "nota": 4.8,
@@ -71,9 +75,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "antes": 879,
-    "off": 11,
-    "parcelas": "12x R$ 75,33",
+    "parcelas": "10x R$ 87,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-contemporanea-carlos-cafe-10-31pbcf-preto/p/MLB25952206"
   }

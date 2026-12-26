@@ -1,8 +1,8 @@
 {
   "nome": "Trombone de pisto Eagle TV602",
   "meli": "https://meli.la/2zCRXvt",
-  "preco": 3231,
-  "precoEm": "2026-12-25",
+  "preco": 3346,
+  "precoEm": "2026-12-26",
   "categoria": "sopro",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-22",
       "preco": 3231
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 3346
     }
   ],
   "nota": 5,
@@ -63,7 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 323,14 sem juros",
+    "parcelas": "10x R$ 334,69 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trombone-pisto-eagle-tv-602-laqueado-longo-sib-tv602/p/MLB25246888"
   }

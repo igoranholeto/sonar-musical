@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez Artcore AS73",
   "meli": "https://meli.la/1h1eAiZ",
-  "preco": 5244,
-  "precoEm": "2026-12-25",
+  "preco": 5033,
+  "precoEm": "2026-12-26",
   "categoria": "guitarra",
   "imagem": "/images/produtos/ibanez-artcore-as73.webp",
   "imagemAlt": "Ibanez Artcore AS73 semi-hollow",
@@ -102,12 +102,16 @@
     {
       "data": "2026-12-24",
       "preco": 5244
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 5033
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 504,12",
+    "parcelas": "12x R$ 483,82",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-ibanez-as-artcore-as73-de-tilia-transparent-cherry-red-com-diapasao-de-nogueira/p/MLB17488555"
   },

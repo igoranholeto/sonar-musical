@@ -1,8 +1,8 @@
 {
   "nome": "M-Vave Mini-X (baixo)",
   "meli": "https://meli.la/2dKjvDv",
-  "preco": 169,
-  "precoEm": "2026-12-25",
+  "preco": 173,
+  "precoEm": "2026-12-26",
   "categoria": "amplificador",
   "historico": [
     {
@@ -64,14 +64,19 @@
     {
       "data": "2026-12-24",
       "preco": 169
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 173
     }
   ],
   "imagemAlt": "M-Vave Mini-X (baixo)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 220,
-    "off": 23,
+    "antes": 230,
+    "off": 24,
+    "parcelas": "12x R$ 17,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/m-vave-combo-amplificador-valvular-para-baixo-mini-x-preto-5w/p/MLB47383297"
   },

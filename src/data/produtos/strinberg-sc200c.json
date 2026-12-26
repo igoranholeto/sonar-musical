@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg SC200C",
   "meli": "https://meli.la/2f2mG6U",
-  "preco": 1027,
-  "precoEm": "2026-12-25",
+  "preco": 969,
+  "precoEm": "2026-12-26",
   "categoria": "violao",
   "historico": [
     {
@@ -60,13 +60,17 @@
     {
       "data": "2026-12-25",
       "preco": 1027
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 969
     }
   ],
   "imagemAlt": "Strinberg SC200C",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "10x R$ 102,70 sem juros",
+    "parcelas": "10x R$ 96,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-strinberg-sc200c-fosco-natural-6-cordas-nylon/p/MLB16066818"
   },

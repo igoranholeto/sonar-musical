@@ -1,13 +1,17 @@
 {
   "nome": "Interface de áudio Audient iD14 MKII",
-  "meli": "https://meli.la/25cmKE5",
-  "preco": 2373,
-  "precoEm": "2026-12-24",
+  "meli": "https://meli.la/2Me3oFm",
+  "preco": 2610,
+  "precoEm": "2026-12-26",
   "categoria": "interface",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 2373
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 2610
     }
   ],
   "nota": 4.9,
@@ -81,8 +85,8 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-25",
-    "catalogo": "https://www.mercadolivre.com.br/audient-id14-mkii-interface-de-audio-profissional-usb-10x6-2-pres-classe-a-conversao-126db-expansao-adat-e-autogain/p/MLB28348057"
+    "status": "ativo",
+    "desde": "2026-12-26",
+    "catalogo": "https://www.mercadolivre.com.br/p/MLB28348057"
   }
 }

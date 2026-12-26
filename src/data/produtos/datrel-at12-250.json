@@ -1,12 +1,16 @@
 {
   "nome": "Datrel AT12-250 (caixa ativa 12\", 250 W)",
   "meli": "https://meli.la/2MJhbr5",
-  "preco": 1471,
-  "precoEm": "2026-12-25",
+  "preco": 1499,
+  "precoEm": "2026-12-26",
   "historico": [
     {
       "data": "2026-12-16",
       "preco": 1471
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 1499
     }
   ],
   "categoria": "estudio",
@@ -14,9 +18,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "antes": 2299,
-    "off": 36,
-    "parcelas": "10x R$ 147,10 sem juros",
+    "antes": 2142,
+    "off": 30,
+    "parcelas": "12x R$ 145,56",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-datrel-at12-250-ativa-bluetooth/p/MLB36444661"
   },

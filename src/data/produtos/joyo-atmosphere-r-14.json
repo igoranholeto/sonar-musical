@@ -1,8 +1,8 @@
 {
   "nome": "Joyo Atmosphere R-14",
   "meli": "https://meli.la/27R6tDo",
-  "preco": 501,
-  "precoEm": "2026-12-25",
+  "preco": 513,
+  "precoEm": "2026-12-26",
   "categoria": "pedal",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-25",
       "preco": 501
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 513
     }
   ],
   "imagem": "/images/produtos/joyo-atmosphere-r-14.webp",
@@ -75,9 +79,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 660,
-    "off": 24,
-    "parcelas": "12x R$ 48,43",
+    "parcelas": "10x R$ 51,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-reverb-digital-joyo-atmosphere-r-14-9-efeitos-preto/p/MLB17756464"
   },
