@@ -1,7 +1,7 @@
 {
   "nome": "D'Addario Chromes ECB81 flatwound",
   "meli": "https://meli.la/1mWwdKB",
-  "preco": 425,
+  "preco": 450,
   "precoEm": "2026-12-26",
   "categoria": "cordas",
   "historico": [
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-15",
       "preco": 425
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 450
     }
   ],
   "imagem": "/images/produtos/daddario-chromes-ecb81-flatwound.webp",
@@ -83,9 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 478,
-    "off": 11,
-    "parcelas": "8x R$ 53,11 sem juros",
+    "parcelas": "8x R$ 56,25 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-baixo-4c-045-daddario-xl-chromes-ecb81/p/MLB26148827"
   },
