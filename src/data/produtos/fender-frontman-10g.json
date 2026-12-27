@@ -1,8 +1,8 @@
 {
   "nome": "Fender Frontman 10G",
-  "meli": "https://meli.la/1C9jmxB",
-  "preco": 1140,
-  "precoEm": "2026-12-26",
+  "meli": "https://meli.la/1ddXKx6",
+  "preco": 1087,
+  "precoEm": "2026-12-27",
   "categoria": "amplificador",
   "historico": [
     {
@@ -28,14 +28,20 @@
     {
       "data": "2026-12-14",
       "preco": 1140
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 1087
     }
   ],
   "imagem": "/images/produtos/fender-frontman-10g.webp",
   "imagemAlt": "Fender Frontman 10G",
   "anuncio": {
-    "status": "encerrado",
+    "status": "ativo",
     "desde": "2026-12-27",
-    "catalogo": "https://www.mercadolivre.com.br/amplificador-para-guitarra-frontman-10g-120v-bra-fender/p/MLB79815259"
+    "parcelas": "12x R$ 105,57",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/amplificador-fender-frontman-10g-10w-1x6/p/MLB38343011"
   },
   "ficha": [
     [

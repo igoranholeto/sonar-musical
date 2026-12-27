@@ -1,7 +1,7 @@
 {
   "nome": "Teclado Spring TC161",
   "meli": "https://meli.la/1xaAr6X",
-  "preco": 470,
+  "preco": 495,
   "precoEm": "2026-12-27",
   "categoria": "teclado",
   "historico": [
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-21",
       "preco": 470
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 495
     }
   ],
   "nota": 4.9,
@@ -91,7 +95,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
-    "parcelas": "12x R$ 45,45",
+    "antes": 600,
+    "off": 17,
+    "parcelas": "9x R$ 55 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-spring-tc161-de-61-teclas-preto-para-iniciante-e-estudo-com-suporte/p/MLB28114004"
   }

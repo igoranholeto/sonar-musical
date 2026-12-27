@@ -1,21 +1,27 @@
 {
-  "nome": "Jackson JS Series Warrior",
-  "meli": "https://meli.la/2fQW3QF",
-  "preco": 5999,
-  "precoEm": "2026-12-26",
+  "nome": "Jackson JS32 Warrior",
+  "meli": "https://meli.la/2ySeZS5",
+  "preco": 4049,
+  "precoEm": "2026-12-27",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-10-29",
       "preco": 5999
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 4049
     }
   ],
   "imagem": "/images/produtos/jackson-js-series-warrior.webp",
-  "imagemAlt": "Jackson JS Series Warrior",
+  "imagemAlt": "Jackson JS32 Warrior Snow White",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-26",
-    "catalogo": "https://www.mercadolivre.com.br/guitarra-jackson-js-series-warrior-2910146572-black-with/up/MLBU1738698939"
+    "status": "ativo",
+    "desde": "2026-12-27",
+    "parcelas": "10x R$ 404,93 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-jackson-js-series-js32-warrior-de-choupo-snow-white-brilhante-com-diapasao-de-amaranto/p/MLB17513483"
   },
   "ficha": [
     [
@@ -24,11 +30,11 @@
     ],
     [
       "Linha",
-      "JS Series"
+      "JS Series JS32"
     ],
     [
       "Código do fabricante",
-      "2910146572"
+      "2910136576"
     ],
     [
       "Forma do corpo",
@@ -40,7 +46,7 @@
     ],
     [
       "Cor",
-      "Gloss black with white bevels"
+      "Snow White"
     ],
     [
       "Tipo de madeira do corpo",
@@ -78,5 +84,7 @@
       "Recursos",
       "alavanca"
     ]
-  ]
+  ],
+  "nota": 5,
+  "avaliacoes": 81
 }

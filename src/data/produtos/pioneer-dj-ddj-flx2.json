@@ -1,7 +1,7 @@
 {
   "nome": "Pioneer DJ DDJ-FLX2",
-  "meli": "https://meli.la/1JajQVW",
-  "preco": 2014,
+  "meli": "https://meli.la/2TEYMGC",
+  "preco": 1817,
   "precoEm": "2026-12-27",
   "categoria": "controlador",
   "historico": [
@@ -107,11 +107,11 @@
     },
     {
       "data": "2026-12-27",
-      "preco": 2014
+      "preco": 1817
     }
   ],
   "nota": 4.8,
-  "avaliacoes": 357,
+  "avaliacoes": 385,
   "imagemAlt": "Pioneer DJ DDJ-FLX2",
   "imagem": "/images/produtos/pioneer-dj-ddj-flx2.webp",
   "ficha": [
@@ -159,8 +159,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "10x R$ 201,40 sem juros",
+    "antes": 1975,
+    "off": 8,
+    "pix": true,
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/controladora-pioneer-dj-ddj-flx2-rekordbox-serato-djay-cor-preto/p/MLB45220958"
+    "catalogo": "https://www.mercadolivre.com.br/controlador-dj-alpha-theta-pioneer-ddj-flx2-de-2-canais/p/MLB45075155"
   }
 }
