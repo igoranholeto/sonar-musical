@@ -1,0 +1,73 @@
+---
+// Lista de cursos e e-books da Hotmart dentro de um post, na ordem dos ids: capa, nota,
+// nível, preço, resumo e botão com a origem do clique (?src=). Os dados saem de
+// src/data/infoprodutos.ts, então preço e nota mudam num lugar só.
+// Uso: <CursosLista ids={["pilares-do-canto", "alem-da-voz"]} bloco="post-curso-de-canto-online" />
+import { INFOPRODUTOS, INFOPRODUTOS_CONFERIDOS_EM } from '../data/infoprodutos';
+import { fmtDataAno, reais } from '../utils/ofertas';
+import { comOrigem, notaBR, urlInfoproduto } from '../utils/cursos';
+
+interface Props {
+  ids: string[];
+  /** Nome do bloco no GA e origem (?src=) na Hotmart. */
+  bloco: string;
+  /** Selo por id: { "pilares-do-canto": "Mais avaliado" }. */
+  selos?: Record<string, string>;
+}
+
+const { ids, bloco, selos = {} } = Astro.props;
+const itens = ids.map((id) => {
+  const p = INFOPRODUTOS.find((x) => x.id === id);
+  if (!p) throw new Error(`CursosLista: "${id}" não existe em src/data/infoprodutos.ts`);
+  return p;
+});
+const origem = `sonar-${bloco}`.slice(0, 60);
+---
+
+<div class="cl">
+  <ul class="cl__lista">
+    {itens.map((p) => (
+      <li class="cl__item">
+        <img class="cl__capa" src={`/images/cursos/${p.id}.webp`} alt={`Capa ${p.tipo === 'curso' ? 'do curso' : 'do e-book'} ${p.nome}`} width="112" height="112" loading="lazy" decoding="async" />
+        <div class="cl__corpo">
+          {selos[p.id] && <p class="cl__selo">{selos[p.id]}</p>}
+          <p class="cl__nome">{p.nome}</p>
+          <p class="cl__meta"><span class="cl__estrela" aria-hidden="true">★</span> {notaBR(p.nota)} <span>({p.avaliacoes.toLocaleString('pt-BR')} avaliações) · {p.tipo === 'curso' ? 'Curso' : 'E-book'} · {p.nivel} · {p.produtor}</span></p>
+          <p class="cl__resumo">{p.resumo}</p>
+          <div class="cl__compra">
+            <a class="cl__btn" href={comOrigem(p.link, origem)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={bloco}>Ver na Hotmart</a>
+            <a class="cl__ficha" href={urlInfoproduto(p)}>Nossa análise</a>
+            <span class="cl__preco">{reais(p.preco)} de tabela</span>
+          </div>
+        </div>
+      </li>
+    ))}
+  </ul>
+  <p class="cl__rodape">Nota e preço conferidos na Hotmart em {fmtDataAno(INFOPRODUTOS_CONFERIDOS_EM)}. A página de venda pode ter oferta diferente. Garantia de no mínimo 7 dias. Links de afiliado: o Sonar Musical ganha comissão se você comprar, sem custo extra.</p>
+</div>
+
+<style>
+  .cl { margin: 28px 0; }
+  .cl p, .cl ul { margin: 0; font-size: inherit; line-height: 1.45; }
+  .cl .cl__lista { display: grid; gap: 14px; padding: 0; list-style: none; }
+  .cl .cl__item { display: flex; gap: 16px; margin: 0; padding: 16px 18px; border: 1px solid var(--color-border); border-radius: 16px; background: var(--color-card); }
+  .cl .cl__item::before { content: none; }
+  .cl .cl__capa { flex: 0 0 auto; width: 104px; height: 104px; margin: 0; object-fit: cover; border-radius: 12px; border: 1px solid var(--color-border); background: var(--color-border); }
+  .cl .cl__corpo { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .cl .cl__selo { font-size: 12px; font-weight: 700; color: var(--color-brand); }
+  .cl .cl__nome { font-size: 17px; font-weight: 800; line-height: 1.3; }
+  .cl .cl__meta { font-size: 13px; font-weight: 700; }
+  .cl .cl__meta span { font-weight: 400; color: var(--color-subtle); }
+  .cl .cl__meta .cl__estrela { color: #f5a524; }
+  .cl .cl__resumo { font-size: 15px; }
+  .cl .cl__compra { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 4px; }
+  .cl .cl__btn { padding: 9px 16px; border-radius: 999px; background: var(--color-brand-fill); color: #fff !important; font-size: 14px; font-weight: 800; text-decoration: none !important; }
+  .cl .cl__btn:hover { filter: brightness(1.08); }
+  .cl .cl__ficha { font-size: 14px; font-weight: 700; }
+  .cl .cl__preco { font-size: 13px; color: var(--color-subtle); }
+  .cl .cl__rodape { margin-top: 10px; font-size: 12px; color: var(--color-subtle); }
+  @media (max-width: 520px) {
+    .cl .cl__item { gap: 12px; padding: 14px; }
+    .cl .cl__capa { width: 64px; height: 64px; }
+  }
+</style>

@@ -66,7 +66,8 @@ const valor = valorComissao(
 // que registramos), o card ganha uma linha que leva à ficha com o histórico de preço.
 // Na campanha da Black Friday (src/utils/temporada.ts) o rótulo é "Black Friday". Fica de fora quando o post sobrescreve o preço.
 const oferta = catalogoId && !Astro.props.preco ? (await carregarOfertas()).get(catalogoId) : undefined;
-const desconto = oferta?.status === 'ativo' ? oferta.desconto : undefined;
+// Com loja="amazon" não mostra o selo de oferta: o preço é do Mercado Livre e o botão leva à Amazon.
+const desconto = loja !== 'amazon' && oferta?.status === 'ativo' ? oferta.desconto : undefined;
 const rotuloOferta = emBlackFriday ? 'Black Friday' : 'Em oferta';
 
 // Detecta a marca a partir do nome do produto
