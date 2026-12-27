@@ -1,8 +1,8 @@
 {
   "nome": "Violino Bravo VS44 4/4",
   "meli": "https://meli.la/1opwGt3",
-  "preco": 371,
-  "precoEm": "2026-12-26",
+  "preco": 355,
+  "precoEm": "2026-12-27",
   "categoria": "violino",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-26",
       "preco": 371
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 355
     }
   ],
   "imagemAlt": "Violino Bravo VS44 4/4",
@@ -75,8 +79,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 613,
-    "off": 39,
-    "parcelas": "7x R$ 53 sem juros",
+    "off": 42,
+    "parcelas": "12x R$ 34,77",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-44-bravo-music-vs44-estudante-iniciante-com-estojo-arco-breu-tamanho-adulto-cor-vintage-satin-fosco/p/MLB52744234"
   },

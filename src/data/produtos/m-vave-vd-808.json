@@ -1,8 +1,8 @@
 {
   "nome": "Pedal M-Vave VD-808 (wah e volume)",
   "meli": "https://meli.la/1ousEYe",
-  "preco": 246,
-  "precoEm": "2026-12-26",
+  "preco": 241,
+  "precoEm": "2026-12-27",
   "categoria": "pedal",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-26",
       "preco": 246
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 241
     }
   ],
   "nota": 4.6,
@@ -77,9 +81,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 330,
-    "off": 25,
-    "parcelas": "12x R$ 24,35",
+    "antes": 310,
+    "off": 22,
+    "parcelas": "12x R$ 23,86",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeitos-m-vave-vd-808-wah-e-volume-para-guitarra/p/MLB49963404"
   },

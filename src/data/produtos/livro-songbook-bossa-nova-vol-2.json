@@ -1,8 +1,8 @@
 {
   "nome": "Songbook Bossa Nova vol. 2, de Almir Chediak",
   "meli": "https://meli.la/2JhGCzR",
-  "preco": 121,
-  "precoEm": "2026-12-26",
+  "preco": 125,
+  "precoEm": "2026-12-27",
   "categoria": "livro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-26",
       "preco": 121
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 125
     }
   ],
   "nota": 4.6,
@@ -87,8 +91,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 135,
-    "off": 10,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/songbook-bossa-nova-volume-2-chediak-almir-irmaos-vitale-capa-mole/p/MLB23582878"
   }

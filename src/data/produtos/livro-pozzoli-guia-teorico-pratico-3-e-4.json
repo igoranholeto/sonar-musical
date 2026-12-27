@@ -1,8 +1,8 @@
 {
   "nome": "Livro Guia Teórico-Prático partes 3 e 4, de Ettore Pozzoli",
   "meli": "https://meli.la/2JSxLtP",
-  "preco": 68,
-  "precoEm": "2026-12-26",
+  "preco": 63,
+  "precoEm": "2026-12-27",
   "categoria": "livro",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-26",
       "preco": 68
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 63
     }
   ],
   "nota": 4.9,

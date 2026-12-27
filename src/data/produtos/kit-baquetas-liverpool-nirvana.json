@@ -1,8 +1,8 @@
 {
   "nome": "Kit baquetas Liverpool Nirvana (7A, 5A e 5B)",
   "meli": "https://meli.la/28fKyTw",
-  "preco": 85,
-  "precoEm": "2026-12-26",
+  "preco": 91,
+  "precoEm": "2026-12-27",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-13",
       "preco": 85
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 91
     }
   ],
   "ficha": [
@@ -47,8 +51,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "antes": 91,
-    "off": 6,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-pares-baquetas-nirvana-maple-liverpool-7a-5a-5b/up/MLBU5818822854"
   },

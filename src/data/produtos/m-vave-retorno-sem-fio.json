@@ -1,8 +1,8 @@
 {
   "nome": "Retorno in-ear sem fio M-Vave WP-10",
   "meli": "https://meli.la/25KCsbG",
-  "preco": 225,
-  "precoEm": "2026-12-26",
+  "preco": 215,
+  "precoEm": "2026-12-27",
   "categoria": "fone",
   "historico": [
     {
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-26",
       "preco": 225
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 215
     }
   ],
   "nota": 4.8,
@@ -113,9 +117,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-09",
-    "antes": 280,
-    "off": 19,
-    "parcelas": "12x R$ 22,27",
+    "antes": 290,
+    "off": 25,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sistema-de-monitoramento-in-ear-sem-fio-m-vave-wp-10-preto-24ghz/p/MLB47898762"
   },

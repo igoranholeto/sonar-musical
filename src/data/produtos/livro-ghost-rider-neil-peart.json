@@ -1,8 +1,8 @@
 {
   "nome": "Livro Ghost Rider, de Neil Peart",
   "meli": "https://meli.la/2beAaJj",
-  "preco": 126,
-  "precoEm": "2026-12-26",
+  "preco": 134,
+  "precoEm": "2026-12-27",
   "categoria": "livro",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-26",
       "preco": 126
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 134
     }
   ],
   "nota": 4.8,

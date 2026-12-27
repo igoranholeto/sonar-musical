@@ -1,8 +1,8 @@
 {
   "nome": "Suporte para teclado Saty SZ-02 (em Z)",
   "meli": "https://meli.la/2vkJRsT",
-  "preco": 344,
-  "precoEm": "2026-12-26",
+  "preco": 339,
+  "precoEm": "2026-12-27",
   "categoria": "acessorio",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-26",
       "preco": 344
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 339
     }
   ],
   "nota": 4.8,
@@ -85,7 +89,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "parcelas": "6x R$ 57,31 sem juros",
+    "antes": 423,
+    "off": 19,
+    "parcelas": "12x R$ 33,16",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saty-sz-02-suporte-fixo-em-z-para-teclado-piano-profissional-cor-preto/p/MLB27322428"
   },

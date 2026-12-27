@@ -1,8 +1,8 @@
 {
   "nome": "Livro Teoria Musical para Leigos, de Michael Pilhofer",
   "meli": "https://meli.la/2aTaGXh",
-  "preco": 95,
-  "precoEm": "2026-12-26",
+  "preco": 89,
+  "precoEm": "2026-12-27",
   "categoria": "livro",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-22",
       "preco": 95
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 89
     }
   ],
   "nota": 4.9,
@@ -80,7 +84,7 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 115,
-    "off": 16,
+    "off": 22,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/livro-teoria-musical-para-leigos-de-pilhofer-michael-alta-books-tapa-mole-en-portugues-2019/p/MLB19277318"
   }

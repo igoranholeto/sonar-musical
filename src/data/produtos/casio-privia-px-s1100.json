@@ -1,8 +1,8 @@
 {
   "nome": "Casio Privia PX-S1100 (piano digital)",
   "meli": "https://meli.la/1ZGNtwA",
-  "preco": 3599,
-  "precoEm": "2026-12-26",
+  "preco": 3790,
+  "precoEm": "2026-12-27",
   "categoria": "piano",
   "historico": [
     {
@@ -96,13 +96,19 @@
     {
       "data": "2026-12-21",
       "preco": 3599
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 3790
     }
   ],
   "imagemAlt": "Casio Privia PX-S1100 (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
-    "parcelas": "10x R$ 359,90 sem juros",
+    "antes": 4590,
+    "off": 17,
+    "parcelas": "10x R$ 379 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-casio-px-s1100-88-teclas-bluetooth-cor-preto/p/MLB33934512"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Livro Harmonia e Improvisação vol. 2, de Almir Chediak",
   "meli": "https://meli.la/2335KQK",
-  "preco": 108,
-  "precoEm": "2026-12-26",
+  "preco": 123,
+  "precoEm": "2026-12-27",
   "categoria": "livro",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-26",
       "preco": 108
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 123
     }
   ],
   "nota": 4.9,

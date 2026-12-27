@@ -1,8 +1,8 @@
 {
   "nome": "Livro A Arte da Improvisação, de Nelson Faria",
   "meli": "https://meli.la/1DTQfZi",
-  "preco": 96,
-  "precoEm": "2026-12-26",
+  "preco": 118,
+  "precoEm": "2026-12-27",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-24",
       "preco": 96
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 118
     }
   ],
   "nota": 5,
