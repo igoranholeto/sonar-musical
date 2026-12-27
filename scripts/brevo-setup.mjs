@@ -137,11 +137,12 @@ async function criar() {
     }
   }
   // A automação #1 envia uma CÓPIA do modelo de boas-vindas ("Mensagem de boas-vindas_step_#3").
-  // Ela aparece na API como um modelo comum: atualizar aqui já vale para a automação ativa, sem
-  // pausar nem trocar a mensagem na tela do Brevo.
-  for (const m of templates.filter((x) => x.name.startsWith(MENSAGEM_AUTOMACAO))) {
-    await brevo('PUT', `/smtp/templates/${m.id}`, { subject: boasVindas.assunto, htmlContent: boasVindas.html });
-    console.log(`Mensagem da automação atualizada: #${m.id} ${m.name}`);
+  // A API lê essa cópia, mas não deixa gravar (404): só avisa quando ela ficou para trás.
+  // Cópias antigas, trocadas na etapa, continuam na lista: vale a de maior id.
+  const m = templates.filter((x) => x.name.startsWith(MENSAGEM_AUTOMACAO)).sort((a, b) => b.id - a.id)[0];
+  if (m) {
+    if (m.htmlContent.replace(/\r\n/g, '\n') === boasVindas.html) console.log(`Mensagem da automação em dia: #${m.id}`);
+    else console.warn(`ATENÇÃO: a mensagem #${m.id} da automação está desatualizada. No Brevo, Automações > Mensagens > ${m.name} > Editar, cole o HTML de covers-src/_emails/boas-vindas.html (gere com --previa, trocando #sair por {{ unsubscribe }}) e clique em "Usar este design na automação".`);
   }
   console.log(`\nPara o Netlify (não são segredos):\n  BREVO_LIST_ID=${lista.id}\n  BREVO_DOI_TEMPLATE_ID=${ids.confirmacao}`);
   console.log(`Para netlify/functions/guia-violao.mts: LISTA_GUIA = ${listaGuia.id}, MODELO_GUIA = ${ids.confirmacaoGuia}`);
