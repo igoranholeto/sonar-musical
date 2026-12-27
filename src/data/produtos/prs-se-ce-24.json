@@ -1,7 +1,7 @@
 {
   "nome": "PRS SE CE 24",
   "meli": "https://meli.la/2pBR2Y7",
-  "preco": 8989,
+  "preco": 8283,
   "precoEm": "2026-12-26",
   "categoria": "guitarra",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-24",
       "preco": 8989
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 8283
     }
   ],
   "imagem": "/images/produtos/prs-se-ce-24.webp",
@@ -35,7 +39,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 898,90 sem juros",
+    "antes": 8989,
+    "off": 7,
+    "parcelas": "10x R$ 828,34 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-prs-se-ce-24-standard-satin-charcoal-novo-original/up/MLBU3287332338"
   },

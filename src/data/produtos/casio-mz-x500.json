@@ -1,7 +1,7 @@
 {
   "nome": "Teclado arranjador Casio MZ-X500",
   "meli": "https://meli.la/1E3xtTq",
-  "preco": 4481,
+  "preco": 5165,
   "precoEm": "2026-12-26",
   "categoria": "teclado",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-24",
       "preco": 4481
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 5165
     }
   ],
   "nota": 4.9,
@@ -103,9 +107,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 6055,
-    "off": 26,
-    "parcelas": "10x R$ 448,12 sem juros",
+    "parcelas": "12x R$ 496,44",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-casio-arranjador-sintetizador-mz-x500-61-azul-mzx500-cor-azul-marinho/p/MLB26716818"
   }

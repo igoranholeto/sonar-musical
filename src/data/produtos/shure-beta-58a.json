@@ -1,7 +1,7 @@
 {
   "nome": "Shure Beta 58A",
   "meli": "https://meli.la/2xbTDKZ",
-  "preco": 1037,
+  "preco": 979,
   "precoEm": "2026-12-26",
   "categoria": "microfone",
   "historico": [
@@ -84,13 +84,17 @@
     {
       "data": "2026-12-24",
       "preco": 1037
+    },
+    {
+      "data": "2026-12-26",
+      "preco": 979
     }
   ],
   "imagemAlt": "Shure Beta 58A",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "parcelas": "10x R$ 103,70 sem juros",
+    "parcelas": "12x R$ 95,04",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-shure-beta-58a-dinamico-supercardioide/p/MLB15075061"
   },
