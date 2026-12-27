@@ -102,7 +102,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 142,21",
+    "antes": 2376,
+    "off": 38,
+    "parcelas": "12x R$ 142,25",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-giannini-roadman-nylon-mogno-pre-amplificador/p/MLB38406421"
   },

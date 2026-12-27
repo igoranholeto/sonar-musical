@@ -1,7 +1,7 @@
 {
   "nome": "Tagima TG-520",
   "meli": "https://meli.la/1ZNumdY",
-  "preco": 918,
+  "preco": 884,
   "precoEm": "2026-12-27",
   "categoria": "guitarra",
   "historico": [
@@ -92,15 +92,19 @@
     {
       "data": "2026-12-24",
       "preco": 918
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 884
     }
   ],
   "imagemAlt": "Tagima TG-520",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1350,
-    "off": 32,
-    "parcelas": "12x R$ 89,11",
+    "antes": 911,
+    "off": 3,
+    "parcelas": "10x R$ 88,37 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-tg520-stratocaster-candy-apple-22-trastes/p/MLB40714669"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Violão Tagima Oliver Grace (jumbo, com efeitos)",
   "meli": "https://meli.la/2VK9Zh7",
-  "preco": 2790,
+  "preco": 2853,
   "precoEm": "2026-12-27",
   "categoria": "violao",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-22",
       "preco": 2790
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 2853
     }
   ],
   "nota": 5,
@@ -103,7 +107,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 279 sem juros",
+    "antes": 4400,
+    "off": 35,
+    "parcelas": "12x R$ 274,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-oliver-grace-cacau-santos-jumbo-c-efeitos-cor-natural-material-do-diapasao-rosewood-orientacao-da-mao-destro/p/MLB32074648"
   }
