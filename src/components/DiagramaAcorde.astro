@@ -1,0 +1,57 @@
+---
+// Diagrama de acorde de violão: 6ª corda à esquerda, pestana em cima. Cores do tema.
+import type { Acorde } from '../data/guia-7-dias';
+
+interface Props {
+  acorde: Acorde;
+  largura?: number;
+}
+const { acorde, largura = 132 } = Astro.props;
+const DEDO = ['', 'indicador', 'médio', 'anelar', 'mínimo'];
+const L = 132;
+const X0 = 18;
+const ESP = (L - X0 * 2) / 5;
+const Y0 = 26;
+const ALT = 27;
+const CASAS = 4;
+const x = (i: number) => X0 + i * ESP;
+const y = (c: number) => Y0 + c * ALT;
+const alt = `${acorde.cifra}, ${acorde.nome}: ${acorde.casas
+  .map((c, i) => (c == null ? `${6 - i}ª corda não toca` : c === 0 ? `${6 - i}ª solta` : `${DEDO[acorde.dedos[i]!]} na ${c}ª casa da ${6 - i}ª`))
+  .join(', ')}`;
+---
+
+<figure class="diag" style={`max-width:${largura}px`}>
+  <figcaption><strong>{acorde.cifra}</strong><span>{acorde.nome}</span></figcaption>
+  <svg viewBox={`0 0 ${L} ${y(CASAS) + 6}`} role="img" aria-label={alt}>
+    {[0, 1, 2, 3, 4].map((c) => <line x1={x(0)} x2={x(5)} y1={y(c)} y2={y(c)} class={c === 0 ? 'pestana' : 'traste'} />)}
+    {[0, 1, 2, 3, 4, 5].map((i) => <line x1={x(i)} x2={x(i)} y1={y(0)} y2={y(CASAS)} class="corda" stroke-width={2 - i * 0.22} />)}
+    {acorde.casas.map((c, i) =>
+      c == null ? (
+        <path class="mudo" d={`M${x(i) - 4} ${Y0 - 14}l8 8m0 -8l-8 8`} />
+      ) : c === 0 ? (
+        <circle class="solta" cx={x(i)} cy={Y0 - 10} r="4.4" />
+      ) : (
+        <>
+          <circle class="dedo" cx={x(i)} cy={y(c) - ALT / 2} r="9.4" />
+          <text class="num" x={x(i)} y={y(c) - ALT / 2 + 4} text-anchor="middle">{acorde.dedos[i]}</text>
+        </>
+      )
+    )}
+  </svg>
+</figure>
+
+<style>
+  .diag { margin: 0; width: 100%; color: var(--color-foreground); }
+  .diag figcaption { display: flex; flex-direction: column; align-items: center; line-height: 1.25; margin-bottom: 4px; }
+  .diag strong { font-size: 20px; font-weight: 800; }
+  .diag figcaption span { font-size: 13px; color: var(--color-muted); }
+  .diag svg { display: block; width: 100%; height: auto; }
+  .pestana { stroke: currentColor; stroke-width: 4.5; stroke-linecap: round; }
+  .traste { stroke: var(--color-muted); stroke-opacity: 0.45; stroke-width: 1.4; }
+  .corda { stroke: var(--color-muted); }
+  .mudo { stroke: var(--color-muted); stroke-width: 1.8; stroke-linecap: round; fill: none; }
+  .solta { stroke: currentColor; stroke-width: 1.6; fill: none; }
+  .dedo { fill: var(--color-brand-fill); }
+  .num { fill: #fff; font-size: 12px; font-weight: 800; }
+</style>

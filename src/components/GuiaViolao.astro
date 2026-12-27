@@ -1,0 +1,121 @@
+---
+// Isca da newsletter: o plano "7 primeiros dias no violão" em troca do e-mail. Vai no afinador
+// e nos posts de aprender violão. Envia para /api/guia (netlify/functions/guia-violao.mts), que
+// manda a confirmação pelo Brevo; o clique no e-mail abre /newsletter/7-primeiros-dias/.
+// Uso: <GuiaViolao bloco="post-como-afinar-violao" />
+import DiagramaAcorde from './DiagramaAcorde.astro';
+import { ACORDES_GUIA } from '../data/guia-7-dias';
+
+interface Props {
+  /** De onde veio a inscrição, para o Analytics. */
+  bloco: string;
+  titulo?: string;
+}
+const { bloco, titulo = 'Do primeiro acorde à primeira música em 7 dias' } = Astro.props;
+const uid = `gv-${bloco}`;
+---
+
+<aside class="gv" aria-labelledby={`${uid}-t`} data-guia-violao data-bloco={bloco} data-pagefind-ignore>
+  <div class="gv__grade">
+  <div class="gv__texto">
+    <h2 class="gv__titulo" id={`${uid}-t`}>{titulo}</h2>
+    <p class="gv__frase">
+      Um plano de 15 minutos por dia, com três acordes fáceis e um teste para saber quando avançar. No sétimo dia você toca Trem-Bala. É grátis e chega no seu e-mail.
+    </p>
+    <form class="gv__form" method="POST" action="/api/guia" novalidate>
+      <p class="gv__oculto" aria-hidden="true">
+        <label>Não preencha: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+      </p>
+      <label for={`${uid}-email`} class="gv__oculto">Seu e-mail</label>
+      <input id={`${uid}-email`} type="email" name="email" placeholder="seu@email.com" autocomplete="email" required aria-describedby={`${uid}-letras`} />
+      <button type="submit">Quero o plano</button>
+    </form>
+    <p class="gv__msg" role="status" aria-live="polite"></p>
+    <noscript><p class="gv__msg">O pedido precisa do JavaScript ligado. Se preferir, escreva para oi@sonarmusical.com.br.</p></noscript>
+    <p class="gv__letras" id={`${uid}-letras`}>
+      Junto vem a newsletter do Sonar, com quedas de preço e guias: no máximo um e-mail por semana, e você sai com um clique. <a href="/privacidade/">Privacidade</a>
+    </p>
+  </div>
+  <div class="gv__ok" role="status" tabindex="-1" hidden data-ok>
+    <p class="gv__titulo">Falta um clique</p>
+    <p class="gv__frase">
+      Enviamos um e-mail com o assunto <strong>“Confirme e abra o seu plano de 7 dias no violão”</strong>. O botão dele abre o plano. Se não chegar em alguns minutos, olhe o spam ou a aba Promoções.
+    </p>
+  </div>
+  <div class="gv__acordes" aria-hidden="true">
+    {(['A9', 'D9', 'E'] as const).map((c) => <DiagramaAcorde acorde={ACORDES_GUIA[c]} />)}
+  </div>
+  </div>
+</aside>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-guia-violao]').forEach((caixa) => {
+    const form = caixa.querySelector('form')!;
+    const msg = caixa.querySelector<HTMLElement>('.gv__msg')!;
+    const campo = form.querySelector<HTMLInputElement>('input[type="email"]')!;
+    const botao = form.querySelector('button')!;
+    const erro = (t: string) => {
+      msg.textContent = t;
+      msg.classList.add('gv__msg--erro');
+      botao.disabled = false;
+    };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const dados = new FormData(form);
+      if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(campo.value.trim())) {
+        erro('Confira o e-mail: parece incompleto.');
+        campo.focus();
+        return;
+      }
+      dados.set('js', String(Math.round(performance.now())));
+      botao.disabled = true;
+      msg.classList.remove('gv__msg--erro');
+      msg.textContent = 'Enviando...';
+      try {
+        const r = await fetch('/api/guia', { method: 'POST', body: new URLSearchParams(dados as unknown as Record<string, string>) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || !j.ok) return erro(j.erro || 'Não deu certo agora. Tente de novo em alguns minutos.');
+        const ok = caixa.querySelector<HTMLElement>('[data-ok]')!;
+        caixa.querySelector<HTMLElement>('.gv__texto')!.hidden = true;
+        ok.hidden = false;
+        ok.focus({ preventScroll: true });
+        const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+        w.gtag?.('event', 'sign_up', { method: 'guia-violao', form_name: 'guia-violao', bloco: caixa.dataset.bloco });
+      } catch {
+        erro('Sem conexão. Tente de novo em instantes.');
+      }
+    });
+  });
+</script>
+
+<style>
+  /* As colunas dependem da largura do bloco, não da tela: no afinador ele é estreito. */
+  .gv { container-type: inline-size; margin: 40px 0; border-radius: 18px; background: var(--color-elevated); }
+  .gv__grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 290px); gap: 24px 32px; align-items: center; padding: 26px 28px; }
+  .gv p, .gv h2 { margin: 0; }
+  .gv .gv__titulo { font-size: 24px; font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; color: var(--color-foreground); text-wrap: balance; }
+  .gv .gv__frase { margin-top: 10px; font-size: 16px; line-height: 1.55; color: var(--color-foreground); }
+  .gv__form { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .gv__form input[type='email'] { flex: 1 1 200px; min-width: 0; padding: 13px 14px; border: 1px solid var(--color-border); border-radius: 10px; background: var(--color-surface); color: var(--color-foreground); font-size: 16px; }
+  .gv__form input[type='email']:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 1px; }
+  .gv__form button { flex: 0 0 auto; padding: 13px 22px; border: 0; border-radius: 10px; background: var(--color-brand-fill); color: #fff; font-size: 16px; font-weight: 800; cursor: pointer; }
+  .gv__form button:hover { background: var(--color-brand-dark); }
+  .gv__form button:disabled { opacity: 0.6; cursor: wait; }
+  .gv .gv__msg { margin-top: 10px; font-size: 15px; color: var(--color-foreground); }
+  .gv .gv__msg:empty { display: none; }
+  .gv .gv__msg--erro { color: var(--color-brand); font-weight: 600; }
+  .gv .gv__letras { margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--color-muted); }
+  .gv__letras a { color: inherit; text-decoration: underline; }
+  .gv__ok:focus { outline: none; }
+  .gv__acordes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .gv__oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .gv [hidden] { display: none; }
+  @container (max-width: 640px) {
+    .gv__grade { grid-template-columns: minmax(0, 1fr); padding: 22px 20px; }
+    .gv .gv__titulo { font-size: 21px; }
+    .gv__acordes { order: -1; max-width: 270px; }
+  }
+  @container (max-width: 400px) {
+    .gv__form button { flex: 1 1 100%; }
+  }
+</style>

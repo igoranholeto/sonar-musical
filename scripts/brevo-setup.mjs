@@ -10,10 +10,12 @@
 //
 // Opções: --remetente oi@sonarmusical.com.br (padrão: primeiro remetente ativo do domínio)
 import { readFileSync, existsSync, writeFileSync, mkdirSync } from 'node:fs';
-import { confirmacao, boasVindas } from './lib/emails.mjs';
+import { confirmacao, confirmacaoGuia, boasVindas } from './lib/emails.mjs';
 
 const DOMINIO = 'sonarmusical.com.br';
 const NOME_LISTA = 'Alertas Sonar';
+const NOME_LISTA_GUIA = 'Plano 7 dias no violão'; // quem pediu a isca (também entra na lista principal)
+const MENSAGEM_AUTOMACAO = 'Mensagem de boas-vindas_step';
 const NOME_PASTA = 'Sonar Musical';
 const NETLIFY_SITE = 'da6e9ef9-8c82-4bb9-8227-f90d23bbc4af';
 
@@ -31,7 +33,7 @@ function lerEnv(nome) {
 if (tem('--previa')) {
   const dir = valor('--previa') || 'covers-src/_emails';
   mkdirSync(dir, { recursive: true });
-  for (const [arq, t] of [['confirmacao', confirmacao], ['boas-vindas', boasVindas]]) {
+  for (const [arq, t] of [['confirmacao', confirmacao], ['confirmacao-guia', confirmacaoGuia], ['boas-vindas', boasVindas]]) {
     const html = t.html.replace('{{ doubleoptin }}', '#confirmar').replace('{{ unsubscribe }}', '#sair');
     writeFileSync(`${dir}/${arq}.html`, html);
     console.log(`${dir}/${arq}.html`);
@@ -107,11 +109,14 @@ async function criar() {
     lista = { id: (await brevo('POST', '/contacts/lists', { name: NOME_LISTA, folderId: pasta.id })).id };
     console.log(`Lista criada: #${lista.id} ${NOME_LISTA}`);
   } else console.log(`Lista já existe: #${lista.id} ${NOME_LISTA}`);
+  let listaGuia = lists.find((l) => l.name === NOME_LISTA_GUIA);
+  if (!listaGuia) listaGuia = { id: (await brevo('POST', '/contacts/lists', { name: NOME_LISTA_GUIA, folderId: pasta.id })).id };
+  console.log(`Lista do plano de 7 dias: #${listaGuia.id}`);
 
   // Modelos (cria ou atualiza pelo nome)
   const { templates = [] } = await brevo('GET', '/smtp/templates?limit=100&offset=0');
   const ids = {};
-  for (const [chave, t, tag] of [['confirmacao', confirmacao, 'optin'], ['boasVindas', boasVindas, 'boas-vindas']]) {
+  for (const [chave, t, tag] of [['confirmacao', confirmacao, 'optin'], ['confirmacaoGuia', confirmacaoGuia, 'optin'], ['boasVindas', boasVindas, 'boas-vindas']]) {
     const corpo = {
       templateName: t.nome,
       subject: t.assunto,
@@ -131,8 +136,15 @@ async function criar() {
       console.log(`Modelo criado: #${ids[chave]} ${t.nome}`);
     }
   }
+  // A automação #1 envia uma CÓPIA do modelo de boas-vindas ("Mensagem de boas-vindas_step_#3").
+  // Ela aparece na API como um modelo comum: atualizar aqui já vale para a automação ativa, sem
+  // pausar nem trocar a mensagem na tela do Brevo.
+  for (const m of templates.filter((x) => x.name.startsWith(MENSAGEM_AUTOMACAO))) {
+    await brevo('PUT', `/smtp/templates/${m.id}`, { subject: boasVindas.assunto, htmlContent: boasVindas.html });
+    console.log(`Mensagem da automação atualizada: #${m.id} ${m.name}`);
+  }
   console.log(`\nPara o Netlify (não são segredos):\n  BREVO_LIST_ID=${lista.id}\n  BREVO_DOI_TEMPLATE_ID=${ids.confirmacao}`);
-  console.log(`Modelo de boas-vindas para a automação: #${ids.boasVindas}`);
+  console.log(`Para netlify/functions/guia-violao.mts: LISTA_GUIA = ${listaGuia.id}, MODELO_GUIA = ${ids.confirmacaoGuia}`);
 }
 
 // ---------- DNS ----------

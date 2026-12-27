@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Trilha from '../components/Trilha.astro';
 import Afinador from '../components/Afinador.astro';
 import CursoDestaque from '../components/CursoDestaque.astro';
+import GuiaViolao from '../components/GuiaViolao.astro';
 
 const faq = [
   {
@@ -71,6 +72,8 @@ const schema = [
     </div>
 
     <Afinador instrumentos={['guitarra', 'violao']} />
+
+    <GuiaViolao bloco="afinador" titulo="Violão afinado. Quer tocar a primeira música em 7 dias?" />
 
     <!-- Info / SEO, layout em cards -->
     <div class="info-section">

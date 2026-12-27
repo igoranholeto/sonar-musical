@@ -92,12 +92,37 @@ export const confirmacao = {
   },
 };
 
+// Confirmação de quem pediu o plano "7 primeiros dias no violão" (netlify/lib/guia-core.mjs):
+// o clique confirma o e-mail e já abre o plano.
+export const PLANO_7_DIAS = '/newsletter/7-primeiros-dias/';
+export const confirmacaoGuia = {
+  nome: 'Sonar | Confirmação do plano 7 dias no violão',
+  assunto: 'Confirme e abra o seu plano de 7 dias no violão',
+  preheader: 'Um clique e o plano abre: 15 minutos por dia, três acordes e a primeira música.',
+  get html() {
+    return layout({
+      preheader: this.preheader,
+      corpo: [
+        h1('Seu plano de 7 dias está pronto'),
+        p('São 15 minutos por dia. Você aprende três acordes fáceis, treina a troca entre eles e, no sétimo dia, toca Trem-Bala do começo ao fim.'),
+        p('Clique no botão para confirmar que este e-mail é seu. O plano abre em seguida:'),
+        botao('{{ doubleoptin }}', 'Confirmar e abrir o plano'),
+        `<div style="clear:both"></div>`,
+        p('Confirmando, você também recebe a newsletter do Sonar, com quedas de preço e guias. É no máximo um e-mail por semana, e dá para sair com um clique.', `font-size:14px;color:${SUAVE};margin-top:18px`),
+        p('Se não foi você quem pediu, ignore esta mensagem. Sem o clique, ninguém entra na lista.', `font-size:14px;color:${SUAVE}`),
+      ].join('\n'),
+      rodape: rodapeBase(false),
+    });
+  },
+};
+
 // Guias recomendados no e-mail de boas-vindas (as capas saem de public/images/blog/<slug>.jpg).
+// Só guias que valem o ano todo: este e-mail não é refeito a cada data comercial.
 export const GUIAS_BOAS_VINDAS = [
-  { href: '/blog/presente-de-natal-para-guitarrista/', titulo: 'Presente de Natal para guitarrista', desc: 'Ideias por faixa de preço, dos acessórios aos pedais.' },
   { href: '/blog/melhor-violao-para-iniciante/', titulo: 'Melhor violão para iniciante', desc: 'Os modelos com melhor nota dos compradores, por orçamento.' },
   { href: '/blog/melhores-guitarras-eletricas-para-iniciantes-2026/', titulo: 'Melhores guitarras para iniciantes', desc: 'Da primeira guitarra ao kit completo com amplificador.' },
-  { href: '/blog/melhor-teclado-infantil/', titulo: 'Melhor teclado infantil', desc: 'Para quem quer dar música de presente no Natal.' },
+  { href: '/blog/melhor-teclado-para-iniciantes/', titulo: 'Melhor teclado para iniciantes', desc: 'Quantas teclas você precisa e os modelos com melhor nota.' },
+  { href: '/blog/kit-home-studio-para-iniciante/', titulo: 'Kit de home studio', desc: 'O que comprar primeiro para gravar em casa.' },
 ];
 
 const slugDe = (href) => href.split('/').filter(Boolean).pop();
@@ -145,23 +170,22 @@ export const boasVindas = {
       preheader: this.preheader,
       corpo: [
         h1('Inscrição confirmada!'),
-        p('Obrigado por se inscrever nos alertas de preço do Sonar Musical. A partir de agora, é isso que chega no seu e-mail:', 'margin-bottom:22px'),
+        p('Obrigado por se inscrever na newsletter do Sonar Musical. A partir de agora, é isso que chega no seu e-mail:', 'margin-bottom:22px'),
         `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
 ${beneficio('preco', 'Quedas de preço', 'Quando os instrumentos e equipamentos dos nossos guias ficam mais baratos no Mercado Livre.')}
-${beneficio('presente', 'Black Friday e Natal', 'Um resumo com o que realmente baixou de preço, conferido no dia.')}
+${beneficio('presente', 'Resumo nas datas de oferta', 'Na Black Friday, no Natal e nas outras datas, só o que baixou de verdade, conferido no dia.')}
 ${beneficio('email', 'No máximo um e-mail por semana', 'Sem enxurrada. Sair da lista leva um clique.')}
 </table>`,
+        `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#141416" style="border-radius:12px;padding:28px 24px;font-family:${FONTE}">
+  <p style="margin:0 0 8px;font-size:22px;line-height:1.3;font-weight:800;color:#ffffff">Seus 7 primeiros dias no violão</p>
+  <p style="margin:0 0 4px;font-size:15px;line-height:1.55;color:#d4d4d8">Um plano grátis de 15 minutos por dia: três acordes, um teste por dia e a primeira música no fim da semana. Guarde este e-mail para voltar ao plano quando quiser.</p>
+  ${botao(link(PLANO_7_DIAS, c), 'Abrir o plano', { margem: '16px 0 0' })}
+</td></tr></table>`,
         divisor,
         h2('Para começar, os guias mais procurados'),
         p('Comparações com preço do dia e a nota de quem comprou.', `font-size:15px;color:${SUAVE};margin-bottom:20px`),
         gradeGuias(GUIAS_BOAS_VINDAS, c),
         `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="center">${botao(link('/blog/', c), 'Ver todos os guias', { margem: '6px auto 0', alinhar: 'center' })}</td></tr></table>`,
-        divisor,
-        `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#141416" style="border-radius:12px;padding:26px 24px;text-align:center;font-family:${FONTE}">
-  <p style="margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:2px;color:#ef4b57">BLACK FRIDAY · 27/11</p>
-  <p style="margin:0 0 6px;font-size:20px;line-height:1.3;font-weight:800;color:#ffffff">Fique de olho na sua caixa de entrada</p>
-  <p style="margin:0;font-size:15px;line-height:1.5;color:#d4d4d8">Vamos comparar os preços do dia com o histórico e mandar só o que baixou de verdade.</p>
-</td></tr></table>`,
         divisor,
         h2('Ferramentas grátis no site', 'text-align:center'),
         p('Para estudar sem instalar nada:', `font-size:15px;color:${SUAVE};text-align:center;margin-bottom:16px`),

@@ -1,0 +1,180 @@
+---
+// Plano da isca da newsletter. Quem confirma o e-mail cai aqui (redirectionUrl do Brevo), e o
+// e-mail de boas-vindas traz o mesmo link. Noindex e fora do sitemap (astro.config.mjs).
+// O progresso fica só no navegador da pessoa (localStorage).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DiagramaAcorde from '../../components/DiagramaAcorde.astro';
+import { ACORDES_GUIA, DIAS } from '../../data/guia-7-dias';
+---
+
+<BaseLayout
+  title="Seus 7 primeiros dias no violão"
+  description="Plano de 15 minutos por dia: três acordes, uma batida e a primeira música em uma semana."
+  noindex
+>
+  <div class="plano" data-plano>
+    <header class="topo">
+      <h1>Seus 7 primeiros dias no violão</h1>
+      <p class="topo__frase">
+        Quinze minutos por dia, três acordes e uma música no fim. Salve esta página nos favoritos: ela marca onde você parou.
+      </p>
+      <nav class="semana" aria-label="Ir para o dia">
+        <ol>
+          {DIAS.map((d, i) => <li><a href={`#dia-${i + 1}`} data-ir={i + 1} aria-label={`Dia ${i + 1}: ${d.titulo}`}>{i + 1}</a></li>)}
+        </ol>
+        <p data-placar aria-live="polite">Comece pelo dia 1</p>
+      </nav>
+    </header>
+
+    <section class="antes" aria-labelledby="antes-t">
+      <h2 id="antes-t">Antes do primeiro dia</h2>
+      <div class="antes__cols">
+        <p><strong>O que você precisa.</strong> Um violão de nylon ou de aço, o celular e uma cadeira sem braço. Palheta é opcional: dá para tocar com o polegar.</p>
+        <p><strong>Como sentar.</strong> Na ponta da cadeira, com o violão apoiado na perna direita e encostado no peito. O polegar esquerdo fica atrás do braço do violão, com o pulso solto. Violão de canhoto? Inverta os lados.</p>
+        <p><strong>O que é normal doer.</strong> A ponta dos dedos, nas primeiras semanas. Dor no punho ou no ombro, ou formigamento, é sinal de parar e acertar a postura.</p>
+        <p><strong>Quando avançar.</strong> Cada dia termina com um teste. Passou, vá para o próximo. Não passou, repita o mesmo dia amanhã.</p>
+      </div>
+      <p class="antes__leitura">
+        <strong>Como ler o desenho do acorde.</strong> As linhas em pé são as cordas, com a mais grossa à esquerda. A barra em cima é a pestana, onde o braço começa. Cada bola vermelha é um dedo: 1 é o indicador, 2 o médio, 3 o anelar. Bolinha vazia é corda solta, que toca. X é corda que fica de fora.
+      </p>
+    </section>
+
+    {DIAS.map((d, i) => (
+      <article class="dia" id={`dia-${i + 1}`} aria-labelledby={`dia-${i + 1}-t`}>
+        <div class="dia__num" aria-hidden="true">{i + 1}</div>
+        <div class="dia__corpo">
+          <h2 id={`dia-${i + 1}-t`}><span class="so-leitor">Dia {i + 1}: </span>{d.titulo}</h2>
+          <p class="dia__obj">{d.objetivo}</p>
+          <div class="dia__cols">
+            <ul class="passos">
+              {d.plano.map(([min, nome, texto]) => (
+                <li><span class="passos__min">{min} min</span><p><strong>{nome}.</strong> <Fragment set:html={texto} /></p></li>
+              ))}
+            </ul>
+            <div class:list={['dia__acordes', `dia__acordes--${d.acordes.length}`]}>
+              {d.acordes.map((a) => <DiagramaAcorde acorde={ACORDES_GUIA[a]} />)}
+            </div>
+          </div>
+          <p class="dia__dica"><strong>Se travar.</strong> {d.dica}</p>
+          <div class="dia__teste">
+            <p><strong>Teste do dia.</strong> {d.teste}</p>
+            <label><input type="checkbox" data-dia={i + 1} /> Passei no dia {i + 1}</label>
+          </div>
+        </div>
+      </article>
+    ))}
+
+    <section class="depois" aria-labelledby="depois-t">
+      <h2 id="depois-t">E na segunda semana?</h2>
+      <p>Mantenha os 15 minutos e troque a música. Estes são os próximos passos no site, todos grátis:</p>
+      <ul>
+        <li><a href="/blog/musicas-faceis-para-violao-iniciante/">14 músicas fáceis</a>, separadas por número de acordes</li>
+        <li><a href="/blog/acordes-de-violao-para-iniciantes/">Os 12 primeiros acordes</a>, do mais fácil ao mais difícil</li>
+        <li><a href="/blog/como-aprender-violao-sozinho/">Um plano de 8 semanas</a> para quem estuda sozinho</li>
+        <li><a href="/acordes/">Dicionário de acordes</a>, para quando a cifra trouxer um que você não conhece</li>
+      </ul>
+      <p>Prefere estudar com professor? Comparamos os <a href="/cursos/violao/">cursos de violão online</a> pela nota dos alunos. Os links de lá são de afiliado: se você comprar, o Sonar recebe uma comissão, sem custo extra para você.</p>
+      <p>Travou em algum dia? Escreva para <a href="mailto:oi@sonarmusical.com.br?subject=D%C3%BAvida%20no%20plano%20de%207%20dias">oi@sonarmusical.com.br</a> e diga qual.</p>
+      <button type="button" class="imprimir" data-imprimir>Imprimir ou salvar em PDF</button>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  const CHAVE = 'sonar-guia-7-dias';
+  const plano = document.querySelector<HTMLElement>('[data-plano]')!;
+  const caixas = [...plano.querySelectorAll<HTMLInputElement>('input[data-dia]')];
+  const placar = plano.querySelector<HTMLElement>('[data-placar]')!;
+  let feitos = new Set<number>();
+  try {
+    feitos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]'));
+  } catch {
+    /* navegador sem armazenamento: o plano funciona, só não lembra */
+  }
+  const pintar = () => {
+    caixas.forEach((c) => (c.checked = feitos.has(Number(c.dataset.dia))));
+    plano.querySelectorAll<HTMLElement>('[data-ir]').forEach((a) => a.classList.toggle('feito', feitos.has(Number(a.dataset.ir))));
+    const proximo = caixas.map((c) => Number(c.dataset.dia)).find((n) => !feitos.has(n));
+    placar.textContent = !feitos.size
+      ? 'Comece pelo dia 1'
+      : proximo
+        ? `${feitos.size} de 7 feitos. O próximo é o dia ${proximo}`
+        : 'Semana completa. Parabéns!';
+  };
+  caixas.forEach((c) =>
+    c.addEventListener('change', () => {
+      const n = Number(c.dataset.dia);
+      if (c.checked) feitos.add(n);
+      else feitos.delete(n);
+      try {
+        localStorage.setItem(CHAVE, JSON.stringify([...feitos]));
+      } catch {
+        /* idem */
+      }
+      pintar();
+      const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+      if (c.checked) w.gtag?.('event', 'guia_dia', { dia: n });
+    })
+  );
+  plano.querySelector('[data-imprimir]')?.addEventListener('click', () => window.print());
+  pintar();
+</script>
+
+<style>
+  .plano { max-width: 960px; margin: 0 auto; padding: 56px 20px 96px; font-size: 17px; line-height: 1.6; }
+  .plano p, .plano h1, .plano h2, .plano ul, .plano ol { margin: 0; }
+  .plano a, .passos :global(a) { color: var(--color-brand); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .topo h1 { font-size: clamp(34px, 6vw, 60px); font-weight: 900; line-height: 1.03; letter-spacing: -0.03em; text-wrap: balance; }
+  .topo__frase { margin-top: 18px !important; max-width: 36em; font-size: 19px; }
+  .semana { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 28px; }
+  .semana ol { display: flex; gap: 8px; padding: 0; list-style: none; }
+  .semana a { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; background: var(--color-elevated); color: var(--color-foreground); font-weight: 800; text-decoration: none; }
+  .semana a:hover { background: var(--color-border); }
+  .semana a.feito { background: var(--color-brand-fill); color: #fff; }
+  .semana p { font-size: 16px; font-weight: 600; }
+  .antes { margin-top: 56px; padding: 30px 32px; border-radius: 18px; background: var(--color-elevated); }
+  .plano h2 { font-size: 28px; font-weight: 800; line-height: 1.18; letter-spacing: -0.015em; text-wrap: balance; }
+  .antes__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 36px; margin-top: 18px; font-size: 16px; }
+  .antes__leitura { margin-top: 20px !important; font-size: 16px; }
+  .dia { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 0 28px; margin-top: 88px; scroll-margin-top: 90px; }
+  .dia__num { font-size: 104px; font-weight: 900; line-height: 0.8; letter-spacing: -0.05em; color: var(--color-brand); }
+  .dia__obj { margin-top: 8px !important; font-size: 19px; }
+  .dia__cols { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px 36px; margin-top: 24px; align-items: start; }
+  .passos { display: grid; gap: 16px; padding: 0; list-style: none; }
+  .passos li { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 14px; }
+  .passos__min { font-weight: 800; color: var(--color-brand); white-space: nowrap; }
+  .dia__acordes { display: grid; gap: 22px; width: 150px; }
+  .dia__dica { margin-top: 24px !important; }
+  .dia__teste { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: 20px; padding: 18px 20px; border-radius: 14px; background: var(--color-elevated); }
+  .dia__teste p { flex: 1 1 320px; }
+  .dia__teste label { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; cursor: pointer; }
+  .dia__teste input { width: 22px; height: 22px; accent-color: var(--color-brand-fill); }
+  .depois { margin-top: 96px; padding: 32px; border-radius: 18px; background: var(--color-elevated); }
+  .depois > * + * { margin-top: 14px !important; }
+  .depois ul { display: grid; gap: 8px; padding-left: 20px; list-style: disc; }
+  .imprimir { margin-top: 22px !important; padding: 13px 22px; border: 0; border-radius: 10px; background: var(--color-foreground); color: var(--color-surface); font-size: 16px; font-weight: 700; cursor: pointer; }
+  .imprimir:hover { opacity: 0.88; }
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 720px) {
+    .plano { padding: 32px 18px 72px; }
+    .topo__frase { font-size: 18px; }
+    .semana ol { gap: 5px; }
+    .semana a { width: 40px; height: 40px; }
+    .antes, .depois { padding: 22px 20px; }
+    .antes__cols { grid-template-columns: 1fr; }
+    .dia { grid-template-columns: 1fr; margin-top: 64px; }
+    .dia__num { font-size: 76px; margin-bottom: 18px; }
+    .plano h2 { font-size: 25px; }
+    .dia__cols { grid-template-columns: 1fr; }
+    .dia__acordes { order: -1; width: auto; grid-template-columns: repeat(3, minmax(0, 128px)); gap: 18px; }
+    .passos li { grid-template-columns: 54px minmax(0, 1fr); gap: 12px; }
+  }
+  @media print {
+    :global(header:not(.topo)), :global(footer), .semana, .imprimir, .dia__teste input { display: none !important; }
+    :global(html), :global(body), :global(html.dark), :global(html.dark body) { background: #fff !important; color: #111 !important; }
+    .plano { --color-foreground: #111; --color-muted: #555; --color-elevated: #f4f4f5; --color-brand: #b5202d; --color-surface: #fff; max-width: none; padding: 0; color: #111; font-size: 11pt; }
+    .dia { break-inside: avoid; margin-top: 28px; }
+    .antes, .depois { break-inside: avoid; margin-top: 24px; }
+    .plano * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  }
+</style>
