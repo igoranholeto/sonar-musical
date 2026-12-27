@@ -1,7 +1,7 @@
 {
   "nome": "Audio-Technica ATH-M20x",
-  "meli": "https://meli.la/344kPDu",
-  "preco": 515,
+  "meli": "https://meli.la/1SyJY7C",
+  "preco": 430,
   "precoEm": "2026-12-27",
   "categoria": "fone",
   "historico": [
@@ -16,15 +16,21 @@
     {
       "data": "2026-12-11",
       "preco": 515
+    },
+    {
+      "data": "2026-12-27",
+      "preco": 430
     }
   ],
   "imagemAlt": "Audio-Technica ATH-M20x",
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-11-11",
-    "parcelas": "10x R$ 51,50 sem juros",
+    "desde": "2026-12-27",
+    "antes": 800,
+    "off": 46,
+    "parcelas": "12x R$ 41,58",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/fones-de-ouvido-audio-technica-ath-m20x-professional-studio-cor-preto/p/MLB37993311"
+    "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-audio-technica-ath-m20x-profissional-over-ear-preto/p/MLB6343490"
   },
   "ficha": [
     [
@@ -32,27 +38,35 @@
       "Audio-Technica"
     ],
     [
-      "Linha",
-      "AUD ATHM20X"
-    ],
-    [
       "Modelo",
-      "AUD ATHM20X"
+      "ATH-M20x"
     ],
     [
-      "Cor",
-      "Preto"
+      "Tipo",
+      "Fechado, over-ear"
     ],
     [
-      "Formato do fone de ouvido",
-      "Over-ear"
+      "Drivers",
+      "40 mm"
     ],
     [
-      "Recursos",
-      "cabo desmontável"
+      "Impedância",
+      "47 ohms"
+    ],
+    [
+      "Resposta",
+      "15 Hz a 20 kHz"
+    ],
+    [
+      "Sensibilidade",
+      "96 dB"
+    ],
+    [
+      "Cabo",
+      "3 m, com adaptador P10"
     ]
   ],
   "nota": 4.9,
-  "avaliacoes": 59,
+  "avaliacoes": 6285,
   "imagem": "/images/produtos/audio-technica-ath-m20x.webp"
 }

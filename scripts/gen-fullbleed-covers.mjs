@@ -494,6 +494,23 @@ const MAP = {
   'tamanho-da-guitarra': { kicker: 'GUITARRA', l1: 'TAMANHO DA', l2: 'GUITARRA', q: 'Category:Guitar shops', prefer: /guitars/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|bass/i },
   'madeiras-de-guitarra': { kicker: 'GUITARRA', l1: 'MADEIRAS DE', l2: 'GUITARRA', q: 'Category:Luthiers', prefer: /guitar|body|luthier/i, avoid: /logo|stamp|painting|museum|diagram|svg|png|violin|bass/i },
   'melhores-marcas-de-cavaquinho': { kicker: 'CAVAQUINHO · 2026', l1: 'MARCAS DE', l2: 'CAVAQUINHO', q: 'File:Cavaquinho2.JPG', prefer: /cavaquinho/i, avoid: /logo/i },
+  // Lote 2026-12-27
+  'melhor-microfone-de-lapela-ate-200-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "MICROFONE DE LAPELA", l2: "ATÉ R$ 200", q: "File:Lavalier microphone on shirt.jpg" },
+  'melhor-caixa-de-som-ativa-ate-2000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "CAIXA ATIVA", l2: "ATÉ R$ 2.000", q: "File:Breaking the Illusion.jpg", crop: [0, 0.22, 1, 0.75] },
+  'melhor-caixa-de-som-ativa-ate-3000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "CAIXA ATIVA", l2: "ATÉ R$ 3.000", q: "File:Batería musical y parlantes.jpeg" },
+  'melhor-pedaleira-ate-3000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "PEDALEIRA", l2: "ATÉ R$ 3.000", q: "File:Eventide Timefactor on Pedal Board, Recording Heartlyn Rae, Parametric Studios.jpg" },
+  'melhor-pedaleira-ate-5000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "PEDALEIRA", l2: "ATÉ R$ 5.000", q: "File:Massygo's setup.jpg" },
+  'melhor-bateria-eletronica-ate-5000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "BATERIA ELETRÔNICA", l2: "ATÉ R$ 5.000", q: "File:Digital Drum (4715894559).jpg" },
+  'melhor-caixa-de-som-ativa-ate-1000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "CAIXA ATIVA", l2: "ATÉ R$ 1.000", q: "File:EV For USA.jpg" },
+  'melhor-microfone-sem-fio-ate-500-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "MICROFONE SEM FIO", l2: "ATÉ R$ 500", q: "File:Sennheiser evolution wireless handheld microphone with orange anti-roll ring on a stand 01.jpg" },
+  'melhor-microfone-sem-fio-ate-1000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "MICROFONE SEM FIO", l2: "ATÉ R$ 1.000", q: "File:CeBIT 2011 Samstag PD 91.JPG" },
+  'melhor-monitor-de-referencia-ate-1000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "MONITOR DE ESTÚDIO", l2: "ATÉ R$ 1.000", q: "File:Friend's home studio (by David J).jpg" },
+  'melhor-mesa-de-som-ate-1000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "MESA DE SOM", l2: "ATÉ R$ 1.000", q: "File:110416-F-AY498-020 (5626721081).jpg" },
+  'melhor-microfone-ate-300-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "MICROFONE", l2: "ATÉ R$ 300", q: "File:Jimmy Cliff - Festival du Bout du Monde 2012 - 001.jpg" },
+  'melhor-violao-eletroacustico-ate-3000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "ELETROACÚSTICO", l2: "ATÉ R$ 3.000", q: "File:Market Square musician Saffron Walden 04.jpg" },
+  'melhor-saxofone-ate-3000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "SAXOFONE", l2: "ATÉ R$ 3.000", q: "File:A Saxophone.jpg" },
+  'melhor-fone-de-estudio-ate-500-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "FONE DE ESTÚDIO", l2: "ATÉ R$ 500", q: "File:Microphone stand at Audio Mix House, Studio B (13430491904).jpg", crop: [0.35, 0.372, 0.65, 0.548] },
+  'melhor-viola-caipira-ate-1000-reais': { kicker: 'GUIAS DE COMPRA · 2026', l1: "VIOLA CAIPIRA", l2: "ATÉ R$ 1.000", q: "File:Almeida Júnior - O Violeiro (1899).jpg" },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

@@ -1,0 +1,54 @@
+{
+  "nome": "Caixa ativa SKP DX-15",
+  "meli": "https://meli.la/27jUuLZ",
+  "preco": 2298,
+  "categoria": "estudio",
+  "nota": 4.6,
+  "avaliacoes": 118,
+  "ficha": [
+    [
+      "Marca",
+      "SKP"
+    ],
+    [
+      "Modelo",
+      "DX-15"
+    ],
+    [
+      "Falante",
+      "15 polegadas"
+    ],
+    [
+      "Potência",
+      "800 W RMS (1.400 W no anúncio)"
+    ],
+    [
+      "Amplificação",
+      "Biamplificada"
+    ],
+    [
+      "Conexões",
+      "Bluetooth"
+    ],
+    [
+      "Uso",
+      "Piso ou poste"
+    ]
+  ],
+  "anuncio": {
+    "status": "ativo",
+    "desde": "2026-12-27",
+    "parcelas": "12x R$ 220,88",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/caixa-dsom-ativa-skp-dx-15-bi-amplificada-1400w-bluetooth/p/MLB67979784"
+  },
+  "precoEm": "2026-12-27",
+  "historico": [
+    {
+      "data": "2026-12-27",
+      "preco": 2298
+    }
+  ],
+  "imagem": "/images/produtos/skp-dx-15.webp",
+  "imagemAlt": "Caixa ativa SKP DX-15"
+}

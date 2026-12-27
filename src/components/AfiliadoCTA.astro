@@ -22,9 +22,11 @@ interface Props {
   avaliacao?: number;
   destaques?: string[];
   badge?: string;
+  /** 'amazon' põe a Amazon no botão principal e o Mercado Livre como link secundário (posts de livros). */
+  loja?: 'amazon';
 }
 
-const { id: catalogoId, descricao, avaliacao, destaques, badge } = Astro.props;
+const { id: catalogoId, descricao, avaliacao, destaques, badge, loja } = Astro.props;
 
 const item = catalogoId ? await getEntry('produtos', catalogoId) : undefined;
 if (catalogoId && !item) {
@@ -51,7 +53,9 @@ if (!produto || !url) {
 const estadoML = cat && !Astro.props.url ? (await carregarOfertas()).get(catalogoId!) : undefined;
 const semML = !!estadoML && estadoML.status !== 'ativo';
 const amz = cat && !Astro.props.url ? linkAmazon(cat.amazon, cat.nome, cat.categoria, semML) : undefined;
-const amzPrincipal = semML && amz ? amz : undefined;
+const amzPrincipal = (semML || loja === 'amazon') && amz ? amz : undefined;
+// Destino da foto e do título: acompanha o botão principal quando a Amazon foi escolhida.
+const urlPrincipal = loja === 'amazon' && amzPrincipal ? amzPrincipal.url : url;
 // Comissão estimada do clique (GA, affiliate_click.value): preço do post ou do catálogo.
 const valor = valorComissao(
   (Astro.props.preco ? precoDeTexto(Astro.props.preco) : undefined) ?? cat?.preco,
@@ -179,7 +183,7 @@ const produtoSchema: Record<string, unknown> | null =
         no nome esperando abrir o produto. data-espelho = mesmo destino do botão
         (o BaseLayout conta a posição pelo botão; a foto sai do Tab e do leitor de tela). */}
     {imagem && (
-      <a class="afi__media afi__link" href={url} target="_blank" rel="noopener noreferrer sponsored nofollow" tabindex="-1" aria-hidden="true" data-produto={produto} data-bloco="cta-foto" data-valor={valor} data-espelho>
+      <a class="afi__media afi__link" href={urlPrincipal} target="_blank" rel="noopener noreferrer sponsored nofollow" tabindex="-1" aria-hidden="true" data-produto={produto} data-bloco="cta-foto" data-valor={valor} data-espelho>
         <img class="afi__img" src={imagem} alt={imagemAlt} width="84" height="84" loading="lazy" decoding="async" />
         <div class="afi__shadow" aria-hidden="true"></div>
       </a>
@@ -192,7 +196,7 @@ const produtoSchema: Record<string, unknown> | null =
         {marca && <span class="afi__chip">{marca}</span>}
       </div>
 
-      <h3 class="afi__title"><a class="afi__link" href={url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-titulo" data-valor={valor} data-espelho>{produto}</a></h3>
+      <h3 class="afi__title"><a class="afi__link" href={urlPrincipal} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-titulo" data-valor={valor} data-espelho>{produto}</a></h3>
 
       {avaliacaoLabel && (
         <div class="afi__rating" aria-label={`Avaliação: ${avaliacaoLabel} de 5`}>
@@ -230,7 +234,7 @@ const produtoSchema: Record<string, unknown> | null =
 
     {amzPrincipal ? (
       <>
-        <span class="afi__price-label">Esgotado no Mercado Livre</span>
+        {semML && <span class="afi__price-label">Esgotado no Mercado Livre</span>}
         <a class="afi__btn afi__btn--amz" href={amzPrincipal.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-amazon-principal" data-valor={valorCliqueAmazon(cat?.preco, cat?.categoria)} title={AVISO_AMAZON}>
           {amzPrincipal.produto ? 'Ver na Amazon' : 'Buscar na Amazon'}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -243,6 +247,11 @@ const produtoSchema: Record<string, unknown> | null =
     </a>
     )}
 
+    {amzPrincipal && !semML && (
+      <a class="afi__amz" href={url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-ml-secundario" data-valor={valor}>
+        {precoValor ? `ou por ${precoValor} no Mercado Livre` : 'ou ver no Mercado Livre'}
+      </a>
+    )}
     {amz && !amzPrincipal && (
       <a class="afi__amz" href={amz.url} target="_blank" rel="noopener noreferrer sponsored nofollow" data-produto={produto} data-bloco="cta-amazon" data-valor={valorCliqueAmazon(cat?.preco, cat?.categoria)} title={AVISO_AMAZON}>
         {amz.produto ? 'ou ver na Amazon' : 'ou buscar na Amazon'}
