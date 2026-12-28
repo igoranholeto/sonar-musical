@@ -1,10 +1,10 @@
 {
   "nome": "Viola caipira Giannini VS-14 (acústica)",
-  "meli": "https://meli.la/26PYgTb",
-  "preco": 450,
+  "meli": "https://meli.la/1X1cLhq",
+  "preco": 540,
   "categoria": "viola",
-  "nota": 4.8,
-  "avaliacoes": 378,
+  "nota": 5,
+  "avaliacoes": 3,
   "ficha": [
     [
       "Marca",
@@ -36,15 +36,23 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-27",
-    "catalogo": "https://www.mercadolivre.com.br/viola-caipira-giannini-vs-14-cinturada-acustica-iniciante/p/MLB25964055"
+    "status": "ativo",
+    "desde": "2026-12-28",
+    "antes": 915,
+    "off": 41,
+    "parcelas": "12x R$ 52,20",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/kit-viola-caipira-acustica-giannini-start-vs-14-natural-iniciante-10-cordas-aco-tensor-bi-direcional-tarraxas-niqueladas-verniz-brilhante-acessorios-completo-capa-afinador-correia-palheta-soundblue/p/MLB75222460"
   },
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-28",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 450
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 540
     }
   ],
   "imagem": "/images/produtos/giannini-vs-14-acustica.webp",

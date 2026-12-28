@@ -1,17 +1,21 @@
 {
   "nome": "Bateria infantil acústica Batuc KD50",
-  "meli": "https://meli.la/1VJZtqF",
-  "preco": 1589,
-  "precoEm": "2026-12-27",
+  "meli": "https://meli.la/1Fw55td",
+  "preco": 1560,
+  "precoEm": "2026-12-28",
   "categoria": "bateria",
   "historico": [
     {
       "data": "2026-11-22",
       "preco": 1589
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 1560
     }
   ],
-  "nota": 4.8,
-  "avaliacoes": 3,
+  "nota": 4.6,
+  "avaliacoes": 8,
   "imagemAlt": "Bateria infantil acústica Batuc KD50",
   "imagem": "/images/produtos/bateria-infantil-batuc-kd50.webp",
   "ficha": [
@@ -73,8 +77,12 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-27",
-    "catalogo": "https://www.mercadolivre.com.br/bateria-infantil-acustica-completa-batuc-kd50-5-pecas-em-madeira-poplar-ferragens-cromada-premium-bumbo-16-cor-preto/p/MLB66373414"
+    "status": "ativo",
+    "desde": "2026-12-28",
+    "antes": 2205,
+    "off": 29,
+    "parcelas": "12x R$ 149,98",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/bateria-infantil-acustica-completa-batuc-kd50-5-pecas-em-madeira-poplar-ferragens-cromada-premium-bumbo-16-cor-azul/p/MLB82675049"
   }
 }

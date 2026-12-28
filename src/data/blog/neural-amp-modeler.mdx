@@ -1,0 +1,108 @@
+---
+title: "Neural Amp Modeler: Como Usar o NAM Grátis em 2026"
+description: "Neural Amp Modeler (NAM): o que é, como instalar o Gateway ou o plugin da TONE3000, onde baixar capturas grátis, o que muda no A2 e como tirar a latência."
+pubDate: 2026-12-28T06:21:00-03:00
+category: "Home Studio"
+image: "/images/blog/neural-amp-modeler.jpg"
+imageAlt: "Cabeçote Marshall com um microfone na frente"
+tags: ["neural amp modeler", "nam plugin", "neural amp modeler como usar", "tone3000", "nam a2", "simulador de amplificador grátis", "capturas nam", "gateway nam"]
+featured: false
+author: "Igor Silva Anholeto"
+---
+
+import FAQ from '../../components/FAQ.astro';
+import QuickAnswer from '../../components/QuickAnswer.astro';
+import ComparativoProdutos from '../../components/ComparativoProdutos.astro';
+import AfiliadoCTA from '../../components/AfiliadoCTA.astro';
+
+O **Neural Amp Modeler**, ou **NAM**, é o que aconteceu de mais importante para quem grava guitarra em casa sem dinheiro: um programa **gratuito e de código aberto** que carrega cópias digitais de amplificadores de verdade, feitas por outros guitarristas.
+
+Em 2026 ele mudou bastante, e muito tutorial ficou velho. O plugin oficial ganhou outro nome, surgiu um formato novo de captura, e agora existe um plugin que dispensa até o programa de gravação. Aqui está o caminho atual.
+
+> **Transparência:** o NAM e o plugin da TONE3000 são gratuitos e não temos relação com eles. Somos afiliados da Odd Duck Audio, citada no fim como alternativa, e recebemos dela uma licença de imprensa sem custo. As informações foram conferidas nos sites oficiais em 28/12/2026.
+
+<QuickAnswer pergunta="O que é o Neural Amp Modeler e como usar?">
+**É um simulador de amplificador grátis**, criado por Steven Atkinson, que usa redes neurais para reproduzir amps e pedais reais. **O jeito mais fácil em 2026:** crie uma conta grátis na **TONE3000**, instale o **TONE3000 Plugin** (Windows, macOS ou Linux), ligue a guitarra na interface de áudio e escolha um timbre. Ele abre sozinho, sem DAW. **Para capturas antigas**, no formato A1, use o plugin oficial, o **Gateway**. Você também precisa de um **IR de caixa** quando a captura for só do cabeçote.
+</QuickAnswer>
+
+## NAM, Gateway, TONE3000: quem é quem
+
+<ComparativoProdutos
+  colunas={["Nome", "O que é", "Custo"]}
+  linhas={[
+    { celulas: ["NAM", "A tecnologia, de código aberto", "Grátis"] },
+    { celulas: ["Gateway", "O plugin oficial, da equipe do NAM", "Grátis"], badge: "Lê A1 e A2" },
+    { celulas: ["TONE3000", "O site com as capturas (antigo ToneHunt)", "Conta grátis"] },
+    { celulas: ["TONE3000 Plugin", "Plugin e programa ligado ao site", "Grátis"], destaque: true, badge: "Mais fácil" },
+    { celulas: ["NAM Trainer", "Ferramenta para capturar o seu amp", "Grátis"] },
+  ]}
+/>
+
+**Não confunda com a Neural DSP.** Ela é uma empresa finlandesa que vende plugins e a pedaleira Quad Cortex. São projetos diferentes, e comparamos em [Neural DSP vale a pena?](/blog/neural-dsp-vale-a-pena/).
+
+## Instalar em 5 passos
+
+1. **Conecte a interface.** Guitarra na entrada **Inst** ou **Hi-Z**, nunca na de microfone sem essa chave. Fone na interface, não no computador.
+2. **Windows: instale o driver ASIO** da própria interface. Sem ele, o atraso torna impossível tocar.
+3. **Baixe o plugin.** O da TONE3000 tem versão standalone, VST3, AU, CLAP e AAX no Mac; standalone, VST3, AAX e CLAP no Windows; e VST3, LV2 e CLAP no Linux. O Gateway sai em VST3 e AU, para Windows e Mac.
+4. **Abra o standalone**, escolha a interface como dispositivo e coloque **48 kHz** com **buffer de 128**. Se estalar, suba para 256.
+5. **Entre na conta e carregue um timbre.** Procure "clean" primeiro: é mais fácil perceber se o volume de entrada está certo.
+
+**Volume de entrada:** toque o acorde mais forte. O medidor deve chegar perto do topo sem ficar vermelho. Baixo demais, o amp soa sem vida; alto demais, tudo distorce.
+
+## A1 e A2: o detalhe que faz o arquivo não abrir
+
+As capturas têm duas gerações:
+
+- **A1:** o formato original, com milhares de arquivos circulando.
+- **A2:** a arquitetura nova, de 2026, mais precisa e mais leve para o processador.
+
+O **TONE3000 Plugin só roda A2**. O **Gateway lê os dois**. Se um arquivo antigo não abre, é quase sempre isso.
+
+## Captura de cabeçote ou de amp inteiro?
+
+- **Amp head / DI:** só o cabeçote. Sem caixa, soa como abelha. **Some um IR.**
+- **Full rig:** cabeçote, caixa e microfone juntos. Já sai pronto.
+- **Pedal:** só o drive. Coloque antes do amp.
+
+Onde achar e como escolher IR está em [IR de guitarra](/blog/ir-de-guitarra/).
+
+## Por onde começar: 3 timbres para montar hoje
+
+1. **Limpo:** captura de amp americano de limpo, IR de 2x12 e um [reverb grátis](/blog/plugin-de-reverb-gratis/).
+2. **Crunch de rock:** captura de amp britânico com ganho médio e IR de 4x12. Abaixe o ganho da guitarra para limpar.
+3. **Metal:** captura de alto ganho com um overdrive na frente, ganho do pedal no zero e volume no talo. É o truque que aperta o grave.
+
+O NAM **não traz chorus, delay e reverb completos** no plugin oficial: monte com os [plugins de guitarra grátis](/blog/plugins-de-guitarra-gratis/). O da TONE3000 já permite correntes, estéreo e equalizador.
+
+## O que você precisa ter
+
+<AfiliadoCTA
+  id="behringer-um2"
+  descricao="Interface com entrada de instrumento separada, suficiente para tocar com o NAM em casa."
+  badge="Interface mais em conta"
+  destaques={["Entrada própria para guitarra", "Saída de fone", "Boa para começar"]}
+/>
+
+Quer comparar? Veja [interface de áudio custo-benefício](/blog/melhor-interface-de-audio-custo-beneficio/). E um computador dos últimos seis ou sete anos dá conta.
+
+## Dá para usar ao vivo?
+
+Hoje, sim, sem notebook. As pedaleiras **HeadRush Prime, Core e Flex Prime** passaram a ler NAM em agosto de 2026, e a **M-VAVE** levou o formato a vários aparelhos. Antes de comprar qualquer pedaleira por esse motivo, confirme na página da marca se o suporte já está no aparelho ou se vem por atualização. Para comparar os caminhos, leia [pedaleira ou plugin](/blog/pedaleira-vs-plugin/).
+
+## Quando o NAM não é a melhor escolha
+
+O NAM recompensa quem gosta de garimpar. Se escolher entre centenas de milhares de capturas parece castigo, um plugin pronto rende mais:
+
+- **Grátis e de três botões:** o **Duckling**, da Odd Duck. <a href="https://oddduckaudio.com/free/?utm_medium=affiliate&utm_campaign=aff-sonarmusical" rel="sponsored noopener" target="_blank">Ver os plugins grátis da Odd Duck</a>.
+- **Um valvulado pronto, com pedais e caixas:** o **Humble Duck** custa US$ 9 (25% menos com o cupom **SONARMUSICAL**), tem 7 dias de teste e pode ser tocado no navegador antes. Vai do limpo ao crunch, não faz metal. <a href="https://oddduckaudio.com/humbleduck/?utm_medium=affiliate&utm_campaign=aff-sonarmusical" rel="sponsored noopener" target="_blank">Ver o Humble Duck no site oficial</a>.
+- **Tudo em um, mais conhecido:** [Guitar Rig 7](/blog/guitar-rig-7-vale-a-pena/) ou [AmpliTube 5](/blog/amplitube-5-vale-a-pena/), os dois com versão gratuita.
+
+<FAQ items={[
+  { question: "O Neural Amp Modeler é grátis mesmo?", answer: "É. O projeto tem licença aberta, sem mensalidade nem versão limitada. As capturas da TONE3000 também são gratuitas, com uma conta. O criador aceita doações." },
+  { question: "O NAM funciona sem DAW?", answer: "Sim, com a versão standalone do TONE3000 Plugin, que abre como um programa comum. A DAW só é necessária para gravar." },
+  { question: "Neural Amp Modeler funciona no celular?", answer: "O TONE3000 Plugin tem versão para iPad pela App Store. Para Android, não encontramos versão oficial." },
+  { question: "Por que meu NAM está com atraso?", answer: "No Windows, quase sempre falta o driver ASIO da interface. Com ele, use buffer de 128 amostras e 48 kHz. Se estalar, suba para 256." },
+  { question: "Por que o som está fino e chiado?", answer: "Você provavelmente carregou uma captura só de cabeçote sem caixa. Adicione um IR de caixa depois dela, ou use uma captura do tipo full rig." },
+  { question: "Neural Amp Modeler é da Neural DSP?", answer: "Não. O NAM é de Steven Atkinson e de código aberto. A Neural DSP é uma empresa finlandesa que vende plugins e pedaleiras." },
+]} />
