@@ -124,7 +124,7 @@ export const CURSOS_INSTRUMENTOS: CursoInstrumento[] = [
     tema: 'Piano e teclado',
     nome: 'Piano e teclado',
     de: 'de piano e teclado',
-    titulo: 'Curso de Piano e Teclado Online: Qual Escolher em 2026',
+    titulo: 'Curso de Piano e Teclado Online: Qual Escolher em 2027',
     h1: 'Curso de piano e teclado online',
     descricao: 'Curso de piano e teclado online bem avaliado na Hotmart, cifras com aula em vídeo, livros clássicos de método e ferramentas grátis, com uma trilha por nível.',
     intro: 'Piano e teclado têm uma vantagem para quem começa: a nota está ali, visível, sem afinação nem calo. A dificuldade vem depois, quando as duas mãos precisam fazer coisas diferentes. Os cursos e livros desta página foram escolhidos para atravessar essa fase.',

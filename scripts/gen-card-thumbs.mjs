@@ -15,6 +15,9 @@ async function run(dir, outDir, width) {
   );
   let ok = 0, saved = 0;
   for (const f of files) {
+    // Capa desenhada antiga (.png) com foto de mesmo nome (.jpg): vale a foto. Sem isto o
+    // .png era processado depois e a miniatura do card voltava a ser o desenho.
+    if (/\.png$/i.test(f) && files.includes(f.replace(/\.png$/i, '.jpg'))) continue;
     const src = path.join(dir, f);
     const out = path.join(outDir, f.replace(/\.(png|jpe?g|webp)$/i, '.webp'));
     try {
