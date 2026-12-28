@@ -2,6 +2,7 @@
 title: "Teclas de Volume do Mac Não Funcionam na Interface de Áudio?"
 description: "Com interface de áudio USB ou monitor HDMI, o Mac desativa F10, F11 e F12. Por que isso acontece e 4 jeitos de resolver, incluindo o app VolumeKeys."
 pubDate: 2026-12-14T17:00:00-03:00
+updatedDate: 2026-12-28
 category: "Home Studio"
 image: "/images/blog/teclas-de-volume-mac-interface-de-audio.jpg"
 imageAlt: "Pessoa digitando em um notebook com monitor externo ao fundo"
@@ -18,10 +19,10 @@ Você liga a interface de áudio no Mac, escolhe ela como saída e pronto: as te
 
 Abaixo explico por que isso acontece e quatro jeitos de resolver, do grátis ao pago. Um deles é o **VolumeKeys**, um app novo feito só para esse problema.
 
-> **Transparência:** a Studiomood, empresa que faz o VolumeKeys, escreveu para o Sonar Musical apresentando o app. Este texto não é pago e não recebemos nada para publicar. As informações sobre o app vêm da página oficial e do kit de imprensa; o VolumeKeys não passou por teste nosso.
+> **Transparência:** a Studiomood, empresa que faz o VolumeKeys, escreveu para o Sonar Musical apresentando o app. Este texto não é pago e não recebemos nada para publicar. As informações sobre o app vêm da página oficial e do kit de imprensa; o VolumeKeys não passou por teste nosso. Depois da publicação, a empresa nos deu uma licença de cortesia, sem compromisso.
 
 <QuickAnswer pergunta="Por que as teclas de volume do Mac não funcionam com interface de áudio?">
-Porque a maioria das interfaces de áudio USB e dos monitores HDMI **não deixa o macOS mexer no volume da saída**: o volume é controlado no próprio aparelho, pelo botão físico. Sem esse controle, o Mac desativa F10, F11 e F12. Dá para resolver **usando o botão da interface**, ajustando no **Configuração de Áudio e MIDI**, com um app grátis como o **MonitorControl** (para monitores) ou com um app que cria um volume por software na frente da interface, como o **VolumeKeys** (€ 14,99, 7 dias grátis).
+Porque a maioria das interfaces de áudio USB e dos monitores HDMI **não deixa o macOS mexer no volume da saída**: o volume é controlado no próprio aparelho, pelo botão físico. Sem esse controle, o Mac desativa F10, F11 e F12. Dá para resolver **usando o botão da interface**, ajustando no **Configuração de Áudio e MIDI**, com um app grátis como o **MonitorControl** (para monitores) ou com um app que cria um volume por software na frente da interface, como o **VolumeKeys** (R$ 89,90, 7 dias grátis).
 </QuickAnswer>
 
 ## Por que o Mac desativa as teclas de volume
@@ -59,7 +60,8 @@ A saída mais completa é um app que se coloca **entre o macOS e a interface**: 
 | | VolumeKeys |
 |---|---|
 | Fabricante | Studiomood |
-| Preço | € 14,99, pagamento único, sem assinatura (cobrado em euro no cartão internacional, com IOF) |
+| Preço | R$ 89,90, pagamento único, sem assinatura, com impostos incluídos (consultado em 28/12/2026) |
+| Pagamento | Pix, cartão ou PayPal |
 | Teste grátis | 7 dias com tudo liberado, sem cartão; um teste por Mac |
 | Sistema | macOS 14.2 ou mais novo, Apple Silicon e Intel |
 | Licença | Um Mac por vez; depois de ativada, funciona sem internet |
@@ -74,11 +76,11 @@ A saída mais completa é um app que se coloca **entre o macOS e a interface**: 
 - **Atalhos globais** para ligar e desligar cada função, e menu com o status da interface, taxa e buffer.
 - Atenuação digital em ponto flutuante de 32 bits, processamento local e sem anúncios.
 
-Para usar junto com a DAW (Logic, Ableton, Reaper), a orientação é escolher a interface como entrada e o VolumeKeys como saída.
+Para usar junto com a DAW (Logic, Ableton, Reaper), a orientação é escolher a interface como entrada e o VolumeKeys como saída. Assim, o som do microfone ou do instrumento vai da interface direto para a DAW, sem passar pelo app: **o volume do VolumeKeys muda só o que você ouve, não o que é gravado**.
 
 ### Ponto de atenção
 
-Qualquer volume por software baixa o sinal **no digital**, antes do conversor. Com áudio em 32 bits de ponto flutuante isso não é problema na prática para ouvir música e mixar em níveis normais, mas quem é exigente pode preferir deixar o volume do app no máximo durante a gravação e a mixagem final e usar o botão físico.
+Qualquer volume por software baixa o sinal **no digital**, antes do conversor. Com áudio em 32 bits de ponto flutuante isso não é problema na prática para ouvir música e mixar em níveis normais. Quem é exigente na mixagem final pode deixar o volume do app no máximo e usar o botão físico. Isso vale só para a escuta, porque a gravação não passa pelo app.
 
 O app também instala um **driver de áudio** do sistema (em /Library/Audio/Plug-Ins/HAL), como fazem outros utilitários de áudio do Mac. O instalador é assinado e notarizado pela Apple e normalmente não pede reinício.
 
@@ -93,7 +95,7 @@ O teste de 7 dias está na <a href="https://www.volumekeys.app/pt-br/" rel="noop
 | Interface na mesa, ao alcance da mão | Botão da interface |
 | Som pelo monitor HDMI ou DisplayPort | MonitorControl (grátis), se o monitor aceitar DDC |
 | Interface longe, ou troca frequente entre caixas e fone | App de volume por software, como o VolumeKeys |
-| Gravação e mixagem final | Botão físico, com volume do app no máximo |
+| Mixagem final, com escuta mais crítica | Botão físico, com volume do app no máximo |
 
 ## Montando o home studio no Mac
 
@@ -124,7 +126,7 @@ Se você ainda vai escolher a interface, o comparativo da [melhor interface de �
   },
   {
     question: "Quanto custa o VolumeKeys?",
-    answer: "O fabricante cobra € 14,99 em pagamento único, sem assinatura, pelo site oficial. No Brasil a compra é em euro no cartão internacional, com IOF. Dá para usar 7 dias grátis, com todos os recursos e sem cadastrar cartão."
+    answer: "No Brasil, R$ 89,90 em pagamento único, sem assinatura e com impostos incluídos, no site oficial (preço consultado em 28/12/2026). Dá para pagar com Pix, cartão ou PayPal. Antes de comprar, você usa 7 dias grátis, com todos os recursos e sem cadastrar cartão."
   },
   {
     question: "O VolumeKeys funciona no Windows?",
@@ -132,7 +134,11 @@ Se você ainda vai escolher a interface, o comparativo da [melhor interface de �
   },
   {
     question: "Volume por software piora a qualidade do som?",
-    answer: "Para ouvir e mixar em níveis normais, a diferença é desprezível com processamento em 32 bits de ponto flutuante. Em gravação e mixagem final, quem é exigente prefere deixar o volume digital no máximo e usar o botão físico da interface."
+    answer: "Para ouvir e mixar em níveis normais, a diferença é desprezível com processamento em 32 bits de ponto flutuante. Na mixagem final, quem é exigente prefere deixar o volume digital no máximo e usar o botão físico da interface."
+  },
+  {
+    question: "O volume do VolumeKeys altera a minha gravação?",
+    answer: "Não. O app atua só na saída, ou seja, no que você ouve. Com a interface como entrada na DAW, o sinal do microfone ou do instrumento vai direto para a gravação, sem passar pelo VolumeKeys."
   },
   {
     question: "Tem opção grátis?",
