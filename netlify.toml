@@ -48,6 +48,14 @@
   status = 301
   force = true
 
+# Guia repetido de 28/12/2026: disputava a mesma busca do melhor-piano-digital (que já estava
+# em 3º a 7º para "piano digital custo benefício") e foi juntado nele no mesmo dia.
+[[redirects]]
+  from = "/blog/melhor-piano-digital-custo-beneficio/"
+  to = "/blog/melhor-piano-digital/"
+  status = 301
+  force = true
+
 # Cache longo para assets com hash (Astro gera nomes com hash automaticamente)
 [[headers]]
   for = "/_astro/*"

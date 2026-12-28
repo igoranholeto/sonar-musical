@@ -530,7 +530,6 @@ const MAP = {
   'melhor-violao-ate-400-reais': { kicker: "GUIAS DE COMPRA · 2026", l1: "VIOLÃO", l2: "ATÉ R$ 400", q: "File:A young musician plays an acoustic guitar, seated comfortably in a relaxed outdoor environment.jpg" },
   'melhor-teclado-custo-beneficio': { kicker: "GUIAS DE COMPRA · 2026", l1: "TECLADO", l2: "CUSTO-BENEFÍCIO", q: "File:M-audio.JPG" },
   'melhor-teclado-profissional': { kicker: "GUIAS DE COMPRA · 2026", l1: "TECLADO", l2: "PROFISSIONAL", q: "File:Jarryd James keyboard 2015.jpg" },
-  'melhor-piano-digital-custo-beneficio': { kicker: "GUIAS DE COMPRA · 2026", l1: "PIANO DIGITAL", l2: "CUSTO-BENEFÍCIO", q: "File:Clavier clavinova.jpg" },
   'melhor-piano-digital-ate-4000-reais': { kicker: "GUIAS DE COMPRA · 2026", l1: "PIANO DIGITAL", l2: "ATÉ R$ 4.000", q: "File:Public Electric Pianos, Public Library at the Centre Georges Pompidou.jpg" },
   'piano-digital-tomate-e-bom': { kicker: "PIANO DIGITAL · REVIEW", l1: "PIANO TOMATE", l2: "É BOM?", q: "File:Abigoba.JPG" },
   'melhor-interface-de-audio-custo-beneficio': { kicker: "GUIAS DE COMPRA · 2026", l1: "INTERFACE DE ÁUDIO", l2: "CUSTO-BENEFÍCIO", q: "File:Interface2i4.JPG" },

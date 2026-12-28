@@ -4216,13 +4216,6 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/54042244",
   },
   {
-    descricao: "Clavier clavinova (post: melhor-piano-digital-custo-beneficio)",
-    autor: "DC",
-    licenca: "CC BY 2.5",
-    licencaUrl: "https://creativecommons.org/licenses/by/2.5",
-    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/1726766",
-  },
-  {
     descricao: "Public Electric Pianos, Public Library at the Centre Georges Pompidou (post: melhor-piano-digital-ate-4000-reais)",
     autor: "Kathryn Greenhill",
     licenca: "CC BY-SA 2.0",
