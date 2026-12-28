@@ -1,8 +1,8 @@
 {
   "nome": "Xilofone (metalofone) 25 notas com estojo",
   "meli": "https://meli.la/11GmNnC",
-  "preco": 119.88,
-  "precoEm": "2026-12-27",
+  "preco": 105,
+  "precoEm": "2026-12-28",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-12",
       "preco": 119.88
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 105
     }
   ],
   "imagemAlt": "Metalofone de 25 notas com estojo azul",
@@ -41,6 +45,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-12",
+    "antes": 120,
+    "off": 12,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/xilofone-infantil-profissional-metalofone-percussao-25-notas/up/MLBU5987762287"
   }

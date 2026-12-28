@@ -1,8 +1,8 @@
 {
   "nome": "Livro O Último Ritual, de Ozzy Osbourne",
   "meli": "https://meli.la/2XPxnMg",
-  "preco": 120,
-  "precoEm": "2026-12-27",
+  "preco": 131,
+  "precoEm": "2026-12-28",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-26",
       "preco": 120
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 131
     }
   ],
   "nota": 5,

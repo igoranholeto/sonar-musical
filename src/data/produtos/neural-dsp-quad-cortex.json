@@ -1,8 +1,8 @@
 {
   "nome": "Neural DSP Quad Cortex",
   "meli": "https://meli.la/1BZTpWJ",
-  "preco": 15190,
-  "precoEm": "2026-12-27",
+  "preco": 14800,
+  "precoEm": "2026-12-28",
   "categoria": "pedaleira",
   "imagem": "/images/produtos/neural-dsp-quad-cortex.webp",
   "imagemAlt": "Pedaleira Neural DSP Quad Cortex",
@@ -46,12 +46,16 @@
     {
       "data": "2026-12-26",
       "preco": 15190
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 14800
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 1.460",
+    "parcelas": "10x R$ 1.480 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-neural-dsp-quad-cortex-para-guitarra-e-baixo-multi-efeitos-touch/p/MLB19583707"
   },

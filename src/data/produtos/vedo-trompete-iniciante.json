@@ -89,7 +89,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "parcelas": "12x R$ 106,69",
+    "antes": 1099,
+    "off": 35,
+    "parcelas": "12x R$ 68,56",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-iniciantes-instrumentos-em-si-bemol-com-bocal/up/MLBU5300490521"
   },

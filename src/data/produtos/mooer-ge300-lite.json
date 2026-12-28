@@ -1,13 +1,17 @@
 {
   "nome": "Pedaleira Mooer GE300 Lite",
   "meli": "https://meli.la/2hhvCPu",
-  "preco": 4367,
-  "precoEm": "2026-12-27",
+  "preco": 4542,
+  "precoEm": "2026-12-28",
   "categoria": "pedaleira",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 4367
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 4542
     }
   ],
   "nota": 4.9,
@@ -83,9 +87,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 5458,
-    "off": 20,
-    "parcelas": "12x R$ 419,76",
+    "antes": 5540,
+    "off": 18,
+    "parcelas": "12x R$ 436,64",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedaleira-multi-efeitos-mooer-ge300-lite-para-guitarra-com-108-amperes/p/MLB17611838"
   }

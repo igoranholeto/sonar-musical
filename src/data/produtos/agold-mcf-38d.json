@@ -1,7 +1,7 @@
 {
   "nome": "Microfone de lapela A'Gold MCF-38D (2 sem fio)",
   "meli": "https://meli.la/1eUXSjo",
-  "preco": 62,
+  "preco": 60,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 3406,
@@ -35,15 +35,19 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 65,
-    "off": 3,
+    "off": 6,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-lapela-agold-mcf-38d-sem-fio-para-iphone-e-android-com-2-microfones/p/MLB53816127"
   },
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-28",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 62
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 60
     }
   ],
   "imagem": "/images/produtos/agold-mcf-38d.webp",

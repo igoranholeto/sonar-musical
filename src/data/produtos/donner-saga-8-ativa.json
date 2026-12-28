@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa Donner Saga 8",
   "meli": "https://meli.la/1Y155ye",
-  "preco": 689,
+  "preco": 688,
   "categoria": "estudio",
   "nota": 4.6,
   "avaliacoes": 820,
@@ -48,15 +48,19 @@
     "desde": "2026-12-27",
     "antes": 834,
     "off": 17,
-    "parcelas": "12x R$ 66,63",
+    "parcelas": "12x R$ 66,57",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-ativa-monitor-igreja-bar-show-donner-saga-8-ativa-bluetooth/p/MLB18957596"
   },
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-28",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 689
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 688
     }
   ],
   "imagem": "/images/produtos/donner-saga-8-ativa.webp",

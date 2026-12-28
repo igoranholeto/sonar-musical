@@ -1,8 +1,8 @@
 {
   "nome": "D'Addario NYXL 10–46",
   "meli": "https://meli.la/1NNYRqs",
-  "preco": 130,
-  "precoEm": "2026-12-27",
+  "preco": 108,
+  "precoEm": "2026-12-28",
   "categoria": "cordas",
   "imagem": "/images/produtos/daddario-nyxl-10-46.webp",
   "imagemAlt": "D'Addario NYXL 10–46",
@@ -74,6 +74,10 @@
     {
       "data": "2026-12-27",
       "preco": 130
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 108
     }
   ],
   "nota": 4.6,
@@ -81,7 +85,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "parcelas": "4x R$ 32,50 sem juros",
+    "antes": 129,
+    "off": 16,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-guitarra-010-daddario-nyxl1046-nickel-wound/p/MLB21478822"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Livro Harmonia Funcional, de Carlos Almada",
   "meli": "https://meli.la/1t5nWpT",
-  "preco": 105,
-  "precoEm": "2026-12-27",
+  "preco": 107,
+  "precoEm": "2026-12-28",
   "categoria": "livro",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 105
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 107
     }
   ],
   "nota": 5,

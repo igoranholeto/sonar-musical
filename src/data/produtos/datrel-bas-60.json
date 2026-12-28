@@ -1,8 +1,8 @@
 {
   "nome": "Datrel BAS-60 (60 W, baixo)",
   "meli": "https://meli.la/1A7PchH",
-  "preco": 814,
-  "precoEm": "2026-12-24",
+  "preco": 857,
+  "precoEm": "2026-12-28",
   "categoria": "amplificador",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-22",
       "preco": 814
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 857
     }
   ],
   "nota": 4.8,
@@ -55,8 +59,12 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-25",
+    "status": "ativo",
+    "desde": "2026-12-28",
+    "antes": 1299,
+    "off": 34,
+    "parcelas": "12x R$ 82,90",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-para-baixo-datrel-bas-60k-8-60w-cor-preto-127v220v/p/MLB23415672"
   },
   "imagem": "/images/produtos/datrel-bas-60.webp",

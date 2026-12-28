@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa Waldman TCL 1400-15DSP",
   "meli": "https://meli.la/1bnQYXt",
-  "preco": 1890,
+  "preco": 2190,
   "categoria": "estudio",
   "nota": 4.9,
   "avaliacoes": 81,
@@ -42,17 +42,19 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 3999,
-    "off": 52,
-    "parcelas": "12x R$ 181,71",
+    "parcelas": "10x R$ 219,08 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-amplificada-waldman-15-tcl-1400-15dsp-350w-dsp-preto/p/MLB62549952"
   },
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-28",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 1890
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 2190
     }
   ],
   "imagem": "/images/produtos/waldman-tcl-1400-15dsp.webp",

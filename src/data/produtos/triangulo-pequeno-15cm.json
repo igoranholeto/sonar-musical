@@ -1,8 +1,8 @@
 {
   "nome": "Triângulo pequeno 15 cm de aço cromado (com baqueta)",
   "meli": "https://meli.la/32Br19A",
-  "preco": 32,
-  "precoEm": "2026-12-27",
+  "preco": 30,
+  "precoEm": "2026-12-28",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-27",
       "preco": 32
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 30
     }
   ],
   "nota": 4.8,
@@ -39,6 +43,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
+    "antes": 32,
+    "off": 6,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/triangulo-pequeno-15-cm-cromado-em-metal-com-baqueta/up/MLBU782871935"
   }

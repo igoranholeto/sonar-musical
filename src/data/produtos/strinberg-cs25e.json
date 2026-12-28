@@ -1,8 +1,8 @@
 {
   "nome": "Cavaquinho Strinberg CS25E",
   "meli": "https://meli.la/2PUFTQe",
-  "preco": 464,
-  "precoEm": "2026-12-27",
+  "preco": 517,
+  "precoEm": "2026-12-28",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -76,13 +76,17 @@
     {
       "data": "2026-12-27",
       "preco": 464
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 517
     }
   ],
   "imagemAlt": "Cavaquinho Strinberg CS25E",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "9x R$ 51,56 sem juros",
+    "parcelas": "12x R$ 49,98",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-strinberg-cs25e-eletrico-mahogany-satin-com-acabamento-fosco/p/MLB26913001"
   },

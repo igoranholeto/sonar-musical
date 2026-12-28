@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa Waldman PTY-700",
   "meli": "https://meli.la/2dF35Wu",
-  "preco": 1341,
+  "preco": 1219,
   "categoria": "estudio",
   "nota": 4.7,
   "avaliacoes": 31,
@@ -50,17 +50,21 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 1599,
-    "off": 16,
-    "parcelas": "10x R$ 134,17 sem juros",
+    "antes": 1519,
+    "off": 19,
+    "parcelas": "12x R$ 118,43",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-amplificada-15-700w-waldman-cor-preto/p/MLB36574168"
   },
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-28",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 1341
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 1219
     }
   ],
   "imagem": "/images/produtos/waldman-pty-700.webp",

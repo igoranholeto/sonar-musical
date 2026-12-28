@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg SAB66 6 cordas",
   "meli": "https://meli.la/2qowcyV",
-  "preco": 1779,
-  "precoEm": "2026-12-27",
+  "preco": 1899,
+  "precoEm": "2026-12-28",
   "categoria": "baixo",
   "historico": [
     {
@@ -96,6 +96,10 @@
     {
       "data": "2026-12-27",
       "preco": 1779
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 1899
     }
   ],
   "nota": 4.9,
@@ -105,7 +109,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 170,99",
+    "parcelas": "12x R$ 182,53",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-6-cordas-strinberg-sab66-ativo-humbucker-hh-freixo-fosco/p/MLB24132879"
   },

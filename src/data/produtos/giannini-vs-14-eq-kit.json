@@ -1,7 +1,7 @@
 {
   "nome": "Kit viola caipira Giannini VS-14 EQ (com acessórios)",
   "meli": "https://meli.la/2VhJh28",
-  "preco": 635,
+  "preco": 610,
   "categoria": "viola",
   "nota": 4.7,
   "avaliacoes": 472,
@@ -46,15 +46,21 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "12x R$ 61,44",
+    "antes": 899,
+    "off": 32,
+    "parcelas": "10x R$ 61 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-viola-caipira-giannini-eletroacustica-vs14-eq-acessorios-preto/p/MLB35202515"
   },
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-28",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 635
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 610
     }
   ],
   "imagem": "/images/produtos/giannini-vs-14-eq-kit.webp",

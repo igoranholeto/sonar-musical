@@ -1,7 +1,7 @@
 {
   "nome": "Monitor Tomate MTS-2046 (par)",
   "meli": "https://meli.la/1Ym9Uex",
-  "preco": 617,
+  "preco": 658,
   "categoria": "estudio",
   "nota": 4.9,
   "avaliacoes": 193,
@@ -42,15 +42,19 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "12x R$ 59,66",
+    "parcelas": "10x R$ 65,80 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/par-monitores-de-audio-tomate-110w-home-studio-20-mts-2046-cor-preto-127v/p/MLB47079587"
   },
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-28",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 617
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 658
     }
   ],
   "imagem": "/images/produtos/tomate-mts-2046.webp",
