@@ -1,7 +1,7 @@
 // Conteúdo das páginas /afinador/<instrumento>/ (ver src/pages/afinador/[instrumento].astro).
 // As afinações em si ficam no script de src/components/Afinador.astro.
 
-export type Instrumento = 'guitarra' | 'cavaquinho' | 'ukulele' | 'viola' | 'bandolim';
+export type Instrumento = 'guitarra' | 'baixo' | 'cavaquinho' | 'ukulele' | 'viola' | 'bandolim';
 export interface Pagina {
   slug: string;
   instrumento: Instrumento;
@@ -60,6 +60,47 @@ export const AFINADORES: Pagina[] = [
       { question: 'Como afinar a guitarra em Drop C?', answer: 'Escolha "Drop C" no menu e desça as cordas para C G C F A D, da 6ª para a 1ª. É um tom abaixo do Drop D. Com cordas finas elas ficam frouxas, então vale usar um jogo mais grosso.' },
       { question: 'Dá para afinar a guitarra sem cabo e sem amplificador?', answer: 'Sim. O afinador usa o microfone do aparelho. Deixe o celular perto das cordas, num lugar silencioso, e toque uma corda de cada vez.' },
       { question: 'O afinador de guitarra é grátis e funciona no celular?', answer: 'Sim. É gratuito, sem cadastro e sem aplicativo. Funciona no navegador do celular ou do computador; basta permitir o microfone. O som é analisado no próprio aparelho e nada é gravado.' },
+    ],
+  },
+  {
+    slug: 'baixo',
+    instrumento: 'baixo',
+    nome: 'baixo',
+    artigo: 'o',
+    publicadoEm: '2026-12-29T14:20:00-03:00',
+    title: 'Afinador de Baixo Online e Grátis (4, 5 e 6 Cordas)',
+    description: 'Afinador de baixo online e grátis pelo microfone: 4 cordas (Mi Lá Ré Sol), 5 cordas com Si grave e 6 cordas, mais Drop D e meio tom abaixo.',
+    h1: 'Afinador de Baixo Online',
+    subtitulo: '4, 5 e 6 cordas · Microfone · Grátis',
+    afinacoesResumo: 'Baixo de 4, 5 e 6 cordas na afinação padrão, Drop D, meio tom abaixo e um tom abaixo.',
+    intro: 'Este <strong>afinador de baixo</strong> funciona pelo microfone do celular ou do computador, sem instalar aplicativo. Ele escuta até o Si grave do baixo de 5 cordas e já abre em <strong>Mi, Lá, Ré, Sol</strong>, a afinação do baixo de 4 cordas. Serve também para contrabaixo acústico, que usa as mesmas notas.',
+    passos: [
+      'Escolha no menu se o seu baixo tem <strong>4, 5 ou 6 cordas</strong>.',
+      'Clique em <strong>Ativar microfone</strong> e permita o acesso.',
+      'Com o baixo ligado, deixe o aparelho perto do alto-falante do amplificador, em volume baixo. Sem amplificador, encoste o aparelho perto do corpo do baixo.',
+      'Toque a corda mais grossa solta, com firmeza, e deixe soar. Agulha à esquerda: aperte a tarraxa. À direita: afrouxe.',
+      'Quando ficar verde e no centro, passe para a próxima corda até a mais fina.',
+    ],
+    secoes: [
+      {
+        titulo: 'Afinação do baixo de 4, 5 e 6 cordas',
+        html: '<p>As cordas vão da mais grossa para a mais fina. O baixo de 4 cordas usa <strong>Mi, Lá, Ré, Sol</strong> (E A D G), as mesmas notas das quatro cordas graves do violão, uma oitava abaixo. O de 5 cordas ganha um Si grave, e o de 6, também um Dó agudo.</p><table><thead><tr><th>Nota</th><th>Cifra</th><th>Frequência</th><th>Baixo de</th></tr></thead><tbody><tr><td>Si grave</td><td>B</td><td>30,87 Hz</td><td>5 e 6 cordas</td></tr><tr><td>Mi</td><td>E</td><td>41,20 Hz</td><td>4, 5 e 6</td></tr><tr><td>Lá</td><td>A</td><td>55,00 Hz</td><td>4, 5 e 6</td></tr><tr><td>Ré</td><td>D</td><td>73,42 Hz</td><td>4, 5 e 6</td></tr><tr><td>Sol</td><td>G</td><td>98,00 Hz</td><td>4, 5 e 6</td></tr><tr><td>Dó agudo</td><td>C</td><td>130,81 Hz</td><td>6 cordas</td></tr></tbody></table><p>Para achar essas notas no braço todo, veja as <a href="/blog/notas-do-baixo/">notas do baixo</a>.</p>',
+      },
+      {
+        titulo: 'O afinador não lê o Mi ou o Si grave?',
+        html: '<p>As cordas graves do baixo são as mais difíceis para um microfone de celular. Se a agulha pular ou nada aparecer:</p><ul><li><strong>Toque o harmônico da 12ª casa:</strong> encoste o dedo de leve na corda, em cima do traste 12, sem apertar. A nota é a mesma, uma oitava acima, e o afinador reconhece a corda certa.</li><li><strong>Abafe as outras cordas</strong> com a mão. Elas vibram junto e confundem a leitura.</li><li><strong>Tire efeitos e distorção</strong> e feche um pouco o volume, para o alto-falante não rachar o som.</li><li><strong>Trave na corda:</strong> toque no card dela. O afinador passa a medir só essa corda, em qualquer oitava.</li></ul><p>Em ensaio ou palco, com barulho em volta, um afinador de clipe ou de pedal funciona melhor que qualquer microfone. Os modelos e os outros jeitos de afinar estão em <a href="/blog/como-afinar-baixo/">como afinar baixo</a>.</p>',
+      },
+      {
+        titulo: 'Drop D e afinações mais baixas no baixo',
+        html: '<p>O baixo acompanha a afinação da guitarra da banda. No menu:</p><ul><li><strong>Drop D:</strong> D A D G. Só a corda Mi desce para Ré.</li><li><strong>Meio tom abaixo:</strong> Eb Ab Db Gb no baixo de 4 cordas e Bb Eb Ab Db Gb no de 5.</li><li><strong>Um tom abaixo:</strong> D G C F.</li></ul><p>Quanto mais grave a afinação, mais frouxa fica a corda. Se ela trastejar, um jogo mais grosso resolve: veja <a href="/blog/cordas-de-baixo/">cordas de baixo</a>. E, se a banda vive no grave, compare <a href="/blog/baixo-4-ou-5-cordas/">baixo de 4 ou 5 cordas</a>.</p>',
+      },
+    ],
+    faq: [
+      { question: 'Qual a afinação do baixo de 4 cordas?', answer: 'Mi, Lá, Ré, Sol (E A D G), da corda mais grossa para a mais fina. É a que já vem selecionada no afinador.' },
+      { question: 'Qual a afinação do baixo de 5 cordas?', answer: 'Si, Mi, Lá, Ré, Sol (B E A D G). É a do baixo de 4 cordas com um Si grave a mais. Escolha "5 cordas" no menu.' },
+      { question: 'Posso afinar o baixo com afinador de violão?', answer: 'As notas têm o mesmo nome, mas o baixo soa uma oitava abaixo, e muitos afinadores de violão não escutam um som tão grave. Use um afinador com opção de baixo, como este, ou um cromático de clipe.' },
+      { question: 'Por que a nota de referência toca mais aguda que a corda?', answer: 'Ela soa uma oitava acima de propósito. O alto-falante do celular não reproduz bem o grave do baixo, e uma oitava acima a nota é a mesma e dá para ouvir.' },
+      { question: 'O afinador de baixo é grátis e funciona no celular?', answer: 'Sim. É gratuito, sem cadastro e sem aplicativo. Funciona no navegador do celular ou do computador; basta permitir o microfone. O som é analisado no próprio aparelho e nada é gravado.' },
     ],
   },
   {

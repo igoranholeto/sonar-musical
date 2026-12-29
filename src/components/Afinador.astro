@@ -4,11 +4,11 @@
 // Estilos globais de propósito: as páginas de afinador usam as mesmas classes
 // (tuner-*, info-card, tuner-faq) no conteúdo em volta, e todas são exclusivas daqui.
 interface Props {
-  instrumentos: Array<'guitarra' | 'violao' | 'cavaquinho' | 'ukulele' | 'viola' | 'bandolim'>;
+  instrumentos: Array<'guitarra' | 'violao' | 'baixo' | 'cavaquinho' | 'ukulele' | 'viola' | 'bandolim'>;
 }
 const { instrumentos } = Astro.props;
 const ROTULOS: Record<string, string> = {
-  guitarra: 'Guitarra', violao: 'Violão', cavaquinho: 'Cavaquinho',
+  guitarra: 'Guitarra', violao: 'Violão', baixo: 'Baixo', cavaquinho: 'Cavaquinho',
   ukulele: 'Ukulele', viola: 'Viola caipira', bandolim: 'Bandolim',
 };
 ---
@@ -113,7 +113,7 @@ const ROTULOS: Record<string, string> = {
 
 <!-- Cordas: tocar numa toca a nota de referência e trava o afinador nela -->
 <div id="strings-display" class="strings-grid" role="group" aria-label="Cordas"></div>
-<p id="strings-hint" class="strings-hint">Toque numa corda para ouvir a nota certa e travar o afinador nela.</p>
+<p id="strings-hint" class="strings-hint">{instrumentos[0] === 'baixo' ? 'Toque numa corda para ouvir a nota certa (uma oitava acima) e travar o afinador nela.' : 'Toque numa corda para ouvir a nota certa e travar o afinador nela.'}</p>
 </div>
 
 <style is:global>
@@ -686,6 +686,7 @@ const ROTULOS: Record<string, string> = {
   }
 
   .tuner-content ol {
+    list-style: decimal;
     margin: 0 0 1rem;
     padding-left: 1.25rem;
     display: flex;
@@ -827,6 +828,15 @@ const TUNINGS: Record<string, Afinacao[]> = {
     { label: 'Um tom abaixo',  strings: ['D2','G2','C3','F3','A3','D4'] },
     { label: 'Open D',         strings: ['D2','A2','D3','F#3','A3','D4'] },
   ],
+  baixo: [
+    { label: '4 cordas',       strings: ['E1','A1','D2','G2'] },
+    { label: '5 cordas',       strings: ['B0','E1','A1','D2','G2'] },
+    { label: '6 cordas',       strings: ['B0','E1','A1','D2','G2','C3'] },
+    { label: '4 cordas, Drop D', strings: ['D1','A1','D2','G2'] },
+    { label: '4 cordas, meio tom abaixo', strings: ['Eb1','Ab1','Db2','Gb2'] },
+    { label: '4 cordas, um tom abaixo', strings: ['D1','G1','C2','F2'] },
+    { label: '5 cordas, meio tom abaixo', strings: ['Bb0','Eb1','Ab1','Db2','Gb2'] },
+  ],
   cavaquinho: [
     { label: 'Ré Sol Si Ré (DGBD)', strings: ['D4','G4','B4','D5'] },
     { label: 'Ré Sol Si Mi (DGBE)', strings: ['D4','G4','B4','E5'] },
@@ -857,6 +867,9 @@ const TUNINGS: Record<string, Afinacao[]> = {
   ],
 };
 const COM_PARES = new Set(['viola', 'bandolim']);
+// Baixo: o Si grave vibra a 30,9 Hz e o alto-falante do celular não reproduz isso.
+// Pede piso mais baixo, janela duas vezes maior e a referência uma oitava acima.
+const GRAVES = new Set(['baixo']);
 
 const NOTE_NAMES = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
 const ENHARMONICS: Record<string, string> = { Db:'C#', Eb:'D#', Fb:'E', Gb:'F#', Ab:'G#', Bb:'A#', Cb:'B' };
@@ -916,6 +929,7 @@ const ataque = new DetectorAtaque();
 
 const afinacao = () => TUNINGS[instrument][tuningIdx];
 const pares = () => COM_PARES.has(instrument);
+const grave = () => GRAVES.has(instrument);
 const cordasMidi = () => {
   const t = afinacao();
   return t.strings.map((s, i) => ({ midi: noteToMidi(s), oitavada: !!t.oitavas?.[i] }));
@@ -986,7 +1000,7 @@ function reiniciarAfinacao() {
   alvoAtual = null;
   renderStrings();
   resetDisplay();
-  stringsHint.textContent = 'Toque numa corda para ouvir a nota certa e travar o afinador nela.';
+  stringsHint.textContent = `Toque numa corda para ouvir a nota certa${grave() ? ' (uma oitava acima)' : ''} e travar o afinador nela.`;
 }
 
 tuningSelect.addEventListener('change', () => {
@@ -999,6 +1013,7 @@ document.querySelectorAll<HTMLElement>('.tab-btn').forEach((btn) => {
     instrument = btn.dataset.instrument!;
     tuningIdx = 0;
     document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('tab-btn--active', b === btn));
+    prepararAnalise();
     renderTunings();
     reiniciarAfinacao();
   });
@@ -1097,7 +1112,7 @@ function clicarCorda(i: number) {
   } else {
     travada = i;
     alvoAtual = null;
-    tocarReferencia(noteToMidi(afinacao().strings[i]));
+    tocarReferencia(noteToMidi(afinacao().strings[i]) + (grave() ? 12 : 0));
     gtag('referencia');
     stringsHint.textContent = `Travado ${pares() ? 'no' : 'na'} ${nomeCorda(i)}. Toque ${pares() ? 'nele' : 'nela'} de novo para voltar ao automático.`;
   }
@@ -1218,7 +1233,9 @@ function avaliarSinal(rms: number, leu: boolean, agora: number) {
   if (agora - semLeituraDesde < 6000) return;
   const nova = rmsMaxSemLeitura < detector.portao
     ? 'Não estou ouvindo nada. Aproxime o celular do instrumento e veja se o microfone não está tampado.'
-    : 'Ouço som, mas não uma nota clara. Toque uma corda solta por vez e deixe soar.';
+    : grave()
+      ? 'Ouço som, mas não uma nota clara. Chegue mais perto ou toque o harmônico da 12ª casa.'
+      : 'Ouço som, mas não uma nota clara. Toque uma corda solta por vez e deixe soar.';
   if (nova !== dicaSinal) { dicaSinal = nova; status(nova); gtag(rmsMaxSemLeitura < detector.portao ? 'sinal_mudo' : 'sinal_confuso'); }
   semLeituraDesde = agora; rmsMaxSemLeitura = 0;
 }
@@ -1242,8 +1259,9 @@ function loop() {
   }
   if (suspensoDesde) { suspensoDesde = 0; status(MSG_OUVINDO); }
 
-  // Telas de 90/120 Hz: a análise não precisa passar de ~60 por segundo.
-  if (agora - ultimaAnalise < 14) { desenharAgulha(dt); return; }
+  // Telas de 90/120 Hz: a análise não precisa passar de ~60 por segundo (~30 no
+  // baixo, em que cada janela é maior e custa quase o triplo).
+  if (agora - ultimaAnalise < (grave() ? 28 : 14)) { desenharAgulha(dt); return; }
   const dtA = Math.min(100, agora - ultimaAnalise);
   ultimaAnalise = agora;
 
@@ -1296,7 +1314,7 @@ function loop() {
 
     // Afinado com histerese: entra com ≤4¢ por 250 ms, sai acima de 7¢. Logo
     // depois do ataque a corda soa aguda: esse trecho não conta.
-    const depoisDoAtaque = agora - ataque.ultimo > 200;
+    const depoisDoAtaque = agora - ataque.ultimo > (grave() ? 350 : 200);
     // Trocou de corda sem silêncio no meio: o "Afinado" anterior não vale.
     if (afinado && alvo && alvo.idx !== afinadoIdx) { setInTune(false); afinadoDesde = 0; }
     if (alvo && (afinado ? abs <= 7 : abs <= 4 && depoisDoAtaque)) {
@@ -1375,6 +1393,15 @@ async function abrirMicrofone(): Promise<MediaStream> {
   }
 }
 
+// Janela e piso do detector conforme o instrumento (também ao trocar de aba).
+function prepararAnalise() {
+  if (!analyser || !audioCtx) return;
+  const n = audioCtx.sampleRate > 50000 ? 8192 : 4096;
+  analyser.fftSize = grave() ? n * 2 : n;
+  buf = new Float32Array(analyser.fftSize);
+  detector = grave() ? new Detector(analyser.fftSize, 25) : new Detector(analyser.fftSize);
+}
+
 async function startListening(auto = false) {
   if (isListening || iniciando) return;
   iniciando = true;
@@ -1388,11 +1415,9 @@ async function startListening(auto = false) {
     audioCtx = new Ctx();
     if (audioCtx.state === 'suspended') await audioCtx.resume().catch(() => {});
     analyser = audioCtx.createAnalyser();
-    analyser.fftSize = audioCtx.sampleRate > 50000 ? 8192 : 4096;
     analyser.smoothingTimeConstant = 0;
     audioCtx.createMediaStreamSource(micStream).connect(analyser);
-    buf = new Float32Array(analyser.fftSize);
-    detector = new Detector(analyser.fftSize);
+    prepararAnalise();
     micStream.getAudioTracks()[0]?.addEventListener('ended', () => {
       if (!isListening) return;
       stopListening();

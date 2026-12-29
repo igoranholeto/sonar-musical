@@ -55,6 +55,14 @@ bateria('Inarmonicidade B=1e-4', comuns.slice(0, 8), { opts: { B: 1e-4, H: 12 } 
 bateria('Agudos sem fundamental (alias da redução)', [['E5', 659.26], ['A5', 880], ['C6', 1046.5], ['E6', 1318.5]], { opts: { g1: 0 } });
 bateria('Baixo: 8192, piso 28 Hz, fundamental -30 dB, ruído 15 dB', [['B0', 30.87], ['E1', 41.2], ['A1', 55], ['D2', 73.42], ['G2', 98]], { N: 8192, fMin: 28, opts: { g1: 0.03, snr: 15 } });
 
+const cordasBaixo = [['B0', 30.87], ['E1', 41.2], ['A1', 55], ['D2', 73.42], ['G2', 98], ['C3', 130.81]];
+const comoNoSite = { N: 8192, fMin: 25 }; // o que o componente usa no baixo
+bateria('Baixo na página, 48 kHz', cordasBaixo, comoNoSite);
+bateria('Baixo na página, 44,1 kHz', cordasBaixo, { ...comoNoSite, sr: 44100 });
+bateria('Baixo na página, 96 kHz (janela dobrada)', cordasBaixo, { ...comoNoSite, N: 16384, sr: 96000, reps: 15 });
+bateria('Baixo sem a fundamental (microfone de celular corta o grave)', cordasBaixo, { ...comoNoSite, opts: { g1: 0, snr: 20 } });
+bateria('Baixo, um tom abaixo e meio tom abaixo', [['Bb0', 29.14], ['D1', 36.71], ['Eb1', 38.89], ['G1', 49]], { ...comoNoSite, opts: { g1: 0.03, snr: 15 } });
+
 // ─── Erro de oitava do detector no modo automático ──────────────────────────
 console.log('\nAutomático com espectro adversário (fundamental -30 dB, ímpares -14 dB)');
 const padrao = [40, 45, 50, 55, 59, 64].map((midi) => ({ midi })); // E2 A2 D3 G3 B3 E4
@@ -70,6 +78,24 @@ for (const [n, f0, idx] of [['E2', 82.41, 0], ['A2', 110, 1], ['D3', 146.83, 2],
   }
   console.log(`  ${n}: corda certa e cents certos em ${certos}/${reps}`);
   confere(certos / reps >= 0.9, `oitava ${n}: ${certos}/${reps}`);
+}
+// Baixo no automático, 4 e 6 cordas, com o mesmo espectro adversário
+for (const [nome, cordas] of [['4 cordas', [28, 33, 38, 43]], ['6 cordas', [23, 28, 33, 38, 43, 48]]]) {
+  const alvos = cordas.map((midi) => ({ midi }));
+  const placar = cordas.map((midi, idx) => {
+    let certos = 0; const f0 = 440 * Math.pow(2, (midi - 69) / 12);
+    for (let r = 0; r < 30; r++) {
+      const { f } = new Detector(8192, 25).detectar(gerar(48000, 8192, f0, { g1: 0.03, odd: 0.2 }), 48000);
+      const a = f > 0 ? escolherAlvo(69 + 12 * Math.log2(f / 440), alvos, -1, null) : null;
+      if (a && a.idx === idx && Math.abs((69 + 12 * Math.log2(f / 440) - a.midi) * 100) < 10) certos++;
+    }
+    confere(certos >= 27, `baixo ${nome} corda ${idx}: ${certos}/30`);
+    // Harmônico da 12ª casa: mesma corda, uma oitava acima
+    const h = escolherAlvo(midi + 12.03, alvos, -1, null);
+    confere(h && h.idx === idx && h.harmonico, `baixo ${nome} corda ${idx}: harmônico da 12ª casa`);
+    return `${certos}/30`;
+  });
+  console.log(`  Baixo ${nome}: ${placar.join(' ')}`);
 }
 // Harmônico da 12ª casa do Mi grave cai no Mi grave, uma oitava acima
 {
