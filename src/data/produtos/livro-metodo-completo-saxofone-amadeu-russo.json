@@ -1,7 +1,7 @@
 {
   "nome": "Livro Método Completo de Saxofone, de Amadeu Russo",
   "meli": "https://meli.la/2w7hRub",
-  "preco": 52,
+  "preco": 53,
   "precoEm": "2026-12-28",
   "categoria": "livro",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-27",
       "preco": 52
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 53
     }
   ],
   "nota": 4.9,

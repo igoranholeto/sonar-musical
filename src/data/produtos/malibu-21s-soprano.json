@@ -1,7 +1,7 @@
 {
   "nome": "Malibu 21S Soprano",
   "meli": "https://meli.la/2VjXo1C",
-  "preco": 239,
+  "preco": 218,
   "precoEm": "2026-12-28",
   "categoria": "ukulele",
   "historico": [
@@ -64,15 +64,19 @@
     {
       "data": "2026-12-27",
       "preco": 239
+    },
+    {
+      "data": "2026-12-28",
+      "preco": 218
     }
   ],
   "imagemAlt": "Malibu 21S Soprano",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 259,
-    "off": 7,
-    "parcelas": "12x R$ 23,66",
+    "antes": 229,
+    "off": 5,
+    "parcelas": "6x R$ 36,26 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-malibu-21-s-soprano-sapele-natural-com-bag/p/MLB30945908"
   },
