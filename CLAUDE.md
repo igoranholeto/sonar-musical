@@ -30,3 +30,7 @@ A Action `precos-ml.yml` (3x por dia) e a rotina de links pedida no chat já tro
 - Se a frase só vale com o preço de hoje ("quase o mesmo preço", "abaixo de R$ 1.000"), prefira uma que continue verdadeira ("na mesma faixa", "oscila em torno do teto").
 - Linhas `VIROU` e `REVISAR` no relatório de preços: resolva na hora, reescrevendo a frase ou registrando o dono do preço.
 - Mexeu em `scripts/lib/precos-texto.mjs` ou `contas-preco.mjs`? Rode `node scripts/teste-precos.mjs` e a simulação `node scripts/sincronizar-precos-texto.mjs` antes de usar `--aplicar`.
+
+## Escolher pauta ou atualizar post
+
+Antes de criar ou atualizar posts, siga `docs/pesquisa-de-pautas.md`. O mínimo obrigatório: `node scripts/pautas.mjs "<busca>"`. Se der `COBERTA`, atualize o post indicado em vez de criar outro.

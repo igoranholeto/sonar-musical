@@ -11,7 +11,7 @@ Regras do dono do site (Igor):
 
 ## Padrão de qualidade de cada post (checklist obrigatório)
 
-1. **Validar a pauta antes de escrever:** abrir o autocomplete do Google (`suggestqueries.google.com/complete/search?client=firefox&hl=pt-BR&gl=br&q=...`) e a SERP no google.com.br. Ajustar o título e as seções à intenção que o Google mostra (comercial, informacional, tutorial). Se a pauta canibalizar um post existente em `src/data/blog/`, trocar pela reserva do dia.
+1. **Validar a pauta antes de escrever:** rodar `node scripts/pautas.mjs "<busca>"` e seguir `docs/pesquisa-de-pautas.md`; abrir o autocomplete do Google (`suggestqueries.google.com/complete/search?client=firefox&hl=pt-BR&gl=br&q=...`) e a SERP no google.com.br. Ajustar o título e as seções à intenção que o Google mostra (comercial, informacional, tutorial). Se a pauta canibalizar um post existente em `src/data/blog/`, trocar pela reserva do dia.
 2. **Tamanho:** 1.800 a 2.500 palavras de texto útil (sem enrolação). Cobrir as perguntas do "As pessoas também perguntam".
 3. **Estrutura:** frontmatter completo (title até ~60 caracteres com a palavra-chave e o ano quando for guia de compra; description de 140 a 155 caracteres; category de `BLOG_CATEGORIES` em `src/content.config.ts`; image `.jpg`; imageAlt descritivo; 5 tags; `author: "Igor Silva Anholeto"`; `pubDate` = data do lote com hora `T06:00:00-03:00`).
    - Abertura de 2 a 3 frases + `<QuickAnswer>` respondendo direto (pensado para a AI Overview).
