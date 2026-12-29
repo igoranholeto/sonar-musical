@@ -69,6 +69,11 @@ const CORTE = {
   'kokko-fcp2-compressor': [0, 0, 1, 0.79],   // reflexo do pedal no chão
   'yamaha-trbx174': [0.1, 0, 0.8, 1],         // traços azuis nos cantos da foto
 };
+// A foto principal do anúncio não serve (mostra as costas, por exemplo): usa outra da galeria
+// do mesmo anúncio, endereço da versão grande (-F).
+const FOTO = {
+  'fender-player-ii-stratocaster': 'https://http2.mlstatic.com/D_NQ_NP_2X_625243-MLU79075039691_092024-F.webp', // a principal é de costas
+};
 const inteiras = new Set([...INTEIRAS, ...(arg('--inteira') ?? [])]);
 const semBuracos = new Set([...SEM_BURACOS, ...(arg('--sem-buracos') ?? [])]);
 // A og:image vem na prévia (-P, ~250 px); a versão -F tem até 1200 px e dá um contorno preciso.
@@ -91,6 +96,10 @@ for (const id of ids) {
     const antigo = fs.existsSync(REL) ? JSON.parse(fs.readFileSync(REL, 'utf8')).find((x) => x.id === id && x.meli === p.meli) : null;
     if (antigo && fs.existsSync(cache) && !process.argv.includes('--baixar')) {
       Object.assign(r, { titulo: antigo.titulo, foto: antigo.foto });
+    } else if (FOTO[id]) {
+      r.titulo = p.nome;
+      r.foto = FOTO[id];
+      fs.writeFileSync(cache, await baixar(r.foto));
     } else {
       const html = await (await fetch(p.meli, { headers: { 'User-Agent': UA } })).text();
       r.titulo = html.match(/<meta property="og:title" content="([^"]*)"/)?.[1];
