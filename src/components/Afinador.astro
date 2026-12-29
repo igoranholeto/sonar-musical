@@ -1399,7 +1399,7 @@ function prepararAnalise() {
   const n = audioCtx.sampleRate > 50000 ? 8192 : 4096;
   analyser.fftSize = grave() ? n * 2 : n;
   buf = new Float32Array(analyser.fftSize);
-  detector = grave() ? new Detector(analyser.fftSize, 25) : new Detector(analyser.fftSize);
+  detector = grave() ? new Detector(analyser.fftSize, 25, 1400, { cordaGrossa: true }) : new Detector(analyser.fftSize);
 }
 
 async function startListening(auto = false) {

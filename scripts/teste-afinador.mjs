@@ -8,12 +8,13 @@ let seed = 12345;
 const rnd = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
 const gauss = () => { let u = 0; while (u === 0) u = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * rnd()); };
 
-/** H harmônicos 1/h; g1 = ganho da fundamental, odd = ganho dos ímpares, B = inarmonicidade. */
-function gerar(sr, N, f0, { H = 10, g1 = 1, odd = 1, B = 0, snr = Infinity } = {}) {
+/** H harmônicos 1/h; g1 = ganho da fundamental, odd = ganho dos ímpares, B = inarmonicidade, corta = Hz abaixo do qual o microfone perde 24 dB por oitava. */
+function gerar(sr, N, f0, { H = 10, g1 = 1, odd = 1, B = 0, corta = 0, snr = Infinity } = {}) {
   const x = new Float32Array(N);
   for (let h = 1; h <= H; h++) {
     const fh = h * f0 * Math.sqrt(1 + B * h * h); if (fh > sr / 2.2) break;
     let A = 1 / h; if (h === 1) A *= g1; else if (h % 2 === 1) A *= odd;
+    if (fh < corta) A *= (fh / corta) ** 4;
     const w = 2 * Math.PI * fh / sr, p = rnd() * 6.283;
     for (let n = 0; n < N; n++) x[n] += A * Math.sin(w * n + p);
   }
@@ -26,13 +27,13 @@ function gerar(sr, N, f0, { H = 10, g1 = 1, odd = 1, B = 0, snr = Infinity } = {
 let falhas = 0;
 function confere(cond, msg) { if (!cond) { falhas++; console.log('  FALHOU:', msg); } }
 
-function bateria(nome, notas, { N = 4096, fMin = 50, sr = 48000, reps = 40, opts = {}, minCertos = 0.95, maxDp = 2 }) {
+function bateria(nome, notas, { N = 4096, fMin = 50, cordaGrossa = false, sr = 48000, reps = 40, opts = {}, minCertos = 0.95, maxDp = 2 }) {
   const out = [];
   for (const [n, f0] of notas) {
     const hist = {}; const errs = [];
     for (let r = 0; r < reps; r++) {
       const det = f0 * Math.pow(2, (rnd() - 0.5) * 0.2 / 12);
-      const d = new Detector(N, fMin);
+      const d = new Detector(N, fMin, 1400, { cordaGrossa });
       const { f } = d.detectar(gerar(sr, N, det, opts), sr);
       const k = f <= 0 ? 'nada' : (Math.round(Math.log2(f / det) * 12) === 0 ? 'certo' : `x${(f / det).toFixed(2)}`);
       hist[k] = (hist[k] || 0) + 1; if (k === 'certo') errs.push(1200 * Math.log2(f / det));
@@ -56,12 +57,17 @@ bateria('Agudos sem fundamental (alias da redução)', [['E5', 659.26], ['A5', 8
 bateria('Baixo: 8192, piso 28 Hz, fundamental -30 dB, ruído 15 dB', [['B0', 30.87], ['E1', 41.2], ['A1', 55], ['D2', 73.42], ['G2', 98]], { N: 8192, fMin: 28, opts: { g1: 0.03, snr: 15 } });
 
 const cordasBaixo = [['B0', 30.87], ['E1', 41.2], ['A1', 55], ['D2', 73.42], ['G2', 98], ['C3', 130.81]];
-const comoNoSite = { N: 8192, fMin: 25 }; // o que o componente usa no baixo
+const comoNoSite = { N: 8192, fMin: 25, cordaGrossa: true }; // o que o componente usa no baixo
 bateria('Baixo na página, 48 kHz', cordasBaixo, comoNoSite);
 bateria('Baixo na página, 44,1 kHz', cordasBaixo, { ...comoNoSite, sr: 44100 });
 bateria('Baixo na página, 96 kHz (janela dobrada)', cordasBaixo, { ...comoNoSite, N: 16384, sr: 96000, reps: 15 });
 bateria('Baixo sem a fundamental (microfone de celular corta o grave)', cordasBaixo, { ...comoNoSite, opts: { g1: 0, snr: 20 } });
 bateria('Baixo, um tom abaixo e meio tom abaixo', [['Bb0', 29.14], ['D1', 36.71], ['Eb1', 38.89], ['G1', 49]], { ...comoNoSite, opts: { g1: 0.03, snr: 15 } });
+
+// Sem descontar a inarmonicidade, estes dois casos davam Si ~20 cents e Mi ~7 cents agudos.
+const grossas = cordasBaixo.slice(0, 4);
+bateria('Baixo, corda grossa (B=3e-4) e celular que corta abaixo de 150 Hz', grossas, { ...comoNoSite, opts: { B: 3e-4, H: 16, corta: 150, snr: 25 } });
+bateria('Baixo, corda grossa (B=3e-4) e celular que corta abaixo de 250 Hz', grossas, { ...comoNoSite, opts: { B: 3e-4, H: 16, corta: 250, snr: 25 } });
 
 // ─── Erro de oitava do detector no modo automático ──────────────────────────
 console.log('\nAutomático com espectro adversário (fundamental -30 dB, ímpares -14 dB)');
@@ -85,7 +91,7 @@ for (const [nome, cordas] of [['4 cordas', [28, 33, 38, 43]], ['6 cordas', [23, 
   const placar = cordas.map((midi, idx) => {
     let certos = 0; const f0 = 440 * Math.pow(2, (midi - 69) / 12);
     for (let r = 0; r < 30; r++) {
-      const { f } = new Detector(8192, 25).detectar(gerar(48000, 8192, f0, { g1: 0.03, odd: 0.2 }), 48000);
+      const { f } = new Detector(8192, 25, 1400, { cordaGrossa: true }).detectar(gerar(48000, 8192, f0, { g1: 0.03, odd: 0.2 }), 48000);
       const a = f > 0 ? escolherAlvo(69 + 12 * Math.log2(f / 440), alvos, -1, null) : null;
       if (a && a.idx === idx && Math.abs((69 + 12 * Math.log2(f / 440) - a.midi) * 100) < 10) certos++;
     }

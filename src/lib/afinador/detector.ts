@@ -18,10 +18,15 @@ export class Detector {
   private pisoRuido = 0.002;
   fMin: number;
   fMax: number;
-  /** fMin e fMax em Hz; o buffer precisa de ~2,6 períodos de fMin (8192 abaixo de ~55 Hz). */
-  constructor(n: number, fMin = 50, fMax = 1400) {
+  cordaGrossa: boolean;
+  /**
+   * fMin e fMax em Hz; o buffer precisa de ~2,6 períodos de fMin (8192 abaixo de ~55 Hz).
+   * cordaGrossa (baixo): desconta a inarmonicidade, ver medirHarmonicos().
+   */
+  constructor(n: number, fMin = 50, fMax = 1400, { cordaGrossa = false } = {}) {
     this.dec = new Float32Array(n);
     this.fMin = fMin; this.fMax = fMax;
+    this.cordaGrossa = cordaGrossa;
   }
 
   reset() { this.pisoRuido = 0.002; }
@@ -117,7 +122,59 @@ export class Detector {
     const den = a - 2 * vMelhor + b;
     const ajuste = den !== 0 ? (0.5 * (a - b)) / den : 0;
     const periodo = melhor + Math.max(-0.5, Math.min(0.5, ajuste));
-    return { f: sr / periodo, clareza: vMelhor, rms };
+    let f = sr / periodo;
+    if (this.cordaGrossa && f < 150) f = this.medirHarmonicos(M, srD, f);
+    return { f, clareza: vMelhor, rms };
+  }
+
+  /**
+   * Corda grossa tem harmônicos "esticados": o de ordem h soa em
+   * h·f0·√(1 + B·h²). Quando o microfone do celular corta o grave, sobram só
+   * eles, e o período medido sai agudo (até ~20 cents no Si do baixo). Aqui cada
+   * harmônico é medido sozinho (diferença de fase entre dois trechos) e a reta
+   * (f_h/h)² = f0² + f0²·B·h² devolve a fundamental, mesmo que ela não soe.
+   */
+  private medirHarmonicos(M: number, srD: number, f: number): number {
+    const x = this.dec, H = Math.floor(M / 4), W = M - H;
+    const X: number[] = [], Y: number[] = [], P: number[] = [];
+    for (let h = 1; h <= 12 && h * f < 700; h++) {
+      const w = (2 * Math.PI * h * f) / srD, cw = Math.cos(w), sw = Math.sin(w);
+      let re1 = 0, im1 = 0, re2 = 0, im2 = 0, co = 1, se = 0;
+      for (let n = 0; n < M; n++) {
+        const a = x[n] * co, b = x[n] * se;
+        if (n < W) { const j = this.janela(n, W); re1 += j * a; im1 -= j * b; }
+        if (n >= H) { const j = this.janela(n - H, W); re2 += j * a; im2 -= j * b; }
+        const c2 = co * cw - se * sw; se = se * cw + co * sw; co = c2;
+      }
+      const df = (Math.atan2(im2 * re1 - re2 * im1, re2 * re1 + im2 * im1) * srD) / (2 * Math.PI * H);
+      const fh = f + df / h;
+      if (Math.abs(1200 * Math.log2(fh / f)) > 60) continue;
+      X.push(h * h); Y.push(fh * fh);
+      P.push((re1 * re1 + im1 * im1 + re2 * re2 + im2 * im2) * h * h);
+    }
+    // Reta ponderada; harmônico longe dela (zumbido, corda vizinha) sai da conta.
+    for (let volta = 0; volta < 4 && X.length >= 3; volta++) {
+      let s = 0, sx = 0, sy = 0, sxx = 0, sxy = 0;
+      for (let i = 0; i < X.length; i++) { s += P[i]; sx += P[i] * X[i]; sy += P[i] * Y[i]; sxx += P[i] * X[i] * X[i]; sxy += P[i] * X[i] * Y[i]; }
+      const den = s * sxx - sx * sx;
+      let inc = den > 0 ? (s * sxy - sx * sy) / den : 0;
+      inc = Math.max(0, Math.min(0.001 * f * f, inc)); // B entre 0 e 1e-3
+      const f02 = (sy - inc * sx) / s;
+      let pior = -1, desvio = 8;
+      for (let i = 0; i < X.length; i++) {
+        const d = Math.abs(600 * Math.log2(Y[i] / (f02 + inc * X[i])));
+        if (d > desvio) { desvio = d; pior = i; }
+      }
+      if (pior < 0) return Math.sqrt(f02 + inc);
+      X.splice(pior, 1); Y.splice(pior, 1); P.splice(pior, 1);
+    }
+    return f;
+  }
+
+  private hann: Float32Array = new Float32Array(0);
+  private janela(n: number, W: number): number {
+    if (this.hann.length !== W) this.hann = Float32Array.from({ length: W }, (_, i) => 0.5 - 0.5 * Math.cos((2 * Math.PI * (i + 0.5)) / W));
+    return this.hann[n];
   }
 }
 
