@@ -1,8 +1,8 @@
 {
   "nome": "Microfone sem fio Aiwa AWS (2 de mão)",
-  "meli": "https://meli.la/2n2gK9N",
-  "preco": 288,
-  "precoEm": "2026-12-27",
+  "meli": "https://meli.la/2bTwvpc",
+  "preco": 380,
+  "precoEm": "2026-12-29",
   "categoria": "microfone",
   "historico": [
     {
@@ -44,10 +44,14 @@
     {
       "data": "2026-12-27",
       "preco": 288
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 380
     }
   ],
-  "nota": 5,
-  "avaliacoes": 7,
+  "nota": 4.7,
+  "avaliacoes": 429,
   "ficha": [
     [
       "Marca",
@@ -79,9 +83,11 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-28",
-    "catalogo": "https://www.mercadolivre.com.br/microfone-de-mao-sem-fio-aiwa-aws-para-karaoke-com-2-unidades-p10/p/MLB67166124"
+    "status": "ativo",
+    "desde": "2026-12-29",
+    "parcelas": "12x R$ 37,16",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-aiwa-aws-mic-01-duplo-dinamico-karaoke/p/MLB62870118"
   },
   "imagemAlt": "Microfone sem fio Aiwa AWS (2 de mão)",
   "imagem": "/images/produtos/aiwa-aws-microfone-sem-fio.webp"

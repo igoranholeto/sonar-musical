@@ -1,7 +1,7 @@
 {
   "nome": "Livro Método para Acordeon, de Alencar Terra",
   "meli": "https://meli.la/1F66iCj",
-  "preco": 79,
+  "preco": 88,
   "precoEm": "2026-12-29",
   "categoria": "livro",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-16",
       "preco": 79
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 88
     }
   ],
   "nota": 4.9,
@@ -67,8 +71,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 87,
-    "off": 9,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/metodo-para-acordeon-terra-alencar-irmaos-vitale-capa-mole/p/MLB19393208"
   }

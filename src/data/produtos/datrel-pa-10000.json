@@ -1,7 +1,7 @@
 {
   "nome": "Datrel PA-10.000 (amplificador de potência 1.000 W)",
   "meli": "https://meli.la/2dS6Doa",
-  "preco": 1799,
+  "preco": 1421,
   "precoEm": "2026-12-29",
   "historico": [
     {
@@ -27,6 +27,10 @@
     {
       "data": "2026-12-28",
       "preco": 1799
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 1421
     }
   ],
   "categoria": "amplificador",
@@ -34,7 +38,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "12x R$ 172,91",
+    "antes": 1799,
+    "off": 21,
+    "parcelas": "12x R$ 137,96",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-potencia-datrel-pa10000-1000-wrms/p/MLB22984108"
   },

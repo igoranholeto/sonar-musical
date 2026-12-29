@@ -1,7 +1,7 @@
 {
   "nome": "Flauta transversal Michael WFLM30N",
   "meli": "https://meli.la/1zuYdQ2",
-  "preco": 1000,
+  "preco": 970,
   "precoEm": "2026-12-29",
   "categoria": "sopro",
   "historico": [
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-21",
       "preco": 1000
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 970
     }
   ],
   "nota": 4.9,
@@ -58,8 +62,8 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 1999,
-    "off": 50,
-    "parcelas": "12x R$ 97,03",
+    "off": 51,
+    "parcelas": "12x R$ 94,16",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-transversal-michael-wflm30n-prateada-com-estojo/p/MLB26770309"
   },

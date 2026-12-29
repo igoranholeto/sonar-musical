@@ -1,7 +1,7 @@
 {
   "nome": "Livro A História da Música, de Otto Maria Carpeaux",
   "meli": "https://meli.la/19Lp8kp",
-  "preco": 61,
+  "preco": 63,
   "precoEm": "2026-12-29",
   "categoria": "livro",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-27",
       "preco": 61
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 63
     }
   ],
   "nota": 5,

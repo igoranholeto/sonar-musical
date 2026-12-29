@@ -44,7 +44,7 @@ const { colunas, linhas, legenda } = Astro.props;
                   {linha.badge && <span class="comparativo__badge">{linha.badge}</span>}
                 </th>
               ) : (
-                <td>{cel}</td>
+                <td class={/^(R\$ )?[\d.,]+( (g|kg|W))?$/.test(cel) ? 'sem-quebra' : undefined}>{cel}</td>
               )
             )}
           </tr>
@@ -77,6 +77,10 @@ const { colunas, linhas, legenda } = Astro.props;
 </figure>
 
 <style>
+  /* Preço e peso não quebram no meio ("R$" numa linha, o número na outra). */
+  .sem-quebra {
+    white-space: nowrap;
+  }
   .comparativo {
     margin: 2rem 0;
   }

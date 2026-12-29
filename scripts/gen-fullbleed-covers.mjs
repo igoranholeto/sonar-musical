@@ -555,6 +555,12 @@ const MAP = {
   'neural-amp-modeler': { kicker: "HOME STUDIO · 2026", l1: "NEURAL AMP MODELER", l2: "COMO USAR GRÁTIS", q: "File:PDB 2022-30, Marshall JVM.jpg" },
   'amplitube-5-vale-a-pena': { kicker: "HOME STUDIO · 2026", l1: "AMPLITUBE 5", l2: "VALE A PENA?", q: "File:Marshall Anniversary edition guitar amplifiers.jpg" },
   'guitar-rig-7-vale-a-pena': { kicker: "HOME STUDIO · 2026", l1: "GUITAR RIG 7", l2: "GRÁTIS OU PRO?", q: "File:Stomp boxes - ProCo RAT (x2), ProCo Turbo RAT, Ibanez SoundTank PL5 PowerLead, Ibanez PowerSeries unknown, Doepfer MCV4 MIDI-to-CV Gate Converter - Doomsday Studio (2013-11-02 23.13.55 by Klara Kopf).jpg" },
+  // Lote 2026-12-29
+  'konig-e-bom': { kicker: "SOPRO · MARCAS", l1: "KONIG", l2: "É BOM?", q: "File:Vito Model 35 alto sax2.jpg" },
+  'melhores-marcas-de-piano-digital': { kicker: "PIANO DIGITAL · 2027", l1: "MARCAS DE", l2: "PIANO DIGITAL", q: "File:Yamaha P120 close-up.jpg" },
+  'melhores-marcas-de-baixo': { kicker: "BAIXO · 2027", l1: "MARCAS DE", l2: "BAIXO", q: "File:Messer Chups - Le Confort Moderne, Poitiers (2011-11-19 00.02.00 by Xi WEG).jpg" },
+  'melhores-marcas-de-pandeiro': { kicker: "PERCUSSÃO · 2027", l1: "MARCAS DE", l2: "PANDEIRO", q: "File:Capoeira Angola instruments.jpg" },
+  'acordes-de-teclado': { kicker: "TECLADO · COM PDF", l1: "ACORDES", l2: "DE TECLADO", q: "File:Piano practice hands.jpg" },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

@@ -1,0 +1,51 @@
+---
+// Grade de acordes de teclado: cada cifra vira um desenho de duas oitavas (Dó a Si) com as
+// teclas do acorde marcadas. Tudo é calculado da cifra (lib acordes-teclado), sem JavaScript no navegador.
+import { montarAcorde } from '../utils/acordes-teclado';
+
+interface Props {
+  cifras: string[];
+  /** Texto que substitui o nome do acorde (ex.: "1ª inversão"), na mesma ordem das cifras. */
+  legendas?: string[];
+  /** 1 desenha aquele acorde uma oitava acima, para comparar posições vizinhas. */
+  oitavas?: number[];
+}
+const { cifras, legendas = [], oitavas = [] } = Astro.props;
+const LARG = 14;
+const ALT = 62;
+const PRETA_L = 9;
+const PRETA_A = 38;
+const BRANCAS = [0, 2, 4, 5, 7, 9, 11];
+const brancas = [0, 1].flatMap((o) => BRANCAS.map((s, i) => ({ s: s + 12 * o, x: (i + 7 * o) * LARG })));
+const pretas = [0, 1].flatMap((o) => [1, 3, 6, 8, 10].map((s) => ({ s: s + 12 * o, x: (BRANCAS.filter((b) => b < s).length + 7 * o) * LARG - PRETA_L / 2 })));
+const acordes = cifras.map((c, i) => ({ ...montarAcorde(c, oitavas[i]), legenda: legendas[i] }));
+---
+
+<ul class="acordes-teclado">
+  {acordes.map((a) => (
+    <li>
+      <p class="topo"><strong>{a.cifra}</strong><span>{a.legenda ?? a.nome}</span></p>
+      <svg viewBox={`-1 -1 ${LARG * 14 + 2} ${ALT + 2}`} role="img" aria-label={`Acorde ${a.cifra} no teclado: ${a.notas.join(', ')}`}>
+        {brancas.map((t) => <rect class={a.teclas.includes(t.s) ? 'branca on' : 'branca'} x={t.x} y="0" width={LARG} height={ALT} rx="1.5" />)}
+        {pretas.map((t) => <rect class={a.teclas.includes(t.s) ? 'preta on' : 'preta'} x={t.x} y="0" width={PRETA_L} height={PRETA_A} rx="1" />)}
+      </svg>
+      <p class="notas">{a.notas.join(', ')}</p>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .acordes-teclado { list-style: none; margin: 1.25rem 0 1.75rem; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 18px 16px; }
+  /* O corpo do post desenha marcador e recuo em todo li: aqui a lista é uma grade. */
+  ul.acordes-teclado > li { margin: 0 !important; padding: 0 !important; min-width: 0; }
+  ul.acordes-teclado > li::before { content: none !important; }
+  .acordes-teclado p { margin: 0; }
+  .topo { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px !important; }
+  .topo strong { font-size: 1.15rem; font-weight: 800; color: var(--color-foreground); }
+  .topo span { font-size: 0.8rem; color: var(--color-muted); }
+  .notas { margin-top: 6px !important; font-size: 0.82rem; line-height: 1.35; color: var(--color-muted); }
+  svg { display: block; width: 100%; height: auto; }
+  .branca { fill: #f4f4f5; stroke: #71717a; stroke-width: 0.8; }
+  .preta { fill: #18181b; stroke: #71717a; stroke-width: 0.8; }
+  .on { fill: var(--color-brand-fill); }
+</style>

@@ -1,7 +1,7 @@
 {
   "nome": "Bateria acústica Konig bumbo 20 (completa, com pratos e banco)",
-  "meli": "https://meli.la/1aj9mKc",
-  "preco": 2249,
+  "meli": "https://meli.la/1CZfiiW",
+  "preco": 1842,
   "precoEm": "2026-12-29",
   "categoria": "bateria",
   "historico": [
@@ -12,10 +12,14 @@
     {
       "data": "2026-12-11",
       "preco": 2249
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 1842
     }
   ],
   "nota": 4.8,
-  "avaliacoes": 337,
+  "avaliacoes": 331,
   "imagem": "/images/produtos/konig-bateria-acustica-20.webp",
   "imagemAlt": "Bateria acústica Konig bumbo 20 (completa, com pratos e banco)",
   "ficha": [
@@ -78,8 +82,11 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-08",
-    "freteGratis": false,
-    "catalogo": "https://produto.mercadolivre.com.br/MLB-6290592544-bateria-acustica-completa-konig-bumbo-20-pratos-e-banco-preto-_JM"
+    "desde": "2026-12-29",
+    "antes": 2789,
+    "off": 33,
+    "parcelas": "12x R$ 177,05",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-completa-konig-bumbo-20-pratos-e-banco/up/MLBU3779666219"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Seizi Katana Musashi Fun HSS",
-  "meli": "https://meli.la/1VVfLKF",
-  "preco": 1299,
+  "meli": "https://meli.la/25FAFT1",
+  "preco": 1145,
   "precoEm": "2026-12-29",
   "categoria": "guitarra",
   "historico": [
@@ -80,15 +80,21 @@
     {
       "data": "2026-12-25",
       "preco": 1299
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 1145
     }
   ],
   "imagemAlt": "Seizi Katana Musashi Fun HSS",
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-22",
-    "parcelas": "12x R$ 126,10",
+    "desde": "2026-12-29",
+    "antes": 1590,
+    "off": 27,
+    "parcelas": "10x R$ 114,50 sem juros",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/guitarra-seizi-katana-musashi-fun-hss-cor-light-silver-sparkle-material-do-diapasao-madeira-de-bordo-orientacao-da-mao-destro/p/MLB66312589"
+    "catalogo": "https://www.mercadolivre.com.br/guitarra-seizi-katana-musashi-fun-hss-cor-desert-gold-sparkle-orientacao-da-mao-destro/p/MLB47115972"
   },
   "ficha": [
     [
@@ -121,7 +127,7 @@
     ],
     [
       "Cor",
-      "Light Silver Sparkle"
+      "Desert Gold Sparkle"
     ],
     [
       "Tipo de madeira do corpo",
@@ -157,6 +163,6 @@
     ]
   ],
   "nota": 4.9,
-  "avaliacoes": 320,
+  "avaliacoes": 233,
   "imagem": "/images/produtos/seizi-katana-musashi.webp"
 }

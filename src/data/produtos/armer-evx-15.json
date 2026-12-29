@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa Armer EVX 15",
   "meli": "https://meli.la/2GBVYqK",
-  "preco": 2999,
+  "preco": 2909,
   "categoria": "estudio",
   "nota": 4.9,
   "avaliacoes": 140,
@@ -35,8 +35,8 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 3888,
-    "off": 22,
-    "parcelas": "12x R$ 288,35",
+    "off": 25,
+    "parcelas": "12x R$ 279,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-armer-evx-15-polegadas-1400w-pico-415w-rms-bluetooth-usb-mp3-aux-dsp-4-presets-woofer-bass-reflex-driver-titanio-175-classe-d-bivolt-para-djs-igrejas-eventos-e-festas/p/MLB46380004"
   },
@@ -45,6 +45,10 @@
     {
       "data": "2026-12-27",
       "preco": 2999
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 2909
     }
   ],
   "imagem": "/images/produtos/armer-evx-15.webp",

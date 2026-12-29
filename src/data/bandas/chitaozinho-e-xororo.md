@@ -30,10 +30,10 @@ integrantes:
           urlAfiliado: https://meli.la/1JDjLpp
         low:
           nome: Rozini Viola Caipira Estudante
-          preco: ~R$ 1.206
+          preco: ~R$ 1.453
           obs: Timbre de viola de dez cordas pra começar.
-          similar: "Rozini RV151 Ponteio, acústica natural"
-          urlAfiliado: https://meli.la/1FxUruW
+          similar: "Rozini RV151 Ponteio, acústica, verniz fosco"
+          urlAfiliado: https://meli.la/2v8cm44
   - foto: /images/xororo-integrante-sonar.webp
     fotoAlt: "Xororó sorrindo no palco com uma guitarra de 12 cordas amarela, de paletó vinho"
     pontos:

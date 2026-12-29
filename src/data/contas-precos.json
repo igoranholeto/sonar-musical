@@ -6,7 +6,8 @@
     { "frase": "CDP-S | Suporte X (R$ #) |", "conta": "suporte-de-teclado-x-don-caprini" },
     { "frase": "Music + fone AKG K52 | **cerca de R$ #** |", "conta": "suporte-de-teclado-x-don-caprini + pedal-sustain-dc-music + akg-k52" },
     { "frase": "YP45 + Roland DP-10 + fone AKG K52 | **cerca de R$ #** |", "conta": "estante-opus-yp45 + roland-dp-10 + akg-k52" },
-    { "frase": "EP200 + Roland DP-10 + fone AKG K52 | **cerca de R$ #** |", "conta": "estante-opus-ep200 + roland-dp-10 + akg-k52" }
+    { "frase": "EP200 + Roland DP-10 + fone AKG K52 | **cerca de R$ #** |", "conta": "estante-opus-ep200 + roland-dp-10 + akg-k52" },
+    { "frase": "Custa cerca de R$ #. Para uso", "conta": "roland-dp-10" }
   ],
   "alesis-nitro-max-e-boa": [
     { "frase": "Roland, mas custa R$ # a mais e", "conta": "roland-td-07dmk - alesis-nitro-max" },
@@ -208,9 +209,6 @@
   "melhor-baqueta-para-bateria": [
     { "frase": "cerca de **R$ #**. O kit", "conta": "kit-baquetas-liverpool-nirvana" }
   ],
-  "melhor-bateria-acustica-para-iniciante": [
-    { "frase": "Por cerca de R$ # a mais que", "conta": "konig-bateria-acustica-20 - batuc-bd22" }
-  ],
   "melhor-bateria-eletronica-ate-5000-reais": [
     { "frase": "Donner por uns R$ # a menos. Compre", "conta": "donner-ded-200max - nux-dm-210" },
     { "frase": "custa cerca de R$ # a menos.\" },", "conta": "donner-ded-200max - roland-td-02k" }
@@ -244,7 +242,9 @@
     { "frase": "só cerca de R$ # a mais.", "conta": "pioneer-dj-ddj-flx4 - hercules-djcontrol-inpulse-300-mk2" }
   ],
   "melhor-corda-para-violao": [
-    { "frase": "bronze, cerca de R$ #) e a", "conta": "daddario-ez900-010" }
+    { "frase": "bronze, cerca de R$ #) e a", "conta": "daddario-ez900-010" },
+    { "frase": "**Elixir .011** (R$ #). **Para nylon**,", "conta": "elixir-80-20-bronze-custom-light-011" },
+    { "frase": "80/20 revestida (.011), R$ #.\",", "conta": "elixir-80-20-bronze-custom-light-011" }
   ],
   "melhor-correia-para-guitarra": [
     { "frase": "verdade, por uns R$ # a mais que", "conta": "correia-basso-vt-sl-52 - correia-basso-cla-13" }
@@ -300,7 +300,8 @@
     { "frase": "**R$ 375**, uns R$ # a menos que", "conta": "fifine-k688 - fifine-am8" }
   ],
   "melhor-pedal-de-bumbo": [
-    { "frase": "custa cerca de R$ # a mais que", "conta": "mapex-p410-pedal-bumbo - mapex-p250-pedal-bumbo" }
+    { "frase": "custa cerca de R$ # a mais que", "conta": "mapex-p410-pedal-bumbo - mapex-p250-pedal-bumbo" },
+    { "frase": "cerca de **R$ #**. Pesa cerca", "conta": "mapex-p600tw-pedal-duplo" }
   ],
   "melhor-pedal-de-overdrive-ate-300-reais": [
     { "frase": "em cerca de R$ #, um pouco", "conta": "nobels-odr-1-bc" }
@@ -411,7 +412,10 @@
     { "frase": "plugado, economiza uns R$ # em relação à", "conta": "malibu-23se-concert-eletrico - malibu-23s-concert" }
   ],
   "melhor-viola-caipira": [
-    { "frase": "**R$ 620**, uns R$ # a menos que", "conta": "strinberg-vs25e - giannini-vs-14-eq" }
+    { "frase": "**R$ 620**, uns R$ # a menos que", "conta": "strinberg-vs25e - giannini-vs-14-eq" },
+    { "frase": "cerca de **R$ #**, com **nota", "conta": "giannini-start-vs-14" },
+    { "frase": "cerca de **R$ #**. É a", "conta": "giannini-start-vs-14" },
+    { "frase": "por cerca de R$ #. É a", "conta": "giannini-start-vs-14" }
   ],
   "melhor-viola-caipira-ate-1000-reais": [
     { "frase": "público. Custa uns R$ # a mais que", "conta": "strinberg-vs25e - giannini-vs-14-eq" }

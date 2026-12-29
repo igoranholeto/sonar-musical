@@ -1,7 +1,7 @@
 {
   "nome": "Boss RC-1 Loop Station",
   "meli": "https://meli.la/2HAQHk4",
-  "preco": 1100,
+  "preco": 1259,
   "precoEm": "2026-12-29",
   "categoria": "pedal",
   "historico": [
@@ -132,6 +132,10 @@
     {
       "data": "2026-12-25",
       "preco": 1100
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 1259
     }
   ],
   "imagem": "/images/produtos/boss-rc-1-loop-station.webp",
@@ -139,7 +143,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 106,78",
+    "antes": 1399,
+    "off": 10,
+    "parcelas": "10x R$ 125,91 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-loop-station-rc-1-vermelho/p/MLB17473309"
   },
