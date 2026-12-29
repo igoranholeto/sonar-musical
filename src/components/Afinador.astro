@@ -1099,7 +1099,7 @@ function clicarCorda(i: number) {
     alvoAtual = null;
     tocarReferencia(noteToMidi(afinacao().strings[i]));
     gtag('referencia');
-    stringsHint.textContent = `Travado no ${nomeCorda(i)}. Toque de novo para ouvir; toque no destacado para voltar ao automático.`;
+    stringsHint.textContent = `Travado ${pares() ? 'no' : 'na'} ${nomeCorda(i)}. Toque de novo para ouvir; toque no destacado para voltar ao automático.`;
   }
   atualizarCards(cardsAtivo, cardsAfinado, true);
   if (!suav.tem) html(targetLine, textoAlvoParado());
