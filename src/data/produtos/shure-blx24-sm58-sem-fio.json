@@ -1,8 +1,8 @@
 {
   "nome": "Shure BLX24/SM58 (sem fio)",
   "meli": "https://meli.la/31F2bRk",
-  "preco": 2609,
-  "precoEm": "2026-12-28",
+  "preco": 2582,
+  "precoEm": "2026-12-29",
   "categoria": "microfone",
   "historico": [
     {
@@ -60,15 +60,17 @@
     {
       "data": "2026-12-28",
       "preco": 2609
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 2582
     }
   ],
   "imagemAlt": "Shure BLX24/SM58 (sem fio)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 4257,
-    "off": 38,
-    "parcelas": "10x R$ 260,90 sem juros",
+    "parcelas": "10x R$ 258,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-shure-receptor-sem-fio-bastao-mao-blx24brsm58-m15-cor-preto/p/MLB35493478"
   },

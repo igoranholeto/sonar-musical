@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Tagima Stella NTM",
   "meli": "https://meli.la/1XRBBtr",
-  "preco": 1469,
-  "precoEm": "2026-12-28",
+  "preco": 1639,
+  "precoEm": "2026-12-29",
   "categoria": "guitarra",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-24",
       "preco": 1469
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 1639
     }
   ],
   "nota": 4.8,
@@ -115,9 +119,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 1783,
-    "off": 17,
-    "parcelas": "12x R$ 142,60",
+    "antes": 2049,
+    "off": 20,
+    "parcelas": "10x R$ 163,99 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-stella-ntm-classic-series-natural-satin/p/MLB17943392"
   }

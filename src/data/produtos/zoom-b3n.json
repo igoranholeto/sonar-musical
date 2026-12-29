@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Zoom B3n (baixo)",
   "meli": "https://meli.la/2NxgctY",
-  "preco": 2690,
-  "precoEm": "2026-12-28",
+  "preco": 3271,
+  "precoEm": "2026-12-29",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-25",
       "preco": 2690
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 3271
     }
   ],
   "nota": 5,
@@ -65,7 +69,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "10x R$ 269,09 sem juros",
+    "antes": 3556,
+    "off": 7,
+    "parcelas": "10x R$ 327,17 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/processador-de-efeito-para-baixo-pedaleira-zoom-b3n/p/MLB17883896"
   },

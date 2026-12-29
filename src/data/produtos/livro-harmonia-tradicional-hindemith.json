@@ -1,8 +1,8 @@
 {
   "nome": "Livro Curso Condensado de Harmonia Tradicional, de Paul Hindemith",
   "meli": "https://meli.la/1jxs4vS",
-  "preco": 60,
-  "precoEm": "2026-12-28",
+  "preco": 63,
+  "precoEm": "2026-12-29",
   "categoria": "livro",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-19",
       "preco": 60
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 63
     }
   ],
   "nota": 5,

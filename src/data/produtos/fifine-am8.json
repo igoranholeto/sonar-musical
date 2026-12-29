@@ -1,8 +1,8 @@
 {
   "nome": "Microfone Fifine AM8 (USB e XLR)",
   "meli": "https://meli.la/1Ttz8Ne",
-  "preco": 385,
-  "precoEm": "2026-12-28",
+  "preco": 325,
+  "precoEm": "2026-12-29",
   "categoria": "microfone",
   "historico": [
     {
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-28",
       "preco": 385
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 325
     }
   ],
   "imagem": "/images/produtos/fifine-am8.webp",
@@ -135,9 +139,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-26",
-    "antes": 566,
-    "off": 31,
-    "parcelas": "12x R$ 37,65",
+    "antes": 500,
+    "off": 35,
+    "parcelas": "12x R$ 31,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-dinamico-fifine-am8-para-streaming-e-podcast-com-usb-e-xlr/p/MLB65453832"
   }

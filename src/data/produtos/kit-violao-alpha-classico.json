@@ -1,8 +1,8 @@
 {
   "nome": "Kit Violão Clássico Alpha (nylon, bag e palheta)",
   "meli": "https://meli.la/2jgdVA5",
-  "preco": 420,
-  "precoEm": "2026-12-28",
+  "preco": 386,
+  "precoEm": "2026-12-29",
   "categoria": "violao",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-27",
       "preco": 420
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 386
     }
   ],
   "imagemAlt": "Kit Violão Clássico Alpha (nylon)",
@@ -49,6 +53,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
+    "antes": 420,
+    "off": 8,
     "parcelas": "8x R$ 52,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-alpha-classico-preto-fosco-bag-e-palheta/up/MLBU5885086520"

@@ -1,8 +1,8 @@
 {
   "nome": "Livro Dicionário de Acordes Cifrados, de Almir Chediak",
   "meli": "https://meli.la/1JFTmGU",
-  "preco": 112,
-  "precoEm": "2026-12-28",
+  "preco": 115,
+  "precoEm": "2026-12-29",
   "categoria": "livro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-28",
       "preco": 112
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 115
     }
   ],
   "nota": 4.8,
@@ -87,6 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "parcelas": "4x R$ 28,75 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/dicionario-de-acordes-cifrados-chediak-almir-irmaos-vitale-capa-mole/p/MLB19408524"
   }
