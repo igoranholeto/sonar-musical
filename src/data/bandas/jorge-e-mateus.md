@@ -8,6 +8,19 @@ fotoCapaAlt: Jorge & Mateus se apresentando ao vivo em show na Bahia
 blurb: "Sertanejo universitário que levou o dueto de vozes para arenas e
   plataformas de streaming: refrões diretos, arranjos de banda completa e
   quase duas décadas de hinos que o público canta em coro."
+kit:
+  - id: takamine-gd11mce
+    papel: "Violão"
+    porque: "Aço, corpo recortado e captação com afinador, pronto para ligar na caixa."
+  - id: acordeon-michael-acm0822
+    papel: "Sanfona"
+    porque: "22 teclas e 8 baixos, para começar no instrumento que marca o arranjo sertanejo."
+  - id: behringer-xm1800s-kit
+    papel: "Microfones"
+    porque: "São três no kit: dá para a dupla cantar e ainda sobra um."
+  - id: capotraste-bracadeira
+    papel: "Capotraste"
+    porque: "Ajusta o tom à sua voz sem trocar os acordes."
 integrantes:
   - nome: Jorge
     funcao: Vocal

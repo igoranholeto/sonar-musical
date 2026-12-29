@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { generoAccent, generoGradient, generoSoft, iniciais, metaDescription, slugify } from '../../../utils/generos';
 import Lightbox from '../../../components/Lightbox.astro';
+import KitProdutos from '../../../components/KitProdutos.astro';
 import { breadcrumb } from '../../../utils/schema';
 import { creditoCapaBanda, imageObjectCapa, srcsetLocal } from '../../../utils/imagens';
 
@@ -15,7 +16,7 @@ export async function getStaticPaths() {
 }
 
 const { banda } = Astro.props;
-const { nome, genero, origem, ano, blurb, fotoCapa, fotoCapaAlt, fotoCapaPosition, integrantes, albuns } = banda.data;
+const { nome, genero, origem, ano, blurb, kit, kitTitulo, fotoCapa, fotoCapaAlt, fotoCapaPosition, integrantes, albuns } = banda.data;
 
 const accent = generoAccent(genero);
 const gradient = generoGradient(genero);
@@ -192,7 +193,13 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
     </div>
   </section>
 
-  <!-- Equipamentos CTA -->
+  <!-- O que comprar para tocar a banda (campo `kit` do frontmatter) -->
+  <div class="max-w-6xl mx-auto px-4">
+    <KitProdutos titulo={kitTitulo ?? `O que comprar para tocar ${nome}`} itens={kit} bloco="kit-banda" />
+  </div>
+
+  <!-- Equipamentos CTA: só com o setup de algum integrante preenchido -->
+  {equipReady && (
   <section class="max-w-6xl mx-auto px-4 pt-11 pb-5">
     <div class="relative overflow-hidden rounded-[22px] border border-border p-8" style="background:linear-gradient(135deg,#141414,#0d0d0d)">
       <div class="flex items-start gap-4 flex-wrap">
@@ -208,23 +215,18 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
             Cada equipamento usado no palco por {nome}, com as versões budget-friendly pra chegar perto do som.
           </p>
           <div class="flex items-center gap-4 mt-5.5 flex-wrap">
-            {equipReady ? (
-              <a
-                href={`/bandas/${banda.id}/equipamentos/`}
-                class="inline-flex items-center font-bold text-sm text-white bg-brand-fill rounded-xl px-5.5 py-3.5 hover:bg-brand-dark transition-colors"
-              >
-                Ver equipamentos →
-              </a>
-            ) : (
-              <span class="text-[13.5px] font-semibold" style={`color:${accent}`}>
-                🚧 Página em construção, estamos montando o setup completo desta banda.
-              </span>
-            )}
+            <a
+              href={`/bandas/${banda.id}/equipamentos/`}
+              class="inline-flex items-center font-bold text-sm text-white bg-brand-fill rounded-xl px-5.5 py-3.5 hover:bg-brand-dark transition-colors"
+            >
+              Ver equipamentos →
+            </a>
           </div>
         </div>
       </div>
     </div>
   </section>
+  )}
 
   <!-- Aprenda a tocar: ponte para o tutorial da banda -->
   {comoTocar && (
@@ -256,7 +258,7 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
             class="w-8.5 h-8.5 rounded-lg flex items-center justify-center font-extrabold text-base flex-shrink-0"
             style={`background:${tagBg};color:${accent}`}
           >
-            03
+            {equipReady ? '03' : '02'}
           </span>
           <div>
             <h2 class="text-2xl font-extrabold tracking-tight">Discografia</h2>

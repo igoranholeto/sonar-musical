@@ -8,6 +8,19 @@ blurb: "Solos que respiram: delays espaçosos, sustain infinito e um Stratocaste
 fotoCapa: /images/pink-floyd-sonar.webp
 fotoCapaAlt: "Integrantes do Pink Floyd posando envoltos em tecido rosa, em foto promocional"
 fotoCapaPosition: 10
+kit:
+  - id: squier-debut-stratocaster
+    papel: "Guitarra"
+    porque: "Três single-coils, o formato da guitarra do David Gilmour."
+  - id: boss-dd-3t-digital-delay
+    papel: "Delay"
+    porque: "O delay marca o ritmo em músicas como Run Like Hell."
+  - id: fender-cd-60sce-12
+    papel: "Violão de 12 cordas"
+    porque: "Para tocar a introdução de Wish You Were Here com o brilho do disco."
+  - id: casio-ct-x800
+    papel: "Teclado"
+    porque: "600 timbres, para as partes de órgão e sintetizador do Richard Wright."
 integrantes:
   - foto: /images/david-gilmour-sonar.webp
     fotoAlt: "David Gilmour cantando ao microfone e tocando guitarra ao vivo"

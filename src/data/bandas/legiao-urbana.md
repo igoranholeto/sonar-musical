@@ -8,6 +8,19 @@ blurb: "Rock brasileiro de letra afiada: guitarra com humbuckers quentes, violã
 fotoCapa: /images/legiao-urbana-banda-sonar.webp
 fotoCapaAlt: "Os quatro integrantes da Legião Urbana posando juntos ao ar livre"
 fotoCapaPosition: 60
+kit:
+  - id: giannini-performance-gsf-1d-ceq
+    papel: "Violão"
+    porque: "O violão do setup do Renato Russo, com captação e afinador embutido."
+  - id: tagima-tg-530
+    papel: "Guitarra"
+    porque: "Três single-coils para o som limpo das guitarras do Dado Villa-Lobos."
+  - id: fuhrmann-chorus-cycle-co10
+    papel: "Chorus"
+    porque: "Alarga a guitarra limpa, como em Tempo Perdido. A Fuhrmann é brasileira."
+  - id: strinberg-pbs40
+    papel: "Baixo"
+    porque: "Formato Precision, como o do Renato Rocha, com um captador Jazz a mais."
 integrantes:
   - foto: /images/renato-russo-integrante-sonar.webp
     fotoAlt: "Renato Russo cantando ao microfone com o braço estendido, em foto preto e branco"

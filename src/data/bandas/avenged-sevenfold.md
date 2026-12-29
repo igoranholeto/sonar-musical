@@ -9,6 +9,19 @@ fotoCapaPosition: 45
 blurb: Duas guitarras técnicas em disputa cordial, um vocal que evoluiu do grito
   hardcore pro registro melódico e uma reverência assumida ao heavy metal
   clássico de Sabbath, Maiden e Metallica.
+kit:
+  - id: ibanez-gio-grg121dx
+    papel: "Guitarra"
+    porque: "Dois humbuckers e ponte fixa, que facilita descer a sexta corda para Ré, afinação comum no repertório da banda."
+  - id: boss-katana-50-gen-3
+    papel: "Amplificador"
+    porque: "Versão menor do Katana que está no setup das guitarras, com som pesado em volume de quarto."
+  - id: yamaha-trbx174
+    papel: "Baixo"
+    porque: "Quatro cordas e dois captadores, para acompanhar as linhas do Johnny Christ."
+  - id: nux-dm-210
+    papel: "Bateria eletrônica"
+    porque: "Peles de malha para estudar as viradas de fone, a qualquer hora."
 integrantes:
   - nome: M. Shadows
     funcao: Vocal

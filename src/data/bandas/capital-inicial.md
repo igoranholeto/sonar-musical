@@ -9,6 +9,19 @@ fotoCapaPosition: 45
 blurb: "Rock nacional nascido das cinzas do Aborto Elétrico em Brasília: guitarras
   de humbucker, refrões de estádio e a virada histórica do Acústico MTV que
   reergueu a banda."
+kit:
+  - id: strinberg-sd201hcr
+    papel: "Violão"
+    porque: "Folk com captação e afinador, para o repertório do Acústico MTV."
+  - id: strinberg-lps230
+    papel: "Guitarra"
+    porque: "Dois humbuckers para as bases com distorção dos discos elétricos."
+  - id: meteoro-space-junior-35gs
+    papel: "Amplificador"
+    porque: "Ampli brasileiro com volume para sair do quarto e ir ao ensaio."
+  - id: capotraste-bracadeira
+    papel: "Capotraste"
+    porque: "Ajusta o tom à sua voz sem trocar os acordes."
 integrantes:
   - nome: Dinho Ouro Preto
     funcao: Vocal

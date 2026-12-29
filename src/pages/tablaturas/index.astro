@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TabCard from '../../components/TabCard.astro';
+import KitProdutos from '../../components/KitProdutos.astro';
 import { TABLATURAS } from '../../data/tablaturas';
 import { breadcrumb, collectionPage } from '../../utils/schema';
 
@@ -21,6 +22,13 @@ const schema = [
     { name: 'Início', path: '/' },
     { name: 'Tablaturas', path: '/tablaturas/' },
   ]),
+];
+
+const KIT = [
+  { id: 'tagima-tg-530', papel: 'Guitarra', porque: 'Formato Stratocaster com três captadores, boa para os riffs marcados como fáceis.' },
+  { id: 'giannini-performance-gsf-1d-ceq', papel: 'Violão', porque: 'Cordas de aço, captação e afinador embutido, para as cifras de violão.' },
+  { id: 'fender-frontman-10g-2', papel: 'Amplificador', porque: 'Pequeno, com canal limpo e overdrive acionado por chave.' },
+  { id: 'berto-afinador-clip', papel: 'Afinador de clip', porque: 'Prende na mão do instrumento e afina até em lugar com barulho.' },
 ];
 ---
 
@@ -59,6 +67,8 @@ const schema = [
     <div id="tabs-empty-state" class="hidden text-center py-20">
       <p class="text-muted text-lg">Nenhuma tablatura encontrada para essa busca.</p>
     </div>
+
+    <KitProdutos titulo="O que comprar para começar a tocar" itens={KIT} bloco="kit-tablaturas" />
   </section>
 </BaseLayout>
 

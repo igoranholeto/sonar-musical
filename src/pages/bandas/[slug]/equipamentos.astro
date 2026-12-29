@@ -5,6 +5,7 @@ import { generoAccent, generoGradient, generoSoft, iniciais } from '../../../uti
 import { WEBSITE_ID, ORG_ID } from '../../../utils/schema';
 import { srcsetLocal } from '../../../utils/imagens';
 import { precoDeTexto, valorComissao } from '../../../utils/comissao';
+import { carregarOfertas, reais } from '../../../utils/ofertas';
 
 export async function getStaticPaths() {
   const bandas = await getCollection('bandas');
@@ -17,7 +18,19 @@ export async function getStaticPaths() {
 }
 
 const { banda } = Astro.props;
-const { nome, genero, origem, ano, fotoCapa, fotoCapaAlt, fotoCapaPosition, integrantes } = banda.data;
+const { nome, genero, origem, ano, fotoCapa, fotoCapaAlt, fotoCapaPosition } = banda.data;
+
+// Item do setup que aponta para um anúncio do catálogo usa o preço de lá, que a Action
+// confere 3x por dia; os outros ficam com o preço escrito no frontmatter.
+const porLink = new Map([...(await carregarOfertas()).values()].map((o) => [o.meli, o]));
+const comPreco = <T extends { urlAfiliado?: string; preco?: string }>(g: T | undefined): T | undefined => {
+  const o = g?.urlAfiliado ? porLink.get(g.urlAfiliado) : undefined;
+  return g && o?.status === 'ativo' ? { ...g, preco: reais(o.preco) } : g;
+};
+const integrantes = banda.data.integrantes.map((m) => ({
+  ...m,
+  setup: m.setup.map((g) => ({ ...g, original: comPreco(g.original), low: comPreco(g.low) })),
+}));
 // Foto do banner (LCP): medidas reais, variante de ~900 px para o celular e preload.
 const heroFoto = srcsetLocal(fotoCapa);
 const heroPreload = fotoCapa ? { href: fotoCapa, srcset: heroFoto.srcset, sizes: heroFoto.srcset ? '100vw' : undefined } : undefined;

@@ -8,6 +8,20 @@ fotoCapaAlt: The Weeknd (Abel Tesfaye) cantando ao vivo no Festival d'été de Q
 fotoCapaPosition: 20
 blurb: "Falsete que evoca Michael Jackson sobre camadas de synth-pop sombrio:
   R&B noturno, atmosférico, que virou fenômeno global de streaming."
+kitTitulo: "O que comprar para gravar no estilo do The Weeknd"
+kit:
+  - id: audio-technica-at2020
+    papel: "Microfone"
+    porque: "Condensador para gravar voz em casa, mais em conta que os dois do setup."
+  - id: focusrite-scarlett-solo-4-geracao
+    papel: "Interface de áudio"
+    porque: "Liga o microfone no computador. Uma entrada de voz basta para gravar sozinho."
+  - id: arturia-minilab-3
+    papel: "Teclado controlador"
+    porque: "Vem com sons de sintetizadores clássicos, para bases no clima de Blinding Lights."
+  - id: audio-technica-ath-m20x
+    papel: "Fone"
+    porque: "Fechado, para a base não vazar no microfone."
 integrantes:
   - nome: Abel Tesfaye (The Weeknd)
     funcao: Vocal / Composição / Produção

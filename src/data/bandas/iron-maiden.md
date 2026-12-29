@@ -8,6 +8,19 @@ blurb: Guitarras gêmeas galopantes sobre o baixo dedilhado de Steve Harris.
 fotoCapa: /images/iron-maiden-madrid-2016-sonar.webp
 fotoCapaAlt: Iron Maiden ao vivo em Madri, 2016, baixista e três guitarristas no palco com cenário maia
 fotoCapaPosition: 40
+kit:
+  - id: squier-debut-stratocaster
+    papel: "Guitarra"
+    porque: "Formato Stratocaster, o do Dave Murray e do Janick Gers."
+  - id: squier-sonic-precision-bass
+    papel: "Baixo"
+    porque: "Formato Precision, o baixo do Steve Harris."
+  - id: marshall-code-25
+    papel: "Amplificador"
+    porque: "Um Marshall de 25 W, com reverb, para tirar som de palco dentro de casa."
+  - id: roland-td-02k
+    papel: "Bateria eletrônica"
+    porque: "Bateria compacta da Roland, para treinar as viradas do Nicko McBrain de fone."
 integrantes:
   - foto: /images/steve-harris-sonar-integrante.webp
     fotoAlt: "Steve Harris tocando baixo branco ao vivo com o Iron Maiden"

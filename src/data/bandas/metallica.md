@@ -8,6 +8,19 @@ blurb: Thrash metal cirúrgico e pesado. O tom de James virou sinônimo de
 fotoCapa: /images/metallica-gershwin-2024-sonar.webp
 fotoCapaAlt: Os quatro integrantes do Metallica lado a lado no Gershwin Prize da Library of Congress, em 2024
 fotoCapaPosition: 25
+kit:
+  - id: jackson-js22-dinky
+    papel: "Guitarra"
+    porque: "Dois humbuckers que aguentam alto ganho, para os riffs do James Hetfield."
+  - id: nux-mg-300
+    papel: "Pedaleira"
+    porque: "Simula amplificador e faz wah no pé. Cobre a base do James e os solos do Kirk."
+  - id: yamaha-trbx305
+    papel: "Baixo"
+    porque: "Cinco cordas e dois humbuckers, para segurar o grave atrás de duas guitarras."
+  - id: alesis-nitro-max
+    papel: "Bateria eletrônica"
+    porque: "Para treinar as levadas do Lars Ulrich de fone, a qualquer hora."
 integrantes:
   - foto: /images/james-integrante-metallica.webp
     fotoAlt: "James Hetfield gritando ao microfone e tocando guitarra ao vivo com o Metallica"

@@ -8,6 +8,19 @@ fotoCapaAlt: Chorão em cima do skate com o microfone durante show do Charlie Br
 fotoCapaPosition: 30
 blurb: "Skate rock de Santos: guitarras rápidas de power chord, baixo percussivo e a
   voz de Chorão misturando rap, hardcore e melodia praiana."
+kit:
+  - id: tagima-t-640-hss
+    papel: "Guitarra"
+    porque: "Humbucker na ponte para o peso e dois single-coils para as partes limpas."
+  - id: ibanez-gsr205
+    papel: "Baixo"
+    porque: "Cinco cordas, para estudar o slap do Champignon."
+  - id: boss-gt-1
+    papel: "Pedaleira"
+    porque: "Distorção, delay e pedal de expressão no mesmo aparelho."
+  - id: konig-bateria-acustica-20
+    papel: "Bateria acústica"
+    porque: "Vem completa, com pratos e banco, para quem tem onde fazer barulho."
 integrantes:
   - nome: Chorão
     funcao: Vocal

@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import { generoAccent, generoGradient, generoSoft, metaDescription, slugify } from '../../../../utils/generos';
 import Lightbox from '../../../../components/Lightbox.astro';
+import KitProdutos from '../../../../components/KitProdutos.astro';
 import { breadcrumb } from '../../../../utils/schema';
 
 export async function getStaticPaths() {
@@ -292,6 +293,9 @@ const schema = [albumSchema, breadcrumbSchema];
         ))}
       </section>
     )}
+
+    <!-- Os mesmos produtos da página da banda -->
+    <KitProdutos titulo={banda.data.kitTitulo ?? `O que comprar para tocar ${nomeBanda}`} itens={banda.data.kit} bloco="kit-album" />
 
     <!-- Continue explorando a banda -->
     <section class="pt-14 pb-24">

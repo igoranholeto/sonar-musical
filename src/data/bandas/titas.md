@@ -8,6 +8,19 @@ fotoCapaAlt: Titãs se apresentando ao vivo em 2012, com a banda completa no pal
 fotoCapaPosition: 45
 blurb: "Rock nacional cru e afiado: guitarras Telecaster estridentes, letras de
   protesto e uma das formações mais numerosas e influentes do Brasil."
+kit:
+  - id: michael-gm385n
+    papel: "Guitarra"
+    porque: "Formato Telecaster, como a do Tony Bellotto."
+  - id: yamaha-f310-tobacco-brown-sunburst
+    papel: "Violão"
+    porque: "Violão de aço para o repertório do Acústico MTV."
+  - id: tagima-woodstock-tw-65
+    papel: "Baixo"
+    porque: "Quatro cordas e dois captadores, para as linhas retas do rock da banda."
+  - id: aroma-tdx-15s
+    papel: "Bateria eletrônica"
+    porque: "Caixa com pele de malha e banco incluído, para tocar de fone."
 integrantes:
   - nome: Arnaldo Antunes
     funcao: Vocal

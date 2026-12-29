@@ -8,6 +8,17 @@ blurb: "O rei do blues: vibrato de borboleta, notas escolhidas a dedo e a
 fotoCapa: /images/bb-king-1987-sonar.webp
 fotoCapaAlt: B.B. King de smoking e óculos escuros, retrato em evento nos anos 1980
 fotoCapaPosition: 20
+kitTitulo: "O que comprar para tocar como B.B. King"
+kit:
+  - id: ibanez-artcore-as73
+    papel: "Guitarra semiacústica"
+    porque: "Corpo semioco e dois humbuckers, a mesma família da Lucille."
+  - id: fender-champion-ii-25
+    papel: "Amplificador"
+    porque: "Som limpo da Fender em tamanho de casa. O Twin Reverb do setup é da mesma marca."
+  - id: ernie-ball-regular-slinky-10-46
+    papel: "Cordas"
+    porque: "Calibre .010, macio o bastante para treinar o vibrato que virou assinatura dele."
 integrantes:
   - nome: B.B. King
     funcao: Guitarra / Vocal

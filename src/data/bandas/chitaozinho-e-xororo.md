@@ -8,6 +8,16 @@ blurb: "Sertanejo raiz que virou pop: viola caipira brilhante, violão dedilhado
 fotoCapa: /images/capa-xitaozinho-sona.webp
 fotoCapaAlt: "Chitãozinho, de chapéu branco e camisa vermelha, ao lado de Xororó, de camisa jeans"
 fotoCapaPosition: 10
+kit:
+  - id: giannini-vs-14-eq-kit
+    papel: "Viola caipira"
+    porque: "Dez cordas de aço e captação para ligar na caixa. O kit já vem com acessórios."
+  - id: giannini-performance-gsf-1d-ceq
+    papel: "Violão"
+    porque: "O violão do setup do Xororó, com captação e afinador embutido."
+  - id: behringer-xm1800s-kit
+    papel: "Microfones"
+    porque: "São três no kit: dá para o dueto e ainda sobra um."
 integrantes:
   - nome: Chitãozinho
     funcao: Vocal / Viola

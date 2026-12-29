@@ -105,6 +105,10 @@ const bandas = defineCollection({
     fotoCapaAlt: z.string().optional(),
     fotoCapaPosition: z.number().min(0).max(100).optional(),
     blurb: z.string(),
+    // Produtos do catálogo para tocar o som da banda (components/KitProdutos.astro). O bloco
+    // aparece na página da banda e em cada álbum. `porque` é uma frase, sem preço.
+    kitTitulo: z.string().optional(),
+    kit: z.array(z.object({ id: z.string(), papel: z.string(), porque: z.string() })).min(3).max(4),
     integrantes: z.array(
       z.object({
         nome: z.string(),

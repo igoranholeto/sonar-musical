@@ -8,6 +8,19 @@ blurb: "Pop-rock atmosférico: arpejos com delay, Telecaster brilhante e camadas
 fotoCapa: /images/coldplay-wembley-2025-sonar.webp
 fotoCapaAlt: Os quatro integrantes do Coldplay de mãos dadas e braços erguidos no palco de Wembley
 fotoCapaPosition: 25
+kit:
+  - id: yamaha-p-45-piano-digital
+    papel: "Piano digital"
+    porque: "88 teclas com peso, para estudar Clocks e The Scientist."
+  - id: squier-debut-telecaster
+    papel: "Guitarra"
+    porque: "Formato Telecaster, como a guitarra do Jonny Buckland."
+  - id: boss-dd-8-digital-delay
+    papel: "Delay"
+    porque: "O efeito que mais aparece nas guitarras da banda. É o do nosso setup."
+  - id: yamaha-f310-tobacco-brown-sunburst
+    papel: "Violão"
+    porque: "Violão de aço para tocar Yellow, o mesmo modelo que indicamos no setup do Chris Martin."
 integrantes:
   - foto: /images/jonny-buckland-sonar.webp
     fotoAlt: "Jonny Buckland, guitarrista do Coldplay, tocando guitarra ao vivo de boné"

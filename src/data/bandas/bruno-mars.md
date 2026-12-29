@@ -8,6 +8,19 @@ blurb: "Funk e R&B pop com pegada retrô: guitarra percussiva, naipe de metais
 fotoCapa: /images/bruno-mars-24k-tour-sonar.webp
 fotoCapaAlt: Bruno Mars cantando ao vivo ao microfone na turnê 24K Magic, com boné e camisa listrada
 fotoCapaPosition: 12
+kit:
+  - id: yamaha-p-45-piano-digital
+    papel: "Piano digital"
+    porque: "88 teclas com peso, para estudar When I Was Your Man, que é só piano e voz."
+  - id: squier-debut-stratocaster
+    papel: "Guitarra"
+    porque: "Três single-coils para o funk limpo e picado dos arranjos."
+  - id: giannini-gb205a
+    papel: "Baixo"
+    porque: "Cinco cordas e circuito ativo, para os graves de músicas dançantes como 24K Magic."
+  - id: shure-sm58
+    papel: "Microfone"
+    porque: "Microfone de voz para ensaio e palco. É a opção mais em conta do setup do Bruno."
 integrantes:
   - nome: Bruno Mars
     funcao: Vocal / Guitarra

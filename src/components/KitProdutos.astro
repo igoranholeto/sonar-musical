@@ -1,0 +1,144 @@
+---
+// Lista curta de produtos para tocar uma música ou uma banda ("O que comprar para tocar
+// Metallica"). Usada nos guias "como tocar", nas páginas de banda, nas de álbum e em
+// /tablaturas/. Nome, foto, preço e link saem do catálogo, então o preço acompanha a
+// Action 3x por dia. Produto com anúncio pausado ou encerrado some da lista sozinho.
+import { carregarOfertas, fmtDataAno, reais } from '../utils/ofertas';
+import { INSTRUMENTOS } from '../data/instrumentos';
+
+interface Props {
+  titulo: string;
+  itens: {
+    /** id em src/data/produtos. */
+    id: string;
+    /** O que é: "Guitarra", "Chorus", "Bateria eletrônica". */
+    papel: string;
+    /** Uma frase ligando o produto à música ou à banda. Sem preço: ele já aparece ao lado. */
+    porque: string;
+  }[];
+  /** Nome do bloco no evento affiliate_click do GA. */
+  bloco: string;
+}
+
+const { titulo, itens, bloco } = Astro.props;
+const ofertas = await carregarOfertas();
+const lista = itens
+  .map((i) => {
+    const o = ofertas.get(i.id);
+    if (!o) throw new Error(`KitProdutos: o produto "${i.id}" não existe em src/data/produtos/`);
+    return { ...i, o };
+  })
+  .filter(({ o }) => o.status === 'ativo');
+
+const conferido = lista.length ? new Date(Math.max(...lista.map(({ o }) => o.precoEm.getTime()))) : undefined;
+// Páginas de instrumento dos produtos da lista (/guitarras/, /pedais/...), sem repetir.
+const hubs = [
+  ...new Set(lista.map(({ o }) => INSTRUMENTOS.find((h) => h.categorias.includes(o.categoria ?? ''))).filter((h) => !!h)),
+];
+---
+
+{lista.length > 0 && (
+  <section class="kit not-prose" aria-label={titulo}>
+    <h2 class="kit__titulo">{titulo}</h2>
+    <p class="kit__aviso">
+      Preços do Mercado Livre conferidos em {fmtDataAno(conferido!)}. O Sonar ganha comissão se você comprar pelos links.
+    </p>
+    <ul class="kit__lista" role="list">
+      {lista.map(({ o, papel, porque }) => (
+        <li class="kit__item">
+          <a class="kit__foto" href={`/produto/${o.id}/`} tabindex="-1" aria-hidden="true">
+            {o.imagem && <img src={o.imagem} alt="" width="96" height="96" loading="lazy" decoding="async" />}
+          </a>
+          <div class="kit__texto">
+            <p class="kit__papel">{papel}</p>
+            <p class="kit__nome"><a href={`/produto/${o.id}/`}>{o.nome}</a></p>
+            <p class="kit__porque">{porque}</p>
+          </div>
+          <div class="kit__compra">
+            <p class="kit__preco">
+              <strong>{reais(o.preco)}</strong>
+              {o.pix && <span>no Pix</span>}
+            </p>
+            <a
+              class="kit__btn"
+              href={o.meli}
+              target="_blank"
+              rel="noopener noreferrer sponsored nofollow"
+              data-produto={o.nome}
+              data-bloco={bloco}
+              data-valor={o.valorClique}
+              aria-label={`Ver ${o.nome} no Mercado Livre`}
+            >
+              Ver no Mercado Livre
+            </a>
+          </div>
+        </li>
+      ))}
+    </ul>
+    <p class="kit__hubs">
+      {hubs.map((h) => <a href={`/${h!.slug}/`}>Ver {h!.todos}</a>)}
+    </p>
+  </section>
+)}
+
+<style>
+  /* `.kit .kit__x` de propósito: precisa vencer os estilos de texto do artigo (.prose-post). */
+  .kit { container-type: inline-size; margin: 2.75rem 0; }
+  .kit .kit__titulo { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; margin: 0; color: var(--color-foreground); }
+  .kit .kit__aviso { font-size: 0.8125rem; line-height: 1.5; color: var(--color-muted); margin: 0.5rem 0 1rem; }
+
+  .kit .kit__lista { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--color-border); }
+  .kit .kit__item {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 0.75rem 1rem;
+    margin: 0;
+    padding: 1.1rem 0;
+    border-top: 1px solid var(--color-border);
+  }
+  .kit .kit__item::before { content: none; }
+  .kit .kit__foto { display: grid; place-items: center; width: 84px; height: 84px; border-radius: 12px; background: #fff; border: 1px solid var(--color-border); }
+  .kit .kit__foto img { width: 74px; height: 74px; object-fit: contain; margin: 0; border-radius: 0; }
+
+  .kit .kit__papel { margin: 0; font-size: 0.8125rem; line-height: 1.3; color: var(--color-muted); }
+  .kit .kit__nome { margin: 0.125rem 0 0; font-size: 1.0625rem; font-weight: 700; line-height: 1.3; }
+  .kit .kit__nome a { color: var(--color-foreground); text-decoration: none; }
+  .kit .kit__nome a:hover { color: var(--color-brand); text-decoration: underline; }
+  .kit .kit__porque { margin: 0.3rem 0 0; font-size: 0.9375rem; line-height: 1.5; color: var(--color-muted); }
+
+  .kit .kit__compra { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+  .kit .kit__preco { margin: 0; line-height: 1.2; color: var(--color-foreground); }
+  .kit .kit__preco strong { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
+  .kit .kit__preco span { font-size: 0.75rem; font-weight: 600; color: var(--color-muted); }
+  .kit .kit__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 1rem;
+    border-radius: 10px;
+    background: var(--color-brand-fill);
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.15s ease;
+  }
+  .kit .kit__btn:hover { background: var(--color-brand-dark); color: #fff; }
+
+  .kit .kit__hubs { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0.75rem 0 0; }
+  .kit .kit__hubs a { display: inline-flex; align-items: center; min-height: 36px; font-size: 0.875rem; font-weight: 600; color: var(--color-brand); text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Coluna do artigo: preço e botão à direita. */
+  @container (min-width: 560px) and (max-width: 899px) {
+    .kit .kit__item { grid-template-columns: 84px minmax(0, 1fr) auto; column-gap: 1.25rem; align-items: center; }
+    .kit .kit__compra { grid-column: auto; flex-direction: column; align-items: flex-end; justify-content: center; gap: 0.5rem; }
+  }
+  /* Página de banda no computador: duas colunas. */
+  @container (min-width: 900px) {
+    .kit .kit__lista { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; }
+    .kit .kit__item { grid-template-rows: 1fr auto; }
+    .kit .kit__compra { grid-column: 2; }
+  }
+</style>

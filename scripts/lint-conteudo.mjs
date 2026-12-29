@@ -120,6 +120,22 @@ for (const [dir, ext] of [['src/data/blog', /\.mdx?$/], ['src/data/bandas', /\.m
   }
 }
 
+// Blocos "O que comprar para tocar..." (KitProdutos): o produto existe no catálogo e a frase
+// não cita preço, que já sai do catálogo ao lado.
+for (const dir of ['src/data/bandas', 'src/data/blog']) {
+  for (const f of fs.readdirSync(dir).filter((f) => /\.mdx?$/.test(f))) {
+    const p = path.join(dir, f);
+    const t = ler(p).replace(/\r\n/g, '\n');
+    const bloco = dir.endsWith('blog')
+      ? (t.match(/<KitProdutos[\s\S]*?\/>/g) ?? []).join('\n')
+      : (t.match(/^kit:\n(?:[ -].*\n)+/m)?.[0] ?? '');
+    for (const m of bloco.matchAll(/\bid:\s*'?([a-z0-9-]+)/g)) {
+      if (!fs.existsSync(`src/data/produtos/${m[1]}.json`)) err(p, `kit: "${m[1]}" não existe no catálogo`);
+    }
+    if (/R\$/.test(bloco)) err(p, 'kit: a frase cita preço (ele já aparece ao lado, vindo do catálogo)');
+  }
+}
+
 // Bandas: foto de capa, fotos dos integrantes e capas de álbum com alt próprio.
 for (const f of fs.readdirSync('src/data/bandas').filter((f) => /\.mdx?$/.test(f))) {
   const p = path.join('src/data/bandas', f);

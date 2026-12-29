@@ -9,6 +9,19 @@ blurb: Heavy metal teatral com liturgia satânico-pop. Um "Papa" mascarado no
 fotoCapa: /images/ghost-papa-v-sonar.jpg
 fotoCapaAlt: Vocalista do Ghost (Papa) ao vivo, mascarado e apontando para a plateia sob luz vermelha
 fotoCapaPosition: 40
+kit:
+  - id: strinberg-lps230
+    papel: "Guitarra"
+    porque: "Formato Les Paul com dois humbuckers, para o hard rock com cara de anos 70 da banda."
+  - id: orange-crush-20rt
+    papel: "Amplificador"
+    porque: "Ampli de estudo da Orange, a marca do setup, com reverb embutido."
+  - id: yamaha-psr-e383
+    papel: "Teclado"
+    porque: "Tem timbres de órgão, que aparecem o tempo todo nas músicas do Ghost."
+  - id: squier-debut-precision-bass
+    papel: "Baixo"
+    porque: "Formato Precision, o mesmo do setup."
 integrantes:
   - nome: Papa V Perpetua
     funcao: Vocal

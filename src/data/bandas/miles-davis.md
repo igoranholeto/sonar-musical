@@ -8,6 +8,20 @@ blurb: "Jazz modal com espaço e silêncio: o trompete com surdina Harmon
 fotoCapa: /images/miles-davis-1987-sonar.webp
 fotoCapaAlt: Miles Davis tocando trompete ao vivo em 1987, de óculos escuros e paletó estampado
 fotoCapaPosition: 15
+kitTitulo: "O que comprar para tocar Miles Davis"
+kit:
+  - id: eagle-tr504-trompete
+    papel: "Trompete para começar"
+    porque: "Vem com estojo e acessórios de limpeza."
+  - id: yamaha-ytr-2330
+    papel: "Trompete Yamaha"
+    porque: "O modelo de estudo do nosso setup, para quem já sabe que vai ficar no trompete."
+  - id: michael-wtsm30n
+    papel: "Sax tenor"
+    porque: "O instrumento do John Coltrane no quinteto, com estojo."
+  - id: yamaha-p-45-piano-digital
+    papel: "Piano digital"
+    porque: "88 teclas com peso, para estudar os acordes de So What."
 integrantes:
   - foto: /images/miles-davis-cap.webp
     fotoAlt: "Miles Davis tocando trompete sob luz azul no palco, de jaqueta estampada"
