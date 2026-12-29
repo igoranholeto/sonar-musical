@@ -1,9 +1,10 @@
 // Gerador de capas (hero/og) do blog Sonar Musical.
 // Arte vetorial original no estilo da marca → rasterizada em PNG 1200x675 via sharp.
-// Uso: node scripts/gen-covers.mjs [--montage]
+// Uso: node scripts/gen-covers.mjs [slug...] [--montage]
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { GUIAS_MUSICA } from '../src/data/guias-musica.ts';
 
 const OUT = 'public/images/blog';
 fs.mkdirSync(OUT, { recursive: true });
@@ -46,8 +47,8 @@ const wordmark = () => `
     <text x="46" y="24" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="0.3" fill="#f4f4f5">Sonar<tspan fill="#e63946">Musical</tspan></text>
   </g>`;
 
-const textBlock = ({ kicker, l1, l2, sub }) => {
-  const s1 = fitSize(l1, 600), s2 = fitSize(l2, 600);
+const textBlock = ({ kicker, l1, l2, sub, larg = 600 }) => {
+  const s1 = fitSize(l1, larg), s2 = fitSize(l2 ?? '', larg);
   return `
   <text x="84" y="250" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="7" fill="#c9c4bd">${esc(kicker)}</text>
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" letter-spacing="1">
@@ -349,12 +350,75 @@ const POSTS = [
   { slug: 'epiphone-les-paul-vale-a-pena', kicker: 'GUITARRAS · REVIEW', l1: 'EPIPHONE', l2: 'LES PAUL', sub: 'vale a pena?', motif: 'guitarLP', opt: { body: '#c9a03a', guard: '#241a10' } },
 ];
 
+// ---------- guias "como tocar": os acordes de verdade da música ----------
+const DESENHOS = JSON.parse(fs.readFileSync(new URL('../src/data/acordes-desenhos.json', import.meta.url), 'utf8'));
+const FONTE = `font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"`;
+const cartao = (w, h, nome, miolo) => `<rect x="6" y="8" width="${w}" height="${h}" rx="16" fill="#000" opacity="0.35"/>
+  <rect width="${w}" height="${h}" rx="16" fill="url(#cream)"/>
+  <text x="${w / 2}" y="37" text-anchor="middle" ${FONTE} font-size="${nome.length > 5 ? 24 : 30}" font-weight="700" fill="#17151a">${esc(nome)}</text>${miolo}`;
+
+/** Braço com o acorde (6 cordas no violão, 4 no ukulele). */
+const bracoAcorde = (cifra, tipo) => {
+  const casas = [...DESENHOS[tipo][cifra][0]].map((c) => (c === 'x' ? null : Number(c)));
+  const dedos = [...DESENHOS[tipo][cifra][1]];
+  const n = casas.length, larg = 120, x0 = (190 - larg) / 2, esp = larg / (n - 1), y0 = 68, alt = 34;
+  const presas = casas.filter(Boolean);
+  const ini = presas.length && Math.max(...presas) > 4 ? Math.min(...presas) : 1;
+  const X = (i) => x0 + i * esp, Y = (c) => y0 + (c - ini + 0.5) * alt;
+  let g = '';
+  for (let c = 0; c <= 4; c++) g += `<line x1="${x0}" x2="${x0 + larg}" y1="${y0 + c * alt}" y2="${y0 + c * alt}" stroke="#17151a" stroke-width="${c === 0 && ini === 1 ? 7 : 2}" stroke-opacity="${c === 0 && ini === 1 ? 1 : 0.45}" stroke-linecap="round"/>`;
+  for (let i = 0; i < n; i++) g += `<line x1="${X(i)}" x2="${X(i)}" y1="${y0}" y2="${y0 + 4 * alt}" stroke="#17151a" stroke-opacity="0.6" stroke-width="2"/>`;
+  if (ini > 1) g += `<text x="${x0 - 14}" y="${y0 + alt / 2 + 6}" text-anchor="end" ${FONTE} font-size="17" font-weight="700" fill="#17151a">${ini}ª</text>`;
+  for (const d of ['1', '2', '3']) {
+    const c = dedos.flatMap((q, i) => (q === d ? [i] : []));
+    if (c.length > 1) g += `<rect x="${X(c[0]) - 11}" y="${Y(casas[c[0]]) - 11}" width="${X(c.at(-1)) - X(c[0]) + 22}" height="22" rx="11" fill="#d32f3c"/>`;
+  }
+  casas.forEach((c, i) => {
+    if (c === null) g += `<path d="M${X(i) - 5} ${y0 - 19}l10 10m0 -10l-10 10" stroke="#17151a" stroke-width="2.4" stroke-linecap="round"/>`;
+    else if (c === 0) g += `<circle cx="${X(i)}" cy="${y0 - 14}" r="5" fill="none" stroke="#17151a" stroke-width="2.2"/>`;
+    else g += `<circle cx="${X(i)}" cy="${Y(c)}" r="11" fill="#d32f3c"/>`;
+  });
+  return cartao(190, 222, cifra, g);
+};
+
+/** Uma oitava e meia de teclado com as notas do acorde. */
+const SEMI = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+const NOTAS_TIPO = { '': [0, 4, 7], m: [0, 3, 7], 7: [0, 4, 7, 10], '7M': [0, 4, 7, 11] };
+const teclasAcorde = (cifra) => {
+  const [, r, tipo] = cifra.match(/^([A-G])(.*)$/);
+  const tom = new Set(NOTAS_TIPO[tipo].map((i) => SEMI[r] + i));
+  const w = 38.4, brancas = [0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17], pretas = [1, 3, 6, 8, 10, 13, 15];
+  let g = '';
+  brancas.forEach((n, i) => { g += `<rect x="${14 + i * w}" y="50" width="${w - 2}" height="112" rx="5" fill="${tom.has(n) ? '#d32f3c' : '#fff'}" stroke="#17151a" stroke-width="1.6"/>`; });
+  pretas.forEach((n) => { const i = brancas.findIndex((b) => b > n); g += `<rect x="${14 + i * w - 13}" y="50" width="24" height="68" rx="4" fill="${tom.has(n) ? '#d32f3c' : '#17151a'}" stroke="#17151a" stroke-width="1.6"/>`; });
+  return cartao(448, 176, cifra, g);
+};
+
+M.acordesMusica = ({ cifras, instrumento }) => {
+  if (instrumento === 'teclados') {
+    const l = cifras.slice(0, 3);
+    const h = 176, s = 0.92, passo = 186;
+    return `<g transform="translate(${920 - (448 * s) / 2},${345 - (passo * l.length - (passo - h * s)) / 2})">${l.map((c, i) => `<g transform="translate(0,${i * passo}) scale(${s})">${teclasAcorde(c)}</g>`).join('')}</g>`;
+  }
+  if (instrumento === 'baixos') {
+    // A linha de Stand by Me: as quatro frases, em tablatura de quatro cordas.
+    const frases = [['A', [[1, 7, 0], [1, 7, 2], [2, 7, 4], [1, 6, 5]]], ['F#m', [[1, 4, 0], [1, 4, 2], [2, 7, 4]]], ['D', [[2, 5, 0], [2, 5, 2], [2, 5, 4], [1, 4, 5]]], ['E', [[2, 7, 0], [2, 7, 2], [2, 7, 4], [1, 6, 5]]]];
+    const um = ([nome, notas]) => cartao(214, 222, nome, [0, 1, 2, 3].map((k) => `<line x1="18" x2="196" y1="${78 + k * 36}" y2="${78 + k * 36}" stroke="#17151a" stroke-opacity="0.55" stroke-width="${2 + k * 0.9}"/>`).join('')
+      + notas.map(([k, casa, t]) => `<circle cx="${34 + t * 29}" cy="${78 + k * 36}" r="14" fill="#d32f3c"/><text x="${34 + t * 29}" y="${84 + k * 36}" text-anchor="middle" ${FONTE} font-size="17" font-weight="700" fill="#fff">${casa}</text>`).join(''));
+    return `<g transform="translate(696,113)">${frases.map((f, i) => `<g transform="translate(${(i % 2) * 234},${i < 2 ? 0 : 242})">${um(f)}</g>`).join('')}</g>`;
+  }
+  const tipo = instrumento === 'ukuleles' ? 'ukulele' : 'violao';
+  const pos = cifras.length === 3 ? [[0, 0], [210, 0], [105, 242]] : [[0, 0], [210, 0], [0, 242], [210, 242]];
+  return `<g transform="translate(720,113)">${cifras.slice(0, 4).map((c, i) => `<g transform="translate(${pos[i]})">${bracoAcorde(c, tipo)}</g>`).join('')}</g>`;
+};
+for (const g of GUIAS_MUSICA) if (g.capa) POSTS.push({ slug: g.slug, kicker: 'COMO TOCAR', l1: g.capa[0], l2: g.capa[1] ?? '', sub: g.artista, motif: 'acordesMusica', opt: g, larg: 500 });
+
 // ---------- render ----------
 const motifLabel = {
   guitar: 'uma guitarra elétrica', guitarLP: 'uma guitarra Les Paul', acoustic: 'um violão',
   amp: 'um amplificador', pedal: 'um pedal de efeito', pickups: 'captadores de guitarra',
   strings: 'as cordas e a mão da guitarra', interface: 'uma interface de áudio',
-  fretboard: 'um diagrama de acorde no braço', tuner: 'um afinador', tab: 'uma tablatura', tools: 'ferramentas de manutenção',
+  fretboard: 'um diagrama de acorde no braço', tuner: 'um afinador', tab: 'uma tablatura', tools: 'ferramentas de manutenção', acordesMusica: 'os acordes da música',
 };
 
 function buildSVG(p) {
@@ -375,8 +439,8 @@ export { DEFS, wordmark, textBlock, M, POSTS, motifLabel };
 // Só executa a geração quando rodado direto (não quando importado por gen-pins).
 const isMain = process.argv[1] && process.argv[1].replace(/\\/g, '/').endsWith('/scripts/gen-covers.mjs');
 if (isMain) {
-const only = process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : null;
-const list = only ? POSTS.filter((p) => p.slug === only) : POSTS;
+const so = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const list = so.length ? POSTS.filter((p) => so.includes(p.slug)) : POSTS;
 const results = [];
 for (const p of list) {
   const svg = buildSVG(p);
@@ -398,8 +462,9 @@ if (process.argv.includes('--montage')) {
   console.log(`\nMontagem: covers-src/_montage.png (${results.length} capas)`);
 }
 
-// exporta alts para uso no update de frontmatter
-fs.writeFileSync('covers-src/_alts.json', JSON.stringify(Object.fromEntries(results.map((r) => [r.slug, r.alt])), null, 2));
-fs.writeFileSync('covers-src/_covers.json', JSON.stringify(Object.fromEntries(results.map((r) => [r.slug, { kicker: r.kicker, l1: r.l1, l2: r.l2, motif: r.motif }])), null, 2));
+// exporta alts para uso no update de frontmatter (junta com o que já existe, para rodar só alguns slugs)
+const juntar = (arq, novo) => fs.writeFileSync(arq, JSON.stringify({ ...(fs.existsSync(arq) ? JSON.parse(fs.readFileSync(arq, 'utf8')) : {}), ...novo }, null, 2));
+juntar('covers-src/_alts.json', Object.fromEntries(results.map((r) => [r.slug, r.alt])));
+juntar('covers-src/_covers.json', Object.fromEntries(results.map((r) => [r.slug, { kicker: r.kicker, l1: r.l1, l2: r.l2 || '', motif: r.motif }])));
 console.log(`\n${results.length} capas geradas.`);
 }

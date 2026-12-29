@@ -20,6 +20,8 @@ import {
   quizDaBanda,
   type Integrante,
 } from '../../../utils/bandas';
+import MusicasPassoAPasso from '../../../components/MusicasPassoAPasso.astro';
+import { GUIAS_MUSICA, hrefGuia } from '../../../data/guias-musica.ts';
 import { breadcrumb } from '../../../utils/schema';
 import { creditoCapaBanda, imageObjectCapa, srcsetLocal } from '../../../utils/imagens';
 
@@ -79,15 +81,8 @@ const albunsComLinks = albuns.map((album) => ({
   saibaMaisHref: `/bandas/${banda.id}/albuns/${slugify(album.nome)}/`,
 }));
 
-// Tutorial "como tocar" nosso, quando existe uma música da banda coberta.
-// Cria a ponte banda → cluster de tutoriais (reforça as páginas prioritárias).
-const COMO_TOCAR: Record<string, { musica: string; href: string }> = {
-  'pink-floyd': { musica: 'Wish You Were Here', href: '/blog/como-tocar-wish-you-were-here-pink-floyd/' },
-  'metallica': { musica: 'Enter Sandman', href: '/blog/como-tocar-enter-sandman-metallica/' },
-  'legiao-urbana': { musica: 'Tempo Perdido', href: '/blog/como-tocar-tempo-perdido-legiao-urbana/' },
-  'chitaozinho-e-xororo': { musica: 'Evidências', href: '/blog/como-tocar-evidencias-chitaozinho-e-xororo/' },
-};
-const comoTocar = COMO_TOCAR[banda.id];
+// Guias "como tocar" das músicas da banda: ponte banda → passo a passo.
+const musicas = GUIAS_MUSICA.filter((g) => g.banda === banda.id);
 
 const bandaUrl = `https://sonarmusical.com.br/bandas/${banda.id}/`;
 // Foto do banner (LCP): medidas reais, variante de ~900 px para o celular e preload.
@@ -318,11 +313,18 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
   </section>
 
   <!-- Aprenda a tocar: ponte para o tutorial da banda -->
-  {comoTocar && (
+  {musicas.length > 1 && (
+    <section class="secao max-w-6xl mx-auto px-4" id="tocar">
+      <h2 class="secao__titulo tocar__titulo">Músicas {daBanda} para tocar</h2>
+      <p class="tocar__frase">Tom, acordes desenhados e ritmo de cada uma, passo a passo.</p>
+      <MusicasPassoAPasso guias={musicas} semArtista />
+    </section>
+  )}
+  {musicas.length === 1 && (
     <section class="max-w-6xl mx-auto px-4 pt-14">
-      <a class="chamada-setup" href={comoTocar.href}>
+      <a class="chamada-setup" href={hrefGuia(musicas[0])}>
         <span class="chamada-setup__texto">
-          <strong>Como tocar {comoTocar.musica}</strong>
+          <strong>Como tocar {musicas[0].musica}</strong>
           <span>Tom, acordes, técnica e o timbre da gravação, passo a passo.</span>
           <span class="chamada-setup__btn">Abrir o passo a passo</span>
         </span>
@@ -445,7 +447,7 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
   .secao__titulo { font-size: clamp(26px, 3.2vw, 36px); font-weight: 800; letter-spacing: -0.024em; line-height: 1.12; }
   .secao__intro { max-width: 70ch; margin: 14px 0 24px; font-size: 17.5px; line-height: 1.65; color: #d6d6d6; }
   #integrantes { padding-top: 40px; }
-  #integrantes, #historia, #curiosidades, #discografia { scroll-margin-top: 56px; }
+  #integrantes, #historia, #tocar, #curiosidades, #discografia { scroll-margin-top: 56px; }
 
   .mini-setup { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 28px; padding: 14px 18px 14px 14px; border-radius: 14px; background: #1c1c1c; transition: background-color 0.15s ease; }
   .mini-setup:hover { background: #262626; }
@@ -465,6 +467,8 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
 
   .chamada-setup { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; padding: 28px; border-radius: 20px; background: #161616; transition: background-color 0.15s ease; }
   .chamada-setup:hover { background: #1d1d1d; }
+  .tocar__titulo { margin-bottom: 10px; }
+  .tocar__frase { margin: 0 0 22px; color: var(--color-muted); }
   .chamada-setup__texto { display: block; flex: 1 1 290px; }
   .chamada-setup__texto strong { display: block; font-size: clamp(23px, 2.6vw, 29px); font-weight: 800; letter-spacing: -0.022em; line-height: 1.15; color: #fff; }
   .chamada-setup__texto > span { display: block; margin-top: 7px; font-size: 16px; line-height: 1.55; color: #bdbdbd; }

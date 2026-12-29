@@ -543,6 +543,27 @@ const badgeClass = categoryColors[category] ?? 'bg-elevated text-muted';
       font-size: 0.875em;
       color: var(--color-brand);
     }
+    /* Bloco de tablatura, ritmo ou comando: superfície única, sem o realce do código em linha.
+       O !important vence as cores que o realce de sintaxe põe direto no elemento. */
+    .prose-post :global(pre) {
+      margin: 1.25rem 0 1.5rem;
+      padding: 14px 16px;
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      background: var(--color-elevated) !important;
+      color: var(--color-foreground) !important;
+      font-size: clamp(11.5px, 3.3vw, 14.5px);
+      line-height: 1.6;
+      overflow-x: auto;
+    }
+    .prose-post :global(pre code) {
+      padding: 0;
+      border-radius: 0;
+      background: none;
+      font-size: inherit;
+      font-variant-ligatures: none;
+      color: inherit;
+    }
     /* Tabelas markdown: rolam na horizontal dentro do próprio bloco em telas
        estreitas, em vez de estourar o layout da página. As tabelas comparativas
        de produto usam o componente <ComparativoProdutos> (vira cards no mobile). */

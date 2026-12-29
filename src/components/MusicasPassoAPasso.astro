@@ -1,0 +1,49 @@
+---
+// Lista de guias "como tocar" (src/data/guias-musica.ts): nome, artista, primeiros acordes e
+// nível. Usada em /tablaturas/ (todas, por estilo) e nas páginas de banda (só as da banda).
+import { hrefGuia, type GuiaMusica } from '../data/guias-musica.ts';
+
+interface Props {
+  guias: GuiaMusica[];
+  /** Na página da banda o artista já está no título da seção. */
+  semArtista?: boolean;
+}
+const { guias, semArtista = false } = Astro.props;
+const NO: Record<string, string> = { teclados: 'teclado', baixos: 'baixo', ukuleles: 'ukulele' };
+---
+
+<ul class="musicas" role="list">
+  {guias.map((g) => (
+    <li class="musica" data-titulo={g.musica.toLowerCase()} data-artista={g.artista.toLowerCase()}>
+      <a href={hrefGuia(g)}>
+        <span class="musica__nome">{g.musica}</span>
+        {!semArtista && <span class="musica__artista">{g.artista}</span>}
+        <span class="musica__acordes">
+          {g.cifras.length ? g.cifras.map((c) => <b>{c}</b>) : <i>Riff em tablatura</i>}
+        </span>
+        <span class="musica__nivel">{g.nivel}{NO[g.instrumento] && `, no ${NO[g.instrumento]}`}</span>
+      </a>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .musicas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .musica a { display: flex; flex-direction: column; height: 100%; padding: 16px 18px; border-radius: 14px; background: var(--color-card); border: 1px solid var(--color-border); text-decoration: none; transition: border-color 0.15s ease; }
+  .musica a:hover { border-color: var(--color-brand); }
+  .musica a:hover .musica__nome { color: var(--color-brand); }
+  .musica__nome { font-size: 17px; font-weight: 700; line-height: 1.25; color: var(--color-foreground); }
+  .musica__artista { margin-top: 2px; font-size: 14.5px; color: var(--color-muted); }
+  .musica__acordes { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 10px; }
+  .musica__acordes b { padding: 3px 9px; border-radius: 7px; background: var(--color-elevated); font-size: 13.5px; font-weight: 700; color: var(--color-foreground); }
+  .musica__acordes i { padding: 3px 0; font-size: 13.5px; font-style: normal; color: var(--color-muted); }
+  .musica__nivel { margin-top: auto; font-size: 13.5px; color: var(--color-muted); }
+  /* No celular a lista é longa: acordes e nível dividem a mesma linha. */
+  @media (max-width: 640px) {
+    .musicas { gap: 9px; }
+    .musica a { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 10px; padding: 13px 15px; }
+    .musica__nome, .musica__artista { grid-column: 1 / -1; }
+    .musica__acordes { margin: 9px 0 0; }
+    .musica__nivel { margin-top: 9px; text-align: right; }
+  }
+</style>

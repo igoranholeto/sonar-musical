@@ -2,21 +2,28 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TabCard from '../../components/TabCard.astro';
 import KitProdutos from '../../components/KitProdutos.astro';
+import MusicasPassoAPasso from '../../components/MusicasPassoAPasso.astro';
 import { TABLATURAS } from '../../data/tablaturas';
+import { ESTILOS, GUIAS_MUSICA, hrefGuia } from '../../data/guias-musica.ts';
 import { breadcrumb, collectionPage } from '../../utils/schema';
 
 const tabs = [...TABLATURAS].sort((a, b) => a.titulo.localeCompare(b.titulo));
+const porEstilo = ESTILOS.map((estilo) => ({
+  estilo,
+  guias: GUIAS_MUSICA.filter((g) => g.estilo === estilo).sort((a, b) => a.musica.localeCompare(b.musica, 'pt-BR')),
+}));
 
-// Só entram na lista as tablaturas com destino no nosso domínio (guia ou PDF próprio);
-// as que apontam só para a fonte externa ficam de fora do ItemList.
+// Só entram na lista os destinos no nosso domínio (guias e PDF próprio); as tablaturas que
+// apontam só para a fonte externa ficam de fora do ItemList.
 const schema = [
   collectionPage({
     path: '/tablaturas/',
     name: 'Tablaturas de Guitarra',
-    description: 'Tablaturas de guitarra e violão por música ou artista, com guias de como tocar.',
-    items: tabs
-      .filter((t) => t.guiaUrl || t.pdf)
-      .map((t) => ({ name: `${t.titulo}, ${t.artista}`, path: (t.guiaUrl ?? t.pdf)! })),
+    description: 'Músicas com passo a passo de acordes e tablaturas de guitarra e violão, por música ou artista.',
+    items: [
+      ...porEstilo.flatMap((e) => e.guias).map((g) => ({ name: `${g.musica}, ${g.artista}`, path: hrefGuia(g) })),
+      ...tabs.filter((t) => !t.guiaUrl && t.pdf).map((t) => ({ name: `${t.titulo}, ${t.artista}`, path: t.pdf! })),
+    ],
   }),
   breadcrumb([
     { name: 'Início', path: '/' },
@@ -41,7 +48,7 @@ const KIT = [
     <div class="mb-10 text-center">
       <h1 class="text-4xl font-black mb-4">Tablaturas</h1>
       <p class="text-muted max-w-xl mx-auto">
-        {tabs.length} tablaturas grátis de guitarra e violão. Procure pela música ou pelo artista; a maioria abre no Cifra Club ou no Ultimate-Guitar.
+        {GUIAS_MUSICA.length} músicas com passo a passo e {tabs.length} tablaturas grátis. Procure pela música ou pelo artista.
       </p>
     </div>
 
@@ -57,7 +64,19 @@ const KIT = [
       </div>
     </div>
 
-    <h2 class="sr-only">Tablaturas disponíveis</h2>
+    <section id="musicas" class="scroll-mt-24 mb-16">
+      <h2 class="text-2xl font-bold mb-2">Músicas passo a passo</h2>
+      <p class="text-muted mb-8 max-w-2xl">Tom, acordes desenhados, ritmo e dicas para tocar junto com a gravação.</p>
+      {porEstilo.map(({ estilo, guias }) => (
+        <div class="estilo mb-10">
+          <h3 class="text-lg font-bold mb-4">{estilo}</h3>
+          <MusicasPassoAPasso guias={guias} />
+        </div>
+      ))}
+    </section>
+
+    <h2 id="tabs-titulo" class="text-2xl font-bold mb-2">Tablaturas</h2>
+    <p id="tabs-nota" class="text-muted mb-8 max-w-2xl">A maioria abre no Cifra Club ou no Ultimate-Guitar.</p>
     <div id="tabs-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
       {tabs.map((tab) => (
         <TabCard {...tab} />
@@ -65,7 +84,7 @@ const KIT = [
     </div>
 
     <div id="tabs-empty-state" class="hidden text-center py-20">
-      <p class="text-muted text-lg">Nenhuma tablatura encontrada para essa busca.</p>
+      <p class="text-muted text-lg">Nenhuma música encontrada para essa busca.</p>
     </div>
 
     <KitProdutos titulo="O que comprar para começar a tocar" itens={KIT} bloco="kit-tablaturas" />
@@ -74,7 +93,13 @@ const KIT = [
 
 <script>
   const input = document.getElementById('tab-search-input') as HTMLInputElement;
-  const cards = Array.from(document.querySelectorAll<HTMLElement>('.tab-card'));
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('.tab-card, .musica'));
+  // Título some junto quando a busca esvazia o grupo.
+  const grupos: [HTMLElement[], string, ParentNode][] = [
+    ...Array.from(document.querySelectorAll<HTMLElement>('.estilo')).map((e): [HTMLElement[], string, ParentNode] => [[e], '.musica', e]),
+    [[document.getElementById('musicas')!], '.musica', document],
+    [[document.getElementById('tabs-titulo')!, document.getElementById('tabs-nota')!], '.tab-card', document],
+  ];
   const emptyState = document.getElementById('tabs-empty-state')!;
 
   input.addEventListener('input', () => {
@@ -84,6 +109,10 @@ const KIT = [
       const matches = !query || card.dataset.titulo!.includes(query) || card.dataset.artista!.includes(query);
       card.style.display = matches ? '' : 'none';
       if (matches) visible++;
+    });
+    grupos.forEach(([partes, seletor, dentro]) => {
+      const tem = Array.from(dentro.querySelectorAll<HTMLElement>(seletor)).some((c) => c.style.display !== 'none');
+      partes.forEach((p) => { p.style.display = tem ? '' : 'none'; });
     });
     emptyState.classList.toggle('hidden', visible > 0);
   });

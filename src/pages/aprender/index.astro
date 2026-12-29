@@ -1,4 +1,5 @@
 ---
+import { GUIAS_MUSICA } from '../../data/guias-musica.ts';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 
@@ -83,5 +84,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <p class="text-muted text-sm">O riff de três acordes do Pink Floyd, nota a nota, com a técnica que o conecta.</p>
       </a>
     </div>
+    <p class="text-center mt-8">
+      <a href="/tablaturas/#musicas" class="font-semibold text-brand hover:underline underline-offset-2">Ver todas as {GUIAS_MUSICA.length} músicas passo a passo</a>
+    </p>
   </section>
 </BaseLayout>

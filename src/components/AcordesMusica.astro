@@ -1,0 +1,95 @@
+---
+// Grade com os desenhos dos acordes de uma música (violão ou ukulele), nos guias "como tocar".
+// Os desenhos saem de src/data/acordes-desenhos.json, conferidos por scripts/teste-acordes.mjs.
+// Para teclado, use AcordesTeclado.
+import DESENHOS from '../data/acordes-desenhos.json';
+
+interface Props {
+  cifras: string[];
+  instrumento?: 'violao' | 'ukulele';
+}
+const { cifras, instrumento = 'violao' } = Astro.props;
+
+const PT: Record<string, string> = { C: 'Dó', D: 'Ré', E: 'Mi', F: 'Fá', G: 'Sol', A: 'Lá', B: 'Si' };
+const TIPO: Record<string, string> = {
+  '': 'maior', m: 'menor', '5': 'power chord', '7': 'com sétima', '7M': 'com sétima maior', m7: 'menor com sétima',
+  'm(7M)': 'menor, sétima maior', m6: 'menor com sexta', 'm7(b5)': 'meio diminuto', '7(b13)': 'com 7ª e 13ª menor',
+  '7(9)': 'com sétima e nona', '7M(9)': 'com 7ª maior e nona', '4': 'com quarta', sus4: 'com quarta', '7sus4': 'com 7ª e quarta',
+  '9': 'com nona', m9: 'menor com nona', '7(13)': 'com 7ª e 13ª', '7(b9)': 'com 7ª e nona menor', 'm7(9)': 'menor com 7ª e nona', dim: 'diminuto',
+};
+const nota = (n: string) => PT[n[0]] + (n[1] === '#' ? ' sustenido' : n[1] === 'b' ? ' bemol' : '');
+const DEDO = ['', 'indicador', 'médio', 'anelar', 'mínimo'];
+const N = instrumento === 'ukulele' ? 4 : 6;
+const ESP = 19, X0 = 24, Y0 = 26, ALT = 25, CASAS = 4;
+const L = X0 * 2 + ESP * (N - 1);
+const x = (i: number) => X0 + i * ESP;
+const y = (c: number) => Y0 + c * ALT;
+
+const acordes = cifras.map((cifra) => {
+  const d = (DESENHOS as Record<string, Record<string, string[]>>)[instrumento][cifra];
+  if (!d) throw new Error(`AcordesMusica: falta o desenho de "${cifra}" (${instrumento}) em src/data/acordes-desenhos.json`);
+  const casas = [...d[0]].map((c) => (c === 'x' ? null : Number(c)));
+  const dedos = [...d[1]].map((c) => (c === 'x' ? null : Number(c)));
+  const presas = casas.filter((c): c is number => !!c);
+  const inicio = presas.length && Math.max(...presas) > CASAS ? Math.min(...presas) : 1;
+  // Pestana: o mesmo dedo na mesma casa em duas cordas ou mais.
+  const pestanas = [1, 2, 3].flatMap((dedo) => {
+    const cordas = dedos.flatMap((q, i) => (q === dedo ? [i] : []));
+    return cordas.length > 1 ? [{ casa: casas[cordas[0]]!, de: cordas[0], ate: cordas.at(-1)! }] : [];
+  });
+  const [base, baixo] = cifra.split('/');
+  const m = base.match(/^([A-G][#b]?)(.*)$/)!;
+  const nome = `${nota(m[1])} ${TIPO[m[2]]}${baixo ? `, baixo em ${nota(baixo)}` : ''}`;
+  const alt = `${cifra}, ${nome}: ${casas
+    .map((c, i) => `${N - i}ª corda ${c == null ? 'não toca' : c === 0 ? 'solta' : `na casa ${c}, dedo ${DEDO[dedos[i]!]}`}`)
+    .join('; ')}`;
+  return { cifra, nome, casas, dedos, inicio, pestanas, alt };
+});
+---
+
+<ul class="acordes-musica">
+  {acordes.map((a) => (
+    <li>
+      <p class="topo"><strong>{a.cifra}</strong><span>{a.nome}</span></p>
+      <svg viewBox={`0 0 ${L} ${y(CASAS) + 6}`} role="img" aria-label={a.alt}>
+        {[...Array(CASAS + 1).keys()].map((c) => <line x1={x(0)} x2={x(N - 1)} y1={y(c)} y2={y(c)} class={c === 0 && a.inicio === 1 ? 'pestana-braco' : 'traste'} />)}
+        {a.casas.map((_, i) => <line x1={x(i)} x2={x(i)} y1={y(0)} y2={y(CASAS)} class="corda" />)}
+        {a.inicio > 1 && <text class="inicio" x={x(0) - 12} y={y(1) - ALT / 2 + 4} text-anchor="end">{a.inicio}ª</text>}
+        {a.pestanas.map((p) => <rect class="dedo" x={x(p.de) - 8} y={y(p.casa - a.inicio + 1) - ALT / 2 - 8} width={x(p.ate) - x(p.de) + 16} height="16" rx="8" />)}
+        {a.casas.map((c, i) =>
+          c == null ? <path class="mudo" d={`M${x(i) - 4} ${Y0 - 14}l8 8m0 -8l-8 8`} />
+          : c === 0 ? <circle class="solta" cx={x(i)} cy={Y0 - 10} r="4.2" />
+          : (
+            <>
+              <circle class="dedo" cx={x(i)} cy={y(c - a.inicio + 1) - ALT / 2} r="8" />
+              <text class="num" x={x(i)} y={y(c - a.inicio + 1) - ALT / 2 + 3.8} text-anchor="middle">{a.dedos[i]}</text>
+            </>
+          )
+        )}
+      </svg>
+    </li>
+  ))}
+</ul>
+<p class="acordes-musica__legenda">
+  O número na bolinha é o dedo: 1 indicador, 2 médio, 3 anelar, 4 mínimo. Bolinha vazia é corda solta e X é corda que não toca.
+</p>
+
+<style>
+  .acordes-musica { list-style: none; margin: 1.25rem 0 0.5rem; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 20px 14px; }
+  /* O corpo do post desenha marcador e recuo em todo li: aqui a lista é uma grade. */
+  ul.acordes-musica > li { margin: 0 !important; padding: 0 !important; min-width: 0; }
+  ul.acordes-musica > li::before { content: none !important; }
+  .acordes-musica .topo { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.25; margin: 0 0 4px; }
+  .acordes-musica .topo strong { font-size: 18px; font-weight: 800; color: var(--color-foreground); }
+  .acordes-musica .topo span { font-size: 12.5px; color: var(--color-muted); }
+  .acordes-musica svg { display: block; width: 100%; max-width: 142px; height: auto; margin: 0 auto; color: var(--color-foreground); }
+  .acordes-musica__legenda { font-size: 13.5px !important; color: var(--color-muted); margin: 0 0 1.75rem; }
+  .pestana-braco { stroke: currentColor; stroke-width: 4.5; stroke-linecap: round; }
+  .traste { stroke: var(--color-muted); stroke-opacity: 0.45; stroke-width: 1.4; }
+  .corda { stroke: var(--color-muted); stroke-width: 1.2; }
+  .mudo { stroke: var(--color-muted); stroke-width: 1.8; stroke-linecap: round; fill: none; }
+  .solta { stroke: currentColor; stroke-width: 1.6; fill: none; }
+  .dedo { fill: var(--color-brand-fill); }
+  .num { fill: #fff; font-size: 11px; font-weight: 800; }
+  .inicio { fill: var(--color-muted); font-size: 12px; font-weight: 700; }
+</style>

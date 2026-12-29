@@ -3,15 +3,17 @@
 // PageSpeed apontava "Melhorar a entrega de imagens". Usado via helper cardImg().
 //   /images/blog/<x>.(png|jpg)  ->  /images/blog/cards/<x>.webp   (800px)
 //   /images/<x>.(webp|png|jpg)  ->  /images/cards/<x>.webp        (900px)
-// Uso: node scripts/gen-card-thumbs.mjs
+// Uso: node scripts/gen-card-thumbs.mjs [slug...]   (sem slug, refaz todas)
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 
+const so = process.argv.slice(2);
+
 async function run(dir, outDir, width) {
   fs.mkdirSync(outDir, { recursive: true });
   const files = fs.readdirSync(dir).filter(
-    (f) => /\.(png|jpe?g|webp)$/i.test(f) && fs.statSync(path.join(dir, f)).isFile()
+    (f) => /\.(png|jpe?g|webp)$/i.test(f) && (!so.length || so.includes(path.parse(f).name)) && fs.statSync(path.join(dir, f)).isFile()
   );
   let ok = 0, saved = 0;
   for (const f of files) {

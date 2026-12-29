@@ -5,6 +5,8 @@
 // Marca com `guia` aponta para o post que já existe (página nova de marca disputaria a mesma
 // busca). Marca sem guia aponta para a âncora dela na página do instrumento (#marca-<nome>).
 
+import { GUIAS_MUSICA } from './guias-musica.ts';
+
 export interface Grupo {
   nome: string;
   /** Slug do post que fala dessa marca ou desse tipo. */
@@ -157,6 +159,7 @@ export const INSTRUMENTOS: Instrumento[] = [
     ],
     links: [
       ['Afinador de violão', '/afinador/'],
+      ['Músicas passo a passo', '/tablaturas/#musicas'],
       ['Dicionário de acordes', '/acordes/'],
       ['Curso de violão online', '/cursos/violao/'],
       ['Metrônomo online', '/metronomo/'],
@@ -209,6 +212,7 @@ export const INSTRUMENTOS: Instrumento[] = [
     links: [
       ['Curso de piano e teclado', '/cursos/piano-e-teclado/'],
       ['Acordes de teclado', '/blog/acordes-de-teclado/'],
+      ['Músicas passo a passo', '/tablaturas/#musicas'],
       ['Metrônomo online', '/metronomo/'],
       ['Presente para tecladista', '/blog/presente-para-tecladista/'],
     ],
@@ -761,12 +765,14 @@ const REGRAS: [string, RegExp][] = [
   ['sopros', /gaita|flauta|sax|trompete|clarinete|escaleta|^konig-/],
   ['teclados', /teclado|tecladista|pedal-de-sustain|piano|yamaha-(p-\d|psr)|^casio-|^roland-(e-x|xps)|acordeon|sintetizador|escaleta/],
   ['baixos', /(^|-)(contra)?baix(o|os|olao|ista)(-|$)|(jazz|precision)-bass|rumble/],
-  ['violoes', /viol(ao|oes)|yamaha-(c40|apx)|f310|^takamine|tempo-perdido|evidencias|sertanejo|capotraste/],
-  ['guitarras', /guitarr|stratocaster|telecaster|les-paul|gibson|squier|epiphone|^tagima|^strinberg|^ibanez|^cort-|yamaha-(pacifica|revstar)|jackson|emg-|captador|single-coil|fret-buzz|power-chord|como-tocar-(come|enter|seven|smoke|wish)/],
+  ['violoes', /viol(ao|oes)|yamaha-(c40|apx)|f310|^takamine|sertanejo|capotraste/],
+  ['guitarras', /guitarr|stratocaster|telecaster|les-paul|gibson|squier|epiphone|^tagima|^strinberg|^ibanez|^cort-|yamaha-(pacifica|revstar)|jackson|emg-|captador|single-coil|fret-buzz|power-chord/],
 ];
 
 /** Slugs das páginas de instrumento de um post, a principal primeiro (vazio para teoria e afins). */
 export function instrumentosDoPost(slug: string): string[] {
+  const musica = GUIAS_MUSICA.find((g) => g.slug === slug);
+  if (musica) return [musica.instrumento];
   return REGRAS.filter(([, re]) => re.test(slug)).map(([s]) => s);
 }
 
@@ -781,7 +787,8 @@ const COMPRA_SEM_PADRAO = new Set([
 const MODELO_SEM_PADRAO = new Set(['gibson-es-335', 'guitarra-jaguar', 'guitarra-jazzmaster']);
 
 /** Em que parte da lista de guias o post entra. */
-export function secaoDoGuia(slug: string): 'comprar' | 'modelos' | 'comparar' | 'tocar' {
+export function secaoDoGuia(slug: string): 'comprar' | 'modelos' | 'comparar' | 'musicas' | 'tocar' {
+  if (GUIAS_MUSICA.some((g) => g.slug === slug)) return 'musicas';
   if (COMPRA_SEM_PADRAO.has(slug)) return 'comprar';
   if (MODELO_SEM_PADRAO.has(slug)) return 'modelos';
   if (/^como-/.test(slug)) return 'tocar';

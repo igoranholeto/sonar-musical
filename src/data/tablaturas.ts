@@ -65,6 +65,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'metallica',
     dificuldade: 'Intermediário',
     genero: 'Metal',
+    guiaUrl: '/blog/como-tocar-nothing-else-matters-metallica/',
     preview: '/images/metallica-gershwin-2024-sonar.webp',
     fonteExterna: {
       url: 'https://tabs.ultimate-guitar.com/tab/metallica/nothing-else-matters-tabs-8519',
@@ -452,6 +453,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'legiao-urbana',
     dificuldade: 'Fácil',
     genero: 'Nacional',
+    guiaUrl: '/blog/como-tocar-pais-e-filhos-legiao-urbana/',
     preview: '/images/legiao-urbana-banda-sonar.webp',
     fonteExterna: {
       url: 'https://www.cifraclub.com.br/legiao-urbana/pais-e-filhos/',
@@ -464,6 +466,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'legiao-urbana',
     dificuldade: 'Intermediário',
     genero: 'Nacional',
+    guiaUrl: '/blog/como-tocar-faroeste-caboclo-legiao-urbana/',
     preview: '/images/legiao-urbana-banda-sonar.webp',
     fonteExterna: {
       url: 'https://www.cifraclub.com.br/legiao-urbana/faroeste-caboclo/',
@@ -488,6 +491,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'capital-inicial',
     dificuldade: 'Fácil',
     genero: 'Nacional',
+    guiaUrl: '/blog/como-tocar-primeiros-erros-capital-inicial/',
     preview: '/images/capital-inicial-live-sonar.jpg',
     fonteExterna: {
       url: 'https://www.cifraclub.com.br/capital-inicial/primeiros-erros/',
@@ -512,6 +516,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'charlie-brown-jr',
     dificuldade: 'Fácil',
     genero: 'Nacional',
+    guiaUrl: '/blog/como-tocar-so-os-loucos-sabem-charlie-brown-jr/',
     preview: '/images/charlie-brown-jr-chorao-sonar.jpg',
     fonteExterna: {
       url: 'https://www.cifraclub.com.br/charlie-brown-jr/so-os-loucos-sabem/',
@@ -536,6 +541,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'titas',
     dificuldade: 'Fácil',
     genero: 'Nacional',
+    guiaUrl: '/blog/como-tocar-epitafio-titas/',
     preview: '/images/titas-live-2012-sonar.jpg',
     fonteExterna: {
       url: 'https://www.cifraclub.com.br/titas/epitafio/',
@@ -560,6 +566,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'titas',
     dificuldade: 'Intermediário',
     genero: 'Nacional',
+    guiaUrl: '/blog/como-tocar-sonifera-ilha-titas/',
     preview: '/images/titas-live-2012-sonar.jpg',
     fonteExterna: {
       url: 'https://www.cifraclub.com.br/titas/sonifera-ilha/',
@@ -692,6 +699,7 @@ export const TABLATURAS: Tablatura[] = [
     artistaSlug: 'chitaozinho-e-xororo',
     dificuldade: 'Fácil',
     genero: 'Sertanejo',
+    guiaUrl: '/blog/como-tocar-fio-de-cabelo-chitaozinho-e-xororo/',
     preview: '/images/capa-xitaozinho-sona.webp',
     fonteExterna: {
       url: 'https://www.cifraclub.com.br/chitaozinho-e-xororo/fio-de-cabelo/',
