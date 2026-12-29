@@ -1,6 +1,6 @@
 ---
 nome: Chitãozinho & Xororó
-genero: Nacional
+genero: Sertanejo
 origem: Astorga, Brasil
 ano: 1970
 blurb: "Sertanejo raiz que virou pop: viola caipira brilhante, violão dedilhado

@@ -75,6 +75,8 @@ for (const [dir, ext] of [['src/data/blog', /\.mdx?$/], ['src/data/bandas', /\.m
       const desc = t.match(/^description:\s*"(.*)"\s*$/m)?.[1] ?? '';
       if (titulo.length > 70) err(p, `título com ${titulo.length} caracteres (máx. 70)`);
       if (desc.length > 160) err(p, `description com ${desc.length} caracteres (máx. 160)`);
+      // O preço do texto é trocado 3x por dia; a data na description ficava velha.
+      if (/\b\d\d\/\d\d\b/.test(desc)) err(p, 'description com data fixa: use "preço do dia"');
       // Capa local precisa existir e ter a miniatura WebP (node scripts/gen-card-thumbs.mjs).
       const capa = t.match(/^image:\s*"(\/images\/blog\/[^"]+)"\s*$/m)?.[1];
       if (capa) {

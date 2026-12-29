@@ -58,7 +58,7 @@ const ferramentas = [
   {
     href: '/tablaturas/',
     nome: 'Tablaturas',
-    desc: 'Busque tablaturas de riffs clássicos por música ou artista, para abrir no navegador ou baixar em PDF.',
+    desc: 'Procure pela música ou pelo artista e abra a tablatura grátis na fonte original.',
     tag: 'Tabs',
     icon: `<rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/>`,
   },
@@ -121,7 +121,7 @@ const schema = [
     <header class="tools-header">
       <h1>Ferramentas grátis para guitarra e violão</h1>
       <p class="tools-subtitle">
-        Tudo o que você precisa para estudar e tocar, direto no navegador. Sem instalar nada, sem criar conta, no computador ou no celular.
+        Afinador, metrônomo, acordes e escalas para usar no celular ou no computador. Não precisa instalar nem criar conta.
       </p>
     </header>
 
@@ -140,7 +140,7 @@ const schema = [
     </div>
 
     <section class="tools-downloads">
-      <h2 class="tools-downloads__title">📄 Downloads grátis para imprimir</h2>
+      <h2 class="tools-downloads__title">Para baixar e imprimir</h2>
       <div class="tools-downloads__list">
         {downloads.map((d) => (
           <a href={d.href} class="tools-download" download>

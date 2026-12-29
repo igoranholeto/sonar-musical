@@ -29,17 +29,17 @@ const categories = ['Todas', ...Array.from(new Set(allPosts.map((p) => p.data.ca
 ---
 
 <BaseLayout
-  title="Análises e Artigos"
-  description="Navegue por todas as análises de guitarras, amplificadores, pedais e acessórios do Sonar Musical. Guias de compra e dicas para todos os níveis."
+  title="Guias e Análises de Instrumentos Musicais"
+  description="Todos os guias do Sonar Musical: guitarra, violão, teclado, bateria, baixo, pedais, home studio e mais, com o preço do dia e para quem serve cada modelo."
   schema={schema}
   preloadImage={capaTopo ? { href: capaTopo } : undefined}
 >
   <div class="max-w-6xl mx-auto px-4 py-16">
     <!-- Cabeçalho da página -->
     <div class="mb-12 text-center">
-      <h1 class="text-4xl font-black mb-4">Análises e Artigos</h1>
+      <h1 class="text-4xl font-black mb-4">Todos os guias e análises</h1>
       <p class="text-muted max-w-xl mx-auto">
-        {posts.length} artigos sobre guitarras, amplificadores, pedais e muito mais.
+        São {posts.length} textos, do primeiro violão ao home studio. Procure pelo modelo ou filtre pela categoria.
       </p>
     </div>
 
