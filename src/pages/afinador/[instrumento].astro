@@ -1,7 +1,7 @@
 ---
-// Afinadores por instrumento (/afinador/cavaquinho/, /ukulele/, /viola-caipira/,
-// /bandolim/). Mesma ferramenta do /afinador/, com o instrumento já selecionado,
-// as afinações dele e um texto próprio. O de guitarra e violão continua em /afinador/.
+// Afinadores por instrumento (/afinador/guitarra/, /cavaquinho/, /ukulele/,
+// /viola-caipira/, /bandolim/). Mesma ferramenta do /afinador/, com o instrumento já
+// selecionado, as afinações dele e um texto próprio. O de violão é o /afinador/.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Trilha from '../../components/Trilha.astro';
 import Afinador from '../../components/Afinador.astro';
@@ -15,6 +15,11 @@ export function getStaticPaths() {
 const { p } = Astro.props as { p: Pagina };
 const url = `https://sonarmusical.com.br/afinador/${p.slug}/`;
 const outros = AFINADORES.filter((o) => o.slug !== p.slug);
+// Card de curso no fim do texto, só onde há hub em /cursos/<instrumento>/.
+const curso = ({
+  cavaquinho: 'Cavaquinho afinado. E agora, quer aprender a tocar?',
+  guitarra: 'Guitarra afinada. E agora, quer aprender a tocar?',
+} as Record<string, string>)[p.slug];
 
 const schema = [
   {
@@ -43,7 +48,7 @@ const schema = [
 ---
 
 <BaseLayout
-  artigo={{ aboutId: `${url}#app`, articleSection: 'Ferramentas' }} title={p.title} description={p.description} schema={schema}>
+  artigo={{ aboutId: `${url}#app`, articleSection: 'Ferramentas', publicadoEm: p.publicadoEm }} title={p.title} description={p.description} schema={schema}>
   <section class="tuner-page">
     <Trilha itens={[{ name: 'Início', path: '/' }, { name: 'Ferramentas', path: '/ferramentas/' }, { name: 'Afinador', path: '/afinador/' }, { name: p.nome[0].toUpperCase() + p.nome.slice(1), path: `/afinador/${p.slug}/` }]} />
     <div class="tuner-header">
@@ -66,7 +71,7 @@ const schema = [
       <div class="info-card">
         <h2 class="info-card__title">Lendo a agulha</h2>
         <p class="info-card__text">Agulha para a <strong>esquerda</strong>: nota baixa, aperte. Agulha para a <strong>direita</strong>: nota alta, afrouxe.</p>
-        <p class="info-card__text">O número em <em>cents</em> mostra o desvio exato. ±8 cents ou menos é considerado afinado.</p>
+        <p class="info-card__text">O número em <em>cents</em> mostra o desvio exato. Com até 4 cents de diferença, o visor marca a corda como afinada.</p>
       </div>
       <div class="info-card">
         <h2 class="info-card__title">Afinações</h2>
@@ -90,11 +95,11 @@ const schema = [
         </Fragment>
       ))}
 
-      {p.slug === 'cavaquinho' && <CursoDestaque hub="cavaquinho" bloco="afinador-cavaquinho" titulo="Cavaquinho afinado. E agora, quer aprender a tocar?" />}
+      {curso && <CursoDestaque hub={p.slug} bloco={`afinador-${p.slug}`} titulo={curso} />}
 
       <h2>Outros afinadores</h2>
       <p>
-        Também temos o <a href="/afinador/">afinador de violão e guitarra</a>{outros.map((o, i) => (
+        Também temos o <a href="/afinador/">afinador de violão</a>{outros.map((o, i) => (
           <Fragment>{i === outros.length - 1 ? ' e o ' : ', o '}<a href={`/afinador/${o.slug}/`}>afinador de {o.nome}</a></Fragment>
         ))}. Para treinar o ritmo, use o <a href="/metronomo/">metrônomo online</a>.
       </p>

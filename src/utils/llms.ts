@@ -40,7 +40,7 @@ const ORDEM_SECOES: (typeof BLOG_CATEGORIES)[number][] = [
 ];
 
 const FERRAMENTAS = [
-  { nome: 'Afinador online', url: '/afinador/', texto: 'afinador de violão e guitarra pelo microfone, com afinação padrão, Drop D, Open G, DADGAD e outras' },
+  { nome: 'Afinador de violão online', url: '/afinador/', texto: 'afina o violão pelo microfone, com a nota de referência de cada corda e as afinações padrão, meio tom abaixo, Drop D, DADGAD, Open G e outras' },
   { nome: 'Metrônomo online', url: '/metronomo/', texto: 'BPM ajustável, compassos 2/4, 3/4, 4/4 e 6/8, acento no primeiro tempo e tap tempo' },
   { nome: 'Dicionário de acordes', url: '/acordes/', texto: 'diagramas de acordes de violão e guitarra (maior, menor, 7, m7, maj7, sus4) com o som do acorde' },
   { nome: 'Gerador de escalas', url: '/gerador-de-escalas/', texto: 'escolha a tônica e a escala (maior, menor, pentatônica, blues) e veja as notas no braço da guitarra, com áudio' },

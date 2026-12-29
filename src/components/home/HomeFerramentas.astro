@@ -5,6 +5,7 @@
 // O bloco inteiro é clicável (link esticado); o do afinador lista os outros afinadores.
 
 const AFINADORES = [
+  { href: '/afinador/guitarra/', nome: 'Guitarra', desc: 'Padrão, Drop D, Drop C, meio tom abaixo e abertas, sem cabo e sem amplificador.' },
   { href: '/afinador/cavaquinho/', nome: 'Cavaquinho', desc: 'Ré Sol Si Ré, a do samba e do choro, e a natural Ré Sol Si Mi, pelo microfone do celular.' },
   { href: '/afinador/ukulele/', nome: 'Ukulele', desc: 'Sol Dó Mi Lá, Sol grave e barítono, direto no navegador.' },
   { href: '/afinador/viola-caipira/', nome: 'Viola caipira', desc: 'Cebolão em Ré, Cebolão em Mi, Rio Abaixo e Natural, par por par.' },
@@ -54,8 +55,8 @@ const PIX_BRACO: [number, number][] = [[11, 0], [12, 0], [11, 1], [12, 1], [10, 
           </svg>
           <span class="afi__nota">E<small>82,4 Hz</small></span>
         </div>
-        <h3 class="t__nome"><a class="t__link" href="/afinador/">Afinador de guitarra e violão</a></h3>
-        <p class="t__desc">Afina pelo microfone, com detecção automática da nota e afinações prontas como Drop D e Open G.</p>
+        <h3 class="t__nome"><a class="t__link" href="/afinador/">Afinador de violão</a></h3>
+        <p class="t__desc">Afina pelo microfone do celular: toque a corda, siga a agulha e ouça a nota certa de cada uma.</p>
         <ul class="afi__outros" role="list">
           {AFINADORES.map((a) => (
             <li>

@@ -29,6 +29,8 @@ interface Props {
     articleSection?: string;
     /** Data de conteúdo mais nova que o git não vê (ex.: preço conferido no build). */
     modificadoEm?: string | Date | null;
+    /** Publicação própria, quando a página divide o arquivo com outras mais antigas. */
+    publicadoEm?: string;
     /** false = só o JSON-LD (a página já mostra a data). */
     mostrarData?: boolean;
   };
@@ -56,7 +58,7 @@ const maisNova = (a?: string | Date | null, b?: string | Date | null) => {
   return new Date(Math.max(ta, tb)).toISOString();
 };
 const artigoModificado = artigo ? maisNova(datas?.modificado, artigo.modificadoEm) : null;
-const artigoPublicado = datas?.publicado ?? artigoModificado;
+const artigoPublicado = artigo?.publicadoEm ?? datas?.publicado ?? artigoModificado;
 const artigoSchema = artigo
   ? artigoDaPagina({
       path: Astro.url.pathname,

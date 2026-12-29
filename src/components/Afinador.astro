@@ -634,9 +634,21 @@ const ROTULOS: Record<string, string> = {
   .tip-dot--red    { background: #e63946; }
 
   /* ── Mobile tweaks ───────────────────────────────────────── */
+  /* No celular o botão do microfone precisa aparecer sem rolar muito */
+  @media (max-width: 640px) {
+    .tuner-page { padding-top: 1.25rem; }
+    .tuner-header { margin-bottom: 1.1rem; }
+    .tuner-header h1 { font-size: 1.55rem; }
+    .tuner-subtitle { font-size: 0.75rem; }
+    .instrument-tabs { margin-bottom: 0.8rem; }
+    .tuning-row { margin-bottom: 0.9rem; }
+    .needle-svg { max-width: 205px; }
+    .tuner-display { margin-bottom: 0.75rem; }
+  }
+
   @media (max-width: 400px) {
     .note-name { font-size: 4rem; }
-    .tuner-display { padding: 1.25rem 1rem 1rem; }
+    .tuner-display { padding: 0.8rem 1rem 0.8rem; }
     .strings-grid { gap: 0.35rem; }
   }
 
@@ -686,6 +698,36 @@ const ROTULOS: Record<string, string> = {
     line-height: 1.6;
     color: var(--color-muted);
   }
+
+  .tuner-content ul {
+    list-style: disc;
+    margin: 0 0 1rem;
+    padding-left: 1.25rem;
+  }
+
+  .tuner-content ul li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--color-muted);
+    margin-bottom: 0.4rem;
+  }
+
+  .tuner-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 1rem;
+    font-size: 0.88rem;
+    color: var(--color-muted);
+  }
+
+  .tuner-content th,
+  .tuner-content td {
+    text-align: left;
+    padding: 0.5rem 0.5rem 0.5rem 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .tuner-content th { color: var(--color-foreground); font-weight: 700; }
 
   .tuner-content a {
     color: var(--color-brand);
@@ -775,14 +817,14 @@ type Afinacao = { label: string; strings: string[]; oitavas?: boolean[] };
 const OIT_VIOLA = [true, true, true, false, false];
 const TUNINGS: Record<string, Afinacao[]> = {
   guitarra: [
-    { label: 'Standard (E)',   strings: ['E2','A2','D3','G3','B3','E4'] },
+    { label: 'Padrão',         strings: ['E2','A2','D3','G3','B3','E4'] },
     { label: 'Drop D',         strings: ['D2','A2','D3','G3','B3','E4'] },
     { label: 'Drop C',         strings: ['C2','G2','C3','F3','A3','D4'] },
     { label: 'Open G',         strings: ['D2','G2','D3','G3','B3','D4'] },
     { label: 'Open E',         strings: ['E2','B2','E3','G#3','B3','E4'] },
     { label: 'DADGAD',         strings: ['D2','A2','D3','G3','A3','D4'] },
-    { label: 'Half Step Down', strings: ['Eb2','Ab2','Db3','Gb3','Bb3','Eb4'] },
-    { label: 'Full Step Down', strings: ['D2','G2','C3','F3','A3','D4'] },
+    { label: 'Meio tom abaixo', strings: ['Eb2','Ab2','Db3','Gb3','Bb3','Eb4'] },
+    { label: 'Um tom abaixo',  strings: ['D2','G2','C3','F3','A3','D4'] },
     { label: 'Open D',         strings: ['D2','A2','D3','F#3','A3','D4'] },
   ],
   cavaquinho: [
@@ -804,13 +846,14 @@ const TUNINGS: Record<string, Afinacao[]> = {
     { label: 'Sol Ré Lá Mi (GDAE)', strings: ['G3','D4','A4','E5'] },
   ],
   violao: [
-    { label: 'Standard (E)',   strings: ['E2','A2','D3','G3','B3','E4'] },
+    { label: 'Padrão',         strings: ['E2','A2','D3','G3','B3','E4'] },
+    { label: 'Meio tom abaixo', strings: ['Eb2','Ab2','Db3','Gb3','Bb3','Eb4'] },
+    { label: 'Um tom abaixo',  strings: ['D2','G2','C3','F3','A3','D4'] },
     { label: 'Drop D',         strings: ['D2','A2','D3','G3','B3','E4'] },
-    { label: 'Open G',         strings: ['D2','G2','D3','G3','B3','D4'] },
-    { label: 'Nashville',      strings: ['E3','A3','D4','G4','B3','E4'] },
-    { label: 'Open D',         strings: ['D2','A2','D3','F#3','A3','D4'] },
-    { label: 'Half Step Down', strings: ['Eb2','Ab2','Db3','Gb3','Bb3','Eb4'] },
     { label: 'DADGAD',         strings: ['D2','A2','D3','G3','A3','D4'] },
+    { label: 'Open G',         strings: ['D2','G2','D3','G3','B3','D4'] },
+    { label: 'Open D',         strings: ['D2','A2','D3','F#3','A3','D4'] },
+    { label: 'Nashville',      strings: ['E3','A3','D4','G4','B3','E4'] },
   ],
 };
 const COM_PARES = new Set(['viola', 'bandolim']);
@@ -932,7 +975,7 @@ function atualizarCards(ativo: number, afinadoAgora: boolean, forcar = false) {
 function textoAlvoParado() {
   if (travada >= 0) {
     const s = afinacao().strings[travada];
-    return `Travado no <strong>${nomeCorda(travada)}</strong> (${SOLFEJO[letra(s)]}). Toque essa corda.`;
+    return `Travado ${pares() ? 'no' : 'na'} <strong>${nomeCorda(travada)}</strong> (${SOLFEJO[letra(s)]}). Toque essa corda.`;
   }
   return isListening ? 'Toque uma corda' : 'Toque aqui ou em Ativar microfone e depois numa corda';
 }

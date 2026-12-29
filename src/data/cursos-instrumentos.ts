@@ -72,7 +72,7 @@ export const CURSOS_INSTRUMENTOS: CursoInstrumento[] = [
     gratisOuPago: 'Dá para aprender violão só com conteúdo grátis, e muita gente aprendeu assim. O problema é a ordem: no YouTube cada vídeo começa de um lugar diferente, e você passa mais tempo escolhendo o que estudar do que estudando. Um curso pago vale quando você já tentou sozinho, travou e quer um caminho do começo ao fim.',
     livros: ['livro-primeiros-acordes-ao-violao', 'livro-metodo-paulinho-nogueira-violao', 'livro-iniciacao-ao-violao-vol-1-henrique-pinto', 'livro-3250-acordes-para-violao', 'livro-harmonia-aplicada-violao-guitarra-nelson-faria'],
     ferramentas: [
-      { href: '/afinador/', nome: 'Afinador online', texto: 'Afina o violão pelo microfone do celular ou do computador.' },
+      { href: '/afinador/', nome: 'Afinador de violão', texto: 'Afina pelo microfone do celular ou do computador.' },
       { href: '/acordes/', nome: 'Dicionário de acordes', texto: 'Desenho de cada acorde no braço, com as variações.' },
       { href: '/metronomo/', nome: 'Metrônomo online', texto: 'Para estudar troca de acordes e batidas no tempo.' },
     ],

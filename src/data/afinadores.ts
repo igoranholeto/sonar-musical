@@ -1,12 +1,14 @@
 // Conteúdo das páginas /afinador/<instrumento>/ (ver src/pages/afinador/[instrumento].astro).
 // As afinações em si ficam no script de src/components/Afinador.astro.
 
-export type Instrumento = 'cavaquinho' | 'ukulele' | 'viola' | 'bandolim';
+export type Instrumento = 'guitarra' | 'cavaquinho' | 'ukulele' | 'viola' | 'bandolim';
 export interface Pagina {
   slug: string;
   instrumento: Instrumento;
   nome: string;
   artigo: 'o' | 'a';
+  /** Só para página criada depois das primeiras: o arquivo é um só, e a data do git seria a delas. */
+  publicadoEm?: string;
   title: string;
   description: string;
   h1: string;
@@ -19,6 +21,47 @@ export interface Pagina {
 }
 
 export const AFINADORES: Pagina[] = [
+  {
+    slug: 'guitarra',
+    instrumento: 'guitarra',
+    nome: 'guitarra',
+    artigo: 'a',
+    publicadoEm: '2026-12-29T14:00:00-03:00',
+    title: 'Afinador de Guitarra Online e Grátis (Drop D, Drop C)',
+    description: 'Afinador de guitarra online e grátis pelo microfone: afinação padrão, Drop D, Drop C, meio tom abaixo, DADGAD e abertas, com agulha e desvio em cents.',
+    h1: 'Afinador de Guitarra Online',
+    subtitulo: 'Padrão · Drop D · Drop C · Grátis',
+    afinacoesResumo: 'Padrão, Drop D, Drop C, meio tom abaixo, um tom abaixo, DADGAD, Open G, Open D e Open E, da 6ª corda para a 1ª.',
+    intro: 'Este <strong>afinador de guitarra</strong> funciona pelo microfone do celular ou do computador, sem instalar aplicativo e sem cabo. Ele já abre na afinação padrão <strong>Mi, Lá, Ré, Sol, Si, Mi</strong>; para tocar em outra, escolha no menu. Toque uma corda por vez e leve a agulha até o centro.',
+    passos: [
+      'Escolha a afinação no menu. A <strong>padrão (E A D G B E)</strong> já vem selecionada.',
+      'Clique em <strong>Ativar microfone</strong> e permita o acesso.',
+      'Aproxime o aparelho da guitarra, ou do amplificador com som limpo, e toque a 6ª corda (a mais grossa) solta.',
+      'Agulha à esquerda: a corda está grave, aperte a tarraxa. À direita: está aguda, afrouxe.',
+      'Quando ficar verde e no centro, passe para a próxima corda até a 1ª. No fim, confira as seis de novo.',
+    ],
+    secoes: [
+      {
+        titulo: 'Afinações de guitarra no menu',
+        html: '<p>As notas vão da 6ª corda, a mais grossa, para a 1ª, a mais fina:</p><ul><li><strong>Padrão:</strong> E A D G B E (Mi, Lá, Ré, Sol, Si, Mi).</li><li><strong>Drop D:</strong> D A D G B E. Só a 6ª corda desce um tom, e o power chord sai com um dedo.</li><li><strong>Drop C:</strong> C G C F A D. É o Drop D um tom abaixo, comum no metal.</li><li><strong>Meio tom abaixo:</strong> Eb Ab Db Gb Bb Eb. As cordas ficam mais macias para bends.</li><li><strong>Um tom abaixo:</strong> D G C F A D.</li><li><strong>DADGAD:</strong> D A D G A D.</li><li><strong>Open G:</strong> D G D G B D. <strong>Open D:</strong> D A D F# A D. <strong>Open E:</strong> E B E G# B E.</li></ul><p>Para saber quando usar cada uma, veja o guia de <a href="/blog/afinacoes-de-guitarra/">afinações de guitarra</a>. Em Drop C e em um tom abaixo, cordas finas ficam frouxas e trastejam: compare os <a href="/blog/cordas-de-guitarra-009-ou-010/">calibres 009 e 010</a>.</p>',
+      },
+      {
+        titulo: 'Como afinar a guitarra sem ligar no amplificador',
+        html: '<p>A guitarra desligada soa baixo, mas o microfone do celular capta se estiver perto. Encoste a guitarra na perna, deixe o aparelho a um palmo das cordas e toque com um pouco mais de força, num lugar sem barulho. A barrinha ao lado dos Hz mostra se o som está chegando.</p><p>Com o amplificador ligado, use o canal limpo e desligue distorção, chorus e reverb. O efeito mistura outras frequências à nota, e o afinador passa a oscilar.</p>',
+      },
+      {
+        titulo: 'Por que a guitarra desafina logo depois de afinar',
+        html: '<p>As causas mais comuns são corda nova que ainda está esticando, corda velha, poucas voltas na tarraxa e nut prendendo a corda. Em guitarra com <strong>ponte flutuante</strong>, mexer em uma corda altera a tensão das outras: dê duas ou três passadas pelas seis até todas pararem no lugar.</p><p>Se ela continua escapando, siga o diagnóstico em <a href="/blog/guitarra-desafinando/">guitarra desafinando</a>. Para outros métodos, como afinar de ouvido, veja <a href="/blog/como-afinar-guitarra-guia-completo/">como afinar a guitarra</a>. E, para palco e ensaio, compare os modelos de pedal e de clipe em <a href="/blog/melhor-afinador-de-guitarra/">melhor afinador de guitarra</a>.</p>',
+      },
+    ],
+    faq: [
+      { question: 'Qual a afinação padrão da guitarra?', answer: 'Mi, Lá, Ré, Sol, Si, Mi (E A D G B E), da 6ª corda, a mais grossa, para a 1ª, a mais fina. É a mesma do violão e já vem selecionada no afinador.' },
+      { question: 'Como afinar a guitarra em Drop D?', answer: 'Escolha "Drop D" no menu e afrouxe a 6ª corda até o visor marcar Ré (D). As outras cinco cordas ficam como na afinação padrão: Lá, Ré, Sol, Si e Mi.' },
+      { question: 'Como afinar a guitarra em Drop C?', answer: 'Escolha "Drop C" no menu e desça as cordas para C G C F A D, da 6ª para a 1ª. É um tom abaixo do Drop D. Com cordas finas elas ficam frouxas, então vale usar um jogo mais grosso.' },
+      { question: 'Dá para afinar a guitarra sem cabo e sem amplificador?', answer: 'Sim. O afinador usa o microfone do aparelho. Deixe o celular perto das cordas, num lugar silencioso, e toque uma corda de cada vez.' },
+      { question: 'O afinador de guitarra é grátis e funciona no celular?', answer: 'Sim. É gratuito, sem cadastro e sem aplicativo. Funciona no navegador do celular ou do computador; basta permitir o microfone. O som é analisado no próprio aparelho e nada é gravado.' },
+    ],
+  },
   {
     slug: 'cavaquinho',
     instrumento: 'cavaquinho',
