@@ -1,0 +1,195 @@
+---
+// Quiz curto no fim das páginas de banda. Fica fechado até a pessoa tocar em "Começar".
+// Toda resposta está escrita na página (o lint confere as da página principal).
+import type { PerguntaQuiz } from '../../utils/bandas';
+
+interface Props {
+  /** "o Avenged Sevenfold", "os Titãs", "B.B. King". */
+  sobre: string;
+  perguntas: PerguntaQuiz[];
+  accent: string;
+  /** Aonde ir para aprender mais quando o resultado é baixo. */
+  links: { href: string; label: string }[];
+  url: string;
+}
+
+const { sobre, perguntas, accent, links, url } = Astro.props;
+---
+
+{perguntas.length > 0 && (
+  <section class="quiz" id="quiz" data-quiz data-sobre={sobre} data-url={url} style={`--cor:${accent}`} aria-labelledby="quiz-titulo">
+    <div class="quiz__capa">
+      <div>
+        <h2 id="quiz-titulo">Quiz: você conhece mesmo {sobre}?</h2>
+        <p>{perguntas.length} perguntas rápidas. As respostas estão todas nesta página.</p>
+      </div>
+      <button type="button" class="quiz__comecar" hidden>Começar o quiz</button>
+      <noscript><p>O quiz precisa de JavaScript ligado.</p></noscript>
+    </div>
+    <div class="quiz__jogo" hidden></div>
+    <template>
+      <ul role="list">
+        {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+      </ul>
+    </template>
+    <script type="application/json" set:html={JSON.stringify(perguntas).replace(/</g, '\\u003c')} />
+  </section>
+)}
+
+<style is:global>
+  .quiz { padding: 24px 26px; border-radius: 18px; background: #141414; color: #fff; }
+  .quiz__capa { display: flex; align-items: center; justify-content: space-between; gap: 18px 28px; flex-wrap: wrap; }
+  .quiz h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .quiz__capa p { margin-top: 5px; font-size: 15px; color: #b4b4b4; }
+  .quiz__comecar, .quiz__seguir { min-height: 44px; padding: 10px 20px; border-radius: 10px; background: #fff; color: #111; font-size: 15px; font-weight: 700; cursor: pointer; transition: background-color 0.15s ease, transform 0.14s ease; }
+  .quiz__comecar:hover, .quiz__seguir:hover { background: #dedede; }
+  .quiz__comecar:active, .quiz__seguir:active, .quiz__opcao:active { transform: scale(0.98); }
+  .quiz__jogo { max-width: 680px; }
+  .quiz__passo { font-size: 14px; color: #a8a8a8; font-variant-numeric: tabular-nums; }
+  .quiz__barra { height: 4px; margin: 10px 0 20px; border-radius: 2px; background: #2c2c2c; overflow: hidden; }
+  .quiz__barra i { display: block; height: 100%; background: var(--cor); transform-origin: left; transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+  .quiz__pergunta { font-size: 21px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+  .quiz__pergunta:focus { outline: none; }
+  .quiz__opcoes { display: grid; gap: 9px; margin-top: 16px; }
+  .quiz__opcao { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 11px 16px; border-radius: 11px; background: #232323; font-size: 16px; font-weight: 600; line-height: 1.35; text-align: left; color: #f0f0f0; cursor: pointer; transition: background-color 0.15s ease, transform 0.14s ease; }
+  .quiz__opcao:hover:not(:disabled) { background: #333; }
+  .quiz__opcao:disabled { cursor: default; color: #a5a5a5; }
+  .quiz__opcao.is-certa { background: #15502f; color: #fff; }
+  .quiz__opcao.is-errada { background: #6a1f28; color: #fff; }
+  .quiz__opcao b { flex-shrink: 0; font-size: 14px; }
+  .quiz__porque { margin: 16px 0; font-size: 16px; line-height: 1.6; color: #d8d8d8; }
+  .quiz__nota { font-size: 46px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .quiz__veredito { margin-top: 12px; font-size: 22px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.25; }
+  .quiz__veredito + p { margin-top: 6px; font-size: 16px; line-height: 1.6; color: #cfcfcf; }
+  .quiz__jogo ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; padding: 0; list-style: none; }
+  .quiz__jogo ul a { display: inline-block; padding: 8px 0; font-size: 15px; font-weight: 600; color: #fff; text-decoration: underline; text-decoration-color: var(--cor); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .quiz__botoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .quiz__outro { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; border-radius: 10px; background: #2b2b2b; font-size: 15px; font-weight: 700; color: #fff; cursor: pointer; }
+  .quiz__outro:hover { background: #3a3a3a; }
+  .quiz :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  @media (max-width: 599px) {
+    .quiz { padding: 20px 16px; }
+    .quiz__comecar { width: 100%; }
+  }
+</style>
+
+<script>
+  type Pergunta = { pergunta: string; certa: string; erradas: string[]; prova: string };
+
+  function criar<K extends keyof HTMLElementTagNameMap>(tag: K, classe = '', texto = ''): HTMLElementTagNameMap[K] {
+    const el = document.createElement(tag);
+    if (classe) el.className = classe;
+    if (texto) el.textContent = texto;
+    return el;
+  }
+  function embaralhar<T>(lista: T[]): T[] {
+    const l = [...lista];
+    for (let i = l.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [l[i], l[j]] = [l[j], l[i]];
+    }
+    return l;
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-quiz]').forEach((raiz) => {
+    const perguntas: Pergunta[] = JSON.parse(raiz.querySelector('script[type="application/json"]')!.textContent!);
+    const capa = raiz.querySelector<HTMLElement>('.quiz__capa')!;
+    const comecar = raiz.querySelector<HTMLButtonElement>('.quiz__comecar')!;
+    const jogo = raiz.querySelector<HTMLElement>('.quiz__jogo')!;
+    const links = raiz.querySelector('template')!;
+    const { sobre, url } = raiz.dataset;
+    let ordem: Pergunta[] = [];
+    let pontos = 0;
+
+    const ga = (evento: string, extra: Record<string, unknown> = {}) =>
+      (window as any).gtag?.('event', evento, { pagina: location.pathname, ...extra });
+
+    function mostrar(...partes: (Node | string)[]) {
+      jogo.replaceChildren(...partes);
+      const foco = jogo.querySelector<HTMLElement>('[data-foco]');
+      foco?.focus({ preventScroll: true });
+      if (raiz.getBoundingClientRect().top < 70) raiz.scrollIntoView({ block: 'center' });
+    }
+
+    function iniciar() {
+      ordem = embaralhar(perguntas);
+      pontos = 0;
+      capa.hidden = true;
+      jogo.hidden = false;
+      ga('quiz_inicio');
+      perguntar(0);
+    }
+
+    function perguntar(n: number) {
+      const q = ordem[n];
+      const passo = criar('p', 'quiz__passo', `Pergunta ${n + 1} de ${ordem.length}`);
+      const barra = criar('div', 'quiz__barra');
+      const cheio = criar('i');
+      cheio.style.transform = `scaleX(${n / ordem.length})`;
+      barra.append(cheio);
+      const titulo = criar('h3', 'quiz__pergunta', q.pergunta);
+      titulo.tabIndex = -1;
+      titulo.dataset.foco = '';
+      const opcoes = criar('div', 'quiz__opcoes');
+      const retorno = criar('div');
+      retorno.setAttribute('aria-live', 'polite');
+
+      embaralhar([q.certa, ...q.erradas]).forEach((texto) => {
+        const b = criar('button', 'quiz__opcao', texto);
+        b.type = 'button';
+        b.addEventListener('click', () => {
+          const acertou = texto === q.certa;
+          if (acertou) pontos++;
+          opcoes.querySelectorAll('button').forEach((o) => {
+            o.disabled = true;
+            if (o.textContent === q.certa) o.classList.add('is-certa');
+          });
+          if (!acertou) b.classList.add('is-errada');
+          b.append(criar('b', '', acertou ? 'Certo' : 'Errado'));
+          cheio.style.transform = `scaleX(${(n + 1) / ordem.length})`;
+          const seguir = criar('button', 'quiz__seguir', n + 1 < ordem.length ? 'Próxima pergunta' : 'Ver resultado');
+          seguir.type = 'button';
+          seguir.addEventListener('click', () => (n + 1 < ordem.length ? perguntar(n + 1) : terminar()));
+          retorno.append(criar('p', 'quiz__porque', `${acertou ? 'Isso.' : `Era ${q.certa}.`} ${q.prova}`), seguir);
+          seguir.focus({ preventScroll: true });
+        });
+        opcoes.append(b);
+      });
+      mostrar(passo, barra, titulo, opcoes, retorno);
+    }
+
+    function terminar() {
+      const total = ordem.length;
+      const nota = pontos === total ? 'perfeito' : pontos >= Math.ceil(total / 2) ? 'bom' : 'baixo';
+      const textos = {
+        baixo: ['Ainda falta estudar.', `Leia mais sobre ${sobre} aqui na página e tente de novo.`],
+        bom: ['Você sabe bem, mas ainda não chegou lá.', 'As respostas que faltaram estão na página. Dê mais uma lida e volte.'],
+        perfeito: ['Perfeito. Você é fã de verdade.', 'Mande para aquele amigo que diz que sabe tudo.'],
+      }[nota];
+      ga('quiz_fim', { acertos: pontos, total, resultado: nota });
+
+      const placar = criar('p', 'quiz__nota', `${pontos} de ${total}`);
+      const veredito = criar('h3', 'quiz__veredito', textos[0]);
+      veredito.tabIndex = -1;
+      veredito.dataset.foco = '';
+      const partes: Node[] = [placar, veredito, criar('p', '', textos[1])];
+      if (nota !== 'perfeito') partes.push(links.content.cloneNode(true));
+
+      const botoes = criar('div', 'quiz__botoes');
+      const denovo = criar('button', 'quiz__seguir', 'Fazer de novo');
+      denovo.type = 'button';
+      denovo.addEventListener('click', iniciar);
+      const desafio = `Acertei ${pontos} de ${total} no quiz sobre ${sobre}. E você?`;
+      const zap = criar('a', 'quiz__outro', 'Desafiar no WhatsApp');
+      zap.href = `https://wa.me/?text=${encodeURIComponent(`${desafio} ${url}#quiz`)}`;
+      zap.target = '_blank';
+      zap.rel = 'noopener';
+      zap.addEventListener('click', () => ga('quiz_compartilha', { acertos: pontos }));
+      botoes.append(denovo, zap);
+      mostrar(...partes, botoes);
+    }
+
+    comecar.hidden = false;
+    comecar.addEventListener('click', iniciar);
+  });
+</script>

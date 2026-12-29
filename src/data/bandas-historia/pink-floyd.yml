@@ -1,0 +1,180 @@
+preposicao: do
+tituloSeo: 'Integrantes do Pink Floyd: quem são, história e discos'
+descricaoSeo: Quem eram os integrantes do Pink Floyd, o papel de Syd Barrett, o que cada um tocava, a linha do tempo
+  da banda disco a disco e um quiz para fãs.
+tituloEquipamentos: 'Equipamentos do Pink Floyd: guitarra, baixo, teclado e eco'
+descricaoEquipamentos: A Strat preta e o eco de David Gilmour, o baixo de Roger Waters, os teclados de Richard Wright
+  e a bateria de Nick Mason, com opção barata e preço.
+perguntaIntegrantes: Quem eram os integrantes do Pink Floyd?
+respostaIntegrantes: A formação clássica do Pink Floyd tinha David Gilmour (guitarra e voz), Roger Waters (baixo
+  e voz), Richard Wright (teclados e voz) e Nick Mason (bateria). Syd Barrett, fundador e primeiro líder, saiu em
+  1968. Waters deixou a banda em 1985. Barrett morreu em 2006 e Wright em 2008.
+membros:
+- nome: David Gilmour
+  sobre:
+  - David Jon Gilmour nasceu em 6 de março de 1946, em Cambridge, na Inglaterra. Era amigo de Syd Barrett desde
+    a adolescência e entrou no fim de 1967, quando o colega já não conseguia fazer os shows.
+  - Depois da saída de Waters, em 1985, foi ele quem conduziu a banda. O disco solo Luck and Strange, de 2024, chegou
+    ao primeiro lugar no Reino Unido. [[Louder|https://www.loudersound.com/news/david-gilmour-celebrates-third-solo-uk-number-one-album-with-luck-and-strange]]
+  som:
+  - Gilmour toca devagar e deixa cada nota durar. O caminho é captador do braço ou da ponte com fuzz suave, eco
+    longo por baixo e bend bem afinado. Um delay com três repetições já muda tudo em "Comfortably Numb".
+  curiosidades:
+  - A Stratocaster preta dele foi vendida duas vezes por valor recorde. Em 2026 saiu por cerca de 14,5 milhões de
+    dólares. [[Guitar World|https://www.guitarworld.com/gear/live/jim-irsay-collection-auction-live]]
+  - Foi ele quem pagou as primeiras gravações de Kate Bush, quando ela ainda era adolescente.
+- nome: Roger Waters
+  sobre:
+  - George Roger Waters nasceu em 6 de setembro de 1943, em Great Bookham, na Inglaterra. O pai morreu na Segunda
+    Guerra Mundial quando ele era bebê, e a perda atravessa as letras de The Wall.
+  - Estudava arquitetura em Londres quando conheceu Nick Mason e Richard Wright.
+  - De The Dark Side of the Moon em diante escreveu quase todas as letras. Saiu em 1985 e tentou na Justiça impedir
+    que os outros usassem o nome.
+  som:
+  - As linhas de Waters são curtas, repetidas e tocadas com palheta. Um Precision com cordas novas e tom aberto
+    reproduz "Money" e "One of These Days", que ainda leva eco no baixo.
+  curiosidades:
+  - Em 1990 ele montou The Wall em Berlim, no lugar onde ficava o muro, em um dos maiores shows de rock da história.
+- nome: Richard Wright
+  sobre:
+  - Richard William Wright nasceu em Londres em 28 de julho de 1943. Aprendeu piano, violão, trompete e trombone
+    sozinho aos 12 anos, enquanto se recuperava de uma perna quebrada.
+  - É dele "The Great Gig in the Sky". Morreu de câncer em 15 de setembro de 2008, aos 65 anos. [[The Guardian|https://www.theguardian.com/music/2008/sep/16/pinkfloyd.popandrock]]
+  som:
+  - A cor do Pink Floyd vem dos acordes de Wright no órgão Hammond, com sintetizador por cima. Um teclado com bons
+    sons de órgão e um filtro lento já dão a cama de "Shine On You Crazy Diamond".
+  curiosidades:
+  - Tocou a turnê de The Wall já como músico contratado, saiu em 1981 e voltou em 1987.
+- nome: Nick Mason
+  sobre:
+  - Nicholas Berkeley Mason nasceu em Birmingham em 27 de janeiro de 1944. É o único que está em todos os discos
+    do Pink Floyd.
+  - Escreveu Inside Out, a história da banda contada por dentro, com bastante humor. [[The Guardian|https://www.theguardian.com/books/2004/nov/06/highereducation.biography1]]
+  - Desde 2018 toca ao vivo só o repertório dos primeiros anos com a Saucerful of Secrets. [[Site oficial|https://www.thesaucerfulofsecrets.com/]]
+  som:
+  - 'Mason toca atrás do tempo, com viradas espaçadas nos tons. Tons grandes e com pouca abafação importam mais
+    que quantidade de peças: "Time" começa com um solo quase só deles.'
+  curiosidades:
+  - Ele trocou as baterias Premier pelas Ludwig depois de ver Ginger Baker, do Cream, tocar com uma. [[MusicRadar|https://www.musicradar.com/news/drums/the-drumming-wisdom-of-nick-mason-626757]]
+  - Coleciona carros de corrida clássicos e já correu com eles nas 24 Horas de Le Mans.
+exIntegrantes:
+- nome: Syd Barrett
+  funcao: Guitarra e voz
+  anos: 1965 a 1968
+  nota: Fundador e compositor do primeiro disco. Morreu em 2006.
+linha:
+- ano: 1965
+  titulo: Um nome, dois músicos de blues
+  imagem: pink-floyd-1965
+  texto: Syd Barrett junta os nomes de Pink Anderson e Floyd Council e batiza a banda. [[Yahoo|https://www.yahoo.com/entertainment/music/articles/discover-unexpected-origins-pink-floyds-030000039.html]]
+- ano: 1967
+  titulo: The Piper at the Gates of Dawn
+  imagem: pink-floyd-1967
+  texto: O primeiro disco, quase todo de Barrett, é gravado em Abbey Road enquanto os Beatles trabalhavam no mesmo
+    prédio.
+- ano: 1968
+  titulo: Sai Barrett, fica Gilmour
+  texto: David Gilmour entra para cobrir Syd Barrett no palco. Meses depois a banda segue sem o fundador.
+  foto: David Gilmour
+- ano: 1971
+  titulo: O show sem plateia
+  imagem: pink-floyd-1971
+  texto: A banda toca no anfiteatro vazio de Pompeia para um filme que voltou aos cinemas em 2025, restaurado.
+- ano: 1973
+  titulo: The Dark Side of the Moon
+  texto: O disco do prisma passa de 45 milhões de cópias e de 800 semanas na parada americana. [[Billboard|https://www.billboard.com/music/music-news/pink-floyd-the-dark-side-of-the-moon-at-40-classic-track-by-track-review-1552399/]]
+  album: The Dark Side of the Moon
+- ano: 1975
+  titulo: Wish You Were Here
+  texto: A homenagem a Syd Barrett em "Shine On You Crazy Diamond" ocupa as duas pontas do disco.
+  album: Wish You Were Here
+- ano: 1976
+  titulo: O porco que fugiu
+  texto: O balão da sessão de fotos de Animals escapa da usina de Battersea e voa na direção do aeroporto de Heathrow.
+    [[Louder|https://www.loudersound.com/music/albums/pink-floyd-animals-50-dogs-inflatable-pig-algie]]
+  album: Animals
+- ano: 1979
+  titulo: The Wall
+  texto: A história de um astro que se isola do mundo vira disco duplo, turnê e, em 1982, filme.
+  album: The Wall
+- ano: 1985
+  titulo: Roger Waters deixa a banda
+  texto: Ele declara o grupo encerrado, mas Gilmour e Mason seguem com o nome.
+  foto: Roger Waters
+- ano: 2005
+  titulo: A última vez dos quatro
+  imagem: pink-floyd-2005
+  texto: David Gilmour, Roger Waters, Richard Wright e Nick Mason tocam juntos no Live 8, em Londres. [[Louder|https://www.loudersound.com/features/pink-floyd-reunite-at-live-8]]
+  foto: Richard Wright
+- ano: 2022
+  titulo: Uma música pela Ucrânia
+  imagem: pink-floyd-2022
+  texto: Gilmour e Nick Mason retomam o nome Pink Floyd para gravar "Hey, Hey, Rise Up!" com um cantor ucraniano.
+    [[The Guardian|https://www.theguardian.com/music/2022/apr/07/pink-floyd-reform-to-support-ukraine]]
+  foto: Nick Mason
+historia:
+- titulo: Os anos de Syd Barrett
+  texto:
+  - O Pink Floyd nasceu entre estudantes de arquitetura de Londres e virou a banda da casa nos clubes psicodélicos
+    de 1966, com luzes projetadas e improvisos longos.
+  - Barrett escrevia as músicas, cantava e tocava guitarra. O uso de drogas e a saúde mental abalada o tiraram de
+    cena em poucos meses. Ele gravou dois discos solo e passou o resto da vida em Cambridge, pintando e cuidando
+    do jardim.
+- titulo: Quatro discos seguidos
+  texto:
+  - De 1973 a 1979 a banda lançou The Dark Side of the Moon, Wish You Were Here, Animals e The Wall. Poucos grupos
+    têm uma sequência assim.
+  - O engenheiro Alan Parsons ajudou a montar os relógios, as moedas e as vozes de Dark Side, em uma época em que
+    cada efeito era fita cortada e colada à mão.
+  - O sucesso também separou a banda. Wright saiu em 1981 e Waters em 1985. O último disco de estúdio, The Endless
+    River, de 2014, foi feito com sobras de gravação e dedicado a Wright.
+  album: The Dark Side of the Moon
+curiosidades:
+- O prisma da capa de The Dark Side of the Moon atendeu a um pedido de Richard Wright, que queria algo simples e
+  forte.
+- A voz de "The Great Gig in the Sky" é de Clare Torry, chamada para uma única sessão.
+- O Pink Floyd entrou para o Hall da Fama do Rock em 1996. [[Rock and Roll Hall of Fame|https://rockhall.com/inductees/pink-floyd/]]
+- A banda passou de 250 milhões de discos vendidos no mundo.
+quiz:
+- pergunta: De onde vem o nome Pink Floyd?
+  certa: De dois músicos de blues
+  erradas:
+  - De um personagem de livro
+  - De uma marca de tinta
+  - De um cachorro
+  prova: Syd Barrett junta os nomes de Pink Anderson e Floyd Council e batiza a banda.
+- pergunta: Quem está em todos os discos da banda?
+  certa: Nick Mason
+  erradas:
+  - David Gilmour
+  - Roger Waters
+  - Richard Wright
+  prova: É o único que está em todos os discos do Pink Floyd.
+- pergunta: O que fugiu durante a foto de Animals?
+  certa: Um porco inflável
+  erradas:
+  - Um cavalo
+  - Uma ovelha
+  - Um balão de ar quente
+  prova: O balão da sessão de fotos de Animals escapa da usina de Battersea
+- pergunta: Quem é homenageado em "Shine On You Crazy Diamond"?
+  certa: Syd Barrett
+  erradas:
+  - O pai de Roger Waters
+  - Jimi Hendrix
+  - Kate Bush
+  prova: A homenagem a Syd Barrett em "Shine On You Crazy Diamond" ocupa as duas pontas do disco.
+- pergunta: Em que ano os quatro tocaram juntos pela última vez?
+  certa: '2005'
+  erradas:
+  - '1985'
+  - '1996'
+  - '2014'
+  prova: David Gilmour, Roger Waters, Richard Wright e Nick Mason tocam juntos no Live 8, em Londres.
+- pergunta: Quem compôs "The Great Gig in the Sky"?
+  certa: Richard Wright
+  erradas:
+  - David Gilmour
+  - Roger Waters
+  - Nick Mason
+  prova: É dele "The Great Gig in the Sky".

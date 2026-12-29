@@ -1,0 +1,137 @@
+---
+// Setup de um integrante: foto do artista ao lado dos equipamentos, cada um com a foto do
+// produto, o preço de hoje e o botão do Mercado Livre.
+import { iniciais } from '../../utils/generos';
+import type { Integrante, ProdutoSetup } from '../../utils/bandas';
+
+interface Props {
+  membro: Integrante;
+}
+
+const { membro } = Astro.props;
+const linhas = (s: Integrante['setup'][number]) =>
+  ([
+    ['original', 'Original', s.original, 'equipamento-banda'],
+    ['low', s.maisBarato ? 'Mais barato' : 'Alternativa', s.low, 'equipamento-banda-low'],
+  ] as [string, string, ProdutoSetup | undefined, string][]).filter(([, , p]) => !!p) as [string, string, ProdutoSetup, string][];
+---
+
+<div class="setup">
+  <figure class="setup__artista">
+    {membro.foto ? (
+      <img src={membro.foto} alt={membro.fotoAlt ?? membro.nome} width="300" height="340" loading="lazy" decoding="async" />
+    ) : (
+      <span aria-hidden="true">{iniciais(membro.nome)}</span>
+    )}
+    <figcaption>
+      <strong>{membro.nome}</strong>
+      {membro.funcao}
+      {membro.status && <small>{membro.status}</small>}
+    </figcaption>
+  </figure>
+  <div class="setup__lista">
+    <h4 class="setup__titulo">Setup de {membro.nome}</h4>
+    <div class="setup__grade">
+      {membro.setup.map((s) => (
+        <div class="equip">
+          <h5 class="equip__tipo">{s.tipo}</h5>
+          {linhas(s).map(([chave, etiqueta, p, bloco]) => (
+            <div class={`equip__item equip__item--${chave}`}>
+              <div class="equip__foto">
+                {p.imagem && p.href ? (
+                  <a href={p.href} target="_blank" rel="noopener noreferrer sponsored nofollow" tabindex="-1" aria-hidden="true" data-espelho>
+                    <img src={p.imagem} alt={p.imagemAlt ?? p.nome} width="112" height="112" loading="lazy" decoding="async" />
+                  </a>
+                ) : p.imagem ? (
+                  <img src={p.imagem} alt={p.imagemAlt ?? p.nome} width="112" height="112" loading="lazy" decoding="async" />
+                ) : (
+                  <span>Sem foto</span>
+                )}
+              </div>
+              <div class="equip__texto">
+                <p class="equip__etiqueta">{etiqueta}</p>
+                <p class="equip__nome">{p.nome}</p>
+                {p.obs && <p class="equip__obs">{p.obs}</p>}
+                {p.similar && (
+                  <p class="equip__similar">Esse modelo não é vendido novo no Brasil. O mais parecido à venda, na foto: <strong>{p.similar}</strong>.</p>
+                )}
+                {p.preco && p.href && (
+                  <p class="equip__preco">
+                    <strong>{p.preco}</strong>
+                    {p.pix && <span>no Pix</span>}
+                  </p>
+                )}
+                {p.href ? (
+                  <a
+                    class="equip__btn"
+                    href={p.href}
+                    target="_blank"
+                    rel="noopener noreferrer sponsored nofollow"
+                    data-produto={p.similar ?? p.nome}
+                    data-bloco={bloco}
+                    data-valor={p.valor}
+                    aria-label={`Ver ${p.similar ?? p.nome} no Mercado Livre`}
+                  >
+                    Ver no Mercado Livre
+                  </a>
+                ) : (
+                  <p class="equip__sem">Peça antiga, sem anúncio novo à venda.</p>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+  </div>
+</div>
+
+<style is:global>
+  .setup { display: grid; grid-template-columns: 232px minmax(0, 1fr); gap: 28px; margin-bottom: 34px; }
+  .setup__artista { position: relative; align-self: start; border-radius: 16px; overflow: hidden; background: var(--fundo); min-height: 260px; }
+  .setup__artista img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
+  .setup__artista > span { display: flex; align-items: center; justify-content: center; height: 230px; font-size: 64px; font-weight: 800; color: rgba(255, 255, 255, 0.9); }
+  .setup__artista figcaption { padding: 13px 15px 15px; background: #1a1a1a; font-size: 14px; line-height: 1.45; color: #c4c4c4; }
+  .setup__artista figcaption strong { display: block; font-size: 17px; font-weight: 800; color: #fff; }
+  .setup__artista figcaption small { display: block; font-size: 13px; color: #a0a0a0; }
+  .setup__lista { min-width: 0; container-type: inline-size; }
+  .setup__titulo { margin-bottom: 14px; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; color: #fff; }
+  .setup__grade { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  @container (min-width: 700px) { .setup__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .equip { border-radius: 16px; background: #181818; overflow: hidden; }
+  .equip__tipo { padding: 12px 16px 0; font-size: 15px; font-weight: 700; color: var(--cor); }
+  .equip__item { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 15px; padding: 14px 16px 18px; }
+  .equip__item + .equip__item { border-top: 1px solid #2b2b2b; }
+  .equip__foto { width: 112px; height: 112px; padding: 6px; border-radius: 12px; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .equip__foto a { display: block; }
+  .equip__foto img { width: 100px; height: 100px; object-fit: contain; }
+  .equip__foto > span { font-size: 13px; color: #666; }
+  .equip__etiqueta { font-size: 13px; font-weight: 600; color: #ababab; }
+  .equip__item--low .equip__etiqueta { color: #6fd39a; }
+  .equip__nome { margin-top: 1px; font-size: 16.5px; font-weight: 700; line-height: 1.3; color: #fff; }
+  .equip__obs, .equip__similar, .equip__sem { margin-top: 5px; font-size: 14px; line-height: 1.45; color: #b2b2b2; }
+  .equip__similar strong { color: #ececec; font-weight: 600; }
+  .equip__preco { margin-top: 9px; display: flex; align-items: baseline; gap: 6px; }
+  .equip__preco strong { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: #fff; font-variant-numeric: tabular-nums; }
+  .equip__preco span { font-size: 13px; color: #a6a6a6; }
+  .equip__btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 42px; margin-top: 10px; padding: 9px 16px;
+    border-radius: 10px; background: var(--color-brand-fill); font-size: 14px; font-weight: 700; color: #fff; transition: background-color 0.15s ease;
+  }
+  .equip__btn:hover { background: var(--color-brand-dark); }
+  .equip__item--low .equip__btn { background: transparent; box-shadow: inset 0 0 0 1.5px #5a5a5a; }
+  .equip__item--low .equip__btn:hover { box-shadow: inset 0 0 0 1.5px #aaa; }
+  @media (max-width: 899px) {
+    .setup { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+    .setup__artista { display: grid; grid-template-columns: 118px minmax(0, 1fr); min-height: 0; background: #1a1a1a; }
+    .setup__artista img { aspect-ratio: 1 / 1.1; }
+    .setup__artista > span { height: 128px; font-size: 40px; background: var(--fundo); }
+    .setup__artista figcaption { align-self: center; background: none; }
+  }
+  @media (max-width: 480px) {
+    .equip__item { grid-template-columns: 96px minmax(0, 1fr); gap: 13px; padding: 13px 13px 16px; }
+    .equip__foto { width: 96px; height: 96px; }
+    .equip__foto img { width: 84px; height: 84px; }
+    .equip__btn { width: 100%; }
+  }
+</style>

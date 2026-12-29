@@ -49,7 +49,7 @@ integrantes:
           nome: Yamaha YTR-2330
           preco: ~R$ 3.500
           obs: Trompete estudante confiável para começar.
-          urlAfiliado: https://meli.la/1wJusf4
+          urlAfiliado: https://meli.la/2WiXCQr
       - tipo: Surdina
         original:
           nome: Harmon Mute (sem haste)
@@ -87,7 +87,7 @@ integrantes:
           preco: ~R$ 15.950
           obs: Sax estudante com boa afinação e resposta.
           similar: "Yamaha YTS-480"
-          urlAfiliado: https://meli.la/2tczk86
+          urlAfiliado: https://meli.la/2vFGc9y
   - foto: /images/bill-evans-sonar.webp
     fotoAlt: "Bill Evans de óculos tocando piano, em foto preto e branco"
     pontos:

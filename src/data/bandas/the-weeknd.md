@@ -56,9 +56,8 @@ integrantes:
         low:
           nome: Shure SM7B
           preco: ~R$ 2.838
-          obs: Mesmo modelo usado pela equipe do Weeknd nas gravações da
-            trilogia de mixtapes "Trilogy", dinâmico, rejeita ruído de
-            ambiente e é um clássico de home studio.
+          obs: Dinâmico, rejeita o ruído do ambiente e perdoa quarto sem
+            tratamento. É um clássico de home studio.
           urlAfiliado: https://meli.la/1v2xxHb
 albuns:
   - nome: House of Balloons

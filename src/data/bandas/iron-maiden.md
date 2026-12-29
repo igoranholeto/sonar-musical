@@ -56,7 +56,7 @@ integrantes:
           nome: Marshall JMP (cabeçote)
           preco: ~R$ 7.995
           similar: "Marshall Origin 20H"
-          urlAfiliado: https://meli.la/2zarDmT
+          urlAfiliado: https://meli.la/1bQH6hp
         low:
           nome: Hartke HD75 Combo
           preco: ~R$ 3.200
@@ -98,7 +98,7 @@ integrantes:
           similar: "Shure PSM 300"
           urlAfiliado: https://meli.la/2GC7ZMh
         low:
-          nome: Behringer Powerplay In-ear
+          nome: Behringer Powerplay P1 (amplificador de fone)
           preco: ~R$ 846
           obs: Retorno limpo no palco.
           urlAfiliado: https://meli.la/1MKws86
@@ -108,7 +108,7 @@ integrantes:
       - Legato fluido e vibrato suave, solos "líquidos".
       - "Strat com captação quente: sustain sem perder o brilho."
     inspiracoes: Jimi Hendrix, Ritchie Blackmore
-    anos: 1976 – hoje
+    anos: 1976–1977 · 1978 – hoje
     funcao: Guitarra
     status: Guitarrista
     resumo: Dave Murray é guitarrista do Iron Maiden desde os primórdios da banda,
@@ -136,9 +136,9 @@ integrantes:
           similar: "Marshall Studio Classic SC20H (JCM800 de 20 W)"
           urlAfiliado: https://meli.la/1HKdZ8N
         low:
-          nome: Boss Katana 100 MkII
-          preco: ~R$ 5.490
-          obs: Ganho British apertado.
+          nome: Boss Katana-Head MkII (100 W)
+          preco: ~R$ 3.860
+          obs: Cabeçote de 100 W com alto-falante interno. Ganho British apertado.
           urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/adrian-smith-iron-maiden-sonar.webp
     fotoAlt: "Adrian Smith tocando guitarra ao vivo com o Iron Maiden, de bandana na cabeça"
@@ -174,9 +174,9 @@ integrantes:
           similar: "Marshall Studio Classic SC20H (JCM800 de 20 W)"
           urlAfiliado: https://meli.la/1HKdZ8N
         low:
-          nome: Boss Katana 100 MkII
-          preco: ~R$ 5.490
-          obs: Crunch clássico.
+          nome: Boss Katana-Head MkII (100 W)
+          preco: ~R$ 3.860
+          obs: Cabeçote de 100 W com alto-falante interno. Crunch clássico.
           urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/janick-gers-iron-maiden-sonar.webp
     fotoAlt: "Janick Gers tocando guitarra Stratocaster com a perna erguida no palco do Iron Maiden"
@@ -210,7 +210,7 @@ integrantes:
           nome: Marshall JMP
           preco: ~R$ 7.995
           similar: "Marshall Origin 20H"
-          urlAfiliado: https://meli.la/2zarDmT
+          urlAfiliado: https://meli.la/1bQH6hp
         low:
           nome: Boss Katana 50 Gen 3
           preco: ~R$ 3.633

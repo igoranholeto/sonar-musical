@@ -8,6 +8,7 @@ blurb: "Solos que respiram: delays espaçosos, sustain infinito e um Stratocaste
 fotoCapa: /images/pink-floyd-sonar.webp
 fotoCapaAlt: "Integrantes do Pink Floyd posando envoltos em tecido rosa, em foto promocional"
 fotoCapaPosition: 10
+fotoCapaFocoX: 42
 kit:
   - id: squier-debut-stratocaster
     papel: "Guitarra"
@@ -28,7 +29,7 @@ integrantes:
       - Bends longos com sustain quase infinito.
       - Uso extensivo de delay para criar espaço e atmosfera.
     inspiracoes: Hank Marvin, B.B. King, Albert King
-    anos: 1968 – hoje
+    anos: 1967 – hoje
     funcao: Guitarra / Vocal
     status: Guitarrista e vocalista
     resumo: David Gilmour entrou para o Pink Floyd em 1968 e se tornou o principal
@@ -85,7 +86,7 @@ integrantes:
       - Camadas de órgão e sintetizador que criam a atmosfera espacial.
       - Acordes suspensos que dão o clima psicodélico à banda.
     inspiracoes: Miles Davis, música clássica
-    anos: 1965–1979 · 1987–2008
+    anos: 1965–1981 · 1987–2008
     funcao: Teclados
     status: Membro fundador
     resumo: Richard Wright foi tecladista e cofundador do Pink Floyd. Suas camadas
@@ -105,7 +106,7 @@ integrantes:
           preco: ~R$ 1.605
           obs: Sons de órgão e pads para recriar a atmosfera.
           similar: "Yamaha PSR-E383"
-          urlAfiliado: https://meli.la/1cXS2By
+          urlAfiliado: https://meli.la/2SUjrXC
   - foto: /images/nick-mason-pink-floyd.webp
     fotoAlt: "Nick Mason tocando bateria ao vivo, de camiseta branca"
     pontos:

@@ -8,6 +8,7 @@ blurb: Thrash metal cirúrgico e pesado. O tom de James virou sinônimo de
 fotoCapa: /images/metallica-gershwin-2024-sonar.webp
 fotoCapaAlt: Os quatro integrantes do Metallica lado a lado no Gershwin Prize da Library of Congress, em 2024
 fotoCapaPosition: 25
+fotoCapaFocoX: 55
 kit:
   - id: jackson-js22-dinky
     papel: "Guitarra"
@@ -58,9 +59,9 @@ integrantes:
           similar: "Mesa Boogie Single Rectifier"
           urlAfiliado: https://meli.la/21jwg8a
         low:
-          nome: Boss Katana 100 MkII
-          preco: ~R$ 5.490
-          obs: Canais de alto ganho versáteis pro peso do thrash.
+          nome: Boss Katana-Head MkII (100 W)
+          preco: ~R$ 3.860
+          obs: Cabeçote de 100 W com alto-falante interno. Canais de alto ganho versáteis pro peso do thrash.
           urlAfiliado: https://meli.la/2uGkJSa
   - foto: /images/kirk-hammett-integrante-sonar.webp
     fotoAlt: "Kirk Hammett tocando guitarra de pintura colorida ao vivo com o Metallica"
@@ -120,12 +121,12 @@ integrantes:
           nome: Fender Robert Trujillo Jazz Bass Signature
           preco: ~R$ 8.299
           similar: "Fender Player II Jazz Bass"
-          urlAfiliado: https://meli.la/15crRzG
+          urlAfiliado: https://meli.la/1FSECe8
         low:
           nome: Squier Classic Vibe Jazz Bass
           preco: ~R$ 4.731
           obs: Tom clássico de Jazz Bass por uma fração do preço.
-          urlAfiliado: https://meli.la/1nGhk8Y
+          urlAfiliado: https://meli.la/279bekP
       - tipo: Amplificação
         original:
           nome: Ampeg SVT Classic

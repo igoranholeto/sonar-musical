@@ -21,6 +21,8 @@ kit:
     porque: "Calibre .010, macio o bastante para treinar o vibrato que virou assinatura dele."
 integrantes:
   - nome: B.B. King
+    foto: /images/bandas/bb-king-b-b-king.webp
+    fotoAlt: "B.B. King tocando a guitarra Lucille no palco, em 2009"
     funcao: Guitarra / Vocal
     anos: 1949–2015
     status: Guitarrista e vocalista principal

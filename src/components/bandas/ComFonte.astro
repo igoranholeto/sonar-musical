@@ -1,0 +1,29 @@
+---
+// Texto com as fontes marcadas como [[Veículo|url]]: ver src/utils/fontes.ts.
+import { comFonte } from '../../utils/fontes';
+
+interface Props {
+  texto: string;
+}
+
+const { texto } = Astro.props;
+---
+
+<Fragment set:html={comFonte(texto)} />
+
+<style is:global>
+  .fonte {
+    position: relative; /* segura o texto só para leitor de tela dentro das áreas com rolagem */
+    display: inline-block;
+    padding: 1px 2px;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #979797;
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 255, 255, 0.22);
+    text-underline-offset: 3px;
+    transition: color 0.15s ease;
+  }
+  .fonte:hover { color: #fff; text-decoration-color: currentColor; }
+</style>

@@ -6,6 +6,7 @@ ano: 1999
 fotoCapa: /images/avenged-sevenfold-live-2009-sonar.jpg
 fotoCapaAlt: Avenged Sevenfold ao vivo em festival em 2009, com a banda completa no palco
 fotoCapaPosition: 45
+fotoCapaFocoX: 10
 blurb: Duas guitarras técnicas em disputa cordial, um vocal que evoluiu do grito
   hardcore pro registro melódico e uma reverência assumida ao heavy metal
   clássico de Sabbath, Maiden e Metallica.
@@ -53,14 +54,14 @@ integrantes:
           nome: Shure SM58
           preco: ~R$ 907
           obs: Dinâmico robusto e testado em palco por uma fração do preço.
-          urlAfiliado: https://meli.la/1Hc7CqW
+          urlAfiliado: https://meli.la/32KzXVT
       - tipo: Monitoração
         original:
           nome: In-ear Shure PSM 300
           preco: ~R$ 7.324
           urlAfiliado: https://meli.la/2GC7ZMh
         low:
-          nome: Behringer Powerplay In-ear
+          nome: Behringer Powerplay P1 (amplificador de fone)
           preco: ~R$ 846
           obs: Retorno limpo pra acompanhar a troca de registro vocal.
           urlAfiliado: https://meli.la/1MKws86
@@ -69,7 +70,7 @@ integrantes:
     foto: /images/synyster-gates-sonar.jpg
     fotoAlt: Synyster Gates tocando guitarra ao vivo com sua Schecter signature
     status: Guitarrista solo
-    anos: 1999 – hoje
+    anos: 2001 – hoje
     inspiracoes: Eddie Van Halen, jazz (Musicians Institute), Brian Haner Sr.
     resumo: Synyster Gates (Brian Elwin Haner Jr.) entrou pro Avenged Sevenfold
       ainda no fim de 1999, pouco depois da formação da banda, e é o
@@ -102,9 +103,9 @@ integrantes:
           similar: "Marshall DSL100HR"
           urlAfiliado: https://meli.la/18FR3FP
         low:
-          nome: Boss Katana 100 MkII
-          preco: ~R$ 5.490
-          obs: Canais de alto ganho versáteis pros solos mais técnicos.
+          nome: Boss Katana-Head MkII (100 W)
+          preco: ~R$ 3.860
+          obs: Cabeçote de 100 W com alto-falante interno. Canais de alto ganho versáteis pros solos mais técnicos.
           urlAfiliado: https://meli.la/2uGkJSa
   - nome: Zacky Vengeance
     funcao: Guitarra base
@@ -143,9 +144,9 @@ integrantes:
           similar: "Marshall DSL100HR"
           urlAfiliado: https://meli.la/18FR3FP
         low:
-          nome: Boss Katana 100 MkII
-          preco: ~R$ 5.490
-          obs: Ganho encorpado à meia potência, como Zacky usa ao vivo.
+          nome: Boss Katana-Head MkII (100 W)
+          preco: ~R$ 3.860
+          obs: Cabeçote de 100 W com alto-falante interno. Ganho encorpado à meia potência, como Zacky usa ao vivo.
           urlAfiliado: https://meli.la/2uGkJSa
   - nome: Johnny Christ
     funcao: Baixo
@@ -174,7 +175,7 @@ integrantes:
           nome: Squier Classic Vibe Jazz Bass
           preco: ~R$ 4.731
           obs: Base pro tom agressivo com captações ativas por menos.
-          urlAfiliado: https://meli.la/1nGhk8Y
+          urlAfiliado: https://meli.la/279bekP
       - tipo: Amplificação
         original:
           nome: Gallien-Krueger 2001RB

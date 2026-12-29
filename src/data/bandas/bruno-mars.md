@@ -56,7 +56,7 @@ integrantes:
           nome: Shure SM58
           preco: ~R$ 907
           obs: Captação vocal clássica e confiável no palco.
-          urlAfiliado: https://meli.la/1Hc7CqW
+          urlAfiliado: https://meli.la/32KzXVT
   - nome: The Hooligans
     funcao: Teclas / Sopros
     foto: /images/the-hooligans-brunomars-sonar.webp

@@ -20,11 +20,13 @@ kit:
     porque: "São três no kit: dá para o dueto e ainda sobra um."
 integrantes:
   - nome: Chitãozinho
+    foto: /images/bandas/chitaozinho-e-xororo-chitaozinho.webp
+    fotoAlt: "Chitãozinho de chapéu tocando violão no palco, em 2015"
     funcao: Vocal / Viola
     anos: 1970 – hoje
     status: Membro fundador
     inspiracoes: Tonico e Tinoco, música caipira raiz
-    resumo: Chitãozinho é a voz e a viola caipira da dupla que ajudou a levar o
+    resumo: Chitãozinho é a segunda voz e a viola caipira da dupla que ajudou a levar o
       sertanejo raiz ao grande público. Seu dedilhado brilhante na viola de dez
       cordas e a harmonia vocal em terças com Xororó se tornaram a marca
       registrada da dupla.
@@ -43,19 +45,19 @@ integrantes:
           preco: ~R$ 1.453
           obs: Timbre de viola de dez cordas pra começar.
           similar: "Rozini RV151 Ponteio, acústica, verniz fosco"
-          urlAfiliado: https://meli.la/2v8cm44
+          urlAfiliado: https://meli.la/2au4cQk
   - foto: /images/xororo-integrante-sonar.webp
     fotoAlt: "Xororó sorrindo no palco com uma guitarra de 12 cordas amarela, de paletó vinho"
     pontos:
       - Base de violão que sustenta a marcação rítmica da dupla.
-      - Segunda voz que veste a melodia em harmonia de terças.
+      - Primeira voz, a mais aguda, que leva a melodia principal.
     inspiracoes: Tonico e Tinoco, música caipira raiz
     anos: 1970 – hoje
     funcao: Vocal / Violão
     status: Membro fundador
-    resumo: Xororó é a segunda voz e o violão da dupla, responsável pela base
-      rítmica que sustenta as canções. Sua voz veste a melodia principal em
-      harmonia de terças ao lado de Chitãozinho.
+    resumo: Xororó é a primeira voz e o violão da dupla, responsável pela base
+      rítmica que sustenta as canções. É dele a melodia principal, com
+      Chitãozinho em harmonia de terças.
     nome: Xororó
     setup:
       - tipo: Violão

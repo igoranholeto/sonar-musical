@@ -1,9 +1,25 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { generoAccent, generoGradient, generoSoft, iniciais, metaDescription, slugify } from '../../../utils/generos';
+import { generoAccent, generoGradient, slugify } from '../../../utils/generos';
 import Lightbox from '../../../components/Lightbox.astro';
 import KitProdutos from '../../../components/KitProdutos.astro';
+import ComFonte from '../../../components/bandas/ComFonte.astro';
+import LinhaDoTempo from '../../../components/bandas/LinhaDoTempo.astro';
+import PainelIntegrantes from '../../../components/bandas/PainelIntegrantes.astro';
+import QuizBanda from '../../../components/bandas/QuizBanda.astro';
+import SobreIntegrante from '../../../components/bandas/SobreIntegrante.astro';
+import {
+  comArtigo,
+  comPreposicao,
+  discosDaBanda,
+  historiaDaBanda,
+  integrantesDaBanda,
+  momentosDaBanda,
+  outrasBandas,
+  quizDaBanda,
+  type Integrante,
+} from '../../../utils/bandas';
 import { breadcrumb } from '../../../utils/schema';
 import { creditoCapaBanda, imageObjectCapa, srcsetLocal } from '../../../utils/imagens';
 
@@ -20,9 +36,42 @@ const { nome, genero, origem, ano, blurb, kit, kitTitulo, fotoCapa, fotoCapaAlt,
 
 const accent = generoAccent(genero);
 const gradient = generoGradient(genero);
-const tagBg = generoSoft(genero);
-const membersLabel = `${integrantes.length} ${integrantes.length === 1 ? 'integrante' : 'integrantes'}`;
 const equipReady = integrantes.some((m) => m.setup.length > 0);
+
+const h = await historiaDaBanda(banda.id);
+const daBanda = comPreposicao(h, nome);
+const membros = await integrantesDaBanda(banda, h);
+const atuais = membros.filter((m) => m.grupo === 'atual');
+const passaram = membros.filter((m) => m.grupo === 'ex');
+const grupos = [
+  { titulo: passaram.length ? 'Formação atual' : undefined, membros: atuais },
+  { titulo: 'Quem já saiu', membros: passaram },
+  { titulo: atuais.length ? 'No palco e no estúdio' : undefined, membros: membros.filter((m) => m.grupo === 'apoio') },
+].filter((g) => g.membros.length > 0);
+const momentos = momentosDaBanda(banda, h);
+const capas = new Map(discosDaBanda(banda).map((d) => [d.nome, d]));
+const outras = await outrasBandas(banda);
+const equipamentosHref = `/bandas/${banda.id}/equipamentos/`;
+
+// Fotos dos instrumentos de um grupo de integrantes, sem repetir produto.
+const instrumentos = (lista: Integrante[], quantos: number) =>
+  [
+    ...new Map(
+      lista
+        .flatMap((m) => m.setup.map((x) => x.original))
+        .filter((x) => !!x?.imagem)
+        .map((x) => [x!.imagem!, { src: x!.imagem!, nome: x!.nome }])
+    ).values(),
+  ].slice(0, quantos);
+
+const secoes = [
+  { href: '#integrantes', label: 'Integrantes' },
+  { href: '#linha-do-tempo', label: 'Linha do tempo' },
+  { href: '#historia', label: 'História' },
+  { href: '#curiosidades', label: 'Curiosidades' },
+  ...(albuns.length ? [{ href: '#discografia', label: 'Discografia' }] : []),
+  { href: '#quiz', label: 'Quiz' },
+];
 
 const albunsComLinks = albuns.map((album) => ({
   ...album,
@@ -116,7 +165,7 @@ const albunsSchema = albuns.length > 0
 const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSchema] : [])];
 ---
 
-<BaseLayout title={`${nome}: Equipamentos, Integrantes e Álbuns`} description={metaDescription(blurb)} image={fotoCapa} imageAlt={fotoCapa ? (fotoCapaAlt ?? nome) : undefined} preloadImage={heroPreload} schema={schema}>
+<BaseLayout title={h.tituloSeo} description={h.descricaoSeo} image={fotoCapa} imageAlt={fotoCapa ? (fotoCapaAlt ?? nome) : undefined} preloadImage={heroPreload} schema={schema}>
   <div class="theme-locked-dark">
   <!-- Banner -->
   <div class="relative overflow-hidden border-b border-border" style={`background:${gradient};min-height:380px`}>
@@ -146,125 +195,154 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
       </nav>
       <div class="flex items-end gap-6 mt-32 flex-wrap">
         <div class="flex-1 min-w-64">
-          <span
-            class="inline-flex text-[11.5px] font-bold uppercase tracking-wider px-2.5 py-1.5 rounded-md"
-            style={`background:${tagBg};color:${accent};border:1px solid rgba(255,255,255,.15)`}
-          >
-            {genero}
-          </span>
-          <h1 class="font-black tracking-tight leading-[0.95] mt-3" style="font-size:clamp(40px,7vw,76px)">{nome}</h1>
-          <div class="text-base text-white/80 font-medium mt-2.5">{origem} · desde {ano} · {membersLabel}</div>
+          <h1 class="font-black tracking-tight leading-[0.95]" style="font-size:clamp(40px,7vw,76px)">{nome}</h1>
+          <p class="text-base text-white/85 font-medium mt-3">
+            {genero === 'Nacional' ? 'Rock brasileiro' : genero}, {origem}. Desde {ano}.
+          </p>
         </div>
       </div>
       <p class="max-w-2xl text-lg leading-relaxed text-white/90 mt-6">{blurb}</p>
     </div>
   </div>
 
-  <!-- Integrantes -->
-  <section class="max-w-6xl mx-auto px-4 pt-14 pb-5">
-    <div class="flex items-center gap-3.5 mb-6.5">
-      <span
-        class="w-8.5 h-8.5 rounded-lg flex items-center justify-center font-extrabold text-base"
-        style={`background:${tagBg};color:${accent}`}
-      >
-        01
-      </span>
-      <div>
-        <h2 class="text-2xl font-extrabold tracking-tight">Integrantes</h2>
-        <div class="text-sm text-muted">Quem forma a banda e o que cada um toca</div>
-      </div>
-    </div>
-    <div class="grid gap-4" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
-      {integrantes.map((membro) => (
-        <div class="bg-card border border-border rounded-2xl p-5 flex items-center gap-3.5">
-          <div class="w-[54px] h-[54px] rounded-full flex-shrink-0 overflow-hidden flex items-center justify-center" style={`background:${gradient}`}>
-            {membro.foto ? (
-              <img src={membro.foto} alt={membro.fotoAlt ?? membro.nome} width="54" height="54" class="w-full h-full object-cover" loading="lazy" decoding="async" />
-            ) : (
-              <span class="text-sm font-extrabold text-white/90">{iniciais(membro.nome)}</span>
-            )}
-          </div>
+  <nav class="indice max-w-6xl mx-auto px-4" aria-label="Nesta página">
+    <ul role="list">
+      {secoes.map((x) => <li><a href={x.href}>{x.label}</a></li>)}
+      {equipReady && <li><a href={equipamentosHref} class="indice__setup">Equipamentos</a></li>}
+    </ul>
+  </nav>
+
+  <!-- Integrantes: o card abre a história completa de cada um -->
+  <section class="secao max-w-6xl mx-auto px-4" id="integrantes">
+    <h2 class="secao__titulo">{h.perguntaIntegrantes}</h2>
+    <p class="secao__intro"><ComFonte texto={h.respostaIntegrantes} /></p>
+    <PainelIntegrantes grupos={grupos} accent={accent} gradient={gradient} abrir="Ver a história">
+      {(m: Integrante) => (
+        <Fragment>
+          <SobreIntegrante membro={m} titulo={`Sobre ${m.nome}`} textos={m.sobre} nomeBanda={daBanda} />
+          {m.setup.length > 0 && (
+            <a class="mini-setup" href={`${equipamentosHref}#${m.slug}`}>
+              <span class="mini-setup__fotos">
+                {instrumentos([m], 3).map((x) => <img src={x.src} alt={x.nome} width="72" height="72" loading="lazy" decoding="async" />)}
+              </span>
+              <span class="mini-setup__texto">
+                <strong>O setup de {m.nome}</strong>
+                {m.setup.map((x) => x.original?.nome).filter((x) => !!x).join(', ')}
+              </span>
+              <span class="mini-setup__btn">Ver setup e preços</span>
+            </a>
+          )}
+        </Fragment>
+      )}
+    </PainelIntegrantes>
+
+    {(h.exIntegrantes.length > 0 || h.apoio.length > 0) && (
+      <div class="elenco">
+        {h.apoio.length > 0 && (
           <div>
-            <div class="text-[17px] font-bold tracking-tight">{membro.nome}</div>
-            <div class="text-[13px] font-semibold" style={`color:${accent}`}>{membro.funcao}</div>
+            <h3>{atuais.length ? 'Músicos de apoio' : 'Músicos que acompanharam'}</h3>
+            <ul role="list">
+              {h.apoio.map((p) => (
+                <li>
+                  <strong>{p.nome}</strong> {p.funcao}, {p.anos}
+                  {p.nota && <p><ComFonte texto={p.nota} /></p>}
+                </li>
+              ))}
+            </ul>
           </div>
-        </div>
-      ))}
-    </div>
+        )}
+        {h.exIntegrantes.length > 0 && (
+          <div>
+            <h3>Quem mais passou pela banda</h3>
+            <ul role="list">
+              {h.exIntegrantes.map((p) => (
+                <li>
+                  <strong>{p.nome}</strong> {p.funcao}, {p.anos}
+                  {p.nota && <p><ComFonte texto={p.nota} /></p>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+    )}
   </section>
+
+  <!-- Equipamentos: só com o setup de algum integrante preenchido -->
+  {equipReady && (
+    <section class="max-w-6xl mx-auto px-4 pt-14">
+      <a class="chamada-setup" href={equipamentosHref}>
+        <span class="chamada-setup__texto">
+          <strong>Os equipamentos {daBanda}</strong>
+          <span>O modelo que cada integrante usa, a opção mais barata e o preço de hoje.</span>
+          <span class="chamada-setup__btn">Ver equipamentos e preços</span>
+        </span>
+        <span class="chamada-setup__fotos">
+          {instrumentos(membros, 5).map((x) => <img src={x.src} alt={x.nome} width="112" height="112" loading="lazy" decoding="async" />)}
+        </span>
+      </a>
+    </section>
+  )}
 
   <!-- O que comprar para tocar a banda (campo `kit` do frontmatter) -->
   <div class="max-w-6xl mx-auto px-4">
     <KitProdutos titulo={kitTitulo ?? `O que comprar para tocar ${nome}`} itens={kit} bloco="kit-banda" />
   </div>
 
-  <!-- Equipamentos CTA: só com o setup de algum integrante preenchido -->
-  {equipReady && (
-  <section class="max-w-6xl mx-auto px-4 pt-11 pb-5">
-    <div class="relative overflow-hidden rounded-[22px] border border-border p-8" style="background:linear-gradient(135deg,#141414,#0d0d0d)">
-      <div class="flex items-start gap-4 flex-wrap">
-        <span
-          class="w-10 h-10 rounded-xl flex items-center justify-center font-extrabold text-[17px] flex-shrink-0"
-          style={`background:${tagBg};color:${accent}`}
-        >
-          02
-        </span>
-        <div class="flex-1 min-w-60">
-          <h2 class="text-2xl font-extrabold tracking-tight">Equipamentos ao vivo</h2>
-          <p class="text-[15px] text-[#999] mt-1.5 max-w-xl leading-relaxed">
-            Cada equipamento usado no palco por {nome}, com as versões budget-friendly pra chegar perto do som.
-          </p>
-          <div class="flex items-center gap-4 mt-5.5 flex-wrap">
-            <a
-              href={`/bandas/${banda.id}/equipamentos/`}
-              class="inline-flex items-center font-bold text-sm text-white bg-brand-fill rounded-xl px-5.5 py-3.5 hover:bg-brand-dark transition-colors"
-            >
-              Ver equipamentos →
-            </a>
+  <div class="max-w-6xl mx-auto px-4 pt-16">
+    <LinhaDoTempo titulo={`Linha do tempo ${daBanda}`} momentos={momentos} accent={accent} gradient={gradient} />
+  </div>
+
+  <!-- História -->
+  <section class="secao max-w-6xl mx-auto px-4" id="historia">
+    <h2 class="secao__titulo">A história {daBanda}</h2>
+    <div class="historia">
+      {h.historia.map((parte) => {
+        const disco = parte.album ? capas.get(parte.album) : undefined;
+        return (
+          <div class="historia__parte">
+            <div class="historia__texto">
+              <h3>{parte.titulo}</h3>
+              {parte.texto.map((t) => <p><ComFonte texto={t} /></p>)}
+            </div>
+            {disco?.capa && (
+              <a class="historia__disco" href={disco.href}>
+                <img src={disco.capa} alt={disco.capaAlt || `Capa do álbum ${disco.nome}`} width="260" height="260" loading="lazy" decoding="async" />
+                <span>{disco.nome}{disco.ano && ` (${disco.ano})`}</span>
+              </a>
+            )}
           </div>
-        </div>
-      </div>
+        );
+      })}
     </div>
   </section>
-  )}
 
   <!-- Aprenda a tocar: ponte para o tutorial da banda -->
   {comoTocar && (
-    <section class="max-w-6xl mx-auto px-4 pt-11">
-      <a
-        href={comoTocar.href}
-        class="group flex items-center gap-4 rounded-[22px] border border-border p-6 transition-colors hover:border-brand/50"
-        style="background:linear-gradient(135deg,#141414,#0d0d0d)"
-      >
-        <span class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 text-white" style={`background:${gradient}`} aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <section class="max-w-6xl mx-auto px-4 pt-14">
+      <a class="chamada-setup" href={comoTocar.href}>
+        <span class="chamada-setup__texto">
+          <strong>Como tocar {comoTocar.musica}</strong>
+          <span>Tom, acordes, técnica e o timbre da gravação, passo a passo.</span>
+          <span class="chamada-setup__btn">Abrir o passo a passo</span>
         </span>
-        <div class="flex-1 min-w-0">
-          <div class="text-[13px] font-semibold" style={`color:${accent}`}>Aprenda a tocar</div>
-          <div class="text-lg font-extrabold tracking-tight">Como tocar {comoTocar.musica}, de {nome}</div>
-          <p class="text-[13.5px] text-[#999] mt-0.5">Tom, acordes, técnica e o timbre da gravação, passo a passo.</p>
-        </div>
-        <span class="text-brand font-bold text-xl group-hover:translate-x-1 transition-transform" aria-hidden="true">→</span>
       </a>
     </section>
   )}
 
+  <!-- Curiosidades -->
+  <section class="secao max-w-6xl mx-auto px-4" id="curiosidades">
+    <h2 class="secao__titulo">Curiosidades sobre {comArtigo(h, nome)}</h2>
+    <ul class="curiosidades" role="list">
+      {h.curiosidades.map((c) => <li><ComFonte texto={c} /></li>)}
+    </ul>
+  </section>
+
   <!-- Discografia -->
   {albuns.length > 0 && (
-    <section class="pt-11 pb-24">
+    <section class="pt-16" id="discografia">
       <div class="max-w-6xl mx-auto px-4">
-        <div class="flex items-center gap-3.5 mb-8">
-          <span
-            class="w-8.5 h-8.5 rounded-lg flex items-center justify-center font-extrabold text-base flex-shrink-0"
-            style={`background:${tagBg};color:${accent}`}
-          >
-            {equipReady ? '03' : '02'}
-          </span>
-          <div>
-            <h2 class="text-2xl font-extrabold tracking-tight">Discografia</h2>
-            <div class="text-sm text-muted">Álbuns que marcaram a carreira de {nome}</div>
-          </div>
-        </div>
+        <h2 class="secao__titulo">Discos {daBanda} para começar</h2>
       </div>
       <div class="disco-shelf">
         <div class="disco-shelf__track max-w-6xl mx-auto px-4">
@@ -300,7 +378,7 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
                   Ouvir no Spotify
                 </a>
                 <a href={album.saibaMaisHref} class="disco-card__btn disco-card__btn--info">
-                  Saiba mais →
+                  Sobre o disco
                 </a>
               </div>
             </div>
@@ -309,11 +387,128 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
       </div>
     </section>
   )}
+
+  <div class="max-w-6xl mx-auto px-4 pt-16">
+    <QuizBanda
+      sobre={comArtigo(h, nome)}
+      perguntas={quizDaBanda(h)}
+      accent={accent}
+      url={bandaUrl}
+      links={[
+        { href: '#integrantes', label: 'Integrantes' },
+        { href: '#linha-do-tempo', label: 'Linha do tempo' },
+        { href: '#historia', label: 'História' },
+        { href: '#curiosidades', label: 'Curiosidades' },
+      ]}
+    />
+  </div>
+
+  <!-- Continue por outras bandas -->
+  <section class="secao max-w-6xl mx-auto px-4 pb-20">
+    <h2 class="secao__titulo">Veja também</h2>
+    <ul class="outras" role="list">
+      {outras.map((b) => (
+        <li>
+          <a href={`/bandas/${b.id}/`}>
+            <span class="outras__foto" style={`background:${generoGradient(b.data.genero)}`}>
+              {b.data.fotoCapa && (
+                <img
+                  src={b.data.fotoCapa}
+                  srcset={srcsetLocal(b.data.fotoCapa).srcset}
+                  sizes="(max-width: 767px) 45vw, 270px"
+                  alt={b.data.fotoCapaAlt ?? b.data.nome}
+                  width="270"
+                  height="180"
+                  style={`object-position:${b.data.fotoCapaFocoX ?? 50}% ${b.data.fotoCapaPosition ?? 20}%`}
+                  loading="lazy"
+                  decoding="async"
+                />
+              )}
+            </span>
+            <span class="outras__nome">{b.data.nome}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
   </div>
   <Lightbox />
 </BaseLayout>
 
 <style>
+  .indice ul { display: flex; gap: 4px 22px; flex-wrap: wrap; padding: 18px 0 0; list-style: none; }
+  .indice a { display: inline-block; padding: 8px 0; font-size: 15px; font-weight: 600; color: #cfcfcf; }
+  .indice a:hover { color: #fff; text-decoration: underline; text-underline-offset: 6px; }
+  .indice .indice__setup { color: var(--color-brand); }
+
+  .secao { padding-top: 64px; }
+  .secao__titulo { font-size: clamp(26px, 3.2vw, 36px); font-weight: 800; letter-spacing: -0.024em; line-height: 1.12; }
+  .secao__intro { max-width: 70ch; margin: 14px 0 24px; font-size: 17.5px; line-height: 1.65; color: #d6d6d6; }
+  #integrantes { padding-top: 40px; }
+  #integrantes, #historia, #curiosidades, #discografia { scroll-margin-top: 56px; }
+
+  .mini-setup { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 28px; padding: 14px 18px 14px 14px; border-radius: 14px; background: #1c1c1c; transition: background-color 0.15s ease; }
+  .mini-setup:hover { background: #262626; }
+  .mini-setup__fotos { display: flex; gap: 8px; }
+  .mini-setup__fotos img { width: 72px; height: 72px; padding: 5px; border-radius: 10px; background: #fff; object-fit: contain; }
+  .mini-setup__texto { flex: 1 1 220px; min-width: 0; font-size: 14.5px; line-height: 1.45; color: #bdbdbd; }
+  .mini-setup__texto strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: -0.01em; color: #fff; }
+  .mini-setup__btn, .chamada-setup__btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border-radius: 10px; background: var(--color-brand-fill); font-size: 14.5px; font-weight: 700; color: #fff; }
+  .mini-setup:hover .mini-setup__btn, .chamada-setup:hover .chamada-setup__btn { background: var(--color-brand-dark); }
+
+  .elenco { display: grid; gap: 28px 48px; margin-top: 26px; }
+  .elenco h3 { font-size: 20px; font-weight: 800; letter-spacing: -0.015em; }
+  .elenco ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px 32px; margin-top: 12px; padding: 0; list-style: none; }
+  .elenco li { font-size: 15px; line-height: 1.5; color: #b8b8b8; }
+  .elenco li strong { display: block; font-size: 16px; font-weight: 700; color: #f2f2f2; }
+  .elenco li p { margin-top: 2px; }
+
+  .chamada-setup { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; padding: 28px; border-radius: 20px; background: #161616; transition: background-color 0.15s ease; }
+  .chamada-setup:hover { background: #1d1d1d; }
+  .chamada-setup__texto { display: block; flex: 1 1 290px; }
+  .chamada-setup__texto strong { display: block; font-size: clamp(23px, 2.6vw, 29px); font-weight: 800; letter-spacing: -0.022em; line-height: 1.15; color: #fff; }
+  .chamada-setup__texto > span { display: block; margin-top: 7px; font-size: 16px; line-height: 1.55; color: #bdbdbd; }
+  .chamada-setup__texto > .chamada-setup__btn { display: inline-flex; margin-top: 18px; font-size: 15px; color: #fff; }
+  .chamada-setup__fotos { display: flex; gap: 10px; }
+  .chamada-setup__fotos img { width: 100px; height: 100px; padding: 7px; border-radius: 14px; background: #fff; object-fit: contain; }
+
+  .historia { display: grid; gap: 48px; margin-top: 26px; }
+  .historia__parte { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 28px 64px; align-items: start; }
+  .historia h3 { font-size: 23px; font-weight: 800; letter-spacing: -0.018em; line-height: 1.25; }
+  .historia__texto p { max-width: 70ch; margin-top: 13px; font-size: 17px; line-height: 1.7; color: #d6d6d6; }
+  .historia__disco img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+  .historia__disco span { display: block; margin-top: 9px; font-size: 14.5px; font-weight: 600; color: #d0d0d0; }
+  .historia__disco:hover span { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+
+  .curiosidades { columns: 2; column-gap: 48px; margin-top: 22px; padding: 0; list-style: none; }
+  .curiosidades li { break-inside: avoid; padding-bottom: 20px; font-size: 17px; line-height: 1.6; color: #dadada; }
+
+  .disco-shelf { margin-top: 10px; }
+
+  .outras { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 22px; padding: 0; list-style: none; }
+  .outras__foto { display: block; aspect-ratio: 3 / 2; border-radius: 12px; overflow: hidden; }
+  .outras__foto img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+  .outras a:hover img { transform: scale(1.04); }
+  .outras__nome { display: block; margin-top: 10px; font-size: 16.5px; font-weight: 700; }
+
+  @media (max-width: 767px) {
+    .indice ul { flex-wrap: nowrap; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; }
+    .indice li { flex-shrink: 0; }
+    .secao { padding-top: 52px; }
+    .mini-setup__btn { width: 100%; }
+    .chamada-setup { padding: 20px 18px; }
+    .chamada-setup__fotos { gap: 7px; }
+    .chamada-setup__fotos img { flex: 1 1 0; width: auto; min-width: 0; height: auto; aspect-ratio: 1; }
+    .chamada-setup__fotos img:nth-child(n + 5) { display: none; }
+    .historia__parte { grid-template-columns: minmax(0, 1fr); }
+    .historia__disco { display: flex; align-items: center; gap: 14px; }
+    .historia__disco img { width: 96px; }
+    .historia__disco span { margin-top: 0; }
+    .curiosidades { columns: 1; }
+    .outras { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .outras__foto img { transition: none; } .outras a:hover img { transform: none; } }
+
   .disco-shelf {
     overflow-x: auto;
     overflow-y: hidden;

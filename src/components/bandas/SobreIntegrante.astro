@@ -1,0 +1,66 @@
+---
+// Miolo de texto do painel de um integrante: parágrafos, curiosidades e os discos da época
+// dele na banda (capas que levam à página do álbum).
+import type { Integrante } from '../../utils/bandas';
+import ComFonte from './ComFonte.astro';
+
+interface Props {
+  membro: Integrante;
+  titulo: string;
+  textos: string[];
+  nomeBanda: string;
+}
+
+const { membro, titulo, textos, nomeBanda } = Astro.props;
+const discos = membro.discos.filter((d) => d.capa);
+---
+
+<div class="sobre">
+  <div class="sobre__texto">
+    <h4 class="sobre__titulo">{titulo}</h4>
+    {textos.map((t) => <p><ComFonte texto={t} /></p>)}
+    {membro.inspiracoes && <p class="sobre__insp"><strong>Influências:</strong> {membro.inspiracoes.replace(/\.$/, '')}.</p>}
+  </div>
+  <div class="sobre__lado">
+    <h4 class="sobre__titulo">Curiosidades</h4>
+    <ul class="sobre__curio" role="list">
+      {membro.curiosidades.map((c) => <li><ComFonte texto={c} /></li>)}
+    </ul>
+  </div>
+  {discos.length > 0 && (
+    <div class="sobre__discos">
+      <h4 class="sobre__titulo">Discos {nomeBanda} com {membro.nome}</h4>
+      <ul role="list">
+        {discos.map((d) => (
+          <li>
+            <a href={d.href}>
+              <img src={d.capa} alt={d.capaAlt || `Capa do álbum ${d.nome}`} width="132" height="132" loading="lazy" decoding="async" />
+              <span>{d.nome}</span>
+              <small>{d.ano}</small>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+</div>
+
+<style is:global>
+  .sobre { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 26px 36px; }
+  .sobre__titulo { margin-bottom: 10px; font-size: 19px; font-weight: 800; letter-spacing: -0.015em; color: #fff; }
+  .sobre__texto p { font-size: 16px; line-height: 1.68; color: #d2d2d2; max-width: 68ch; }
+  .sobre__texto p + p { margin-top: 13px; }
+  .sobre__insp { font-size: 15px !important; color: #b4b4b4 !important; }
+  .sobre__insp strong { color: #e8e8e8; }
+  .sobre__curio { display: flex; flex-direction: column; gap: 10px; list-style: none; padding: 0; }
+  .sobre__curio li { padding: 12px 14px; border-radius: 12px; background: #1a1a1a; font-size: 15px; line-height: 1.55; color: #dcdcdc; }
+  .sobre__discos { grid-column: 1 / -1; min-width: 0; }
+  .sobre__discos ul { display: flex; gap: 16px; padding: 0 0 6px; list-style: none; overflow-x: auto; scrollbar-width: thin; }
+  .sobre__discos li { flex: 0 0 132px; }
+  .sobre__discos a { display: block; }
+  .sobre__discos img { width: 132px; height: 132px; border-radius: 10px; object-fit: cover; }
+  .sobre__discos span { display: block; margin-top: 8px; font-size: 14px; font-weight: 700; line-height: 1.3; color: #ededed; }
+  .sobre__discos a:hover span { text-decoration: underline; text-underline-offset: 3px; }
+  .sobre__discos small { font-size: 13px; color: #a0a0a0; }
+  @media (max-width: 899px) { .sobre { grid-template-columns: minmax(0, 1fr); } }
+</style>

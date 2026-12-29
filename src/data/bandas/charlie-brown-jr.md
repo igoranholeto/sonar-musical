@@ -23,6 +23,8 @@ kit:
     porque: "Vem completa, com pratos e banco, para quem tem onde fazer barulho."
 integrantes:
   - nome: Chorão
+    foto: /images/bandas/charlie-brown-jr-chorao.webp
+    fotoAlt: "Chorão cantando no palco sob chuva de papel picado, em 2012"
     funcao: Vocal
     anos: 1992–2013
     status: Vocalista e fundador (1970–2013)
@@ -33,8 +35,10 @@ integrantes:
       - Letras confessionais sobre skate, amor, fé e vida na periferia.
     setup: []
   - nome: Marcão Britto
+    foto: /images/bandas/charlie-brown-jr-marcao-britto.webp
+    fotoAlt: "Marcão Britto tocando violão no palco em 2026"
     funcao: Guitarra
-    anos: 1992–2005 · 2012–2013
+    anos: 1992–2005 · 2011–2013
     status: Guitarrista e fundador
     inspiracoes: Ramones, Bad Religion, Sepultura
     resumo: "Marco Antônio Britto Júnior, o Marcão, é guitarrista, compositor e produtor, e um dos fundadores do Charlie Brown Jr. Responsável por boa parte da base de guitarra da fase clássica, gravou seis álbuns de estúdio entre 1992 e 2005, saiu na crise de formação daquele ano e voltou em 2012 para o disco póstumo. No início usava muito a Fender Stratocaster de single-coil brilhante e, com o tempo, passou a alternar com a Gibson Les Paul mais encorpada."
@@ -63,6 +67,8 @@ integrantes:
           obs: "Humbucker encorpado para as levadas mais pesadas."
           urlAfiliado: https://meli.la/2WHyAFA
   - nome: Thiago Castanho
+    foto: /images/bandas/charlie-brown-jr-thiago-castanho.webp
+    fotoAlt: "Thiago Castanho cantando e tocando guitarra no palco em 2026"
     funcao: Guitarra
     anos: 1992–2001 · 2005–2013
     status: Guitarrista e fundador
@@ -73,8 +79,10 @@ integrantes:
       - 'Coautor de clássicos como "Só os Loucos Sabem", ao lado de Chorão.'
     setup: []
   - nome: Champignon
+    foto: /images/bandas/charlie-brown-jr-champignon.webp
+    fotoAlt: "Champignon ao lado de Chorão em Brasília, em 2012"
     funcao: Baixo
-    anos: 1992–2005 · 2012–2013
+    anos: 1992–2005 · 2011–2013
     status: Baixista e cofundador (1978–2013)
     inspiracoes: Flea, Les Claypool, Sabotage
     resumo: "Luís Carlos Leão Duarte Júnior, o Champignon, foi baixista, beatboxer e um dos pilares do som do Charlie Brown Jr. Sua pegada percussiva, cheia de slap e groove, puxava o balanço do skate rock e o aproximava do funk e do hip-hop. Saiu na crise de 2005, voltou em 2012 e, poucos meses depois da morte de Chorão, tirou a própria vida em 9 de setembro de 2013, aos 35 anos. Era conhecido por castigar os instrumentos, chegando a entortar o braço de uma Music Man StingRay de tanto tocar."
@@ -87,7 +95,7 @@ integrantes:
           nome: Music Man StingRay 5
           preco: ~R$ 13.890
           similar: "Sterling StingRay Ray35 (5 cordas)"
-          urlAfiliado: https://meli.la/2DREfyr
+          urlAfiliado: https://meli.la/2M74peU
         low:
           nome: Sterling by Music Man SUB Ray5
           preco: ~R$ 6.573

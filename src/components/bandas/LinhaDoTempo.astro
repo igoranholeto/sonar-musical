@@ -1,0 +1,256 @@
+---
+// Linha do tempo da banda contada como um lado de disco: o vinil gira com a rolagem, a
+// agulha vai da borda até o selo, o ano rola nos algarismos grandes e a capa troca com o
+// momento. Sem JavaScript, ou com movimento reduzido, é uma lista normal ao lado da capa.
+import ComFonte from './ComFonte.astro';
+
+export interface Momento {
+  ano: number;
+  titulo: string;
+  texto: string;
+  imagem?: { src: string; alt: string };
+  /** Foto livre: a legenda diz o que ela mostra e o crédito leva ao original. */
+  foto?: { legenda: string; autor: string; licenca: string; licencaUrl?: string; fonteUrl: string };
+}
+
+interface Props {
+  titulo: string;
+  momentos: Momento[];
+  accent: string;
+  gradient: string;
+}
+
+const { titulo, momentos, accent, gradient } = Astro.props;
+// Cada imagem entra uma vez só na pilha, mesmo que sirva a dois momentos.
+const imagens = [...new Map(momentos.filter((m) => m.imagem).map((m) => [m.imagem!.src, m.imagem!])).values()];
+const capaDe = (m: Momento) => imagens.findIndex((i) => i.src === m.imagem?.src);
+const digitos = [...String(momentos[0].ano)].map(Number);
+---
+
+<section class="linha" id="linha-do-tempo" style={`--cor:${accent};--fundo:${gradient}`} aria-labelledby="linha-titulo">
+  <h2 id="linha-titulo" class="linha__titulo">{titulo}</h2>
+  <div class="linha__corpo" data-linha>
+    <div class="palco">
+      <div class:list={['palco__disco', { 'sem-capa': !momentos[0].imagem }]} aria-hidden="true">
+        <div class="vinil">
+          <svg class="vinil__giro" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="100" fill="#050505" />
+            {[94, 88, 82, 76, 70, 64, 58, 52, 46].map((r, i) => (
+              <circle cx="100" cy="100" r={r} fill="none" stroke={i % 3 === 0 ? '#3a3a3a' : '#222'} stroke-width="1.4" />
+            ))}
+            <path d="M100 100 L52 12 A100 100 0 0 1 84 1.3 Z M100 100 L148 188 A100 100 0 0 1 116 198.7 Z" fill="#fff" opacity="0.07" />
+            <circle cx="100" cy="100" r="37" fill={accent} />
+            <path d="M100 70 a30 30 0 0 1 30 30" fill="none" stroke="#000" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round" />
+            <circle cx="100" cy="100" r="5" fill="#0a0a0a" />
+          </svg>
+        </div>
+        <div class="capas" style={`background:${gradient}`}>
+          {imagens.map((img, i) => (
+            <img src={img.src} alt={img.alt} width="320" height="320" loading="lazy" decoding="async" class:list={[{ 'is-on': i === capaDe(momentos[0]) }]} />
+          ))}
+        </div>
+        <svg class="braco" viewBox="0 0 160 100">
+          <g class="braco__haste">
+            <path d="M150 8 L190 8 L198 11" fill="none" stroke="#c9c9c9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="193" y="8" width="7" height="4.6" rx="1" fill="#f2f2f2" />
+          </g>
+          <circle cx="150" cy="8" r="5.4" fill="#2c2c2c" />
+          <circle cx="150" cy="8" r="2.3" fill="#c9c9c9" />
+        </svg>
+      </div>
+      <div class="palco__info">
+        <div class="ano" aria-hidden="true">
+          {digitos.map((d) => (
+            <span class="ano__coluna"><span class="ano__fita" style={`--d:${d}`}>{Array.from({ length: 10 }, (_, n) => <span>{n}</span>)}</span></span>
+          ))}
+        </div>
+        <nav class="anos" aria-label="Ir para um ano">
+          {momentos.map((m, i) => (
+            <a href={`#momento-${i + 1}`} aria-current={i === 0 ? 'true' : undefined}>{m.ano}<span class="sr-only">: {m.titulo}</span></a>
+          ))}
+        </nav>
+      </div>
+    </div>
+
+    <ol class="momentos" role="list">
+      {momentos.map((m, i) => (
+        <li class="momento" id={`momento-${i + 1}`} data-ano={m.ano} data-capa={capaDe(m)}>
+          <div class="momento__miolo">
+            <p class="momento__ano"><time datetime={String(m.ano)}>{m.ano}</time></p>
+            <h3 class="momento__titulo">{m.titulo}</h3>
+            <p class="momento__texto"><ComFonte texto={m.texto} /></p>
+            {m.foto && (
+              <p class="momento__foto">
+                {m.foto.legenda} Foto: <a href={m.foto.fonteUrl} target="_blank" rel="noopener">{m.foto.autor}</a>
+                {m.foto.licencaUrl ? <a href={m.foto.licencaUrl} target="_blank" rel="noopener license">{m.foto.licenca}</a> : m.foto.licenca}
+              </p>
+            )}
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<style>
+  .linha__titulo { font-size: clamp(28px, 3.6vw, 40px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; }
+  .linha__corpo { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 10fr); column-gap: 56px; margin-top: 8px; }
+
+  .palco { --s: min(330px, 27vw); position: sticky; top: 64px; align-self: start; height: calc(100svh - 64px); display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+  .palco__disco { position: relative; width: calc(var(--s) * 1.6); height: var(--s); }
+  .capas { position: absolute; inset: 0 auto 0 0; width: var(--s); border-radius: 6px; overflow: hidden; box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6); }
+  .capas img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+  .capas img.is-on { opacity: 1; }
+  .vinil { position: absolute; top: 3%; left: calc(var(--s) * 0.53); width: calc(var(--s) * 0.94); height: calc(var(--s) * 0.94); }
+  /* Momento sem imagem certa: a capa sai de cena e fica o disco inteiro com a agulha. */
+  .capas { transform-origin: left center; }
+  .sem-capa .capas { opacity: 0; transform: translateX(-14%); }
+  .sem-capa .vinil, .sem-capa .braco { translate: calc(var(--s) * -0.4) 0; }
+  .vinil__giro { display: block; width: 100%; height: 100%; transform: rotate(calc(var(--p, 0) * 1080deg)); }
+  .braco { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .braco__haste { transform-box: view-box; transform-origin: 150px 8px; transform: rotate(calc(97.6deg + var(--p, 0) * 32deg)); }
+
+  .palco__info { display: flex; flex-direction: column; gap: 14px; }
+  .ano { display: flex; font-size: clamp(76px, 8.4vw, 124px); font-weight: 900; line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
+  .ano__coluna { display: block; height: 1em; margin-right: -0.05em; overflow: hidden; }
+  .ano__fita { display: block; transform: translateY(calc(var(--d) * -1em)); }
+  .ano__fita > span { display: block; height: 1em; }
+  .anos { display: flex; flex-wrap: wrap; gap: 2px 4px; margin-left: -9px; }
+  .anos a { position: relative; padding: 9px; font-size: 15px; font-weight: 600; line-height: 1.2; color: #9c9c9c; font-variant-numeric: tabular-nums; border-radius: 8px; transition: color 0.18s ease; }
+  .anos a:hover { color: #fff; }
+  .anos a[aria-current='true'] { color: var(--cor); }
+
+  .momentos { list-style: none; margin: 0; padding: 14svh 0 22svh; }
+  .momento { min-height: 46svh; display: flex; align-items: center; scroll-margin-top: 27svh; }
+  .momento__ano { font-size: 20px; font-weight: 800; color: var(--cor); font-variant-numeric: tabular-nums; }
+  .momento__titulo { margin-top: 6px; font-size: clamp(24px, 2.5vw, 32px); font-weight: 800; letter-spacing: -0.022em; line-height: 1.15; color: #fff; }
+  .momento__texto { margin-top: 12px; max-width: 52ch; font-size: 17px; line-height: 1.65; color: #d6d6d6; }
+  .momento__foto { margin-top: 14px; max-width: 58ch; font-size: 14px; line-height: 1.5; color: #9c9c9c; }
+  .momento__foto a { color: inherit; text-decoration: underline; text-decoration-color: #5a5a5a; text-underline-offset: 3px; }
+  .momento__foto a:hover { color: #fff; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .capas img { transition: opacity 0.5s ease; }
+    .capas { transition: opacity 0.45s ease, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+    .vinil, .braco { transition: translate 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+    .ano__fita { transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1); }
+    .ano__coluna:nth-child(3) .ano__fita { transition-delay: 0.05s; }
+    .ano__coluna:nth-child(4) .ano__fita { transition-delay: 0.1s; }
+    /* O disco volta para dentro da capa e sai de novo quando a capa muda. */
+    .vinil.is-trocando { animation: disco-troca 0.95s cubic-bezier(0.22, 1, 0.36, 1); }
+    .braco.is-trocando .braco__haste { animation: braco-sobe 0.95s cubic-bezier(0.22, 1, 0.36, 1); }
+    /* .is-viva só entra com o script rodando: sem ele, nada fica escondido. */
+    .is-viva .momento__miolo > * { transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+    .is-viva .momento__miolo > :nth-child(2) { transition-delay: 0.07s; }
+    .is-viva .momento__miolo > :nth-child(n + 3) { transition-delay: 0.14s; }
+    .is-viva .momento:not(.is-visto) .momento__miolo > * { opacity: 0; transform: translateY(26px); }
+    .is-viva .momento__miolo { transition: opacity 0.35s ease; }
+  }
+  .is-viva .momento:not(.is-ativo) .momento__miolo { opacity: 0.5; }
+  .is-viva .momento:not(.is-ativo):focus-within .momento__miolo { opacity: 1; }
+  @keyframes disco-troca { 0% { transform: translateX(-48%); } 100% { transform: none; } }
+  @keyframes braco-sobe { 0% { transform: rotate(76deg); } }
+
+  @media (max-width: 899px) {
+    .linha__corpo { display: block; margin-top: 14px; }
+    .palco { --s: min(33vw, 150px); top: 64px; z-index: 5; height: auto; flex-direction: row; align-items: center; justify-content: flex-start; gap: 14px; margin-inline: -16px; padding: 12px 16px; background: #0a0a0a; }
+    .palco__disco { flex-shrink: 0; }
+    .palco__info { min-width: 0; flex: 1; gap: 4px; }
+    .ano { font-size: clamp(38px, 13.4vw, 64px); }
+    .anos { flex-wrap: nowrap; margin: 0 -16px 0 -9px; overflow-x: auto; scrollbar-width: none; }
+    .anos::-webkit-scrollbar { display: none; }
+    .anos a { padding: 11px 9px; }
+    .momentos { padding: 4svh 0 6svh; }
+    .momento { min-height: 34svh; scroll-margin-top: 250px; }
+    .momento__texto { font-size: 16.5px; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-linha]').forEach((raiz) => {
+    const lista = raiz.querySelector<HTMLElement>('.momentos')!;
+    const palco = raiz.querySelector<HTMLElement>('.palco')!;
+    const itens = [...raiz.querySelectorAll<HTMLElement>('.momento')];
+    const links = [...raiz.querySelectorAll<HTMLAnchorElement>('.anos a')];
+    const faixa = raiz.querySelector<HTMLElement>('.anos')!;
+    const capas = [...raiz.querySelectorAll<HTMLElement>('.capas img')];
+    const fitas = [...raiz.querySelectorAll<HTMLElement>('.ano__fita')];
+    const cena = raiz.querySelector<HTMLElement>('.palco__disco')!;
+    const vinil = raiz.querySelector<HTMLElement>('.vinil')!;
+    const braco = raiz.querySelector<SVGElement>('.braco')!;
+    const parado = matchMedia('(prefers-reduced-motion: reduce)');
+    const estreita = matchMedia('(max-width: 899px)');
+    let ativo = -1;
+    let pedido = false;
+    let terminou = false;
+
+    const ga = (evento: string) =>
+      (window as any).gtag?.('event', evento, { pagina: location.pathname });
+
+    function ativar(i: number) {
+      const antes = itens[ativo]?.dataset.capa;
+      ativo = i;
+      itens.forEach((el, k) => el.classList.toggle('is-ativo', k === i));
+      links.forEach((a, k) => (k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+      faixa.scrollTo({ left: links[i].offsetLeft - faixa.offsetLeft - faixa.clientWidth / 2 + links[i].offsetWidth / 2, behavior: parado.matches ? 'auto' : 'smooth' });
+      [...itens[i].dataset.ano!].forEach((d, k) => fitas[k].style.setProperty('--d', d));
+      const capa = itens[i].dataset.capa!;
+      cena.classList.toggle('sem-capa', capa === '-1');
+      if (capa !== '-1') capas.forEach((c, k) => c.classList.toggle('is-on', k === Number(capa)));
+      if (antes !== undefined && antes !== '-1' && capa !== '-1' && capa !== antes) {
+        for (const el of [vinil, braco]) {
+          el.classList.remove('is-trocando');
+          el.getBoundingClientRect();
+          el.classList.add('is-trocando');
+        }
+      }
+    }
+
+    function medir() {
+      pedido = false;
+      const r = lista.getBoundingClientRect();
+      // Linha de leitura: o meio da tela; no celular, o meio do que sobra abaixo do disco.
+      const teto = estreita.matches ? 64 + palco.offsetHeight : 0;
+      const linha = teto + (innerHeight - teto) * 0.45;
+      if (r.bottom < -400 || r.top > innerHeight + 400) return;
+      const caixas = itens.map((el) => el.getBoundingClientRect());
+      const primeiro = caixas[0].top + caixas[0].height / 2;
+      const ultimo = caixas[caixas.length - 1].top + caixas[caixas.length - 1].height / 2;
+      const p = Math.min(1, Math.max(0, (linha - primeiro) / (ultimo - primeiro)));
+      raiz.style.setProperty('--p', parado.matches ? '0' : p.toFixed(4));
+      let perto = 0;
+      caixas.forEach((c, i) => {
+        if (c.top < innerHeight * 0.9) itens[i].classList.add('is-visto');
+        if (Math.abs(c.top + c.height / 2 - linha) < Math.abs(caixas[perto].top + caixas[perto].height / 2 - linha)) perto = i;
+      });
+      if (perto !== ativo) {
+        if (ativo === 0 && perto === 1) ga('linha_inicio');
+        ativar(perto);
+      }
+      if (p === 1 && !terminou) {
+        terminou = true;
+        ga('linha_fim');
+      }
+    }
+    const agendar = () => {
+      if (!pedido) {
+        pedido = true;
+        requestAnimationFrame(medir);
+      }
+    };
+
+    links.forEach((a, i) =>
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const c = itens[i].getBoundingClientRect();
+        const teto = estreita.matches ? 64 + palco.offsetHeight : 0;
+        scrollBy({ top: c.top + c.height / 2 - (teto + (innerHeight - teto) * 0.45), behavior: parado.matches ? 'auto' : 'smooth' });
+      })
+    );
+    raiz.classList.add('is-viva');
+    addEventListener('scroll', agendar, { passive: true });
+    addEventListener('resize', agendar);
+    medir();
+    if (ativo < 0) ativar(0);
+  });
+</script>

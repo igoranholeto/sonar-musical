@@ -2,7 +2,7 @@
 nome: Ghost
 genero: Metal
 origem: Linköping, Suécia
-ano: 2008
+ano: 2006
 blurb: Heavy metal teatral com liturgia satânico-pop. Um "Papa" mascarado no
   microfone e "Nameless Ghouls" anônimos construindo hinos de arena
   irresistivelmente melódicos.
@@ -31,9 +31,8 @@ integrantes:
     status: Vocalista / frontman
     inspiracoes: King Diamond, Alice Cooper, tradições de teatro litúrgico
     resumo: Papa V Perpetua é a persona que assumiu os vocais do Ghost em
-      fevereiro de 2025, apresentada como irmã gêmea fraterna do antecessor
-      Frater Imperator e estrelando o álbum "Skeletá" e a turnê "Skeletour".
-      Ela é a mais recente de uma linhagem de personagens papais que já passou
+      2025, no lugar de Papa Emeritus IV, estrelando o álbum "Skeletá" e a turnê "Skeletour".
+      É a mais recente de uma linhagem de personagens papais que já passou
       por Papa Emeritus I, II, III, Cardinal Copia e Papa Emeritus IV desde a
       fundação da banda. Desde um processo judicial movido por ex-integrantes
       em 2017, é de conhecimento público que o multiinstrumentista sueco
@@ -52,7 +51,7 @@ integrantes:
     funcao: Guitarra
     foto: /images/ghost-ghoul-guitarra-sonar.jpg
     fotoAlt: Nameless Ghoul do Ghost mascarado tocando ao vivo sob chuva de confete
-    anos: 2008 – hoje (função rotativa)
+    anos: 2010 – hoje (função rotativa)
     status: Instrumentista anônimo
     inspiracoes: Ritchie Blackmore, Uli Jon Roth, Angus Young
     resumo: Como em toda a banda, os guitarristas do Ghost se apresentam como
@@ -88,13 +87,15 @@ integrantes:
           similar: "Orange Rocker 30"
           urlAfiliado: https://meli.la/18yPsJk
         low:
-          nome: Boss Katana 100 MkII
-          preco: ~R$ 5.490
-          obs: Aproxima a saturação britânica escura sem custo de valvulado.
+          nome: Boss Katana-Head MkII (100 W)
+          preco: ~R$ 3.860
+          obs: Cabeçote de 100 W com alto-falante interno. Aproxima a saturação britânica escura sem custo de valvulado.
           urlAfiliado: https://meli.la/2uGkJSa
   - nome: Nameless Ghoul, Baixo
+    foto: /images/bandas/ghost-nameless-ghoul-baixo.webp
+    fotoAlt: "Nameless Ghoul de máscara prateada tocando baixo em Estrasburgo, em 2016"
     funcao: Baixo / Teclado
-    anos: 2008 – hoje (função rotativa)
+    anos: 2010 – hoje (função rotativa)
     status: Instrumentista anônimo
     inspiracoes: Geezer Butler, Roger Glover
     resumo: O baixo do Ghost segue a lógica do restante da banda, groove
@@ -133,8 +134,10 @@ integrantes:
           similar: "Behringer Poly D"
           urlAfiliado: https://meli.la/2LKLLCq
   - nome: Nameless Ghoul, Bateria
+    foto: /images/bandas/ghost-nameless-ghoul-bateria.webp
+    fotoAlt: "Silhueta de Nameless Ghoul com chifres tocando bateria em 2016"
     funcao: Bateria
-    anos: 2008 – hoje (função rotativa)
+    anos: 2010 – hoje (função rotativa)
     status: Instrumentista anônimo
     inspiracoes: Ian Paice, Bill Ward
     resumo: A bateria do Ghost soma influência de hard rock clássico com

@@ -104,6 +104,9 @@ const bandas = defineCollection({
     fotoCapa: z.string().optional(),
     fotoCapaAlt: z.string().optional(),
     fotoCapaPosition: z.number().min(0).max(100).optional(),
+    // Onde está o assunto da foto na horizontal (0 = esquerda, 100 = direita), para o recorte
+    // do quadro e da miniatura em /bandas/ não ficar com um pedaço vazio do palco.
+    fotoCapaFocoX: z.number().min(0).max(100).optional(),
     blurb: z.string(),
     // Produtos do catálogo para tocar o som da banda (components/KitProdutos.astro). O bloco
     // aparece na página da banda e em cada álbum. `porque` é uma frase, sem preço.
@@ -169,4 +172,54 @@ const bandas = defineCollection({
   }),
 });
 
-export const collections = { blog, bandas, produtos };
+// Textos longos das páginas de banda: integrantes, história, curiosidades e quiz. Ficam fora
+// do frontmatter da banda, que guarda o setup, os links e os álbuns. Um arquivo por banda,
+// com o mesmo nome (src/data/bandas-historia/<slug>.yml).
+const pessoa = z.object({ nome: z.string(), funcao: z.string(), anos: z.string().default(""), nota: z.string().optional() });
+
+// Nos textos, a fonte do fato vai colada nele: "Texto do fato. [[Nome do veículo|https://...]]"
+// (src/utils/fontes.ts). Só entra página aberta e que confirme o fato.
+const historias = defineCollection({
+  loader: glob({ pattern: '*.yml', base: './src/data/bandas-historia' }),
+  schema: z.object({
+    // "integrantes dos Titãs", "integrantes do Metallica", "equipamentos de B.B. King".
+    preposicao: z.enum(['de', 'do', 'da', 'dos', 'das']),
+    tituloSeo: z.string(),
+    descricaoSeo: z.string(),
+    tituloEquipamentos: z.string().optional(),
+    descricaoEquipamentos: z.string().optional(),
+    // Pergunta que as pessoas fazem no Google, com a resposta direta logo abaixo.
+    perguntaIntegrantes: z.string(),
+    respostaIntegrantes: z.string(),
+    membros: z.array(
+      z.object({
+        // Igual ao `nome` do integrante no arquivo da banda.
+        nome: z.string(),
+        grupo: z.enum(['atual', 'apoio', 'ex']).default('atual'),
+        sobre: z.array(z.string()).min(1),
+        // Como toca e com que equipamento; só faz falta em quem tem setup.
+        som: z.array(z.string()).default([]),
+        curiosidades: z.array(z.string()).default([]),
+      })
+    ),
+    // Quem passou pela banda e não tem perfil próprio na página.
+    exIntegrantes: z.array(pessoa).default([]),
+    apoio: z.array(pessoa).default([]),
+    // `album` é o nome de um disco da banda: a capa aparece ao lado do texto.
+    historia: z.array(z.object({ titulo: z.string(), texto: z.array(z.string()).min(1), album: z.string().optional() })).min(2),
+    // Linha do tempo: um momento por entrada, em ordem. A imagem tem que mostrar o que o texto conta:
+    // `imagem` (id em src/data/fotos-bandas.json, foto livre com legenda e crédito), a capa de `album`
+    // ou a foto do integrante em `foto`. Nas duas últimas o texto precisa citar o disco ou a pessoa.
+    // Sem nenhuma, fica só o vinil.
+    linha: z
+      .array(z.object({ ano: z.number().int(), titulo: z.string(), texto: z.string(), album: z.string().optional(), foto: z.string().optional(), imagem: z.string().optional() }))
+      .min(6),
+    curiosidades: z.array(z.string()).min(3),
+    // `prova` é uma frase que está na página, palavra por palavra (o lint confere).
+    quiz: z
+      .array(z.object({ pergunta: z.string(), certa: z.string(), erradas: z.array(z.string()).length(3), prova: z.string() }))
+      .min(5),
+  }),
+});
+
+export const collections = { blog, bandas, historias, produtos };

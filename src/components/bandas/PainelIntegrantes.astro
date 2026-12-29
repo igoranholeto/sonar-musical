@@ -1,0 +1,297 @@
+---
+// Cards dos integrantes: cada um tem um botão visível que abre o painel logo abaixo da
+// linha dele (setup, história, curiosidades). Usado em /bandas/<slug>/ e em
+// /bandas/<slug>/equipamentos/. O conteúdo do painel vem do filho: {(membro) => <.../>}.
+import { iniciais } from '../../utils/generos';
+import type { Integrante } from '../../utils/bandas';
+
+interface Props {
+  grupos: { titulo?: string; membros: Integrante[] }[];
+  accent: string;
+  gradient: string;
+  /** Texto do botão com o painel fechado. */
+  abrir: string;
+}
+
+const { grupos, accent, gradient, abrir } = Astro.props;
+const todos = grupos.flatMap((g) => g.membros);
+// Banda de uma pessoa só: não há o que escolher, o painel já fica aberto, sem botão.
+const unico = todos.length === 1;
+
+const paineis = new Map<string, string>();
+for (const m of todos) paineis.set(m.slug, await Astro.slots.render('default', [m]));
+---
+
+<div data-integrantes style={`--cor:${accent};--fundo:${gradient}`}>
+  {unico ? (
+    <div class="painel painel--unico" id={todos[0].slug}><Fragment set:html={paineis.get(todos[0].slug)} /></div>
+  ) : (
+    <>
+      <p class="dica">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.6-2.2L4.6 15a1.5 1.5 0 0 1 2.3-1.9L9 15" />
+        </svg>
+        Toque em um integrante para abrir.
+      </p>
+      {grupos.map((g) => (
+        <>
+          {g.titulo && <h3 class="grupo">{g.titulo}</h3>}
+          <div class="grade" style={`--n:${Math.min(6, Math.max(4, g.membros.length))}`}>
+            {g.membros.map((m) => {
+              const aberto = m.slug === todos[0].slug;
+              return (
+                <>
+                  <div class:list={['ci', { 'is-aberto': aberto }]} id={m.slug}>
+                    <div class="ci__foto">
+                      {m.foto ? (
+                        <img src={m.foto} alt={m.fotoAlt ?? m.nome} width="320" height="300" loading="lazy" decoding="async" />
+                      ) : (
+                        <span aria-hidden="true">{iniciais(m.nome)}</span>
+                      )}
+                    </div>
+                    <div class="ci__texto">
+                      <Fragment set:html={`<${g.titulo ? 'h4' : 'h3'} class="ci__nome">`} />{m.nome}<Fragment set:html={`</${g.titulo ? 'h4' : 'h3'}>`} />
+                      <p class="ci__funcao">{m.funcao}</p>
+                      {m.anos && <p class="ci__anos">{m.anos}</p>}
+                      <button type="button" class="ci__btn" aria-expanded={aberto ? 'true' : 'false'} aria-controls={`painel-${m.slug}`}>
+                        <span class="ci__abrir">{abrir}</span>
+                        <span class="ci__fechar">Fechar</span>
+                        <span class="sr-only"> de {m.nome}</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                      </button>
+                    </div>
+                  </div>
+                  <Fragment set:html={`<div class="painel" id="painel-${m.slug}" data-painel${aberto ? '' : ' hidden="until-found"'}>`} />
+                    <Fragment set:html={paineis.get(m.slug)} />
+                    <div class="painel__rodape">
+                      <button type="button" data-proximo hidden></button>
+                      <button type="button" data-fechar>Fechar</button>
+                    </div>
+                  <Fragment set:html="</div>" />
+                </>
+              );
+            })}
+          </div>
+        </>
+      ))}
+    </>
+  )}
+</div>
+
+{!unico && (
+  // Na tela pequena a lista começa fechada, para todos os integrantes aparecerem juntos.
+  // Roda antes da primeira pintura, então nada pula na tela.
+  <script is:inline>
+    (function () {
+      if (!matchMedia('(max-width: 767px)').matches) return;
+      var raiz = document.currentScript.previousElementSibling;
+      var card = raiz && raiz.querySelector('.ci.is-aberto');
+      if (!card) return;
+      card.classList.remove('is-aberto');
+      card.querySelector('button').setAttribute('aria-expanded', 'false');
+      raiz.querySelector('[data-painel]:not([hidden])').setAttribute('hidden', 'until-found');
+    })();
+  </script>
+)}
+
+<style is:global>
+  /* Global porque os painéis entram como HTML já montado; tudo parte de [data-integrantes]. */
+  [data-integrantes] .dica {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+    padding: 9px 14px 9px 11px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.07);
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+  }
+  [data-integrantes] .dica svg { color: var(--cor); flex-shrink: 0; }
+  [data-integrantes] .grupo {
+    margin: 12px 0 14px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #d6d6d6;
+  }
+  /* Sem row-gap: painel fechado ocupa uma linha de altura zero e não pode somar espaço. */
+  [data-integrantes] .grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(212px, 1fr));
+    grid-auto-flow: dense;
+    column-gap: 16px;
+    align-items: start;
+  }
+  .ci {
+    position: relative;
+    margin-bottom: 16px;
+    border-radius: 16px;
+    border: 1px solid #2c2c2c;
+    background: #141414;
+    overflow: hidden;
+    transition: border-color 0.18s ease;
+  }
+  .ci:hover { border-color: #5a5a5a; }
+  .ci.is-aberto { border-color: var(--cor); box-shadow: 0 0 0 1px var(--cor); }
+  .ci__foto {
+    position: relative;
+    aspect-ratio: 1 / 0.92;
+    background: var(--fundo);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .ci__foto img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; transition: transform 0.4s ease; }
+  .ci:hover .ci__foto img { transform: scale(1.03); }
+  .ci__foto span { font-size: 54px; font-weight: 800; letter-spacing: -0.03em; color: rgba(255, 255, 255, 0.9); }
+  .ci__texto { padding: 14px 14px 14px; display: flex; flex-direction: column; }
+  .ci__nome { font-size: 18px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2; color: #fff; }
+  .ci__funcao { margin-top: 3px; font-size: 14px; font-weight: 600; color: var(--cor); line-height: 1.35; }
+  .ci__anos { margin-top: 2px; font-size: 13px; color: #a6a6a6; }
+  .ci__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: 100%;
+    min-height: 44px;
+    margin-top: 13px;
+    padding: 9px 10px;
+    border-radius: 10px;
+    background: var(--color-brand-fill);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+  }
+  /* A área de toque é o card inteiro. */
+  .ci__btn::after { content: ''; position: absolute; inset: 0; border-radius: 16px; }
+  .ci:hover .ci__btn { background: var(--color-brand-dark); }
+  .ci__btn:focus-visible { outline: none; }
+  .ci__btn:focus-visible::after { outline: 3px solid #fff; outline-offset: -3px; }
+  .ci__btn svg { transition: transform 0.2s ease; flex-shrink: 0; }
+  .ci__btn[aria-expanded='true'] { background: #2b2b2b; }
+  .ci:hover .ci__btn[aria-expanded='true'] { background: #383838; }
+  .ci__btn[aria-expanded='true'] svg { transform: rotate(180deg); }
+  .ci__btn[aria-expanded='true'] .ci__abrir,
+  .ci__btn[aria-expanded='false'] .ci__fechar { display: none; }
+
+  [data-integrantes] .painel { grid-column: 1 / -1; min-width: 0; }
+  [data-integrantes] .painel:not([hidden]) {
+    margin: 2px 0 26px;
+    padding: 26px;
+    border-radius: 18px;
+    border: 1px solid #2c2c2c;
+    background: #101010;
+  }
+  [data-integrantes] .painel.is-abrindo { animation: painel-abre 0.26s ease-out; }
+  @keyframes painel-abre { from { opacity: 0; transform: translateY(-10px); } }
+  [data-integrantes] .painel__rodape { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; padding-top: 18px; border-top: 1px solid #262626; }
+  [data-integrantes] .painel__rodape button {
+    min-height: 44px;
+    padding: 9px 16px;
+    border-radius: 10px;
+    border: 1px solid #3a3a3a;
+    font-size: 14px;
+    font-weight: 700;
+    color: #e6e6e6;
+    cursor: pointer;
+  }
+  [data-integrantes] .painel__rodape button:hover { border-color: #777; color: #fff; }
+  [data-integrantes] .painel__rodape [data-proximo] { background: #fff; border-color: #fff; color: #111; }
+  [data-integrantes] .painel__rodape [data-proximo]:hover { background: #e2e2e2; color: #111; }
+  [data-integrantes] .painel__rodape [hidden] { display: none; }
+
+  /* Todos de um grupo na mesma linha, até seis: o painel abre logo abaixo de quem foi tocado. */
+  @media (min-width: 1080px) {
+    [data-integrantes] .grade { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+  }
+  @media (max-width: 767px) {
+    [data-integrantes] .grade { grid-template-columns: minmax(0, 1fr); }
+    .ci { display: grid; grid-template-columns: 118px minmax(0, 1fr); margin-bottom: 12px; }
+    .ci__foto { aspect-ratio: auto; min-height: 142px; }
+    .ci__foto img { position: absolute; inset: 0; }
+    .ci__foto span { font-size: 38px; }
+    .ci__texto { padding: 12px; justify-content: center; }
+    .ci__btn { margin-top: 10px; }
+    [data-integrantes] .painel:not([hidden]) { padding: 20px 16px; margin-bottom: 20px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-integrantes] .painel.is-abrindo { animation: none; }
+    .ci__foto img, .ci__btn svg { transition: none; }
+    .ci:hover .ci__foto img { transform: none; }
+  }
+</style>
+
+<script>
+  const suave = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth') as ScrollBehavior;
+
+  document.querySelectorAll<HTMLElement>('[data-integrantes]').forEach((raiz) => {
+    const cards = [...raiz.querySelectorAll<HTMLElement>('.ci')];
+    if (!cards.length) return;
+    const botao = (c: HTMLElement) => c.querySelector<HTMLButtonElement>('.ci__btn')!;
+    const painel = (c: HTMLElement) => document.getElementById(`painel-${c.id}`)!;
+    const nome = (c: HTMLElement) => c.querySelector('.ci__nome')!.textContent!.trim();
+
+    function marcar(card: HTMLElement, aberto: boolean) {
+      card.classList.toggle('is-aberto', aberto);
+      botao(card).setAttribute('aria-expanded', String(aberto));
+      const p = painel(card);
+      if (aberto) p.removeAttribute('hidden');
+      else p.setAttribute('hidden', 'until-found');
+    }
+
+    function abrir(card: HTMLElement, origem: string) {
+      const antes = card.getBoundingClientRect().top;
+      cards.forEach((c) => c !== card && marcar(c, false));
+      marcar(card, true);
+      const p = painel(card);
+      p.classList.add('is-abrindo');
+      p.addEventListener('animationend', () => p.classList.remove('is-abrindo'), { once: true });
+      // Fechar o painel de cima encolhe a página: o card tocado continua no mesmo lugar.
+      if (origem === 'card') window.scrollBy({ top: card.getBoundingClientRect().top - antes, behavior: 'instant' });
+      const topo = card.getBoundingClientRect().top;
+      const painelLonge = p.getBoundingClientRect().top > innerHeight * 0.62;
+      if (origem !== 'card' || painelLonge) window.scrollBy({ top: topo - 84, behavior: origem === 'link' ? 'instant' : suave() });
+      history.replaceState(history.state, '', `#${card.id}`);
+      (window as any).gtag?.('event', 'abre_integrante', { integrante: nome(card), origem, pagina: location.pathname });
+    }
+
+    cards.forEach((card, i) => {
+      botao(card).addEventListener('click', () => {
+        if (card.classList.contains('is-aberto')) marcar(card, false);
+        else abrir(card, 'card');
+      });
+      const p = painel(card);
+      // Busca do navegador (Ctrl+F) que acha texto num painel fechado.
+      p.addEventListener('beforematch', () => {
+        cards.forEach((c) => c !== card && marcar(c, false));
+        marcar(card, true);
+      });
+      const seguinte = cards[(i + 1) % cards.length];
+      const prox = p.querySelector<HTMLButtonElement>('[data-proximo]')!;
+      prox.textContent = `Ver ${nome(seguinte)}`;
+      prox.hidden = false;
+      prox.addEventListener('click', () => {
+        abrir(seguinte, 'proximo');
+        botao(seguinte).focus({ preventScroll: true });
+      });
+      p.querySelector('[data-fechar]')!.addEventListener('click', () => {
+        marcar(card, false);
+        card.scrollIntoView({ block: 'center', behavior: 'instant' });
+        botao(card).focus({ preventScroll: true });
+      });
+    });
+
+    const peloEndereco = () => {
+      const alvo = cards.find((c) => `#${c.id}` === decodeURIComponent(location.hash));
+      if (alvo) abrir(alvo, 'link');
+    };
+    peloEndereco();
+    addEventListener('hashchange', peloEndereco);
+  });
+</script>

@@ -2,7 +2,7 @@
 nome: Coldplay
 genero: Pop
 origem: Londres, Reino Unido
-ano: 1996
+ano: 1997
 blurb: "Pop-rock atmosférico: arpejos com delay, Telecaster brilhante e camadas
   de teclado que enchem o estádio."
 fotoCapa: /images/coldplay-wembley-2025-sonar.webp
@@ -47,7 +47,7 @@ integrantes:
           nome: Squier Classic Vibe Telecaster
           preco: ~R$ 2.800
           obs: Timbre brilhante de Telecaster por uma fração do preço.
-          urlAfiliado: https://meli.la/1RSa8Jg
+          urlAfiliado: https://meli.la/1dXs2No
       - tipo: Pedais
         original:
           nome: TC Electronic Nova Delay
@@ -96,7 +96,7 @@ integrantes:
           preco: ~R$ 2.055
           obs: Boa projeção e afinação estável pra começar.
           similar: "Yamaha F310"
-          urlAfiliado: https://meli.la/1hZ7Vcm
+          urlAfiliado: https://meli.la/2JFHDGN
   - foto: /images/guy-berryman-sonar.webp
     fotoAlt: "Guy Berryman tocando baixo vermelho ao vivo com o Coldplay, com fumaça verde ao fundo"
     pontos:

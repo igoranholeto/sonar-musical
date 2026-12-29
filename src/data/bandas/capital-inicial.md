@@ -6,6 +6,7 @@ ano: 1982
 fotoCapa: /images/capital-inicial-live-sonar.jpg
 fotoCapaAlt: Capital Inicial ao vivo em palco de grande porte, com os banners da banda ao fundo
 fotoCapaPosition: 45
+fotoCapaFocoX: 30
 blurb: "Rock nacional nascido das cinzas do Aborto Elétrico em Brasília: guitarras
   de humbucker, refrões de estádio e a virada histórica do Acústico MTV que
   reergueu a banda."
@@ -27,7 +28,7 @@ integrantes:
     funcao: Vocal
     foto: /images/dinho-ouro-preto-sonar.jpg
     fotoAlt: Dinho Ouro Preto cantando ao vivo em show do Capital Inicial
-    anos: 1985 – hoje
+    anos: 1983–1993 · 1998 – hoje
     status: Vocalista e frontman
     inspiracoes: David Bowie, Iggy Pop, The Clash
     resumo: Dinho Ouro Preto era fã de primeira hora do Aborto Elétrico e amigo
@@ -58,7 +59,7 @@ integrantes:
     setup: []
   - nome: Fabiano Carelli
     funcao: Guitarra
-    anos: Turnês – hoje
+    anos: 2005 – hoje
     status: Guitarrista de apoio
     inspiracoes: The Edge, Johnny Marr
     resumo: Fabiano Carelli reforça o Capital Inicial nas turnês, atuando como

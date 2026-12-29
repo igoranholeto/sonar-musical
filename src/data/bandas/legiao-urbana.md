@@ -83,7 +83,7 @@ integrantes:
           urlAfiliado: https://meli.la/1sTYmgw
   - nome: Renato Rocha
     funcao: Baixo
-    anos: 1982–1992
+    anos: 1984–1989
     status: Baixista
     pontos:
       - Linhas de baixo simples que seguem a levada da guitarra.

@@ -41,7 +41,7 @@ const pagina = (href: string) => (currentPath === href ? 'page' : undefined);
 ---
 
 <header id="topo" class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-border">
-  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="Navegação principal">
+  <nav class="topo-nav max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="Navegação principal">
     <!-- Logo -->
     <a href="/" class="flex items-center gap-2 font-bold text-xl group" aria-label="SonarMusical: página inicial">
       <span class="flex items-center justify-center w-8 h-8 bg-brand-fill rounded-lg text-white" aria-hidden="true">
@@ -312,6 +312,16 @@ const pagina = (href: string) => (currentPath === href ? 'page' : undefined);
 </header>
 
 <style is:global>
+  /* Telas estreitas: sem isto o botão do menu passa da borda em 320 px. */
+  @media (max-width: 379px) {
+    .topo-nav > a { font-size: 17px; gap: 6px; }
+    .topo-nav > div { gap: 2px; }
+  }
+  @media (max-width: 351px) {
+    .topo-nav { padding-inline: 10px; }
+    .topo-nav > a { font-size: 16px; }
+    .topo-nav > div { gap: 0; }
+  }
   /* Barra */
   .mn-barra { display: none; align-items: center; gap: 0.25rem; }
   .mn-solto { position: relative; }

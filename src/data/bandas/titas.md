@@ -6,6 +6,7 @@ ano: 1982
 fotoCapa: /images/titas-live-2012-sonar.jpg
 fotoCapaAlt: Titãs se apresentando ao vivo em 2012, com a banda completa no palco
 fotoCapaPosition: 45
+fotoCapaFocoX: 18
 blurb: "Rock nacional cru e afiado: guitarras Telecaster estridentes, letras de
   protesto e uma das formações mais numerosas e influentes do Brasil."
 kit:
@@ -23,6 +24,8 @@ kit:
     porque: "Caixa com pele de malha e banco incluído, para tocar de fone."
 integrantes:
   - nome: Arnaldo Antunes
+    foto: /images/bandas/titas-arnaldo-antunes.webp
+    fotoAlt: "Arnaldo Antunes sorrindo, de terno, em evento em São Paulo, em 2024"
     funcao: Vocal
     anos: 1982–1992
     status: Vocalista e letrista (formação clássica)
@@ -38,6 +41,8 @@ integrantes:
       - Presença vocal grave e declamatória nos refrões.
     setup: []
   - nome: Branco Mello
+    foto: /images/bandas/titas-branco-mello.webp
+    fotoAlt: "Branco Mello cantando e tocando baixo em show dos Titãs, em 2013"
     funcao: Vocal / Baixo
     anos: 1982 – hoje
     status: Vocalista e integrante do núcleo ativo
@@ -51,6 +56,8 @@ integrantes:
       - Presença de palco que ajudou a definir a identidade da banda.
     setup: []
   - nome: Sérgio Britto
+    foto: /images/bandas/titas-sergio-britto.webp
+    fotoAlt: "Sérgio Britto de chapéu tocando baixo em show dos Titãs, em 2012"
     funcao: Vocal / Teclados / Baixo
     anos: 1982 – hoje
     status: Vocalista e integrante do núcleo ativo
@@ -64,6 +71,8 @@ integrantes:
       - Teclados e arranjos que ampliam a paleta sonora da banda.
     setup: []
   - nome: Tony Bellotto
+    foto: /images/bandas/titas-tony-bellotto.webp
+    fotoAlt: "Tony Bellotto de óculos escuros tocando violão em estúdio, em 2019"
     funcao: Guitarra
     anos: 1982 – hoje
     status: Guitarrista e integrante do núcleo ativo
@@ -88,7 +97,7 @@ integrantes:
           nome: Squier Classic Vibe Telecaster
           preco: ~R$ 4.987
           obs: Mesmo brilho estalado da Tele por uma fração do preço.
-          urlAfiliado: https://meli.la/1RSa8Jg
+          urlAfiliado: https://meli.la/1dXs2No
       - tipo: Violão
         original:
           nome: Martin 0-18
@@ -100,7 +109,7 @@ integrantes:
           preco: ~R$ 2.055
           obs: Violão folk de tampo maciço, ótimo para as versões acústicas.
           similar: "Yamaha F310"
-          urlAfiliado: https://meli.la/1hZ7Vcm
+          urlAfiliado: https://meli.la/2JFHDGN
   - nome: Marcelo Fromer
     funcao: Guitarra base
     anos: 1982–2001
@@ -117,6 +126,8 @@ integrantes:
       - Parceria com Tony Bellotto na muralha dupla de guitarras.
     setup: []
   - nome: Nando Reis
+    foto: /images/bandas/titas-nando-reis.webp
+    fotoAlt: "Nando Reis tocando violão no palco, em fevereiro de 2026"
     funcao: Baixo / Vocal
     anos: 1982–2002
     status: Baixista e vocalista (formação clássica)
@@ -131,6 +142,8 @@ integrantes:
       - Veia melódica que rendeu alguns dos maiores hits da banda.
     setup: []
   - nome: Paulo Miklos
+    foto: /images/bandas/titas-paulo-miklos.webp
+    fotoAlt: "Paulo Miklos cantando e tocando guitarra, em foto preto e branco"
     funcao: Vocal / Baixo / Teclados / Sopros
     anos: 1982–2016
     status: Multi-instrumentista e vocalista (formação clássica)
@@ -145,6 +158,8 @@ integrantes:
       - Interpretações que davam colorido a canções de peso.
     setup: []
   - nome: Charles Gavin
+    foto: /images/bandas/titas-charles-gavin.webp
+    fotoAlt: "Charles Gavin tocando bateria em show dos Titãs no Recife, em 2009"
     funcao: Bateria
     anos: 1985–2010
     status: Baterista da formação clássica

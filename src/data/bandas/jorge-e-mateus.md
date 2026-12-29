@@ -5,6 +5,7 @@ origem: Itumbiara, Goiás, Brasil
 ano: 2005
 fotoCapa: /images/jorge-e-mateus-show-sonar.jpg
 fotoCapaAlt: Jorge & Mateus se apresentando ao vivo em show na Bahia
+fotoCapaFocoX: 28
 blurb: "Sertanejo universitário que levou o dueto de vozes para arenas e
   plataformas de streaming: refrões diretos, arranjos de banda completa e
   quase duas décadas de hinos que o público canta em coro."
@@ -23,6 +24,8 @@ kit:
     porque: "Ajusta o tom à sua voz sem trocar os acordes."
 integrantes:
   - nome: Jorge
+    foto: /images/bandas/jorge-e-mateus-jorge.webp
+    fotoAlt: "Jorge cantando no palco do Villa Country, em 2016"
     funcao: Vocal
     anos: 2005 – hoje
     status: Membro fundador
@@ -40,6 +43,8 @@ integrantes:
         sertanejo universitário a arenas e estádios pelo Brasil.
     setup: []
   - nome: Mateus
+    foto: /images/bandas/jorge-e-mateus-mateus.webp
+    fotoAlt: "Mateus tocando guitarra no palco do Villa Country, em 2016"
     funcao: Vocal
     anos: 2005 – hoje
     status: Membro fundador

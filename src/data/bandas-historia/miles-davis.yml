@@ -1,0 +1,184 @@
+preposicao: de
+tituloSeo: 'Miles Davis: biografia, quinteto e Kind of Blue'
+descricaoSeo: Quem foi Miles Davis, quem tocou com ele em Kind of Blue, a história de John Coltrane, Bill Evans
+  e Paul Chambers, a linha do tempo e um quiz de jazz.
+tituloEquipamentos: 'Trompete de Miles Davis: modelo, surdina e preços'
+descricaoEquipamentos: O trompete Martin e a surdina Harmon de Miles Davis, o sax de Coltrane, o piano de Bill Evans
+  e o contrabaixo, com opção mais barata e preço de hoje.
+perguntaIntegrantes: Quem tocava com Miles Davis?
+respostaIntegrantes: 'A banda mais famosa de Miles Davis é a de Kind of Blue, de 1959: John Coltrane e Cannonball
+  Adderley (saxofones), Bill Evans e Wynton Kelly (piano), Paul Chambers (contrabaixo) e Jimmy Cobb (bateria). [[Album
+  Liner Notes|http://albumlinernotes.com/Kind_of_Blue.html]] Ele trocou de grupo várias vezes ao longo de quase cinco décadas.'
+membros:
+- nome: Miles Davis
+  sobre:
+  - Miles Dewey Davis III nasceu em 26 de maio de 1926, em Alton, no estado de Illinois, filho de um dentista e
+    de uma professora de música. Cresceu em East St. Louis.
+  - Foi para Nova York estudar na Juilliard, largou o curso e foi tocar com Charlie Parker, de 1944 a 1948.
+  - 'Mudou o jazz mais de uma vez: ajudou a criar o cool, o hard bop, o jazz modal e a fusão com o rock. Morreu
+    em 28 de setembro de 1991.'
+  som:
+  - O timbre de Miles é som reto, quase sem vibrato, com muito espaço entre as frases. Nas baladas ele usava a surdina
+    Harmon sem o tubo do meio e encostava o trompete no microfone, e é isso que dá o som sussurrado.
+  curiosidades:
+  - Um professor de infância o ensinou a tocar sem vibrato. Miles dizia preferir um som redondo, como o de uma voz.
+  - Ele também pintava, e alguns quadros dele viraram capa de disco.
+- nome: John Coltrane
+  sobre:
+  - John William Coltrane nasceu em 23 de setembro de 1926, na Carolina do Norte. Tocou clarinete antes do saxofone
+    e serviu na Marinha.
+  - Entrou no quinteto de Miles em 1955. Depois gravou Giant Steps e A Love Supreme com grupos próprios. Morreu
+    em 17 de julho de 1967, aos 40 anos.
+  som:
+  - 'Coltrane pedia muito ar: som cheio, notas longas e escalas em velocidade. Para estudar, uma boquilha de abertura
+    média e uma palheta que responda no grave ajudam mais que trocar de sax.'
+  curiosidades:
+  - O crítico Ira Gitler criou a expressão "sheets of sound", folhas de som, para descrever as cascatas de notas
+    dele, em 1958. [[Jazzfuel|https://jazzfuel.com/john-coltranes-sheets-of-sound/]]
+  - Existe em San Francisco uma igreja que celebra a missa com a música dele. [[Coltrane Church|https://www.coltranechurch.org/]]
+- nome: Bill Evans
+  sobre:
+  - William John Evans nasceu em 16 de agosto de 1929, em Plainfield, em Nova Jersey. Teve formação clássica e estudou
+    flauta na faculdade com bolsa.
+  - Ficou menos de um ano no grupo de Miles, mas voltou para gravar Kind of Blue. Escreveu também o texto da contracapa
+    do disco.
+  som:
+  - O piano de Evans é toque leve e acordes sem a nota fundamental, que fica para o baixo. Em casa, um piano digital
+    com teclas com peso e boa resposta ao toque fraco vale mais que uma lista grande de timbres.
+  curiosidades:
+  - Ele dizia ser o autor de "Blue in Green", creditada só a Miles. Quando reclamou, recebeu um cheque de 25 dólares.
+- nome: Paul Chambers
+  sobre:
+  - Paul Laurence Dunbar Chambers Jr. nasceu em 22 de abril de 1935, em Pittsburgh, e cresceu em Detroit. Começou
+    na tuba e foi para o contrabaixo. [[Jazz.com|https://jazz.com/encyclopedia/chambers-paul-laurence-dunbar-jr]]
+  - Tocou com Miles de 1955 a 1963, mais tempo que qualquer outro músico daquele grupo. Morreu de tuberculose em
+    4 de janeiro de 1969, aos 33 anos.
+  som:
+  - O contrabaixo de Chambers anda firme e some quando precisa. Para quem vem do baixo elétrico, um modelo sem trastes
+    com cordas flatwound é a ponte mais barata para esse som.
+  curiosidades:
+  - Ele trouxe de volta ao jazz os solos com arco. [[Jazz.com|https://jazz.com/encyclopedia/chambers-paul-laurence-dunbar-jr]]
+  - 'A melodia de "So What" é do contrabaixo, coisa rara: os outros instrumentos só respondem.'
+exIntegrantes:
+- nome: Cannonball Adderley
+  funcao: Saxofone alto
+  anos: 1957 a 1959
+  nota: Toca em Kind of Blue.
+- nome: Jimmy Cobb
+  funcao: Bateria
+  anos: 1958 a 1963
+  nota: Foi o último músico de Kind of Blue a morrer, em 2020.
+- nome: Wynton Kelly
+  funcao: Piano
+  anos: 1959 a 1963
+  nota: Toca só em "Freddie Freeloader" no disco.
+- nome: Gil Evans
+  funcao: Arranjos
+  anos: 1949 a 1962
+  nota: Escreveu os arranjos de orquestra de Sketches of Spain.
+linha:
+- ano: 1945
+  titulo: Nova York e Charlie Parker
+  imagem: miles-davis-1945
+  texto: Aos 19 anos Miles Davis larga a Juilliard para tocar bebop com o maior nome do estilo.
+  foto: Miles Davis
+- ano: 1949
+  titulo: Birth of the Cool
+  imagem: miles-davis-1949
+  texto: As gravações com nove músicos trocam a pressa do bebop por um som leve e arranjado.
+- ano: 1955
+  titulo: Newport e o primeiro quinteto
+  texto: Uma apresentação no festival rende contrato com a Columbia. John Coltrane e Paul Chambers entram para o
+    grupo.
+  foto: John Coltrane
+- ano: 1959
+  titulo: Kind of Blue
+  texto: Duas sessões, em 2 de março e 22 de abril, quase sem ensaio, bastam para gravar Kind of Blue. [[Album Liner
+    Notes|http://albumlinernotes.com/Kind_of_Blue.html]]
+  album: Kind of Blue
+- ano: 1960
+  titulo: Sketches of Spain
+  texto: Miles e o arranjador Gil Evans levam o Concierto de Aranjuez e o flamenco para o jazz em Sketches of Spain.
+  album: Sketches of Spain
+- ano: 1970
+  titulo: Bitches Brew
+  texto: Com guitarra elétrica, vários teclados e dois baixos, Bitches Brew passa de 1 milhão de cópias e abre o
+    jazz para o público do rock. [[Rolling Stone|https://www.rollingstone.com/music/music-news/the-children-of-bitches-brew-179839/]]
+  album: Bitches Brew
+- ano: 1981
+  titulo: A volta depois de cinco anos
+  imagem: miles-davis-1981
+  texto: Miles tinha parado por problemas de saúde. Volta com The Man with the Horn e uma banda de músicos jovens.
+- ano: 1991
+  titulo: A morte de Miles Davis
+  imagem: miles-davis-1991
+  texto: Ele morre em 28 de setembro, na Califórnia, aos 65 anos.
+- ano: 2006
+  titulo: Hall da Fama do Rock
+  imagem: miles-davis-2006
+  texto: Herbie Hancock participa da homenagem ao trompetista de jazz que mudou o rock. [[Rock and Roll Hall of
+    Fame|https://rockhall.com/inductees/miles-davis/]]
+historia:
+- titulo: O disco que quase todo mundo tem
+  texto:
+  - Miles chegou ao estúdio com esboços. Os músicos viram as escalas de cada música pouco antes de gravar, e é por
+    isso que os solos soam tão atentos.
+  - Em vez de trocar de acorde o tempo todo, as músicas ficam muitos compassos na mesma escala. Quem improvisa ganha
+    espaço, e quem ouve também.
+  - O disco passou de 5 milhões de cópias só nos Estados Unidos.
+  album: Kind of Blue
+- titulo: Elétrico e sem olhar para trás
+  texto:
+  - No fim dos anos 60 Miles ouvia Jimi Hendrix, Sly Stone e James Brown e quis aquele público. Ligou tudo na tomada,
+    e parte dos fãs de jazz nunca perdoou.
+  - Pelas bandas dele passaram Herbie Hancock, Chick Corea, Wayne Shorter, John McLaughlin e o brasileiro Airto
+    Moreira, na percussão.
+  album: Bitches Brew
+curiosidades:
+- É lenda que Kind of Blue foi gravado todo de primeira. Só "Flamenco Sketches" teve uma tomada completa logo na
+  primeira tentativa.
+- Coltrane ganhou um prêmio Pulitzer especial em 2007, quarenta anos depois de morrer.
+- Hermeto Pascoal gravou com Miles em 1970, no disco Live-Evil.
+quiz:
+- pergunta: O que fazia o pai de Miles Davis?
+  certa: Era dentista
+  erradas:
+  - Era trompetista
+  - Era pastor
+  - Era dono de clube
+  prova: filho de um dentista e de uma professora de música.
+- pergunta: Em que ano foi gravado Kind of Blue?
+  certa: '1959'
+  erradas:
+  - '1949'
+  - '1965'
+  - '1970'
+  prova: A banda mais famosa de Miles Davis é a de Kind of Blue, de 1959
+- pergunta: Quem recebeu um cheque de 25 dólares por "Blue in Green"?
+  certa: Bill Evans
+  erradas:
+  - John Coltrane
+  - Wynton Kelly
+  - Gil Evans
+  prova: Quando reclamou, recebeu um cheque de 25 dólares.
+- pergunta: Que instrumento faz a melodia de "So What"?
+  certa: O contrabaixo
+  erradas:
+  - O trompete
+  - O piano
+  - O sax
+  prova: 'A melodia de "So What" é do contrabaixo, coisa rara: os outros instrumentos só respondem.'
+- pergunta: Que disco abriu o jazz para o público do rock em 1970?
+  certa: Bitches Brew
+  erradas:
+  - Sketches of Spain
+  - Kind of Blue
+  - Birth of the Cool
+  prova: Bitches Brew passa de 1 milhão de cópias e abre o jazz para o público do rock.
+- pergunta: O que são as "sheets of sound"?
+  certa: As cascatas de notas de Coltrane
+  erradas:
+  - As partituras de Gil Evans
+  - O som da surdina
+  - Os acordes de Bill Evans
+  prova: para descrever as cascatas de notas dele, em 1958.

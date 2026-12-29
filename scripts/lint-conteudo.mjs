@@ -12,6 +12,9 @@
 //   ou nome de arquivo: imageAlt da capa, <img> dentro do MDX (também exige width/height),
 //   fotoCapaAlt/fotoAlt/capaAlt das bandas e imagemAlt do catálogo. A busca de imagens, o
 //   Google Lens e as IAs leem o alt para saber o que a foto mostra.
+// - páginas de banda (src/data/bandas-historia): fonte fora do formato [[Veículo|https://...]] e
+//   foto livre sem legenda, autor, licença ou arquivo (src/data/fotos-bandas.json). O quiz e a
+//   linha do tempo são conferidos no build (src/utils/bandas.ts), que tem leitor de YAML.
 // Uso: node scripts/lint-conteudo.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -170,6 +173,30 @@ for (const f of fs.readdirSync('src/data/bandas').filter((f) => /\.mdx?$/.test(f
     bloco.push(l);
   }
   fecha();
+}
+
+// Fotos livres das páginas de banda: arquivo, alt, legenda (o que a foto mostra) e crédito.
+const fotosBandas = JSON.parse(ler('src/data/fotos-bandas.json'));
+for (const [id, f] of Object.entries(fotosBandas)) {
+  const onde = `src/data/fotos-bandas.json: ${id}`;
+  if (!fs.existsSync(`public${f.src}`)) err(onde, `arquivo não encontrado: public${f.src}`);
+  const prob = problemaAlt(f.alt, { min: 20 });
+  if (prob) err(onde, prob);
+  for (const campo of ['legenda', 'autor', 'licenca']) if (!f[campo]?.trim()) err(onde, `sem ${campo}`);
+  if (!/^https:\/\//.test(f.fonteUrl ?? '')) err(onde, 'sem link para o arquivo original');
+  if (/—/.test(`${f.alt}${f.legenda}`)) err(onde, 'travessão (—)');
+}
+
+// Textos das páginas de banda: sem o leitor de YAML, porque a Action roda este script sem npm ci.
+for (const f of fs.readdirSync('src/data/bandas-historia').filter((f) => f.endsWith('.yml'))) {
+  const p = `src/data/bandas-historia/${f}`;
+  const t = ler(p);
+  for (const m of t.matchAll(/—/g)) err(`${p}:${linhaDe(t, m.index)}`, 'travessão (—)');
+  for (const m of t.matchAll(TESTE)) err(`${p}:${linhaDe(t, m.index)}`, `"${m[0]}" (o autor não testa os equipamentos)`);
+  // Uma fonte pode quebrar de linha no arquivo, entre as palavras do nome do veículo.
+  for (const m of t.matchAll(/\[\[[\s\S]*?\]\]/g)) {
+    if (!/^\[\[[^|\]]+\|https?:\/\/[^\s\]]+\]\]$/.test(m[0].replace(/\s+/g, ' '))) err(`${p}:${linhaDe(t, m.index)}`, `fonte fora do formato [[Veículo|https://...]]: ${m[0].slice(0, 80)}`);
+  }
 }
 
 // Uma nota do Sonar por produto em todo o site.

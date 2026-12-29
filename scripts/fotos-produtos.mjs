@@ -10,7 +10,8 @@
 //                                                 baixa a foto grande (até 1200 px), recorta e grava public/images/produtos/<id>.webp,
 //                                                 com relatório em covers-src/_fotos-produtos.json
 //                                                 e montagens covers-src/_fotos-produtos-N.png para conferir
-//   node scripts/fotos-produtos.mjs --aplicar [--pular a,b]
+//   node scripts/fotos-produtos.mjs --aplicar [--ids a,b] [--pular a,b]
+//                                                 com --ids, só esses (o relatório acumula rodadas antigas)
 //                                                 grava imagem/imagemAlt no JSON dos produtos do relatório
 import fs from 'node:fs';
 import path from 'node:path';
@@ -29,9 +30,12 @@ const ler = (id) => JSON.parse(fs.readFileSync(path.join(CAT, `${id}.json`), 'ut
 
 if (process.argv.includes('--aplicar')) {
   const pular = new Set(arg('--pular') ?? []);
+  const soEstes = arg('--ids') && new Set(arg('--ids'));
   let n = 0;
   for (const r of JSON.parse(fs.readFileSync(REL, 'utf8'))) {
-    if (!r.arquivo || pular.has(r.id)) continue;
+    if (!r.arquivo || pular.has(r.id) || (soEstes && !soEstes.has(r.id))) continue;
+    // O relatório guarda produtos que já saíram do catálogo.
+    if (!fs.existsSync(path.join(CAT, `${r.id}.json`))) continue;
     const j = ler(r.id);
     const imagem = `/${r.arquivo.replace(/^public\//, '')}`;
     // Mantém o texto alternativo já escrito quando a foto continua no mesmo arquivo.
