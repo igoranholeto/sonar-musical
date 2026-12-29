@@ -1,20 +1,21 @@
 // Triagem de pautas: diz o que o blog já cobre, antes de escrever um post novo.
-// Só lê os arquivos do blog (e o sitemap público do concorrente). Não altera nada.
+// Só lê os arquivos do site (e o sitemap público do concorrente). Não altera nada.
 //
 // Uso:
 //   node scripts/pautas.mjs "piano digital usado" "piano digital vedo é bom"
 //   node scripts/pautas.mjs --arquivo buscas.txt            (uma busca por linha)
 //   node scripts/pautas.mjs --concorrente guiadaguitarra.com.br [--desde 2026-12-01]
 //
-// COBERTA  = um post já tem todas as palavras da busca no título, no slug ou numa tag: atualizar, não criar.
+// COBERTA  = um post ou uma ferramenta do site (/metronomo/, /afinador/) já tem todas as palavras da busca no título, no slug ou numa tag: atualizar, não criar.
 // PARECIDA = a maior parte das palavras bate: abrir o post e o GSC antes de decidir.
-// LIVRE    = nada parecido no blog.
+// LIVRE    = nada parecido no blog nem nas ferramentas.
 // É comparação de palavras, não de intenção: a decisão final é pela SERP e pelo GSC.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const BLOG = path.join(path.dirname(fileURLToPath(import.meta.url)), '../src/data/blog');
+const SRC = path.join(path.dirname(fileURLToPath(import.meta.url)), '../src');
+const BLOG = path.join(SRC, 'data/blog');
 const VAZIAS = new Set('a o as os um uma de do da dos das em no na nos nas para pra por com e ou que qual quais como ate sao ser vale pena review analise guia completo melhor melhores comprar reais r'.split(' '));
 // Plural vira singular: violões/violão, digitais/digital, pianos/piano.
 const singular = (p) => (p.length < 5 || /\d/.test(p) ? p : p.replace(/oes$/, 'ao').replace(/ais$/, 'al').replace(/eis$/, 'el').replace(/([aeiour])s$/, '$1'));
@@ -37,15 +38,28 @@ const posts = fs.readdirSync(BLOG).filter((f) => /\.mdx?$/.test(f)).map((f) => {
   return { slug, campos: [slug, titulo, ...tags].map((c) => new Set(palavras(c))) };
 });
 
+// Ferramentas também respondem busca. A lista sai de onde o site já a mantém.
+const ler = (f) => fs.readFileSync(path.join(SRC, f), 'utf8');
+const tituloDaPagina = (href) => {
+  const f = [`pages${href.slice(0, -1)}.astro`, `pages${href}index.astro`].find((x) => fs.existsSync(path.join(SRC, x)));
+  return (f && ler(f).match(/(?:\btitle=|\btitulo = )(["'])(.+?)\1/)?.[2]) ?? '';
+};
+const ferramentas = [
+  ...[...ler('pages/ferramentas.astro').matchAll(/href: '(\/[a-z-]+\/)',\s*nome: '([^']+)'/g)].map(([, href, nome]) => [href, nome, tituloDaPagina(href)]),
+  ...[...ler('data/afinadores.ts').matchAll(/^ {4}slug: '([^']+)',[\s\S]*?^ {4}title: '([^']+)'/gm)].map(([, slug, titulo]) => [`/afinador/${slug}/`, titulo]),
+];
+if (!ferramentas.length) throw new Error('nenhuma ferramenta lida: o formato de ferramentas.astro mudou');
+posts.push(...ferramentas.map(([slug, ...nomes]) => ({ slug, ferramenta: 1, campos: [slug, ...nomes].map((c) => new Set(palavras(c))) })));
+
 function triar(busca) {
   const alvo = palavras(busca);
   if (!alvo.length) return { nivel: 'LIVRE', nota: 0 };
-  // Slug pesa mais que título, e título mais que tag: o dono da busca vem primeiro.
+  // Ferramenta aparece antes no empate. Depois, slug pesa mais que título, e título mais que tag.
   const achados = posts.map((p) => {
     const notas = p.campos.map((c) => alvo.filter((x) => c.has(x)).length / alvo.length);
     const nota = Math.max(...notas), onde = notas.indexOf(nota);
-    return { slug: p.slug, nota, onde, extra: p.campos[onde].size, falta: alvo.filter((x) => !p.campos[onde].has(x)) };
-  }).sort((a, b) => b.nota - a.nota || a.onde - b.onde || a.extra - b.extra);
+    return { slug: p.slug, ferramenta: p.ferramenta ?? 0, nota, onde, extra: p.campos[onde].size, falta: alvo.filter((x) => !p.campos[onde].has(x)) };
+  }).sort((a, b) => b.nota - a.nota || b.ferramenta - a.ferramenta || a.onde - b.onde || a.extra - b.extra);
   const { nota, falta } = achados[0];
   return {
     nota, falta,
@@ -104,4 +118,4 @@ for (const l of linhas) {
   console.log([l.nivel.padEnd(8), l.data, l.busca, l.nivel === 'LIVRE' ? null : `-> ${l.slugs.join(', ')}`, l.nivel === 'PARECIDA' ? `(falta: ${l.falta.join(' ')})` : null].filter(Boolean).join('  '));
 }
 const total = (n) => linhas.filter((l) => l.nivel === n).length;
-console.log(`\n${linhas.length} buscas x ${posts.length} posts: ${total('LIVRE')} livres, ${total('PARECIDA')} parecidas, ${total('COBERTA')} cobertas`);
+console.log(`\n${linhas.length} buscas x ${posts.length - ferramentas.length} posts e ${ferramentas.length} ferramentas: ${total('LIVRE')} livres, ${total('PARECIDA')} parecidas, ${total('COBERTA')} cobertas`);

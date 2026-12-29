@@ -17,7 +17,7 @@ Ordem fixa para escolher o que escrever ou atualizar. Vale para lote de posts, r
    - Perguntas que já trazem gente ao Sonar: `gsc` `search_analytics` com `dimensions=query`, `queryFilter` do tema e `regexFilter=^(qual|quais|como|quanto|quantas|onde|por que|o que|quando)\b`. Sem custo.
 3. **Ver o que o concorrente publicou.** `node scripts/pautas.mjs --concorrente guiadaguitarra.com.br --desde AAAA-MM-DD`. É pista de pauta: nunca copiar texto nem estrutura.
 4. **Passar tudo pela triagem.** `node scripts/pautas.mjs "busca 1" "busca 2"` ou `--arquivo lista.txt`.
-   - `COBERTA`: atualizar o post indicado. Não criar outro.
+   - `COBERTA`: atualizar o post ou a ferramenta indicada (`/metronomo/`, `/afinador/`). Não criar outro.
    - `PARECIDA`: conferir a palavra que falta e, no `gsc`, se o post indicado já aparece para essa busca. Se aparece, vira seção dele.
    - `LIVRE`: segue.
 5. **Dimensionar.** Volume mensal do Google Ads: `firecrawl` `alexandria_library_read` com `provider=dataforseo`, `capability=keywords/search-volume`, `location_code=2076`, `language_code=pt`. Custa 80 créditos por chamada, com 1 ou com 1.000 buscas: **juntar o lote inteiro numa chamada só**. Cada busca tem no máximo 80 letras e 10 palavras. Para comparar tendência sem gastar crédito, `free-seo` `trends_compare` com `geo=BR` (até 5 buscas, proporção e não volume).
