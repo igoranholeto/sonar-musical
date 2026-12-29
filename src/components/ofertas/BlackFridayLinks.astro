@@ -4,7 +4,7 @@
 // e "home" (seção da página inicial com todas as categorias).
 import { carregarOfertas, NOMES_CATEGORIA } from '../../utils/ofertas';
 import { categoriasComPagina } from '../../utils/ofertas-paginas';
-import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday } from '../../utils/temporada';
+import { emBlackFriday, proximaBlackFriday } from '../../utils/temporada';
 
 interface Props {
   variante?: 'post' | 'home';
@@ -68,7 +68,7 @@ if (variante === 'post') {
       {cats.map((c) => (
         <li><a href={`/black-friday/${c}/`}>Ofertas de {plural(c).toLowerCase()}{emBlackFriday ? ' na Black Friday' : ' e histórico de preço'}</a></li>
       ))}
-      <li><a href="/black-friday/">{emBlackFriday ? 'Todas as ofertas de instrumentos musicais na Black Friday' : `Todas as ofertas e o balanço da Black Friday ${ultimaBlackFriday.ano}`}</a></li>
+      <li><a href="/black-friday/">{emBlackFriday ? 'Todas as ofertas de instrumentos musicais na Black Friday' : 'Todas as ofertas de instrumentos musicais'}</a></li>
     </ul>
   </aside>
 ) : (
@@ -76,7 +76,7 @@ if (variante === 'post') {
     <div class="bfh__box">
       <div class="bfh__topo">
         <div>
-          <p class="bfl__tag">{emBlackFriday ? proximaBlackFriday.sextaExtenso.replace(/^s/, 'S') : `Balanço da Black Friday ${ultimaBlackFriday.ano}`}</p>
+          <p class="bfl__tag">{emBlackFriday ? proximaBlackFriday.sextaExtenso.replace(/^s/, 'S') : 'Preço conferido todos os dias'}</p>
           <h2 id="bfh-titulo" class="bfh__titulo">{emBlackFriday ? 'Black Friday de instrumentos musicais' : 'Ofertas de instrumentos musicais'}</h2>
           <p class="bfh__txt">{total} produtos acompanhados, {comDesconto} com desconto hoje. Preço riscado, % de desconto e histórico de preço de cada um.</p>
         </div>

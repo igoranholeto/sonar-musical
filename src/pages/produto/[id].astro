@@ -23,6 +23,7 @@ import {
   type Oferta,
 } from '../../utils/ofertas';
 import { categoriasComPagina, PAGINA_PROPRIA } from '../../utils/ofertas-paginas';
+import { NOME_VITRINE } from '../../utils/temporada';
 
 export async function getStaticPaths() {
   const todas = await carregarOfertas();
@@ -111,7 +112,7 @@ const faq = [
 const paginaCat = o.categoria ? (PAGINA_PROPRIA[o.categoria] ?? (comPagina.includes(o.categoria) ? `/black-friday/${o.categoria}/` : undefined)) : undefined;
 const migalhas = [
   { name: 'Início', path: '/' },
-  ...(o.categoria && PAGINA_PROPRIA[o.categoria] ? [] : [{ name: 'Black Friday', path: '/black-friday/' }]),
+  ...(o.categoria && PAGINA_PROPRIA[o.categoria] ? [] : [{ name: NOME_VITRINE, path: '/black-friday/' }]),
   ...(paginaCat ? [{ name: catNome!.plural, path: paginaCat }] : []),
   { name: o.nome, path: `/produto/${o.id}/` },
 ];

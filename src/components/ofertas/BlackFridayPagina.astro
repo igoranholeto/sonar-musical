@@ -8,8 +8,8 @@ import OfertasVitrine from './OfertasVitrine.astro';
 import BfPlacar from './BfPlacar.astro';
 import { ORG_ID, WEBSITE_ID, absUrl, breadcrumb, collectionPage } from '../../utils/schema';
 import { CSV_HISTORICO, CSV_RESUMO } from '../../utils/ofertas-csv';
-import { balancoBlackFriday, fraseBalanco } from '../../utils/ofertas-paginas';
-import { emBlackFriday, proximaBlackFriday, temporadaPresentes, ultimaBlackFriday } from '../../utils/temporada';
+import { balancoBlackFriday, fraseBalanco, quedasDaSemana } from '../../utils/ofertas-paginas';
+import { NOME_VITRINE, emBlackFriday, proximaBlackFriday, temporadaPresentes, ultimaBlackFriday } from '../../utils/temporada';
 import { PRESENTE_POR_CATEGORIA } from '../../data/presentes-categorias';
 import {
   NOMES_CATEGORIA,
@@ -39,36 +39,41 @@ const ofertas = [...todas.values()].filter((o) => !categoria || o.categoria === 
 const ativos = ofertas.filter((o) => o.status === 'ativo');
 const comDesconto = ativos.filter((o) => o.desconto);
 const conferidoEm = new Date(Math.max(...ofertas.map((o) => o.precoEm.valueOf())));
-// Quedas recentes: última mudança foi para baixo e aconteceu nos últimos 7 dias.
-const JANELA = 7 * 86400000;
-const baixaram = ativos.filter((o) => o.variacao && o.variacao.reais > 0 && conferidoEm.valueOf() - o.variacao.em.valueOf() <= JANELA);
-// Maior queda recente que NÓS registramos (o "% OFF" do anúncio pode ser inflado).
-const maiorQueda = baixaram.reduce((m, o) => Math.max(m, o.variacao!.pct), 0);
+// Quedas dos últimos 7 dias contra o preço de costume (o "% OFF" do anúncio pode ser inflado).
+const quedas = quedasDaSemana(ofertas, conferidoEm);
 const indisponiveis = ofertas.length - ativos.length;
 
-// Maiores quedas que registramos (queda de verdade no nosso histórico, não o riscado do anúncio).
-const quedas = baixaram
-  .filter((o) => o.variacao!.pct >= 3)
-  .sort((a, b) => b.variacao!.pct - a.variacao!.pct)
-  .slice(0, 6);
-
-// Fora da campanha: balanço da última Black Friday (o que baixou de verdade).
+// Fora da campanha, no fim da página: balanço da última Black Friday (o que baixou de verdade).
 const balanco = emBlackFriday ? undefined : balancoBlackFriday(ofertas);
 const mostraBalanco = !!balanco && balanco.n >= 5;
-// Logo depois da Black Friday, as quedas dos últimos 7 dias repetem o balanço: a lista volta
-// quando a janela de 7 dias já não pega a semana da Black Friday.
-const mostraQuedas = quedas.length >= 3 && (!mostraBalanco || conferidoEm.valueOf() - ultimaBlackFriday.fim.valueOf() >= JANELA);
 // Nas datas comemorativas, a página da categoria aponta para a versão "de presente".
 const presente = categoria && temporadaPresentes.id !== 'ano' ? PRESENTE_POR_CATEGORIA.get(categoria) : undefined;
+// Números do dia: no topo durante a campanha (com a contagem regressiva); no resto do ano,
+// depois da lista do que baixou, que é o que a pessoa veio ver.
+const placar = {
+  relogio: emBlackFriday ? { inicio: proximaBlackFriday.sexta.toISOString(), fim: proximaBlackFriday.fim.toISOString() } : undefined,
+  faixa: emBlackFriday ? `BLACK FRIDAY ${proximaBlackFriday.ano}` : 'OFERTAS DE HOJE',
+  itens: [
+    { valor: ofertas.length, rotulo: 'produtos no radar' },
+    ...(quedas.length > 0
+      ? [
+          { valor: quedas.length, rotulo: `${quedas.length === 1 ? 'baixou' : 'baixaram'} de verdade nos últimos 7 dias`, destaque: true },
+          { valor: quedas[0].pct, prefixo: '-', sufixo: '%', rotulo: 'maior queda nos últimos 7 dias' },
+        ]
+      : []),
+    { valor: comDesconto.length, rotulo: 'com desconto no anúncio', destaque: true },
+  ],
+};
 const oQue = categoria ? NOMES_CATEGORIA[categoria].plural.toLowerCase() : 'produtos';
 
 const path = categoria ? `/black-friday/${categoria}/` : '/black-friday/';
 const migalhas = [
   { name: 'Início', path: '/' },
-  { name: 'Black Friday', path: '/black-friday/' },
+  { name: NOME_VITRINE, path: '/black-friday/' },
   ...(categoria ? [{ name: NOMES_CATEGORIA[categoria].plural, path }] : []),
 ];
 const pageUrl = absUrl(path);
+const imagemOg = emBlackFriday ? '/images/og/black-friday.jpg' : '/images/og/ofertas.jpg';
 const datasetId = `${absUrl('/black-friday/')}#dataset`;
 const inicio = new Date(Math.min(...ofertas.map((o) => o.acompanhadoDesde.valueOf())));
 const isoDia = (d: Date) => d.toISOString().slice(0, 10);
@@ -114,11 +119,13 @@ const schema = [
     items: ofertas.filter(fichaIndexavel).slice(0, 100).map((o) => ({ name: o.nome, path: `/produto/${o.id}/` })),
     extra: {
       about: [
-        { '@type': 'Thing', name: 'Black Friday', sameAs: ['https://pt.wikipedia.org/wiki/Black_Friday', 'https://en.wikipedia.org/wiki/Black_Friday_(shopping)'] },
+        emBlackFriday
+          ? { '@type': 'Thing', name: 'Black Friday', sameAs: ['https://pt.wikipedia.org/wiki/Black_Friday', 'https://en.wikipedia.org/wiki/Black_Friday_(shopping)'] }
+          : { '@type': 'Thing', name: 'Instrumento musical', sameAs: ['https://pt.wikipedia.org/wiki/Instrumento_musical'] },
         ...(categoria ? [{ '@type': 'Thing', name: NOMES_CATEGORIA[categoria].plural }] : []),
       ],
       dateModified: conferidoEm.toISOString(),
-      primaryImageOfPage: { '@type': 'ImageObject', url: absUrl('/images/og/black-friday.jpg'), width: 1200, height: 630 },
+      primaryImageOfPage: { '@type': 'ImageObject', url: absUrl(imagemOg), width: 1200, height: 630 },
       significantLink: comPagina.filter((c) => c !== categoria).map((c) => absUrl(`/black-friday/${c}/`)),
       ...(dataset ? { hasPart: { '@id': datasetId } } : { isPartOf: [{ '@id': WEBSITE_ID }, { '@id': `${absUrl('/black-friday/')}#webpage` }] }),
     },
@@ -132,8 +139,8 @@ const schema = [
   title={titulo}
   description={descricao}
   schema={schema}
-  image="/images/og/black-friday.jpg"
-  artigo={{ headline: h1, aboutId: `${absUrl(path)}#webpage`, articleSection: 'Black Friday', modificadoEm: conferidoEm }}
+  image={imagemOg}
+  artigo={{ headline: h1, aboutId: `${absUrl(path)}#webpage`, articleSection: NOME_VITRINE, modificadoEm: conferidoEm }}
 >
   <div class="bf">
     <nav class="bf__migalhas" aria-label="Você está em">
@@ -144,44 +151,48 @@ const schema = [
       <p class="bf__sobre">
         {emBlackFriday
           ? `Black Friday ${proximaBlackFriday.ano} · ${proximaBlackFriday.sextaExtenso}`
-          : `Black Friday ${ultimaBlackFriday.ano} encerrada · a próxima é na ${proximaBlackFriday.sextaExtenso} de ${proximaBlackFriday.ano}`}
+          : 'Preço conferido todos os dias'}
       </p>
       <h1>{h1}</h1>
       <p class="bf__intro" set:html={intro} />
-      <BfPlacar
-        relogio={emBlackFriday ? { inicio: proximaBlackFriday.sexta.toISOString(), fim: proximaBlackFriday.fim.toISOString() } : undefined}
-        faixa={emBlackFriday ? `BLACK FRIDAY ${proximaBlackFriday.ano}` : `BALANÇO BLACK FRIDAY ${ultimaBlackFriday.ano}`}
-        itens={mostraBalanco
-          ? [
-              { valor: ofertas.length, rotulo: 'produtos no radar' },
-              { valor: balanco!.baixaram, rotulo: `baixaram de verdade na Black Friday ${ultimaBlackFriday.ano}`, destaque: true },
-              ...(balanco!.maiores[0] ? [{ valor: balanco!.maiores[0].pct, prefixo: '-', sufixo: '%', rotulo: 'maior queda na Black Friday' }] : []),
-              { valor: comDesconto.length, rotulo: 'com desconto hoje', destaque: true },
-            ]
-          : [
-              { valor: ofertas.length, rotulo: 'produtos no radar' },
-              { valor: comDesconto.length, rotulo: 'com desconto hoje', destaque: true },
-              ...(baixaram.length > 0 ? [{ valor: baixaram.length, rotulo: 'baixaram nos últimos 7 dias' }] : []),
-              ...(maiorQueda > 0 ? [{ valor: maiorQueda, prefixo: '-', sufixo: '%', rotulo: 'maior queda que registramos', destaque: true }] : []),
-            ]}
-      />
-      {!emBlackFriday && ultimaBlackFriday.ano === 2026 && (
-        <a class="bf__estudo" href="/blog/black-friday-2026-instrumentos-desconto-real/">
-          <strong>Levantamento:</strong> na Black Friday 2026, o desconto exibido nos anúncios tinha mediana de 23%; o real foi de 3,2%.
-          <span>Ver o estudo e os dados →</span>
-        </a>
-      )}
+      {emBlackFriday && <BfPlacar {...placar} />}
       {presente && (
         <a class="bf__estudo bf__presente" href={`/presentes/${categoria}/`}>
           <strong>Vai dar de presente{temporadaPresentes.ocasiao ? ` ${temporadaPresentes.ocasiao}` : ''}?</strong> Veja qual {presente.nome.charAt(0).toLowerCase() + presente.nome.slice(1)} dar para cada perfil de quem vai ganhar, com o preço de hoje e os cuidados para acertar.
           <span>Ver {presente.nome.charAt(0).toLowerCase() + presente.nome.slice(1)} de presente →</span>
         </a>
       )}
-      <p class="bf__data">
-        Preços conferidos no Mercado Livre em {fmtDataAno(conferidoEm)}. A página é atualizada quando os anúncios mudam.
-        {indisponiveis > 0 && ` ${indisponiveis} ${indisponiveis === 1 ? 'produto está esgotado ou fora do ar' : 'produtos estão esgotados ou fora do ar'} e aparece${indisponiveis === 1 ? '' : 'm'} no fim da lista.`}
-      </p>
     </header>
+
+    {quedas.length > 0 && (
+      <section class="bf__quedas" aria-labelledby="quedas">
+        <h2 id="quedas">O que baixou de verdade nos últimos 7 dias</h2>
+        <p class="bf__quedas-como">
+          Comparamos o preço de hoje com o que cada produto costumava custar nas semanas antes da queda, pelo nosso
+          histórico. Quem só subiu por uns dias e voltou ao normal não entra.
+        </p>
+        <ol class="bf__fotos">
+          {quedas.slice(0, 8).map((q) => (
+            <li>
+              {q.o.imagem && <img src={q.o.imagem} alt="" width="56" height="56" loading="lazy" decoding="async" />}
+              <div>
+                <a href={`/produto/${q.o.id}/`}>{q.o.nome}</a>
+                <span><strong>{reais(q.o.preco)}</strong> <b>-{q.pct}%</b></span>
+                <span>costumava custar {reais(q.normal)}</span>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    {!emBlackFriday && <BfPlacar {...placar} />}
+    <p class="bf__data">
+      Preços conferidos no Mercado Livre em {fmtDataAno(conferidoEm)}. A página é atualizada quando os anúncios mudam.
+      {indisponiveis > 0 && ` ${indisponiveis} ${indisponiveis === 1 ? 'produto está esgotado ou fora do ar' : 'produtos estão esgotados ou fora do ar'} e aparece${indisponiveis === 1 ? '' : 'm'} no fim da lista.`}
+      {!emBlackFriday && ` A próxima Black Friday é na ${proximaBlackFriday.sextaExtenso} de ${proximaBlackFriday.ano}.`}
+      {mostraBalanco && <> <a href="#balanco">Veja o balanço da última</a>.</>}
+    </p>
 
     <aside class="bf__aviso">
       <strong>Como ler os descontos.</strong>
@@ -191,8 +202,42 @@ const schema = [
       saiu do ar aparece no fim, marcado, com um produto parecido que está disponível.
     </aside>
 
+    <OfertasVitrine ofertas={ofertas} todas={todas} categoriaFixa={categoria} comPagina={comPagina} />
+
+    <p class="bf__afiliado">
+      Os botões levam ao Mercado Livre por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão,
+      sem custo extra para você. Preço, estoque e frete podem mudar a qualquer momento; o que vale é o que aparece no anúncio.
+    </p>
+
+    {!categoria && (
+      <section class="bf__secao" aria-labelledby="por-instrumento">
+        <h2 id="por-instrumento">{emBlackFriday ? 'Black Friday' : 'Ofertas'} por instrumento</h2>
+        <div class="bf__cats">
+          {ORDEM_CATEGORIAS.filter((c) => comPagina.includes(c)).map((c) => {
+            const lista = ofertas.filter((o) => o.categoria === c && o.status === 'ativo');
+            const menor = lista.reduce((m, o) => Math.min(m, o.preco), Infinity);
+            return (
+              <a href={`/black-friday/${c}/`} class="bf__cat">
+                <strong>{NOMES_CATEGORIA[c].plural}</strong>
+                <span>{lista.length} ofertas{Number.isFinite(menor) ? `, a partir de ${reais(menor)}` : ''}</span>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
+    {guias.length > 0 && (
+      <section class="bf__secao" aria-labelledby="guias">
+        <h2 id="guias">{categoria ? 'Guias para escolher antes de comprar' : 'Antes de comprar, leia o guia'}</h2>
+        <ul class="bf__guias">
+          {guias.map((g) => <li><a href={`/blog/${g.slug}/`}>{g.titulo}</a></li>)}
+        </ul>
+      </section>
+    )}
+
     {mostraBalanco && (
-      <section class="bf__quedas bf__balanco" aria-labelledby="balanco">
+      <section class="bf__secao bf__quedas bf__balanco" aria-labelledby="balanco">
         <h2 id="balanco">Balanço da Black Friday {ultimaBlackFriday.ano}: o que baixou de verdade</h2>
         <p>
           Comparamos o menor preço de cada produto entre a sexta da Black Friday e a Cyber Monday com o preço de uma
@@ -219,54 +264,11 @@ const schema = [
       </section>
     )}
 
-    {mostraQuedas && (
-      <section class="bf__quedas" aria-labelledby="quedas">
-        <h2 id="quedas">Maiores quedas de preço que registramos</h2>
-        <ol>
-          {quedas.map((o) => (
-            <li>
-              <a href={`/produto/${o.id}/`}>{o.nome}</a>
-              <span>
-                <s>{reais(o.variacao!.de)}</s> {reais(o.preco)} <b>-{o.variacao!.pct}%</b> em {fmtData(o.variacao!.em)}
-              </span>
-            </li>
-          ))}
-        </ol>
-      </section>
-    )}
-
-    <OfertasVitrine ofertas={ofertas} todas={todas} categoriaFixa={categoria} comPagina={comPagina} />
-
-    <p class="bf__afiliado">
-      Os botões levam ao Mercado Livre por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão,
-      sem custo extra para você. Preço, estoque e frete podem mudar a qualquer momento; o que vale é o que aparece no anúncio.
-    </p>
-
-    {!categoria && (
-      <section class="bf__secao" aria-labelledby="por-instrumento">
-        <h2 id="por-instrumento">Black Friday por instrumento</h2>
-        <div class="bf__cats">
-          {ORDEM_CATEGORIAS.filter((c) => comPagina.includes(c)).map((c) => {
-            const lista = ofertas.filter((o) => o.categoria === c && o.status === 'ativo');
-            const menor = lista.reduce((m, o) => Math.min(m, o.preco), Infinity);
-            return (
-              <a href={`/black-friday/${c}/`} class="bf__cat">
-                <strong>{NOMES_CATEGORIA[c].plural}</strong>
-                <span>{lista.length} ofertas{Number.isFinite(menor) ? `, a partir de ${reais(menor)}` : ''}</span>
-              </a>
-            );
-          })}
-        </div>
-      </section>
-    )}
-
-    {guias.length > 0 && (
-      <section class="bf__secao" aria-labelledby="guias">
-        <h2 id="guias">{categoria ? 'Guias para escolher antes de comprar' : 'Antes de comprar, leia o guia'}</h2>
-        <ul class="bf__guias">
-          {guias.map((g) => <li><a href={`/blog/${g.slug}/`}>{g.titulo}</a></li>)}
-        </ul>
-      </section>
+    {!emBlackFriday && ultimaBlackFriday.ano === 2026 && (
+      <a class="bf__estudo" href="/blog/black-friday-2026-instrumentos-desconto-real/">
+        <strong>Levantamento:</strong> na Black Friday 2026, o desconto exibido nos anúncios tinha mediana de 23%; o real foi de 3,2%.
+        <span>Ver o estudo e os dados →</span>
+      </a>
     )}
 
     <section class="bf__secao bf__metodo" aria-labelledby="metodo">
@@ -310,7 +312,8 @@ const schema = [
   .bf__estudo:hover span { text-decoration: underline; }
   .bf__presente { border-color: #16a34a; }
   .bf__presente span { color: #16a34a; }
-  .bf__data { font-size: 12px; color: var(--color-subtle); }
+  .bf__data { margin: 10px 0 14px; font-size: 12px; color: var(--color-subtle); }
+  .bf__data a { color: var(--color-brand); }
 
   .bf__aviso {
     margin: 0 0 18px;
@@ -346,6 +349,12 @@ const schema = [
   .bf__quedas span { color: var(--color-muted); }
   .bf__quedas b { color: #15803d; }
   :global(.dark) .bf__quedas b { color: #4ade80; }
+
+  .bf__quedas-como { margin: 0 0 12px; max-width: 72ch; font-size: 14px; line-height: 1.55; color: var(--color-muted); }
+  .bf__quedas .bf__fotos li { flex-direction: row; align-items: center; gap: 12px; }
+  .bf__fotos img { flex: none; width: 56px; height: 56px; object-fit: contain; border-radius: 8px; background: #fff; }
+  .bf__fotos div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .bf__fotos strong { font-size: 15px; color: var(--color-foreground); }
 
   .bf__afiliado { margin: 20px 0 0; font-size: 12px; color: var(--color-subtle); line-height: 1.5; max-width: 80ch; }
   .bf__secao { margin-top: 40px; }

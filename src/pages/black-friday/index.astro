@@ -2,16 +2,15 @@
 import BlackFridayPagina from '../../components/ofertas/BlackFridayPagina.astro';
 import { carregarOfertas } from '../../utils/ofertas';
 import { categoriasComPagina, faqGeral, guiasDoGrupo } from '../../utils/ofertas-paginas';
-import { emBlackFriday, proximaBlackFriday, ultimaBlackFriday } from '../../utils/temporada';
+import { emBlackFriday, proximaBlackFriday } from '../../utils/temporada';
 
 const todas = await carregarOfertas();
 const n = todas.size;
 const nTxt = n.toLocaleString('pt-BR');
 const bf = proximaBlackFriday;
-const ultima = ultimaBlackFriday;
 
 // Durante a campanha (15/10 até a Cyber Monday) a página fala da Black Friday que vem;
-// no resto do ano, do balanço da última e da data da próxima. A URL é sempre a mesma.
+// no resto do ano, das ofertas de hoje (o balanço da última fica no fim). A URL é sempre a mesma.
 const textos = emBlackFriday
   ? {
       titulo: `Black Friday ${bf.ano} de Instrumentos Musicais: Ofertas`,
@@ -20,10 +19,10 @@ const textos = emBlackFriday
       intro: `${nTxt} instrumentos e equipamentos, dos que indicamos nos nossos guias aos mais vendidos e bem avaliados do Mercado Livre, com o preço de hoje no Mercado Livre, quanto custavam, a porcentagem de desconto e cada mudança de preço que registramos. Filtre por instrumento e ordene por preço, desconto, avaliações ou nota.`,
     }
   : {
-      titulo: `Black Friday de Instrumentos Musicais: Balanço ${ultima.ano} e Data de ${bf.ano}`,
-      descricao: `O que baixou de verdade na Black Friday ${ultima.ano} em ${n} instrumentos e equipamentos, a data da Black Friday ${bf.ano} e o preço de hoje no Mercado Livre com histórico.`,
-      h1: `Black Friday de instrumentos musicais: o que baixou em ${ultima.ano} e as ofertas de hoje`,
-      intro: `A Black Friday ${ultima.ano} acabou, mas o preço de cada produto continua sendo conferido todos os dias. Primeiro, o balanço do que baixou de verdade; depois, os ${nTxt} instrumentos e equipamentos com o preço de hoje no Mercado Livre, quanto custavam e cada mudança de preço que registramos. A próxima Black Friday é na ${bf.sextaExtenso} de ${bf.ano}.`,
+      titulo: 'Ofertas de Instrumentos Musicais Hoje: Preço e Histórico',
+      descricao: `O que baixou de verdade nesta semana e o preço de hoje de ${nTxt} instrumentos e equipamentos no Mercado Livre, com o histórico de preço de cada um.`,
+      h1: 'Ofertas de instrumentos musicais hoje, com histórico de preço',
+      intro: `${nTxt} instrumentos e equipamentos com o preço de hoje no Mercado Livre e cada mudança de preço que registramos, para você saber se a oferta é boa antes de comprar. Filtre por instrumento e ordene por preço, desconto, avaliações ou nota.`,
     };
 ---
 

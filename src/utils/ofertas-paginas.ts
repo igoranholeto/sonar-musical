@@ -108,6 +108,40 @@ export function balancoBlackFriday(ofertas: Oferta[], ed: EdicaoBlackFriday = ul
   return { ed, referencia, n, baixaram, maquiados, nBase, base, maiores: quedas.slice(0, 8) };
 }
 
+// ---------------------------------------------------------------------------------------
+// Quedas de verdade dos últimos 7 dias. Comparar só com o preço anterior engana: o que sobe
+// de R$ 247 para R$ 449 por uns dias e volta aparece como "-45%". Aqui o preço de hoje é
+// comparado com o que o produto costumava custar (mediana diária) nos até 60 dias antes da queda.
+
+export interface QuedaReal {
+  o: Oferta;
+  /** Preço de costume antes da queda. */
+  normal: number;
+  pct: number;
+  em: Date;
+}
+
+export function quedasDaSemana(ofertas: Oferta[], hoje: Date): QuedaReal[] {
+  const quedas: QuedaReal[] = [];
+  for (const o of ofertas) {
+    if (o.status !== 'ativo' || !o.variacao || o.variacao.reais <= 0) continue;
+    if (hoje.valueOf() - o.variacao.em.valueOf() > 7 * DIA) continue;
+    const queda = isoDia(o.variacao.em);
+    const desde = isoDia(o.acompanhadoDesde);
+    const dias: number[] = [];
+    for (let i = 1; i <= 60; i++) {
+      const dia = somaDias(queda, -i);
+      if (dia < desde) break;
+      dias.push(precoNoDia(o, dia)!);
+    }
+    if (dias.length < 14) continue; // histórico curto demais para saber o preço de costume
+    const normal = dias.sort((a, b) => a - b)[Math.floor(dias.length / 2)];
+    const pct = Math.round(((normal - o.preco) / normal) * 100);
+    if (pct >= 5 && normal - o.preco >= 10) quedas.push({ o, normal, pct, em: o.variacao.em });
+  }
+  return quedas.sort((a, b) => b.pct - a.pct || b.normal - b.o.preco - (a.normal - a.o.preco));
+}
+
 const pctDe = (parte: number, total: number) => Math.round((parte / total) * 100);
 const diaCurto = (isoAAAAMMDD: string) => fmtData(new Date(`${isoAAAAMMDD}T12:00:00Z`));
 
@@ -153,14 +187,24 @@ export function faqGeral(todas: Map<string, Oferta>) {
             ]
           : []),
       ];
+  // Na campanha, as perguntas da Black Friday abrem a lista; no resto do ano, fecham.
   return [
-    ...sazonais,
+    ...(emBlackFriday ? sazonais : []),
     {
       question: 'Quais instrumentos estão com o maior desconto hoje?',
       answer: top.length
         ? `Na última checagem, os maiores descontos exibidos nos anúncios eram ${lista(top)}. Use a ordenação “Maior desconto” para ver a lista completa e confira o histórico na ficha de cada produto.`
         : 'Na última checagem nenhum anúncio exibia desconto. Use a ordenação “Menor preço” e acompanhe o histórico na ficha de cada produto.',
     },
+    ...(emBlackFriday
+      ? []
+      : [
+          {
+            question: 'Como saber se o desconto é de verdade?',
+            answer:
+              'Compare o preço de hoje com o histórico, não com o preço riscado do anúncio, que é o vendedor quem define. A lista “O que baixou de verdade” desta página já faz isso: só entra o produto que está mais barato do que costumava custar nas semanas antes da queda. Quem subiu por uns dias e voltou ao preço normal fica de fora.',
+          },
+        ]),
     emBlackFriday
       ? {
           question: 'Vale a pena esperar a Black Friday para comprar instrumento?',
@@ -182,6 +226,7 @@ export function faqGeral(todas: Map<string, Oferta>) {
       answer:
         'O produto continua na página, no fim da lista e marcado como “Esgotado” (anúncio pausado) ou “Anúncio encerrado”, com o último preço que vimos e um produto parecido da mesma categoria que está disponível. Quando encontramos um anúncio novo do mesmo modelo, o link é trocado.',
     },
+    ...(emBlackFriday ? [] : sazonais),
   ];
 }
 
@@ -200,18 +245,17 @@ export function textosCategoria(cat: string, ofertas: Oferta[]) {
 
   const bf = proximaBlackFriday;
   const bal = emBlackFriday ? undefined : balancoBlackFriday(ofertas);
-  const ano = ultimaBlackFriday.ano;
   const opcoes = [
-    `Black Friday de ${nome.plural}: o que Baixou em ${ano} e Preço de Hoje`,
-    `Black Friday de ${nome.plural}: Balanço ${ano} e Preço de Hoje`,
-    `Black Friday de ${nome.plural}: Balanço ${ano}`,
+    `Ofertas de ${nome.plural} Hoje, com Histórico de Preço`,
+    `Ofertas de ${nome.plural} Hoje: Preço e Histórico`,
+    `Ofertas de ${nome.plural} Hoje`,
   ];
-  const titulo = emBlackFriday ? `Black Friday de ${nome.plural} ${bf.ano}: Ofertas de Hoje` : opcoes.find((t) => t.length <= 70) ?? opcoes.at(-1)!;
+  const titulo = emBlackFriday ? `Black Friday de ${nome.plural} ${bf.ano}: Ofertas de Hoje` : opcoes.find((t) => t.length <= 60) ?? opcoes.at(-1)!;
   const descricao = emBlackFriday
     ? `${ofertas.length} ${plural} com preço de hoje no Mercado Livre${faixa ? `, ${faixa}` : ''}, preço riscado, % de desconto e histórico de preço. Atualizado na Black Friday ${bf.ano}.`
-    : [faixa, ''].map((f) => `O que baixou de verdade na Black Friday ${ano} em ${ofertas.length} ${plural}, com o preço de hoje no Mercado Livre${f ? ` (${f})` : ''} e o histórico de cada um.`).find((t) => t.length <= 160) ?? '';
-  const h1 = emBlackFriday ? `Black Friday de ${plural}: ofertas de hoje` : `Black Friday de ${plural}: o que baixou em ${ano} e o preço de hoje`;
-  const intro = `${ofertas.length} ${plural}, dos que indicamos nos nossos guias aos mais vendidos e bem avaliados do Mercado Livre, com o preço de hoje no Mercado Livre${faixa ? ` (${faixa})` : ''}, quanto custavam, a porcentagem de desconto e cada mudança de preço que registramos.`;
+    : [faixa, ''].map((f) => `${ofertas.length} ${plural} com o preço de hoje no Mercado Livre${f ? ` (${f})` : ''}, o % de desconto e o histórico de cada um, para saber se a oferta é boa.`).find((t) => t.length <= 160) ?? '';
+  const h1 = emBlackFriday ? `Black Friday de ${plural}: ofertas de hoje` : `Ofertas de ${plural} hoje, com histórico de preço`;
+  const intro = `${ofertas.length} ${plural} com o preço de hoje no Mercado Livre${faixa ? ` (${faixa})` : ''}, a porcentagem de desconto e cada mudança de preço que registramos. A lista junta o que indicamos nos nossos guias e o que está entre os mais vendidos e bem avaliados.`;
 
   const faq = [
     maisBarato && {
