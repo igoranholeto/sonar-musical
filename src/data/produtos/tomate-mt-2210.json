@@ -1,7 +1,7 @@
 {
   "nome": "Tomate MT-2210 (2 microfones de mão sem fio)",
   "meli": "https://meli.la/1xfuXga",
-  "preco": 306,
+  "preco": 313,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 1175,
@@ -38,7 +38,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "12x R$ 29,93",
+    "antes": 330,
+    "off": 5,
+    "parcelas": "12x R$ 30,67",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-microfone-sem-fio-tomate-mt-2210-duplo-uhf-black-60m-xlrp10/p/MLB23156963"
   },
@@ -54,7 +56,7 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 306
+      "preco": 313
     }
   ],
   "imagem": "/images/produtos/tomate-mt-2210.webp",

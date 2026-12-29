@@ -1,7 +1,7 @@
 {
   "nome": "Strinberg SF200C",
   "meli": "https://meli.la/1tvMQLt",
-  "preco": 1024,
+  "preco": 914,
   "precoEm": "2026-12-29",
   "categoria": "violao",
   "historico": [
@@ -63,7 +63,7 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 1024
+      "preco": 914
     }
   ],
   "imagem": "/images/produtos/strinberg-sf200c.webp",
@@ -73,7 +73,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 99,49",
+    "antes": 1280,
+    "off": 28,
+    "parcelas": "12x R$ 88,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-strinberg-sf200c-mahogany-satin-6-cordas-sapele-black-series/p/MLB15533736"
   },

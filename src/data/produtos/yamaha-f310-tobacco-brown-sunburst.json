@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha F310 (tobacco brown sunburst)",
   "meli": "https://meli.la/2JFHDGN",
-  "preco": 1169,
+  "preco": 1499,
   "precoEm": "2026-12-29",
   "categoria": "violao",
   "historico": [
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-28",
       "preco": 1169
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 1499
     }
   ],
   "imagem": "/images/produtos/yamaha-f310-tobacco-brown-sunburst.webp",
@@ -43,9 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1299,
-    "off": 10,
-    "parcelas": "12x R$ 113,57",
+    "parcelas": "10x R$ 149,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-yamaha-f310-para-destros-tobacco-brown-sunburst/p/MLB13968523"
   },

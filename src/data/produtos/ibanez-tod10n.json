@@ -1,8 +1,8 @@
 {
   "nome": "Violão Ibanez TOD10N Tim Henson (nylon)",
   "meli": "https://meli.la/2yAC6VH",
-  "preco": 6590,
-  "precoEm": "2026-12-27",
+  "preco": 7546,
+  "precoEm": "2026-12-29",
   "categoria": "violao",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-19",
       "preco": 6590
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 7546
     }
   ],
   "nota": 4.9,
@@ -69,8 +73,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-28",
+    "status": "ativo",
+    "desde": "2026-12-29",
+    "parcelas": "10x R$ 754,63 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-nylon-ibanez-tod10n-tim-henson-cor-preto-material-do-diapasao-ebano-orientacao-da-mao-destro/p/MLB25899732"
   }
 }

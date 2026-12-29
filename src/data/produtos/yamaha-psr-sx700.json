@@ -2,7 +2,7 @@
   "nome": "Teclado arranjador Yamaha PSR-SX700",
   "meli": "https://meli.la/1xxv69t",
   "preco": 10990,
-  "precoEm": "2026-12-09",
+  "precoEm": "2026-12-29",
   "categoria": "teclado",
   "historico": [
     {
@@ -77,8 +77,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-10",
+    "status": "ativo",
+    "desde": "2026-12-29",
+    "parcelas": "10x R$ 1.099 sem juros",
+    "freteGratis": false,
     "catalogo": "https://www.mercadolivre.com.br/teclado-yamaha-psr-sx700-arranjador-ritmos-brasileiros-cor-preto/p/MLB27986286"
   }
 }

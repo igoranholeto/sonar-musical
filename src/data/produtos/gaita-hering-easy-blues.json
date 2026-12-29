@@ -1,7 +1,7 @@
 {
   "nome": "Gaita Hering Easy Blues 4420C (Dó)",
   "meli": "https://meli.la/1TaN7kz",
-  "preco": 124,
+  "preco": 149,
   "precoEm": "2026-12-29",
   "categoria": "sopro",
   "historico": [
@@ -128,6 +128,10 @@
     {
       "data": "2026-12-26",
       "preco": 124
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 149
     }
   ],
   "imagemAlt": "Gaita Hering Easy Blues 4420C (Dó)",
@@ -135,7 +139,7 @@
     "status": "ativo",
     "desde": "2026-12-16",
     "antes": 218,
-    "off": 43,
+    "off": 31,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/gaita-de-boca-harmonica-diatonica-hering-easy-blues-4420c/p/MLB25735553"
   },

@@ -42,7 +42,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "8x R$ 54,99 sem juros",
+    "antes": 569,
+    "off": 22,
+    "parcelas": "8x R$ 55 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-karsect-ks248dm-duplo-mao-uhf-96/p/MLB46023002"
   },

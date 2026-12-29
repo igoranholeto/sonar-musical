@@ -1,7 +1,7 @@
 {
   "nome": "Bateria eletrônica Spring 9 pads (portátil)",
   "meli": "https://meli.la/2BkLNMR",
-  "preco": 285,
+  "preco": 410,
   "precoEm": "2026-12-29",
   "categoria": "bateria",
   "historico": [
@@ -83,16 +83,14 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 285
+      "preco": 410
     }
   ],
   "imagemAlt": "Bateria eletrônica Spring 9 pads (portátil)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 380,
-    "off": 24,
-    "pix": true,
+    "parcelas": "12x R$ 39,65",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-spring-9-pads-usb-midi-portatil-completa-preta/p/MLB26387879"
   },

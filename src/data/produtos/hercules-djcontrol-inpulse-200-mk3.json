@@ -1,8 +1,8 @@
 {
   "nome": "Hercules DJControl Inpulse 200 MK3",
   "meli": "https://meli.la/18xMEeX",
-  "preco": 1492,
-  "precoEm": "2026-12-19",
+  "preco": 1022,
+  "precoEm": "2026-12-29",
   "categoria": "controlador",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-08",
       "preco": 1492
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 1022
     }
   ],
   "imagemAlt": "Hercules DJControl Inpulse 200 MK3",
@@ -79,8 +83,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-19",
+    "status": "ativo",
+    "desde": "2026-12-29",
+    "parcelas": "12x R$ 99,23",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controladora-dj-hercules-inpulse-200-mk3-serato-dj-lite-usb-preto/p/MLB74337266"
   }
 }
