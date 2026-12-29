@@ -109,6 +109,43 @@
   [headers.values]
     Link = '<https://sonarmusical.com.br/tablaturas/power-chords-essenciais.pdf>; rel="canonical"'
 
+# Categorias de instrumento do blog viraram páginas próprias (29/12/2026).
+[[redirects]]
+  from = "/categoria/guitarras/"
+  to = "/guitarras/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/categoria/violoes/"
+  to = "/violoes/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/categoria/amplificadores/"
+  to = "/amplificadores/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/categoria/pedais/"
+  to = "/pedais/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/categoria/acessorios/"
+  to = "/acessorios/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/categoria/home-studio/"
+  to = "/home-studio/"
+  status = 301
+  force = true
+
 # Fichas de produto que saíram do Mercado Livre (17/11/2026): 301 para o substituto ou a categoria.
 [[redirects]]
   from = "/produto/strinberg-sc200c-lh/"

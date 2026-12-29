@@ -5,11 +5,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import { BLOG_CATEGORIES } from '../../content.config';
 import { slugifyCategory } from '../../utils/slug';
+import { instrumentoDaCategoriaBlog } from '../../data/instrumentos';
 import { breadcrumb, collectionPage } from '../../utils/schema';
 import { cardImg } from '../../utils/image';
 
 export async function getStaticPaths() {
-  return BLOG_CATEGORIES.map((category) => ({
+  // Guitarras, Violões, Pedais... viraram página própria (/guitarras/), com 301 no netlify.toml.
+  return BLOG_CATEGORIES.filter((category) => !instrumentoDaCategoriaBlog(category)).map((category) => ({
     params: { categoria: slugifyCategory(category) },
     props: { category },
   }));

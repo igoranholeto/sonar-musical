@@ -70,6 +70,9 @@ function fontesDe(pathname, ctx) {
       ? ['src/pages/presentes/[categoria].astro', 'src/data/presentes-categorias.ts', ...ctx.produtosDaCategoria(item)]
       : ctx.arquivosPresentes();
   }
+  // Página por instrumento: o texto, o modelo da página e os preços do catálogo.
+  const doHub = ctx.categoriasDoHub(secao);
+  if (doHub) return ['src/data/instrumentos.ts', 'src/pages/[instrumento].astro', ...doHub.flatMap((c) => ctx.produtosDaCategoria(c))];
   void sub;
   return [`src/pages/${secao}.astro`, ...(DADOS_DA_PAGINA[secao] ?? [])];
 }
@@ -122,16 +125,32 @@ function arquivosPresentes(ids) {
   return arquivos;
 }
 
+/** Categorias do catálogo de cada página por instrumento, lidas de src/data/instrumentos.ts. */
+function categoriasPorHub() {
+  const map = new Map();
+  try {
+    const t = readFileSync('src/data/instrumentos.ts', 'utf8');
+    for (const m of t.matchAll(/^ {4}slug: '([a-z-]+)',[\s\S]*?^ {4}categorias: \[([^\]]*)\]/gm)) {
+      map.set(m[1], [...m[2].matchAll(/'([^']+)'/g)].map((c) => c[1]));
+    }
+  } catch {
+    // Sem o arquivo: cai na regra geral.
+  }
+  return map;
+}
+
 let estado = null;
 function carregar() {
   if (estado) return estado;
   const { ultima, primeira } = gitDatesByFile();
   const categorias = categoriaPorProduto();
   const ids = new Set([...categorias.keys()].map((a) => a.replace(/^src\/data\/produtos\/|\.json$/g, '')));
+  const hubs = categoriasPorHub();
   let presentes = null;
   const ctx = {
     produtosCitados: (arquivo) => produtosCitadosEm(arquivo, ids),
     produtosDaCategoria: (cat) => [...categorias].filter(([, c]) => !cat || c === cat).map(([a]) => a),
+    categoriasDoHub: (secao) => hubs.get(secao),
     arquivosPresentes: () => (presentes ??= arquivosPresentes(ids)),
   };
   estado = { ultima, primeira, ctx };

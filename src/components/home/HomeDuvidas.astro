@@ -27,7 +27,7 @@ const DUVIDAS: [slug: string, pergunta: string, resposta: string, a: Lado, b: La
   [
     'guitarra-ou-baixo',
     'Guitarra ou baixo?',
-    'Escolha pelo papel na banda: guitarra para acordes, riffs e solos; baixo para segurar a levada junto com a bateria. Nenhum dos dois é mais fácil, os desafios mudam.',
+    'Escolha pelo papel na banda: guitarra para acordes, riffs e solos; baixo para segurar a levada junto com a bateria. A dificuldade é parecida: a guitarra cobra acordes, o baixo cobra tempo firme.',
     ['Guitarra', 'tagima-tg-510'],
     ['Baixo', 'giannini-gb100-jazz-bass'],
   ],
@@ -115,9 +115,9 @@ const itens = DUVIDAS.filter(([slug]) => publicados.has(slug)).map(([slug, pergu
 <section class="duelos" aria-labelledby="duelos-titulo" data-duelos data-adiar>
   <div class="duelos__wrap">
     <div class="duelos__topo">
-      <h2 id="duelos-titulo" class="duelos__titulo">Um ou outro?</h2>
+      <h2 id="duelos-titulo" class="duelos__titulo">Na dúvida entre os dois?</h2>
       <p class="duelos__frase">
-        As dúvidas mais comuns antes de comprar, com a resposta curta. Clique na pergunta para ler o comparativo completo.
+        Violão ou guitarra, nylon ou aço, Fender ou Gibson. Vire a carta para ver a resposta curta ou toque na pergunta para ler o comparativo inteiro.
       </p>
     </div>
 

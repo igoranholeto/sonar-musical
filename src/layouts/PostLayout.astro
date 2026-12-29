@@ -10,7 +10,8 @@ import ReadingProgress from '../components/ReadingProgress.astro';
 import ShareButtons from '../components/ShareButtons.astro';
 import BlackFridayLinks from '../components/ofertas/BlackFridayLinks.astro';
 import PresentesLinks from '../components/ofertas/PresentesLinks.astro';
-import { slugifyCategory } from '../utils/slug';
+import { hrefCategoria } from '../utils/slug';
+import { INSTRUMENTO_POR_SLUG, instrumentosDoPost } from '../data/instrumentos';
 import { cardImg, unsplashSrc } from '../utils/image';
 import { getAuthorByName } from '../data/authors';
 import { getCollection } from 'astro:content';
@@ -142,7 +143,12 @@ const heroSizes = '(max-width: 800px) 100vw, 768px';
 
 const authorRecord = getAuthorByName(author);
 const authorSchema = authorRecord ? personRef(authorRecord) : organizationRef;
-const categoryPath = `/categoria/${slugifyCategory(category)}/`;
+const categoryPath = hrefCategoria(category);
+// Trilha: o instrumento do guia (Início / Guitarras / título); sem instrumento, blog e categoria.
+const instrumento = INSTRUMENTO_POR_SLUG.get(instrumentosDoPost(Astro.url.pathname.split('/').filter(Boolean).at(-1) ?? '')[0]);
+const trilha = instrumento
+  ? [{ name: 'Início', path: '/' }, { name: instrumento.nome, path: `/${instrumento.slug}/` }]
+  : [{ name: 'Início', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: category, path: categoryPath }];
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -217,9 +223,7 @@ const productSchema = rating
   : null;
 
 const breadcrumbSchema = breadcrumb([
-  { name: 'Início', path: '/' },
-  { name: 'Blog', path: '/blog/' },
-  { name: category, path: categoryPath },
+  ...trilha,
   { name: title, path: canonicalPostUrl },
 ]);
 
@@ -254,19 +258,19 @@ const badgeClass = categoryColors[category] ?? 'bg-elevated text-muted';
   <article class="w-full max-w-3xl min-w-0" data-pagefind-body>
     <!-- Breadcrumb -->
     <nav aria-label="Navegação em breadcrumb" class="mb-8 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted">
-      <a href="/" class="hover:text-foreground transition-colors">Início</a>
-      <span aria-hidden="true">/</span>
-      <a href="/blog/" class="hover:text-foreground transition-colors">Blog</a>
-      <span aria-hidden="true">/</span>
-      <a href={categoryPath} class="hover:text-foreground transition-colors">{category}</a>
-      <span aria-hidden="true">/</span>
+      {trilha.map((m) => (
+        <>
+          <a href={m.path} class="hover:text-foreground transition-colors">{m.name}</a>
+          <span aria-hidden="true">/</span>
+        </>
+      ))}
       <span class="text-foreground" aria-current="page">{title}</span>
     </nav>
 
     <!-- Categoria + Avaliação -->
     <div class="flex items-center gap-3 mb-4">
       <a
-        href={`/categoria/${slugifyCategory(category)}/`}
+        href={categoryPath}
         class={`text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full ${badgeClass}`}
       >
         {category}

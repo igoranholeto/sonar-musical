@@ -24,6 +24,7 @@ import {
 } from '../../utils/ofertas';
 import { categoriasComPagina, PAGINA_PROPRIA } from '../../utils/ofertas-paginas';
 import { NOME_VITRINE } from '../../utils/temporada';
+import { INSTRUMENTO_POR_CATEGORIA } from '../../data/instrumentos';
 
 export async function getStaticPaths() {
   const todas = await carregarOfertas();
@@ -110,10 +111,16 @@ const faq = [
 
 // Página da categoria: a própria (livros) ou a vitrine /black-friday/<cat>/.
 const paginaCat = o.categoria ? (PAGINA_PROPRIA[o.categoria] ?? (comPagina.includes(o.categoria) ? `/black-friday/${o.categoria}/` : undefined)) : undefined;
+const instrumento = o.categoria ? INSTRUMENTO_POR_CATEGORIA.get(o.categoria) : undefined;
 const migalhas = [
   { name: 'Início', path: '/' },
-  ...(o.categoria && PAGINA_PROPRIA[o.categoria] ? [] : [{ name: NOME_VITRINE, path: '/black-friday/' }]),
-  ...(paginaCat ? [{ name: catNome!.plural, path: paginaCat }] : []),
+  // Com página do instrumento, a trilha passa por ela; a vitrine da categoria fica no link "Ver todas".
+  ...(instrumento
+    ? [{ name: instrumento.nome, path: `/${instrumento.slug}/` }]
+    : [
+        ...(o.categoria && PAGINA_PROPRIA[o.categoria] ? [] : [{ name: NOME_VITRINE, path: '/black-friday/' }]),
+        ...(paginaCat ? [{ name: catNome!.plural, path: paginaCat }] : []),
+      ]),
   { name: o.nome, path: `/produto/${o.id}/` },
 ];
 // Foto do ML (até 256 px): width/height reais para não haver salto de layout nem ampliação.

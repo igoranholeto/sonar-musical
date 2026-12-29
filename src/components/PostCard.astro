@@ -1,6 +1,6 @@
 ---
 import Rating from './Rating.astro';
-import { slugifyCategory } from '../utils/slug';
+import { hrefCategoria } from '../utils/slug';
 import { cardImg } from '../utils/image';
 
 interface Props {
@@ -70,7 +70,7 @@ const badgeClass = categoryColors[category] ?? 'bg-elevated text-muted';
   <div class="p-5 flex flex-col flex-1">
     <div class="flex items-center gap-2 mb-3">
       <a
-        href={`/categoria/${slugifyCategory(category)}/`}
+        href={hrefCategoria(category)}
         class={`text-xs font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full ${badgeClass}`}
       >
         {category}

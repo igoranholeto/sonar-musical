@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import DataPagina from '../components/DataPagina.astro';
 import { ORG_ID, WEBSITE_ID, organizationRef, artigoDaPagina, absUrl } from '../utils/schema';
 import { datasDaPagina } from '../utils/lastmod.mjs';
+import { INSTRUMENTO_POR_SLUG } from '../data/instrumentos';
 
 interface Props {
   title: string;
@@ -117,6 +118,7 @@ function grupoDaPagina(p: string): string {
   if (p.startsWith('/produto/')) return 'ficha de produto';
   if (p.startsWith('/black-friday/')) return 'black friday';
   if (p.startsWith('/categoria/')) return 'categoria';
+  if (INSTRUMENTO_POR_SLUG.has(p.replace(/\//g, ''))) return 'página de instrumento';
   if (p.startsWith('/bandas/')) return 'bandas';
   if (/^\/(afinador|metronomo|gerador-de-escalas|acordes|ferramentas|qual-guitarra|calculadora-de-fonte-para-pedais|upgrade-de-guitarra|tablaturas|aprender)\//.test(p)) return 'ferramenta';
   if (p.startsWith('/busca/')) return 'busca';

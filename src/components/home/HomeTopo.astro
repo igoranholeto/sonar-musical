@@ -53,14 +53,14 @@ const colunas = [0, 1, 2].map((c) => parede.filter((_, i) => i % 3 === c));
 <section class="topo" aria-labelledby="topo-titulo" data-topo>
   <div class="topo__wrap">
     <div class="topo__texto">
-      <h1 id="topo-titulo" class="topo__titulo">Quanto custa tocar hoje</h1>
+      <h1 id="topo-titulo" class="topo__titulo">Escolha seu instrumento com quem toca</h1>
       <p class="topo__lead">
-        Guias de compra escritos por quem toca, com o preço de cada instrumento no Mercado Livre. Diga quanto quer
-        gastar e veja as opções dentro do valor.
+        Cada guia diz para quem o modelo serve e onde ele deixa a desejar. Os preços são do Mercado Livre e a gente
+        confere três vezes por dia.
       </p>
       <div class="topo__acoes">
         <a class="botao" href="#escolha">
-          Escolher meu instrumento
+          Ver o que cabe no meu bolso
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>
         </a>
         <a class="topo__sec" href="/como-avaliamos/">Como avaliamos</a>
@@ -68,7 +68,7 @@ const colunas = [0, 1, 2].map((c) => parede.filter((_, i) => i % 3 === c));
 
       <dl class="numeros" data-numeros>
         <div>
-          <dt>produtos com preço e nota</dt>
+          <dt>produtos com o preço do dia</dt>
           <dd data-conta={ativas.length}>{fmtNum(ativas.length)}</dd>
         </div>
         <div>
@@ -81,8 +81,8 @@ const colunas = [0, 1, 2].map((c) => parede.filter((_, i) => i % 3 === c));
         </div>
       </dl>
       <p class="topo__fonte">
-        Preços consultados no Mercado Livre{dataPrecos && <> em {fmtDataAno(dataPrecos)}</>} pelo Sonar Musical. Nenhum
-        texto patrocinado.
+        {dataPrecos && <>Última conferência de preços: {fmtDataAno(dataPrecos)}. </>}O Sonar ganha comissão se você comprar
+        pelos links, e nenhuma marca paga para aparecer aqui.
       </p>
     </div>
 

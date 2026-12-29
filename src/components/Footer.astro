@@ -1,9 +1,8 @@
 ---
-import { slugifyCategory } from '../utils/slug';
+import { hrefCategoria } from '../utils/slug';
 import { emBlackFriday, proximaBlackFriday } from '../utils/temporada';
 import { CURSOS_INSTRUMENTOS } from '../data/cursos-instrumentos';
-
-const categories = ['Guitarras', 'Violões', 'Amplificadores', 'Pedais', 'Acessórios', 'Guias de Compra', 'Dicas para Iniciantes'];
+import { INSTRUMENTOS } from '../data/instrumentos';
 
 // Links do rodapé agrupados por assunto.
 const grupos: { titulo: string; links: { href: string; label: string; sub?: boolean }[] }[] = [
@@ -11,7 +10,9 @@ const grupos: { titulo: string; links: { href: string; label: string; sub?: bool
     titulo: 'Guias e ofertas',
     links: [
       { href: '/blog/', label: 'Todas as análises' },
-      ...categories.map((c) => ({ href: `/categoria/${slugifyCategory(c)}/`, label: c, sub: true })),
+      ...INSTRUMENTOS.map((i) => ({ href: `/${i.slug}/`, label: i.nome, sub: true })),
+      { href: hrefCategoria('Guias de Compra'), label: 'Guias de compra' },
+      { href: hrefCategoria('Dicas para Iniciantes'), label: 'Dicas para iniciantes' },
       { href: '/black-friday/', label: emBlackFriday ? `Black Friday ${proximaBlackFriday.ano}` : 'Ofertas de hoje' },
       { href: '/presentes/', label: 'Presentes para músicos' },
       { href: '/bandas/', label: 'Bandas e artistas' },
@@ -75,7 +76,7 @@ import { AVISO_AMAZON } from '../utils/amazon';
           Sonar<span class="text-brand">Musical</span>
         </a>
         <p class="text-muted text-sm leading-relaxed max-w-xs">
-          Análises honestas, guias de compra e dicas para guitarristas de todos os níveis. Te ajudamos a encontrar o equipamento certo sem enrolação.
+          Guias de compra de instrumentos musicais escritos por quem toca, com o preço do dia e o ponto fraco de cada modelo.
         </p>
 
         <!-- Contato & redes -->

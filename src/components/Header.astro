@@ -1,55 +1,46 @@
 ---
-import { slugifyCategory } from '../utils/slug';
+// Menu do site. O painel de Análises (#menu) é um só para computador e celular: no computador
+// abre embaixo da barra, com os instrumentos à esquerda e as marcas à direita; no celular vira
+// uma lista que abre no lugar e traz junto o resto do menu. Os dados vêm de data/instrumentos.ts.
+import { hrefCategoria } from '../utils/slug';
 import { NOME_VITRINE, emBlackFriday, menuPresentes } from '../utils/temporada';
 import { CURSOS_INSTRUMENTOS } from '../data/cursos-instrumentos';
+import { INSTRUMENTOS, hrefGrupo, instrumentosDoPost } from '../data/instrumentos';
 
-const navLinks = [
-  { href: '/', label: 'Início' },
-  { href: '/bandas/', label: 'Bandas' },
-  { href: '/about/', label: 'Sobre' },
-  { href: '/contact/', label: 'Contato' },
-];
-
-// Ferramentas grátis agrupadas em dropdown para não estourar a barra de navegação
 const ferramentas = [
-  { href: '/ferramentas/', label: 'Todas as Ferramentas' },
   { href: '/afinador/', label: 'Afinador' },
   { href: '/metronomo/', label: 'Metrônomo' },
-  { href: '/acordes/', label: 'Dicionário de Acordes' },
-  { href: '/gerador-de-escalas/', label: 'Gerador de Escalas' },
-  { href: '/qual-guitarra/', label: 'Qual Guitarra é pra Você?' },
-  { href: '/calculadora-de-fonte-para-pedais/', label: 'Calculadora de Fonte para Pedais' },
-  { href: '/upgrade-de-guitarra/', label: 'Upgrade de Guitarra' },
+  { href: '/acordes/', label: 'Dicionário de acordes' },
+  { href: '/gerador-de-escalas/', label: 'Gerador de escalas' },
   { href: '/tablaturas/', label: 'Tablaturas' },
+  { href: '/qual-guitarra/', label: 'Qual guitarra é pra você?' },
+  { href: '/calculadora-de-fonte-para-pedais/', label: 'Fonte para pedais' },
+  { href: '/upgrade-de-guitarra/', label: 'Upgrade de guitarra' },
 ];
-
-// Aprender: cursos e e-books (Hotmart), livros (ML) e o jogo de teoria.
-// Cursos tem um submenu com as páginas por instrumento.
-const aprender: { href: string; label: string; filhos?: { href: string; label: string }[] }[] = [
-  { href: '/cursos/', label: 'Cursos de Música Online', filhos: CURSOS_INSTRUMENTOS.map((c) => ({ href: `/cursos/${c.slug}/`, label: c.nome })) },
-  { href: '/ebooks/', label: 'E-books de Música' },
-  { href: '/livros/', label: 'Livros de Música' },
+const cursos = CURSOS_INSTRUMENTOS.map((c) => ({ href: `/cursos/${c.slug}/`, label: c.nome }));
+const estudos = [
+  { href: '/ebooks/', label: 'E-books de música' },
+  { href: '/livros/', label: 'Livros de música' },
   { href: '/aprender/', label: 'Jogo: Rock Star Quest' },
 ];
 
-// Subcategorias com maior potencial de SEO (volume de busca real, via keyword research)
-const analiseCategorias = [
-  'Guitarras',
-  'Amplificadores',
-  'Pedais',
-  'Acessórios',
-  'Violões',
-  'Guias de Compra',
-  'Técnica e Teoria',
-];
+// Com menuGrupos, o instrumento tem painel próprio; os demais ficam juntos em "Outros instrumentos".
+const comPainel = INSTRUMENTOS.filter((i) => i.menuGrupos.length);
+const outros = INSTRUMENTOS.filter((i) => !i.menuGrupos.length);
 
 const currentPath = Astro.url.pathname;
-const isAnalisesActive = currentPath.startsWith('/blog') || currentPath.startsWith('/categoria');
-const isFerramentasActive = ferramentas.some(({ href }) => currentPath.startsWith(href));
-const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href));
+const slugPost = currentPath.match(/^\/blog\/([^/]+)\//)?.[1];
+/** Instrumento da página aberta: o painel já abre nele. */
+const daPagina = slugPost ? instrumentosDoPost(slugPost)[0] : INSTRUMENTOS.find((i) => currentPath === `/${i.slug}/`)?.slug;
+const inicial = daPagina ? (comPainel.some((i) => i.slug === daPagina) ? daPagina : 'outros') : comPainel[0].slug;
+
+const emAnalises = !!daPagina || /^\/(blog|categoria)\//.test(currentPath);
+const emFerramentas = currentPath.startsWith('/ferramentas/') || ferramentas.some(({ href }) => currentPath.startsWith(href));
+const emAprender = currentPath.startsWith('/cursos/') || estudos.some(({ href }) => currentPath.startsWith(href));
+const pagina = (href: string) => (currentPath === href ? 'page' : undefined);
 ---
 
-<header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-border">
+<header id="topo" class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-border">
   <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="Navegação principal">
     <!-- Logo -->
     <a href="/" class="flex items-center gap-2 font-bold text-xl group" aria-label="SonarMusical: página inicial">
@@ -65,78 +56,14 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
       </span>
     </a>
 
-    <!-- Nav desktop -->
-    <ul class="hidden lg:flex items-center gap-0.5" role="list">
+    <!-- Barra (computador) -->
+    <ul class="mn-barra" role="list">
       <li>
-        <a
-          href="/"
-          aria-current={currentPath === '/' ? 'page' : undefined}
-          class={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
-            currentPath === '/'
-              ? 'text-brand bg-brand/10'
-              : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          Início
-        </a>
+        <button type="button" id="analises-btn" class:list={['mn-item', { 'is-on': emAnalises }]} aria-expanded="false" aria-controls="menu">
+          Análises <svg class="mn-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+        </button>
       </li>
-
-      <!-- Análises com dropdown de subcategorias -->
-      <li class="relative" id="analises-menu-item">
-        <div
-          class={`flex items-center rounded-lg transition-colors ${
-            isAnalisesActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          <a
-            href="/blog/"
-            aria-current={isAnalisesActive ? 'page' : undefined}
-            class="pl-3 pr-1.5 py-2 text-sm font-medium whitespace-nowrap"
-          >
-            Análises
-          </a>
-          <button
-            id="analises-dropdown-btn"
-            type="button"
-            aria-expanded="false"
-            aria-controls="analises-dropdown"
-            aria-label="Ver categorias de análises"
-            class="pr-2.5 py-2"
-          >
-            <svg id="analises-dropdown-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
-              <polyline points="6 9 12 15 18 9" />
-            </svg>
-          </button>
-        </div>
-
-        <div
-          id="analises-dropdown"
-          class="hidden absolute left-0 top-full mt-1 w-56 rounded-xl border border-border bg-card shadow-lg py-2 z-50"
-          role="menu"
-        >
-          {analiseCategorias.map((cat) => (
-            <a
-              href={`/categoria/${slugifyCategory(cat)}/`}
-              role="menuitem"
-              class="block px-4 py-2 text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-            >
-              {cat}
-            </a>
-          ))}
-          <div class="my-1.5 border-t border-border"></div>
-          <a
-            href="/blog/"
-            role="menuitem"
-            class="block px-4 py-2 text-sm font-semibold text-brand hover:bg-foreground/5 transition-colors"
-          >
-            Ver todas as análises →
-          </a>
-        </div>
-      </li>
-
-      <!-- Black Friday: botão com borda de luz girando para chamar a atenção.
-           De 01/12 a 24/12 o mesmo botão leva aos presentes de Natal. -->
-      <li class="mx-1">
+      <li>
         {menuPresentes ? (
           <a href="/presentes/" class:list={['bf-btn bf-btn--natal', { 'is-on': currentPath.startsWith('/presentes') }]} aria-current={currentPath.startsWith('/presentes') ? 'page' : undefined}>
             <span class="natal-fundo" aria-hidden="true"></span>
@@ -151,111 +78,34 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
           </a>
         )}
       </li>
-
-      <!-- Ferramentas com dropdown -->
-      <li class="relative" id="ferramentas-menu-item">
-        <button
-          id="ferramentas-dropdown-btn"
-          type="button"
-          aria-expanded="false"
-          aria-controls="ferramentas-dropdown"
-          class={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
-            isFerramentasActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          Ferramentas
-          <svg id="ferramentas-dropdown-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
-            <polyline points="6 9 12 15 18 9" />
-          </svg>
+      <li class="mn-solto">
+        <button type="button" class:list={['mn-item', { 'is-on': emAprender }]} aria-expanded="false" aria-controls="menu-aprender">
+          Aprender <svg class="mn-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
         </button>
-
-        <div
-          id="ferramentas-dropdown"
-          class="hidden absolute left-0 top-full mt-1 w-56 rounded-xl border border-border bg-card shadow-lg py-2 z-50"
-          role="menu"
-        >
-          {ferramentas.map(({ href, label }) => (
-            <a
-              href={href}
-              role="menuitem"
-              aria-current={currentPath.startsWith(href) ? 'page' : undefined}
-              class="block px-4 py-2 text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-            >
-              {label}
-            </a>
-          ))}
+        <div id="menu-aprender" class="mn-pop mn-pop--duplo" hidden>
+          <div>
+            <p>Cursos online</p>
+            {cursos.map((c) => <a href={c.href} aria-current={pagina(c.href)}>{c.label}</a>)}
+            <a href="/cursos/" class="mn-todos" aria-current={pagina('/cursos/')}>Todos os cursos</a>
+          </div>
+          <div>
+            <p>Para estudar sozinho</p>
+            {estudos.map((e) => <a href={e.href} aria-current={pagina(e.href)}>{e.label}</a>)}
+          </div>
         </div>
       </li>
-
-      <!-- Aprender com dropdown -->
-      <li class="relative" id="aprender-menu-item">
-        <button
-          id="aprender-dropdown-btn"
-          type="button"
-          aria-expanded="false"
-          aria-controls="aprender-dropdown"
-          class={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
-            isAprenderActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          Aprender
-          <svg id="aprender-dropdown-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
-            <polyline points="6 9 12 15 18 9" />
-          </svg>
+      <li class="mn-solto">
+        <button type="button" class:list={['mn-item', { 'is-on': emFerramentas }]} aria-expanded="false" aria-controls="menu-ferramentas">
+          Ferramentas <svg class="mn-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
         </button>
-
-        <div
-          id="aprender-dropdown"
-          class="hidden absolute left-0 top-full mt-1 w-60 max-h-[80vh] overflow-y-auto rounded-xl border border-border bg-card shadow-lg py-2 z-50"
-          role="menu"
-        >
-          {aprender.map(({ href, label, filhos }) => (
-            <>
-              <a
-                href={href}
-                role="menuitem"
-                aria-current={(filhos ? currentPath === href : currentPath.startsWith(href)) ? 'page' : undefined}
-                class="block px-4 py-2 text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-              >
-                {label}
-              </a>
-              {filhos && (
-                <div class="ml-4 mb-1 border-l border-border" role="group" aria-label={`${label} por instrumento`}>
-                  {filhos.map((f) => (
-                    <a
-                      href={f.href}
-                      role="menuitem"
-                      aria-current={currentPath.startsWith(f.href) ? 'page' : undefined}
-                      class="block pl-3 pr-4 py-1.5 text-[13px] text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-                    >
-                      {f.label}
-                    </a>
-                  ))}
-                </div>
-              )}
-            </>
-          ))}
+        <div id="menu-ferramentas" class="mn-pop" hidden>
+          {ferramentas.map((f) => <a href={f.href} aria-current={pagina(f.href)}>{f.label}</a>)}
+          <a href="/ferramentas/" class="mn-todos" aria-current={pagina('/ferramentas/')}>Todas as ferramentas</a>
         </div>
       </li>
-
-      {navLinks.filter(({ href }) => href !== '/').map(({ href, label }) => {
-        const isActive = currentPath.startsWith(href);
-        return (
-          <li>
-            <a
-              href={href}
-              aria-current={isActive ? 'page' : undefined}
-              class={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
-                isActive
-                  ? 'text-brand bg-brand/10'
-                  : 'text-muted hover:text-foreground hover:bg-foreground/5'
-              }`}
-            >
-              {label}
-            </a>
-          </li>
-        );
-      })}
+      <li>
+        <a href="/bandas/" class:list={['mn-item', { 'is-on': currentPath.startsWith('/bandas/') }]} aria-current={pagina('/bandas/')}>Bandas</a>
+      </li>
     </ul>
 
     <div class="flex items-center gap-2">
@@ -324,20 +174,20 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
         </span>
       </button>
 
-      <!-- Botão menu mobile -->
+      <!-- Botão do menu (celular) -->
       <button
         id="mobile-menu-btn"
-        aria-controls="mobile-menu"
+        type="button"
+        aria-controls="menu"
         aria-expanded="false"
         class="lg:hidden p-2 rounded-lg text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
         aria-label="Abrir menu"
       >
-        <svg id="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
+        <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="8" x2="21" y2="8" />
+          <line x1="3" y1="16" x2="21" y2="16" />
         </svg>
-        <svg id="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden">
+        <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden" aria-hidden="true">
           <line x1="18" y1="6" x2="6" y2="18" />
           <line x1="6" y1="6" x2="18" y2="18" />
         </svg>
@@ -378,26 +228,49 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
     </div>
   </div>
 
-  <!-- Menu mobile -->
-  <div
-    id="mobile-menu"
-    class="hidden lg:hidden border-t border-border"
-    role="dialog"
-    aria-label="Navegação mobile"
-  >
-    <ul class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-1" role="list">
-      <li>
-        <a
-          href="/"
-          aria-current={currentPath === '/' ? 'page' : undefined}
-          class={`block px-4 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-            currentPath === '/' ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          Início
-        </a>
-      </li>
+  <div id="menu" class="mn" hidden>
+    <div class="mn-caixa">
+      <ul class="mn-lista" role="list">
+        {comPainel.map((i) => (
+          <li class:list={['mn-inst', { 'is-ativo': i.slug === inicial }]} data-inst={i.slug}>
+            <a class="mn-inst__nome" href={`/${i.slug}/`} aria-current={pagina(`/${i.slug}/`)}>
+              <img src={`/images/menu/${i.slug}.webp`} width="40" height="40" alt="" loading="lazy" decoding="async" />
+              {i.nome} <svg class="mn-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+            </a>
+            <div class="mn-painel">
+              <div class:list={['mn-marcas', { 'mn-marcas--tipo': i.gruposTitulo === 'Por tipo' }]}>
+                <p>{i.gruposTitulo}</p>
+                {i.menuGrupos.map((nome) => <a href={hrefGrupo(i, i.grupos.find((g) => g.nome === nome)!)}>{nome}</a>)}
+              </div>
+              <div class="mn-guias">
+                <p>Para escolher</p>
+                {i.menuGuias.map(([nome, href]) => <a href={href}>{nome}</a>)}
+              </div>
+              <a class="mn-ver" href={`/${i.slug}/`}>Ver {i.todos}</a>
+            </div>
+          </li>
+        ))}
+        <li class:list={['mn-inst', { 'is-ativo': inicial === 'outros' }]} data-inst="outros">
+          <button type="button" class="mn-inst__nome">
+            <img src="/images/menu/ukuleles.webp" width="40" height="40" alt="" loading="lazy" decoding="async" />
+            Outros instrumentos <svg class="mn-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="mn-painel">
+            <div class="mn-marcas mn-marcas--tipo">
+              <p>Instrumentos</p>
+              {outros.map((i) => <a href={`/${i.slug}/`} aria-current={pagina(`/${i.slug}/`)}>{i.nome}</a>)}
+            </div>
+          </div>
+        </li>
+      </ul>
+      <p class="mn-rodape">
+        <a href="/blog/">Todas as análises</a>
+        <a href={hrefCategoria('Guias de Compra')}>Guias de compra</a>
+        <a href={hrefCategoria('Técnica e Teoria')}>Técnica e teoria</a>
+      </p>
 
+      <!-- O resto do menu, só no celular (no computador fica na barra). -->
+      <ul class="mn-resto" role="list">
       {menuPresentes && (
         <li>
           <a href="/presentes/" class="bf-btn bf-btn--linha bf-btn--natal">
@@ -416,154 +289,113 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
         </a>
       </li>
 
-      <li>
-        <div
-          class={`flex items-center rounded-lg transition-colors ${
-            isAnalisesActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          <a
-            href="/blog/"
-            aria-current={isAnalisesActive ? 'page' : undefined}
-            class="flex-1 block pl-4 pr-2 py-2.5 text-sm font-medium"
-          >
-            Análises
-          </a>
-          <button
-            id="mobile-analises-btn"
-            type="button"
-            aria-expanded="false"
-            aria-controls="mobile-analises-submenu"
-            aria-label="Ver categorias de análises"
-            class="pr-3 py-2.5"
-          >
-            <svg id="mobile-analises-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
-              <polyline points="6 9 12 15 18 9" />
-            </svg>
-          </button>
-        </div>
-        <ul id="mobile-analises-submenu" class="hidden mt-1 ml-3 flex flex-col gap-0.5 border-l border-border pl-3" role="list">
-          {analiseCategorias.map((cat) => (
-            <li>
-              <a
-                href={`/categoria/${slugifyCategory(cat)}/`}
-                class="block px-3 py-1.5 rounded-lg text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-              >
-                {cat}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </li>
-
-      <li>
-        <div
-          class={`flex items-center rounded-lg transition-colors ${
-            isFerramentasActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          <span class="flex-1 pl-4 pr-2 py-2.5 text-sm font-medium">Ferramentas</span>
-          <button
-            id="mobile-ferramentas-btn"
-            type="button"
-            aria-expanded="false"
-            aria-controls="mobile-ferramentas-submenu"
-            aria-label="Ver ferramentas"
-            class="pr-3 py-2.5"
-          >
-            <svg id="mobile-ferramentas-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
-              <polyline points="6 9 12 15 18 9" />
-            </svg>
-          </button>
-        </div>
-        <ul id="mobile-ferramentas-submenu" class="hidden mt-1 ml-3 flex flex-col gap-0.5 border-l border-border pl-3" role="list">
-          {ferramentas.map(({ href, label }) => (
-            <li>
-              <a
-                href={href}
-                aria-current={currentPath.startsWith(href) ? 'page' : undefined}
-                class="block px-3 py-1.5 rounded-lg text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-              >
-                {label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </li>
-
-      <li>
-        <div
-          class={`flex items-center rounded-lg transition-colors ${
-            isAprenderActive ? 'text-brand bg-brand/10' : 'text-muted hover:text-foreground hover:bg-foreground/5'
-          }`}
-        >
-          <span class="flex-1 pl-4 pr-2 py-2.5 text-sm font-medium">Aprender</span>
-          <button
-            id="mobile-aprender-btn"
-            type="button"
-            aria-expanded="false"
-            aria-controls="mobile-aprender-submenu"
-            aria-label="Ver cursos, e-books e livros"
-            class="pr-3 py-2.5"
-          >
-            <svg id="mobile-aprender-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-200">
-              <polyline points="6 9 12 15 18 9" />
-            </svg>
-          </button>
-        </div>
-        <ul id="mobile-aprender-submenu" class="hidden mt-1 ml-3 flex flex-col gap-0.5 border-l border-border pl-3" role="list">
-          {aprender.map(({ href, label, filhos }) => (
-            <li>
-              <a
-                href={href}
-                aria-current={(filhos ? currentPath === href : currentPath.startsWith(href)) ? 'page' : undefined}
-                class="block px-3 py-1.5 rounded-lg text-sm text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-              >
-                {label}
-              </a>
-              {filhos && (
-                <ul class="ml-3 flex flex-col gap-0.5 border-l border-border pl-2" role="list" aria-label={`${label} por instrumento`}>
-                  {filhos.map((f) => (
-                    <li>
-                      <a
-                        href={f.href}
-                        aria-current={currentPath.startsWith(f.href) ? 'page' : undefined}
-                        class="block px-3 py-1 rounded-lg text-[13px] text-muted hover:text-foreground hover:bg-foreground/5 transition-colors"
-                      >
-                        {f.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </li>
-          ))}
-        </ul>
-      </li>
-
-      {navLinks.filter(({ href }) => href !== '/').map(({ href, label }) => {
-        const isActive = currentPath.startsWith(href);
-        return (
-          <li>
-            <a
-              href={href}
-              aria-current={isActive ? 'page' : undefined}
-              class={`block px-4 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-                isActive
-                  ? 'text-brand bg-brand/10'
-                  : 'text-muted hover:text-foreground hover:bg-foreground/5'
-              }`}
-            >
-              {label}
-            </a>
-          </li>
-        );
-      })}
-    </ul>
+        <li>
+          <details>
+            <summary>Aprender <svg class="mn-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+            <a href="/cursos/">Todos os cursos online</a>
+            {[...cursos, ...estudos].map((c) => <a href={c.href} aria-current={pagina(c.href)}>{c.label}</a>)}
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Ferramentas <svg class="mn-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+            <a href="/ferramentas/">Todas as ferramentas</a>
+            {ferramentas.map((f) => <a href={f.href} aria-current={pagina(f.href)}>{f.label}</a>)}
+          </details>
+        </li>
+        <li><a href="/bandas/">Bandas</a></li>
+        <li><a href="/about/">Sobre o Sonar</a></li>
+        <li><a href="/contact/">Contato</a></li>
+      </ul>
+    </div>
   </div>
 </header>
 
 <style is:global>
+  /* Barra */
+  .mn-barra { display: none; align-items: center; gap: 0.25rem; }
+  .mn-solto { position: relative; }
+  .mn-barra .bf-btn { margin: 0 0.5rem; }
+  .mn-item { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 40px; padding: 0 0.875rem; border-radius: 999px; font-size: 0.9375rem; font-weight: 600; white-space: nowrap; color: var(--color-foreground); cursor: pointer; transition: background-color 0.15s ease; }
+  .mn-item:hover, .mn-item[aria-expanded='true'] { background: color-mix(in srgb, var(--color-foreground) 8%, transparent); }
+  .mn-item.is-on { color: var(--color-brand); }
+  .mn-seta { flex: none; transition: transform 0.2s ease; }
+  [aria-expanded='true'] > .mn-seta, [open] > summary > .mn-seta { transform: rotate(180deg); }
+  #topo :is(a, button, summary):focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+
+  /* Aprender e Ferramentas */
+  .mn-pop { position: absolute; top: calc(100% + 0.75rem); left: 0; display: grid; min-width: 15rem; padding: 0.625rem; border: 1px solid var(--color-border); border-radius: 18px; background: var(--color-surface); box-shadow: 0 24px 60px rgb(0 0 0 / 0.22); }
+  .mn-pop[hidden], .mn[hidden] { display: none; }
+  /* Ponte invisível: o mouse vai do botão ao painel sem fechar no caminho. */
+  .mn-pop::before { content: ''; position: absolute; inset: -0.75rem 0 100%; }
+  .mn-pop--duplo { grid-template-columns: 1fr 1fr; gap: 0.5rem; min-width: 29rem; }
+  .mn-pop p { margin: 0; padding: 0.5rem 0.75rem 0.375rem; font-size: 0.8125rem; color: var(--color-muted); }
+  .mn-pop a { display: block; padding: 0.5625rem 0.75rem; border-radius: 10px; font-size: 0.9375rem; font-weight: 500; color: var(--color-foreground); }
+  .mn-pop a:hover { background: color-mix(in srgb, var(--color-foreground) 7%, transparent); }
+  .mn-pop a[aria-current], .mn a[aria-current] { color: var(--color-brand); }
+  .mn-pop .mn-todos { color: var(--color-brand); font-weight: 600; }
+
+  /* Painel de análises */
+  .mn { position: absolute; top: 100%; left: 0; right: 0; background: var(--color-surface); border-bottom: 1px solid var(--color-border); }
+  .mn-caixa { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+  .mn p { margin: 0; }
+  .mn-inst__nome { display: flex; align-items: center; gap: 0.875rem; width: 100%; font-weight: 600; text-align: left; color: var(--color-foreground); cursor: pointer; }
+  .mn-inst__nome img { flex: none; width: 40px; height: 40px; border-radius: 10px; background: #fff; object-fit: contain; }
+  .mn-inst__nome .mn-seta { margin-left: auto; color: var(--color-muted); }
+  .mn-marcas > p, .mn-guias > p { font-size: 0.875rem; color: var(--color-muted); }
+  .mn-marcas a, .mn-guias a { display: block; color: var(--color-foreground); }
+  .mn-marcas a { font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+  .mn-marcas a:hover, .mn-guias a:hover, .mn-rodape a:hover { color: var(--color-brand); }
+  .mn-ver { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 1.25rem; border-radius: 999px; background: var(--color-foreground); color: var(--color-surface); font-size: 0.9375rem; font-weight: 700; }
+  .mn-ver:hover { background: var(--color-brand-fill); color: #fff; }
+
+  @media (min-width: 1024px) {
+    .mn-barra { display: flex; }
+    .mn-resto { display: none; }
+    .mn { box-shadow: 0 40px 60px rgb(0 0 0 / 0.18); }
+    /* A lista dá a altura; cada painel ocupa a área à direita dela. */
+    .mn-lista { position: relative; width: 18.5rem; padding: 1.25rem 0; }
+    .mn-inst__nome { padding: 0.3125rem 0.875rem 0.3125rem 0.375rem; border-radius: 12px; font-size: 1rem; }
+    .mn-inst__nome .mn-seta { transform: rotate(-90deg); opacity: 0; }
+    .mn-inst.is-ativo > .mn-inst__nome { background: color-mix(in srgb, var(--color-foreground) 8%, transparent); }
+    .mn-inst.is-ativo > .mn-inst__nome .mn-seta { opacity: 1; }
+    .mn-painel { position: absolute; top: 1.25rem; bottom: 1.25rem; left: calc(100% + 3.5rem); display: none; grid-template: auto auto / 4fr 3fr; align-content: start; gap: 1.75rem 3rem; width: min(45rem, 100vw - 25rem); }
+    .mn-inst.is-ativo > .mn-painel { display: grid; }
+    .mn-marcas > p, .mn-guias > p { padding: 0.5rem 0 0.75rem; }
+    .mn-marcas a { padding: 0.375rem 0; font-size: 2.25rem; }
+    .mn-marcas.mn-marcas--tipo a { padding: 0.5625rem 0; font-size: 1.625rem; }
+    .mn-guias a { padding: 0.5625rem 0; font-size: 1.0625rem; font-weight: 500; }
+    .mn-ver { justify-self: start; }
+    .mn-rodape { display: flex; gap: 2rem; border-top: 1px solid var(--color-border); }
+    .mn-rodape a { display: inline-flex; align-items: center; min-height: 52px; font-size: 0.9375rem; font-weight: 600; }
+  }
+  @media (min-width: 1024px) and (max-height: 720px) {
+    .mn-inst__nome { padding-block: 0.125rem; }
+    .mn-inst__nome img { width: 34px; height: 34px; }
+    .mn-marcas a { font-size: 1.875rem; padding: 0.25rem 0; }
+  }
+
+  @media (max-width: 1023px) {
+    .mn { height: calc(100vh - 4rem); height: calc(100dvh - 4rem); overflow-y: auto; overscroll-behavior: contain; }
+    .mn-caixa { padding-block: 0.5rem 5rem; }
+    .mn-inst, .mn-resto > li { border-bottom: 1px solid var(--color-border); }
+    .mn-inst__nome { min-height: 60px; font-size: 1.0625rem; }
+    .mn-painel { display: none; padding: 0.25rem 0 1.5rem; }
+    .mn-inst.is-aberto > .mn-painel { display: grid; gap: 1.25rem; }
+    .mn-inst.is-aberto > .mn-inst__nome .mn-seta { transform: rotate(180deg); }
+    .mn-marcas > p, .mn-guias > p { padding-bottom: 0.25rem; }
+    .mn-marcas a { padding: 0.5rem 0; font-size: 1.625rem; }
+    .mn-guias a { padding: 0.625rem 0; font-size: 1rem; }
+    .mn-rodape { display: grid; padding: 0.5rem 0; border-bottom: 1px solid var(--color-border); }
+    .mn-rodape a, .mn-resto summary, .mn-resto li > a:not(.bf-btn) { display: flex; align-items: center; min-height: 48px; font-size: 1.0625rem; font-weight: 600; color: var(--color-foreground); }
+    .mn-resto summary { justify-content: space-between; cursor: pointer; list-style: none; }
+    .mn-resto summary::-webkit-details-marker { display: none; }
+    .mn-resto details a { display: block; padding: 0.625rem 0; color: var(--color-muted); }
+    .mn-resto details[open] { padding-bottom: 0.75rem; }
+    .mn-resto > li:has(> .bf-btn) { padding: 0.5rem 2px; border: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .mn-seta, .mn-item { transition: none; } }
+
   /* Botão da Black Friday no menu: fundo escuro, chama amarela e borda de luz girando. */
   @property --bf-ang {
     syntax: '<angle>';
@@ -664,18 +496,6 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
 </style>
 
 <script>
-  const btn = document.getElementById('mobile-menu-btn')!;
-  const menu = document.getElementById('mobile-menu')!;
-  const iconMenu = document.getElementById('icon-menu')!;
-  const iconClose = document.getElementById('icon-close')!;
-
-  btn.addEventListener('click', () => {
-    const isOpen = menu.classList.toggle('hidden') === false;
-    btn.setAttribute('aria-expanded', String(isOpen));
-    iconMenu.classList.toggle('hidden', isOpen);
-    iconClose.classList.toggle('hidden', !isOpen);
-  });
-
   const themeToggle = document.getElementById('theme-toggle')!;
   const themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
@@ -688,66 +508,135 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
     themeColorMeta?.setAttribute('content', isDark ? '#0a0a0a' : '#ffffff');
   });
 
-  // Dropdowns de desktop ("Análises" e "Ferramentas"), mesma mecânica
-  const hoverCapable = window.matchMedia('(hover: hover)').matches;
+  const menu = document.getElementById('menu')!;
+  const btnAnalises = document.getElementById('analises-btn')!;
+  const btnCelular = document.getElementById('mobile-menu-btn')!;
+  const topo = document.getElementById('topo')!;
+  const largo = window.matchMedia('(min-width: 1024px)');
+  const instrumentos = [...menu.querySelectorAll<HTMLElement>('.mn-inst')];
+  const nome = (li: HTMLElement) => li.querySelector<HTMLElement>('.mn-inst__nome')!;
 
-  function wireDropdown(itemId: string, btnId: string, ddId: string, iconId: string) {
-    const item = document.getElementById(itemId);
-    const button = document.getElementById(btnId);
-    const dd = document.getElementById(ddId);
-    const icon = document.getElementById(iconId);
-    if (!item || !button || !dd) return;
-    let closeTimer: ReturnType<typeof setTimeout> | null = null;
+  // Um painel aberto por vez: Análises (#menu), Aprender ou Ferramentas.
+  type Painel = { botao: HTMLElement; alvo: HTMLElement; area: HTMLElement[] };
+  const paineis: Painel[] = [
+    { botao: btnAnalises, alvo: menu, area: [btnAnalises, menu] },
+    ...[...topo.querySelectorAll<HTMLElement>('.mn-solto')].map((li) => ({
+      botao: li.querySelector<HTMLElement>('.mn-item')!,
+      alvo: li.querySelector<HTMLElement>('.mn-pop')!,
+      area: [li],
+    })),
+  ];
+  let aberto: Painel | null = null;
+  let espera: ReturnType<typeof setTimeout> | undefined;
+  let abriuEm = 0;
 
-    const open = () => {
-      if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
-      dd.classList.remove('hidden');
-      button.setAttribute('aria-expanded', 'true');
-      icon?.classList.add('rotate-180');
-    };
-    const close = () => {
-      dd.classList.add('hidden');
-      button.setAttribute('aria-expanded', 'false');
-      icon?.classList.remove('rotate-180');
-    };
+  const fechar = () => {
+    clearTimeout(espera);
+    if (!aberto) return;
+    aberto.alvo.hidden = true;
+    aberto.botao.setAttribute('aria-expanded', 'false');
+    aberto = null;
+  };
+  const abrir = (p: Painel) => {
+    clearTimeout(espera);
+    if (aberto === p) return;
+    fechar();
+    p.alvo.hidden = false;
+    p.botao.setAttribute('aria-expanded', 'true');
+    aberto = p;
+    abriuEm = performance.now();
+  };
 
-    button.addEventListener('click', (e) => {
-      e.stopPropagation();
-      dd.classList.contains('hidden') ? open() : close();
+  for (const p of paineis) {
+    p.botao.addEventListener('click', () => {
+      // O mouse já abriu ao passar por cima: o clique logo em seguida não pode fechar.
+      if (aberto === p && performance.now() - abriuEm > 400) fechar();
+      else abrir(p);
     });
-
-    if (hoverCapable) {
-      item.addEventListener('mouseenter', open);
-      item.addEventListener('mouseleave', () => { closeTimer = setTimeout(close, 150); });
+    for (const el of p.area) {
+      el.addEventListener('pointerenter', (e) => {
+        if (e.pointerType !== 'mouse' || !largo.matches) return;
+        clearTimeout(espera);
+        espera = setTimeout(() => abrir(p), aberto ? 60 : 90);
+      });
+      el.addEventListener('pointerleave', (e) => {
+        if (e.pointerType !== 'mouse' || !largo.matches) return;
+        clearTimeout(espera);
+        espera = setTimeout(fechar, 260);
+      });
     }
-
-    document.addEventListener('click', (e) => {
-      const t = e.target as Node;
-      if (!dd.contains(t) && !button.contains(t)) close();
-    });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
   }
 
-  wireDropdown('analises-menu-item', 'analises-dropdown-btn', 'analises-dropdown', 'analises-dropdown-icon');
-  wireDropdown('ferramentas-menu-item', 'ferramentas-dropdown-btn', 'ferramentas-dropdown', 'ferramentas-dropdown-icon');
-  wireDropdown('aprender-menu-item', 'aprender-dropdown-btn', 'aprender-dropdown', 'aprender-dropdown-icon');
-
-  // Accordions do menu mobile ("Análises" e "Ferramentas")
-  function wireAccordion(btnId: string, submenuId: string, iconId: string) {
-    const button = document.getElementById(btnId);
-    const submenu = document.getElementById(submenuId);
-    const icon = document.getElementById(iconId);
-    if (!button || !submenu) return;
-    button.addEventListener('click', () => {
-      const isOpen = submenu.classList.toggle('hidden') === false;
-      button.setAttribute('aria-expanded', String(isOpen));
-      icon?.classList.toggle('rotate-180', isOpen);
+  // Instrumentos: no computador o painel da direita troca; no celular a lista abre no lugar.
+  const mostrar = (li: HTMLElement) => instrumentos.forEach((x) => x.classList.toggle('is-ativo', x === li));
+  let troca: ReturnType<typeof setTimeout> | undefined;
+  for (const li of instrumentos) {
+    const link = nome(li);
+    link.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse' || !largo.matches) return;
+      clearTimeout(troca);
+      // Indo na diagonal para as marcas, o mouse passa por cima dos vizinhos: aí espera mais.
+      troca = setTimeout(() => mostrar(li), e.movementX > Math.abs(e.movementY) ? 260 : 50);
+    });
+    link.addEventListener('pointerleave', () => clearTimeout(troca));
+    link.addEventListener('focus', () => { if (largo.matches && link.matches(':focus-visible')) mostrar(li); });
+    link.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      if (largo.matches) {
+        // Toque em tela larga: o primeiro toque mostra as marcas, o segundo abre a página.
+        if (!li.classList.contains('is-ativo')) { e.preventDefault(); mostrar(li); }
+        return;
+      }
+      e.preventDefault();
+      const abre = !li.classList.contains('is-aberto');
+      for (const x of instrumentos) {
+        x.classList.toggle('is-aberto', abre && x === li);
+        nome(x).setAttribute('aria-expanded', String(abre && x === li));
+      }
+      if (abre && link.getBoundingClientRect().top < 64) li.scrollIntoView({ block: 'start' });
     });
   }
 
-  wireAccordion('mobile-analises-btn', 'mobile-analises-submenu', 'mobile-analises-icon');
-  wireAccordion('mobile-ferramentas-btn', 'mobile-ferramentas-submenu', 'mobile-ferramentas-icon');
-  wireAccordion('mobile-aprender-btn', 'mobile-aprender-submenu', 'mobile-aprender-icon');
+  // Celular: o botão abre a lista inteira e trava a rolagem da página atrás dela.
+  const alternarCelular = (abre: boolean) => {
+    menu.hidden = !abre;
+    btnCelular.setAttribute('aria-expanded', String(abre));
+    btnCelular.setAttribute('aria-label', abre ? 'Fechar menu' : 'Abrir menu');
+    document.getElementById('icon-menu')!.classList.toggle('hidden', abre);
+    document.getElementById('icon-close')!.classList.toggle('hidden', !abre);
+    document.documentElement.style.overflow = abre ? 'hidden' : '';
+    for (const x of instrumentos) if (nome(x).tagName === 'A' || abre) nome(x).setAttribute('aria-expanded', String(x.classList.contains('is-aberto')));
+  };
+  btnCelular.addEventListener('click', () => alternarCelular(menu.hidden));
+  largo.addEventListener('change', () => {
+    alternarCelular(false);
+    fechar();
+    instrumentos.forEach((x) => nome(x).removeAttribute('aria-expanded'));
+  });
+
+  document.addEventListener('click', (e) => {
+    const alvo = e.target as Element;
+    if (aberto && !aberto.area.some((el) => el.contains(alvo))) fechar();
+    // A busca abre por cima: fecha o menu do celular.
+    if (!largo.matches && !menu.hidden && alvo.closest('#busca-btn')) alternarCelular(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (aberto) { aberto.botao.focus(); fechar(); }
+      else if (!largo.matches && !menu.hidden) { alternarCelular(false); btnCelular.focus(); }
+      return;
+    }
+    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && largo.matches) {
+      const i = instrumentos.findIndex((li) => nome(li) === document.activeElement);
+      const vai = i < 0 ? (document.activeElement === btnAnalises && aberto ? instrumentos.find((x) => x.classList.contains('is-ativo')) : null) : instrumentos[(i + (e.key === 'ArrowDown' ? 1 : -1) + instrumentos.length) % instrumentos.length];
+      if (vai) { e.preventDefault(); nome(vai).focus(); mostrar(vai); }
+    }
+  });
+  // Saiu do menu pelo teclado (Tab): fecha.
+  topo.addEventListener('focusout', (e) => {
+    const para = e.relatedTarget as Node | null;
+    if (aberto && para && !aberto.area.some((el) => el.contains(para))) fechar();
+  });
 </script>
 
 <script>
@@ -779,7 +668,7 @@ const isAprenderActive = aprender.some(({ href }) => currentPath.startsWith(href
     };
 
     const todos = (q: string) =>
-      `<a class="bp-todos" href="/busca/?q=${encodeURIComponent(q)}">Ver todos os resultados para “${q.replace(/[&<>"]/g, '')}” →</a>`;
+      `<a class="bp-todos" href="/busca/?q=${encodeURIComponent(q)}">Ver todos os resultados para “${q.replace(/[&<>"]/g, '')}”</a>`;
 
     const render = (q: string, prods: string, guias: string | null) => {
       let h = '';

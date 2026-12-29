@@ -50,7 +50,7 @@ if (t.id !== 'ano') {
     .map((s) => item(s, rotulos.get(s) ?? curto(porSlug.get(s)?.data.title ?? s)))
     .filter((i): i is Item => !!i)
     .slice(0, 8);
-  if (itens.length) grupos.push({ id: 'temporada', nome: t.nome, href: '/presentes/', linkRotulo: 'Todas as ideias', itens });
+  if (itens.length) grupos.push({ id: 'temporada', nome: t.nome, href: '/presentes/', linkRotulo: 'Ver todas as ideias', itens });
 }
 
 const COMECAR: [string, string][] = [
@@ -65,7 +65,7 @@ const COMECAR: [string, string][] = [
 // (uma baqueta de R$ 20 no guia de bateria) com o instrumento.
 grupos.push({
   id: 'comecar',
-  nome: 'Para começar',
+  nome: 'Seu primeiro instrumento',
   itens: COMECAR.filter(([s]) => porSlug.has(s)).map(([s, r]) => {
     const d = porSlug.get(s)!.data;
     return { slug: s, rotulo: r, valor: `atualizado em ${fmtData(d.updatedDate ?? d.pubDate)}` };
@@ -75,9 +75,9 @@ grupos.push({
 const novos = [...posts].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 8);
 grupos.push({
   id: 'novos',
-  nome: 'Publicados agora',
+  nome: 'Acabaram de sair',
   href: '/blog/',
-  linkRotulo: 'Todos os guias',
+  linkRotulo: 'Ver todos os guias',
   itens: novos.map((p) => ({ slug: p.id, rotulo: curto(p.data.title), valor: `publicado em ${fmtData(p.data.pubDate)}` })),
 });
 
@@ -89,9 +89,9 @@ const desc = (slug: string) => porSlug.get(slug)?.data.description ?? '';
 <section class="guias" aria-labelledby="guias-titulo" data-guias-home data-adiar>
   <div class="guias__wrap">
     <div class="guias__topo">
-      <h2 id="guias-titulo" class="guias__titulo">Guias de compra</h2>
+      <h2 id="guias-titulo" class="guias__titulo">Guias para ler antes de comprar</h2>
       <p class="guias__frase">
-        {posts.length} guias e análises que comparam modelos com o preço do dia e dizem para quem serve cada um.
+        Os modelos lado a lado, com o preço do dia, o ponto forte e o ponto fraco de cada um.
       </p>
     </div>
 

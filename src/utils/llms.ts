@@ -7,6 +7,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { BLOG_CATEGORIES } from '../content.config';
 import { isPublished } from './posts';
 import { slugifyCategory } from './slug';
+import { INSTRUMENTOS, instrumentoDaCategoriaBlog } from '../data/instrumentos';
 import { carregarOfertas, fichaIndexavel, NOMES_CATEGORIA, ORDEM_CATEGORIAS, reais, type Oferta } from './ofertas';
 import { categoriasComPagina } from './ofertas-paginas';
 import { INFOPRODUTOS } from '../data/infoprodutos';
@@ -47,7 +48,7 @@ const FERRAMENTAS = [
   { nome: 'Quiz: qual guitarra é pra você', url: '/qual-guitarra/', texto: 'três perguntas (nível, som e orçamento) que terminam em uma recomendação de guitarra' },
   { nome: 'Calculadora de fonte para pedais', url: '/calculadora-de-fonte-para-pedais/', texto: 'consumo em mA de mais de 80 pedais e pedaleiras e quais fontes à venda no Brasil alimentam o pedalboard, saída por saída' },
   { nome: 'Upgrade de guitarra', url: '/upgrade-de-guitarra/', texto: 'o que vem de fábrica em mais de 30 guitarras vendidas no Brasil e quais captadores, tarraxas, nut e peças elétricas servem em cada uma, com o motivo' },
-  { nome: 'Tablaturas', url: '/tablaturas/', texto: 'tablaturas de guitarra e violão em PDF, por música ou artista' },
+  { nome: 'Tablaturas', url: '/tablaturas/', texto: 'tablaturas grátis de guitarra e violão, por música ou artista, com link para a fonte' },
   { nome: 'Rock Star Quest', url: '/aprender/', texto: 'RPG em pixel art para aprender teoria musical jogando' },
 ];
 
@@ -103,6 +104,10 @@ function secoesFixas(d: DadosLlms): string[] {
   const porCat = new Map<string, number>();
   for (const o of d.ofertas) if (o.status === 'ativo' && o.categoria) porCat.set(o.categoria, (porCat.get(o.categoria) ?? 0) + 1);
   return [
+    '## Páginas por instrumento',
+    '',
+    ...INSTRUMENTOS.map((i) => `- ${link(i.nome, `/${i.slug}/`)}: ${i.descricao}`),
+    '',
     '## Ofertas e histórico de preço',
     '',
     `- ${link(emBlackFriday ? `Ofertas de instrumentos musicais (Black Friday ${proximaBlackFriday.ano})` : `Ofertas de instrumentos musicais e balanço da Black Friday ${ultimaBlackFriday.ano}`, '/black-friday/')}: todos os produtos acompanhados, com desconto real calculado pelo histórico de preço, filtros por categoria e faixa de preço.`,
@@ -170,7 +175,7 @@ export function montarLlms(d: DadosLlms): string {
     '## Optional',
     '',
     `- ${link('Conteúdo completo para IA', '/llms-full.txt')}`,
-    ...BLOG_CATEGORIES.map((c) => `- ${link(`Categoria: ${c}`, `/categoria/${slugifyCategory(c)}/`)}`),
+    ...BLOG_CATEGORIES.filter((c) => !instrumentoDaCategoriaBlog(c)).map((c) => `- ${link(`Categoria: ${c}`, `/categoria/${slugifyCategory(c)}/`)}`),
     `- ${link('Mapa do site (XML)', '/sitemap-index.xml')}`,
     `- ${link('Feed RSS', '/rss.xml')}`,
     '',

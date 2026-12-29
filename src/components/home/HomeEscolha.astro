@@ -8,6 +8,7 @@
 import { getCollection } from 'astro:content';
 import { isPublished } from '../../utils/posts';
 import { carregarOfertas, reais, type Oferta } from '../../utils/ofertas';
+import { INSTRUMENTO_POR_CATEGORIA } from '../../data/instrumentos';
 
 type Ate = [valor: number, slug: string, nome: string];
 interface Linha {
@@ -125,6 +126,7 @@ const paineis = LINHAS.map((l) => {
     geral: geral ?? (ate[0] ? { href: `/blog/${ate[0][1]}/`, rotulo: `${ate[0][2]} até ${reais(ate[0][0])}` } : undefined),
     rosto,
     ofertas: `/black-friday/${l.cats[0]}/`,
+    hub: INSTRUMENTO_POR_CATEGORIA.get(l.cats[0])?.slug,
   };
 }).filter((p): p is NonNullable<typeof p> => !!p);
 ---
@@ -132,9 +134,9 @@ const paineis = LINHAS.map((l) => {
 <section class="escolha" id="escolha" aria-labelledby="escolha-titulo" data-escolha data-adiar>
   <div class="escolha__wrap">
     <div class="escolha__topo">
-      <h2 id="escolha-titulo" class="escolha__titulo">Escolha o instrumento</h2>
+      <h2 id="escolha-titulo" class="escolha__titulo">O que cabe no seu bolso</h2>
       <p class="escolha__frase">
-        Veja quanto custa cada instrumento hoje, quantos modelos entram no seu orçamento e quais são os mais bem avaliados nessa faixa.
+        Toque no instrumento, marque até quanto quer gastar e veja os modelos com as melhores notas de quem já comprou.
       </p>
     </div>
 
@@ -150,7 +152,7 @@ const paineis = LINHAS.map((l) => {
     </nav>
 
     <fieldset class="orc" data-orc>
-      <legend class="orc__legenda">Quanto você quer gastar?</legend>
+      <legend class="orc__legenda">Quanto você pode gastar?</legend>
       <div class="orc__opcoes">
         {ORCAMENTOS.map((b) => (
           <label class="orc__op">
@@ -182,10 +184,10 @@ const paineis = LINHAS.map((l) => {
           aria-labelledby={`painel-${p.id}-nome`}
         >
           <div class="painel__info">
-            <h3 class="painel__nome" id={`painel-${p.id}-nome`}>{p.nome}</h3>
+            <h3 class="painel__nome" id={`painel-${p.id}-nome`}>{p.hub ? <a href={`/${p.hub}/`}>{p.nome}</a> : p.nome}</h3>
             <p class="painel__conta">
               <strong data-cabem-n>{fmtNum(p.total)}</strong>
-              <span data-cabem-txt>produtos com preço, de {reais(p.min)} a {reais(p.max)}</span>
+              <span data-cabem-txt>opções, de {reais(p.min)} a {reais(p.max)}</span>
             </p>
 
             <div class="hist" aria-hidden="true">
@@ -203,16 +205,16 @@ const paineis = LINHAS.map((l) => {
 
             {p.geral && (
               <a class="painel__guia" href={p.geral.href} data-guia data-href-geral={p.geral.href} data-rotulo-geral={p.geral.rotulo}>
-                <span class="painel__guia-pre">Guia</span>
+                <span class="painel__guia-pre">Leia antes</span>
                 <span data-guia-txt>{p.geral.rotulo}</span>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </a>
             )}
-            <a class="painel__todos" href={p.ofertas}>Todos os preços de {p.nome.toLowerCase()}</a>
+            <a class="painel__todos" href={p.ofertas}>Ver todos os preços de {p.nome.toLowerCase()}</a>
           </div>
 
           <div class="painel__vitrine">
-            <p class="painel__rotulo" data-rotulo>Os mais bem avaliados</p>
+            <p class="painel__rotulo" data-rotulo>Os mais bem avaliados por quem comprou</p>
             <ul class="cards" role="list">
               {p.cards.map(({ o, orc }, i) => (
                 <li
@@ -261,6 +263,7 @@ const paineis = LINHAS.map((l) => {
     align-items: end;
   }
   .escolha__titulo {
+    text-wrap: balance;
     grid-column: 1 / span 7;
     margin: 0;
     font-size: clamp(2.25rem, 5vw, 4rem);
@@ -353,6 +356,8 @@ const paineis = LINHAS.map((l) => {
   }
   .painel.is-ativo { display: grid; }
   .painel__info { display: flex; flex-direction: column; min-width: 0; }
+  .painel__nome a { color: inherit; text-decoration: none; }
+  .painel__nome a:hover { color: var(--color-brand); }
   .painel__nome {
     margin: 0;
     font-size: clamp(1.75rem, 3vw, 2.5rem);
@@ -659,12 +664,12 @@ const paineis = LINHAS.map((l) => {
       }
       const rotulo = p.querySelector<HTMLElement>('[data-rotulo]')!;
       rotulo.textContent = vazio.includes(orc)
-        ? `Nada até ${fmt(orc)} no catálogo. Os mais em conta:`
+        ? `Não temos nenhum até ${fmt(orc)} na lista. Os mais baratos são estes:`
         : orc
           ? faixa[orc]
             ? `Os mais bem avaliados de ${fmt(faixa[orc])} a ${fmt(orc)}`
             : `Os mais bem avaliados até ${fmt(orc)}`
-          : 'Os mais bem avaliados';
+          : 'Os mais bem avaliados por quem comprou';
 
       // Contagem
       const n = p.querySelector<HTMLElement>('[data-cabem-n]')!;
@@ -678,9 +683,9 @@ const paineis = LINHAS.map((l) => {
       }
       txt.textContent = orc
         ? alvo
-          ? `de ${totalP.toLocaleString('pt-BR')} custam até ${fmt(orc)}`
-          : `nenhum até ${fmt(orc)}; o mais barato custa ${fmt(min)}`
-        : `produtos com preço, de ${fmt(min)} a ${fmt(max)}`;
+          ? `das ${totalP.toLocaleString('pt-BR')} opções ${alvo === 1 ? 'custa' : 'custam'} até ${fmt(orc)}`
+          : `opções até ${fmt(orc)}. O mais barato sai por ${fmt(min)}`
+        : `opções, de ${fmt(min)} a ${fmt(max)}`;
 
       // Histograma
       const hist = p.querySelector<HTMLElement>('.hist')!;

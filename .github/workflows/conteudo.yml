@@ -16,3 +16,5 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/lint-conteudo.mjs
+      # Marcas, guias e fotos do menu e das páginas por instrumento (/guitarras/, /pedais/...).
+      - run: node scripts/teste-instrumentos.mjs
