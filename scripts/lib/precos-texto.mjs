@@ -30,8 +30,11 @@
 //   "acima de") e valores com centavos (R$ 92,99) não são tocados;
 // - tabela com preço muito diferente do catálogo (mais de 25%) e que nunca foi preço do
 //   produto vai para revisão: pode ser outra versão do produto.
-// Diferenças em reais ("R$ 1.100 a mais que o P-45") não são recalculadas: quando o preço
-// de um produto citado na linha muda bastante, a linha vai para revisão.
+// Preço colado ao nome do produto ("**P-145** (cerca de R$ 3.111)") que nunca esteve no
+// historico também é trocado, até 25% de diferença: é post que nasceu com o preço errado ou
+// de um horário que o catálogo não guardou. Acima disso vai para revisão.
+// Diferenças em reais ("R$ 1.100 a mais que o P-45") e totais de kit são refeitos pela conta
+// registrada em src/data/contas-precos.json (contas-preco.mjs).
 // Se depois da troca todos os produtos do post estiverem com preço de hoje, a data de
 // "preços conferidos/consultados no Mercado Livre em DD/MM/AAAA" também é atualizada.
 //
@@ -39,6 +42,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { marcarAtualizado, precosCitados } from './data-atualizacao.mjs';
+import { aplicarContas, cobertosPorConta, lerContas } from './contas-preco.mjs';
 
 const CAT = 'src/data/produtos';
 const BLOG = 'src/data/blog';
@@ -91,8 +95,32 @@ function termos(id, p) {
   const nome = String(p.nome ?? '').replace(/\(.*?\)/g, '').trim();
   const palavras = nome.split(/\s+/).filter(Boolean);
   const semMarca = palavras.filter((w, i) => !(i === 0 && MARCAS.test(w))).join(' ');
-  const codigos = palavras.filter((w) => /\d/.test(w) && w.replace(/\W/g, '').length >= 3);
+  // Década ("60s", "'50s") é linha de várias marcas, não código de modelo.
+  const codigos = palavras.filter((w) => /\d/.test(w) && w.replace(/\W/g, '').length >= 3 && !/^\W*\d0s\W*$/i.test(w));
   return [...new Set([nome, semMarca, ...codigos, ...(APELIDOS[id] ?? [])].filter((t) => t && t.length >= 3))];
+}
+
+// Nome curto do texto: o começo do nome do catálogo, sem o tipo de instrumento, até onde ele
+// já é único ("Cajón Wittler Custom Pro elétrico (51 cm)" vira "Wittler Custom Pro").
+const TIPO = /^(?:kit|par|jogo|capa|bag|estojo|suporte|suportes|estante|corda|cordas|encordoamento|pedal|pedaleira|violão|viola|violino|guitarra|baixo|baixolão|contrabaixo|cavaquinho|ukulele|banjo|bandolim|teclado|piano|digital|controlador|controladora|bateria|eletrônica|infantil|baqueta|baquetas|pandeiro|pandeirola|cajón|cajon|triângulo|zabumba|gaita|flauta|doce|microfone|mic|fone|monitor|mesa|caixa|amplificador|cubo|interface|afinador|metrônomo|capotraste|slide|saxofone|sax|trompete|clarinete|acordeon|sanfona|kalimba|berimbau|de|da|do|para|com|\d+)$/i;
+let curtos = null;
+function nomesCurtos(cat) {
+  if (curtos) return curtos;
+  const limpos = [...cat].map(([id, p]) => {
+    const ws = String(p.nome ?? '').replace(/\(.*?\)/g, '').trim().split(/\s+/).filter(Boolean);
+    while (ws.length > 2 && TIPO.test(ws[0])) ws.shift();
+    return [id, ws, ` ${ws.join(' ').toLowerCase()} `];
+  });
+  curtos = new Map();
+  for (const [id, ws] of limpos) {
+    for (let n = 2; n <= ws.length; n++) {
+      const c = ws.slice(0, n).join(' ').replace(/[,;:]$/, '');
+      if (TIPO.test(ws[n - 1]) && !/\d/.test(ws[n - 1])) continue;
+      if (limpos.some(([o, , nome]) => o !== id && nome.includes(` ${c.toLowerCase()} `))) continue;
+      curtos.set(id, [...(curtos.get(id) ?? []), c]);
+    }
+  }
+  return curtos;
 }
 
 // Código de modelo: uma palavra só, com letra e número (TD-02K, P-225, SX600, C40II).
@@ -134,15 +162,19 @@ export function idsDoPost(texto) {
   return [...new Set([...texto.matchAll(/\bid(?:="|: ")([a-z0-9-]+)"/g)].map((m) => m[1]))];
 }
 
-const LIMITE = /(até|abaixo de|acima de|a partir de|menos de|mais de|faixa de|entre)\s*$/i;
+const LIMITE = /(até|abaixo de|acima de|a partir de|menos de|mais de|faixa d(?:e|os)|oscila em torno de|entre|diferença(?: é)? de|economiza\w*|economia de)\s*(?:uns\s*|cerca de\s*)?(?:\*\*|<strong>)?$/i;
 // Faixa ("R$ 900–1.400", "de R$ 1.800 a R$ 2.500"): é estimativa, não o preço do anúncio.
 const FAIXA_ANTES = /(?:[–-]|\ba)\s*(?:R\$\s*)?$/;
 const FAIXA_DEPOIS = /^\s*(?:[–-]\s*(?:R\$\s*)?\d|a\s+R\$)/;
+// "R$ 440 a menos" é diferença entre dois produtos, mesmo que 440 já tenha sido preço de um.
+const DIFERENCA_DEPOIS = /^(?:\*\*|<\/strong>)?\s+(?:a mais|a menos|mais barat|mais car|de diferença|(?:acima|abaixo) d)/i;
+// Entre o nome do produto e o preço dele só há fecho de negrito, parêntese, "cerca de"...
+const COLADO = /^["']?(?:\*\*|<\/strong>)?\]?(?:\([^)\s]*\))?(?:\*\*|<\/strong>)?\s*(?:[,:(]\s*)?(?:(?:que\s+)?(?:custa|sai|fica|está|vale)\s+)?(?:hoje\s+)?(?:por\s+|em\s+)?(?:cerca de\s+|uns\s+)?(?:\*\*|<strong>)?$/i;
 // Preço com data ou no passado ("Em 29/10 ela estava em R$ 870", "R$ 919 em 2 de novembro"):
 // é registro histórico, fica como está e vai para revisão manual. Data com dois dígitos,
 // para não confundir com tamanho de instrumento (3/4, 7/8).
 const DATA = /\b(?:0[1-9]|[12]\d|3[01])\/(?:0[1-9]|1[0-2])\b|\b\d{1,2}º? de (?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b/i;
-const PASSADO = /\b(?:estava|esteve|custava|era de|chegou a|caiu|subiu|antes)\b/i;
+const PASSADO = /\b(?:estava|esteve|custava|custavam|custou|saía|saíam|era de|chegou a|caiu|subiu|antes|ocupava|anúncio anterior)\b/i;
 // "Preço no Mercado Livre em 06/11/2026: R$ 1.899": troca o preço e a data juntos.
 const PRECO_DATADO = /(em )(\d{2}\/\d{2}\/\d{4})(:\s*)$/;
 // Frase com data completa: só anda se não for comparação no tempo nem diferença de preço.
@@ -154,17 +186,12 @@ const FIM_FRASE = /"|[.!?;](?=\s|$)/g;
 // 18/11/2026."): não faz do preço vizinho um registro histórico, e a data avança sozinha.
 const RODAPE = /((?:conferidos?|consultados?) no Mercado Livre em |[Pp]reços (?:de|do Mercado Livre em) )(\d{2}\/\d{2}\/\d{4})/g;
 const semRodape = (s) => s.replace(RODAPE, '');
-const PRECO = /R\$\s?(\d{1,3}(?:\.\d{3})*)(?![\d,]|\.\d)/g;
-// Diferença em reais que pode ter mudado junto com o preço.
-const DIFERENCAS = [
-  /R\$\s?(\d{1,3}(?:\.\d{3})*)(?=\s+(?:a mais|a menos|mais barat|mais car|de diferença))/g,
-  /(?:diferença (?:é |era |fica |de )*(?:cerca de )?|economiza\w* (?:cerca de )?)R\$\s?(\d{1,3}(?:\.\d{3})*)/g,
-];
+const PRECO = /R\$\s?(\d{1,3}(?:\.\d{3})*)(?!\d|[.,]\d|\s+mil\b)/g;
 // Valor que identifica o produto sozinho (não é número redondo nem preço pequeno genérico).
 const distintivo = (v) => v >= 100 && v % 50 !== 0;
 
 // "Cerca de R$ 750" nos destaques do CTA (sem data, diferença nem faixa ao lado).
-const PRECO_NO_CTA = /([Cc]erca de )R\$ (\d{1,3}(?:\.\d{3})*)(?![\d,]|\.\d)(?!\s+(?:a mais|a menos|mais |acima|abaixo|ou |e |a R\$|cada|por |em |no ))/g;
+const PRECO_NO_CTA = /([Cc]erca de )R\$ (\d{1,3}(?:\.\d{3})*)(?!\d|[.,]\d)(?!\s+(?:a mais|a menos|mais |acima|abaixo|ou |e |a R\$|cada|por |em |no ))/g;
 // Entre o nome do produto e o preço dele não pode haver outro preço nem outro nome em negrito.
 const OUTRO_NOME = /R\$|\*\*(?!\s*(?:R\$|cerca|nota|\d|[,.;:)(]|\s|$))/i;
 
@@ -185,7 +212,8 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
   const ind = indexar(cat);
   const filtro = ids ? new Set(ids) : null;
   const passa = (id) => !filtro || filtro.has(id);
-  const relatorio = { fixos: [], trocas: [], ambiguos: [], faltando: [], datas: [], arquivos: [] };
+  const contas = lerContas();
+  const relatorio = { fixos: [], trocas: [], ambiguos: [], faltando: [], datas: [], viradas: [], registros: 0, arquivos: [] };
   const arquivos = fs.readdirSync(BLOG).filter((f) => /\.mdx$/.test(f) && (!posts || posts.includes(f.replace(/\.mdx$/, ''))));
 
   // Valores (atuais e antigos) de cada produto, para achar ambiguidade. Atual inclui o
@@ -200,7 +228,7 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
   };
   const atuaisDe = (id) => new Set([cat.get(id).preco, cat.get(id).anuncio?.cartao].filter((v) => v > 0).map(Math.round));
   const termosCache = new Map();
-  const termosDe = (o) => termosCache.get(o) ?? termosCache.set(o, termos(o, cat.get(o))).get(o);
+  const termosDe = (o) => termosCache.get(o) ?? termosCache.set(o, [...new Set([...termos(o, cat.get(o)), ...(nomesCurtos(cat).get(o) ?? [])])]).get(o);
 
   for (const f of arquivos) {
     const file = path.join(BLOG, f);
@@ -245,7 +273,7 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
     });
 
     // Dono do preço: o último produto do post citado antes dele na linha.
-    const donoAntes = (l, pos) => {
+    const nomeAntes = (l, pos) => {
       let melhor = null;
       const antes = l.slice(0, pos).toLowerCase();
       for (const o of doPost) {
@@ -261,13 +289,82 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
       if (!melhor || melhor.ids.size !== 1 || pos - melhor.fim > 200) return null;
       // O fecho do próprio negrito ("**P-225** (cerca de") não conta como outro nome.
       const meio = l.slice(melhor.fim, pos).replace(/^[^*]{0,40}\*\*/, '');
-      return OUTRO_NOME.test(meio) ? null : [...melhor.ids][0];
+      return OUTRO_NOME.test(meio) ? null : { id: [...melhor.ids][0], fim: melhor.fim };
     };
+    const donoAntes = (l, pos) => nomeAntes(l, pos)?.id ?? null;
+    // Preço atual de algum produto do post: o número está certo, não é caso de revisão.
+    const eAtual = (v) => doPost.some((o) => atuaisDe(o).has(v));
+
+    // Dono da seção: o produto do título ("### 2. Cajon X") ou, se o título não diz, o único
+    // botão de compra do trecho até o título seguinte. Desempata o preço sem nome por perto.
+    // Botão da seção, quando ela tem um só.
+    const botao = [];
+    const donosDaSecao = (ls) => {
+      const donos = new Array(ls.length).fill(null);
+      let ini = 0;
+      const fecha = (fim) => {
+        const titulo = /^#{2,4}\s/.test(ls[ini] ?? '') ? ls[ini] : '';
+        const noTitulo = citados.filter((id) => titulo && termosDe(id).some((x) => inclui(titulo, x)));
+        const botoes = [...new Set([...ls.slice(ini, fim).join('\n').matchAll(/<AfiliadoCTA\b[^>]*?\bid="([^"]+)"/g)].map((m) => m[1]))];
+        const soUm = titulo && botoes.length === 1 ? botoes[0] : null;
+        const dono = noTitulo.length === 1 ? noTitulo[0] : !noTitulo.length || noTitulo.includes(soUm) ? soUm : null;
+        for (let k = ini; k < fim; k++) {
+          donos[k] = dono;
+          botao[k] = soUm;
+        }
+      };
+      ls.forEach((l, i) => {
+        if (i && /^(?:#{2,4}\s|<FAQ\b|<ComparativoProdutos\b|<TopEscolhas\b)/.test(l)) {
+          fecha(i);
+          ini = i;
+        }
+      });
+      fecha(ls.length);
+      return donos;
+    };
+    // Análise de um produto só ("X é bom?"): o preço solto é do produto analisado.
+    const analisado = original.match(/^reviewedName:\s*"?(.+?)"?\s*$/m)?.[1];
+    const principal = (analisado && citados.find((id) => termosDe(id).some((x) => inclui(analisado, x)))) || null;
+    // Preço sem nome por perto: vale o dono da seção (ou o produto analisado), desde que a
+    // frase não cite outro produto do post antes dele.
+    const donoDoTrecho = (l, i, pos) => {
+      const id = secao[i] ?? principal;
+      if (!id) return null;
+      const [fa] = frases(l).find(([a, b]) => pos >= a && pos < b) ?? [0];
+      const antes = l.slice(fa, pos);
+      return doPost.some((o) => o !== id && cita(o, antes)) || /^\s*(?:\||\{ celulas)/.test(l) ? null : id;
+    };
+    let secao = [];
 
     // Linhas com o fim de linha original de cada uma (há arquivos com CRLF e LF misturados).
     const partes = semVelhos.split(/(\r?\n)/);
     let linhas = partes.filter((_, i) => i % 2 === 0);
     const quebras = partes.filter((_, i) => i % 2 === 1);
+
+    secao = donosDaSecao(linhas);
+    // Número com conta registrada não entra na troca comum: quem acerta é o passo 5. A marca
+    // (caractere invisível no lugar do "R") sai antes dele.
+    if (contas[slug]) {
+      let junto = linhas.join('\n');
+      for (const [ini] of cobertosPorConta(junto, contas[slug])) {
+        const r = junto.lastIndexOf('R$', ini);
+        junto = `${junto.slice(0, r)}\u0001${junto.slice(r + 1)}`;
+      }
+      linhas = junto.split('\n');
+    }
+
+    // 0. Ficha do produto ("- Preço no Mercado Livre em 09/12/2026: R$ 1.850"): o preço é o do
+    // botão da seção, mesmo que o número escrito nunca tenha passado pelo catálogo.
+    linhas = linhas.map((l, i) => {
+      const m = l.match(/^(\s*[-*]\s+Preço no Mercado Livre em )\d{2}\/\d{2}\/\d{4}(:\s*)R\$ (\d{1,3}(?:\.\d{3})*)(?!\d|[.,]\d)/);
+      const p = m && botao[i] && passa(botao[i]) ? cat.get(botao[i]) : null;
+      const v = m && valorDe(m[3]);
+      if (!(p?.preco > 0) || (p.anuncio && p.anuncio.status !== 'ativo') || atuaisDe(botao[i]).has(v)) return l;
+      relatorio.trocas.push(`${slug}:${i + 1} [${botao[i]}] R$ ${m[3]} -> ${fmtPreco(p.preco)} (ficha da seção)`);
+      anota(botao[i], v);
+      mudou = true;
+      return `${m[1]}${dataBR(hoje)}${m[2]}${fmtPreco(p.preco)}${l.slice(m[0].length)}`;
+    });
 
     // 1. Frases com data completa: preço e data andam juntos quando a frase é só registro
     // da consulta ("custava cerca de R$ 2.174 em 16/11/2026").
@@ -285,8 +382,12 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
           if (LIMITE.test(antes) || FAIXA_ANTES.test(antes) || FAIXA_DEPOIS.test(s.slice(m.index + m[0].length))) { ok = false; break; }
           const v = valorDe(m[1]);
           const donos = doPost.filter((id) => (valoresDe(id).has(v) || atuaisDe(id).has(v)) && (cita(id, l) || (citados.includes(id) && distintivo(v))));
-          if (donos.length !== 1) { ok = false; break; }
-          plano.push({ m, v, id: donos[0], velho: !atuaisDe(donos[0]).has(v) });
+          // Mais de um candidato (ou nenhum): decide o nome colado ao preço.
+          const nome = donos.length === 1 ? null : nomeAntes(l, a + m.index);
+          const dono = donos.length === 1 ? donos[0] : nome && (valoresDe(nome.id).has(v) || COLADO.test(l.slice(nome.fim, a + m.index))) ? nome.id : null;
+          const atual = dono && Math.round(cat.get(dono).preco);
+          if (!dono || (!valoresDe(dono).has(v) && Math.abs(v - atual) / atual > 0.25)) { ok = false; break; }
+          plano.push({ m, v, id: dono, velho: !atuaisDe(dono).has(v) });
         }
         const trocar = plano.filter((x) => x.velho);
         if (!ok || !trocar.length || !trocar.every((x) => passa(x.id))) continue;
@@ -341,18 +442,29 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
           let n = l.replace(re, (m, pos) => {
             const antes = l.slice(0, pos);
             const depois = l.slice(pos + m.length);
-            if (LIMITE.test(antes) || FAIXA_ANTES.test(antes) || FAIXA_DEPOIS.test(depois)) return m;
+            if (LIMITE.test(antes) || FAIXA_ANTES.test(antes) || FAIXA_DEPOIS.test(depois) || DIFERENCA_DEPOIS.test(depois)) return m;
             if (/\bentre\s+R\$\s*[\d.]+\s+e\s*$/i.test(antes) || (/\bentre\s*$/i.test(antes) && /^\s+e\s+R\$/.test(depois))) return m;
-            const dono = donoAntes(l, pos);
-            if (dono !== id && (outro || dono)) {
-              relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} pode ser de ${id} ou de ${dono ?? outro} (preço logo depois de ${dono ?? 'nenhum produto'})`);
-              return m;
-            }
             // Registro com data ("Em 03/12/2026, a A custava X e a B, cerca de Y").
             const [fa, fb] = frases(l).find(([a, b]) => pos >= a && pos < b) ?? [0, l.length];
             const frase = semRodape(l.slice(fa, fb));
             if (DATA.test(frase) && PASSADO.test(frase)) {
-              relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} de ${id} está com data ou no passado (atual ${novo})`);
+              relatorio.registros++;
+              return m;
+            }
+            const datadoAqui = PRECO_DATADO.test(antes);
+            if (!datadoAqui && (DATA.test(semRodape(antes).slice(-60)) || DATA.test(semRodape(depois).slice(0, 40)) || PASSADO.test(antes.slice(-40)))) {
+              relatorio.registros++;
+              return m;
+            }
+            const dono = donoAntes(l, pos) ?? (donoDoTrecho(l, i, pos) === id ? id : null);
+            if (dono !== id && (outro || dono)) {
+              if (!eAtual(v)) relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} pode ser de ${[id, dono ?? outro].sort().join(' ou de ')} (preço logo depois de ${dono ?? 'nenhum produto'})`);
+              return m;
+            }
+            // Preço redondo ou baixo (R$ 27, R$ 550) se repete em produtos diferentes: citar o
+            // produto na linha não basta, o preço tem de ser dele pelo nome ou pela seção.
+            if (!dono && !distintivo(v)) {
+              if (!eAtual(v)) relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} já foi preço de ${id} (atual ${novo}), mas o texto não diz de quem é`);
               return m;
             }
             // Produto sem CTA: só o preço escrito logo depois do código dele.
@@ -364,14 +476,7 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
               }));
               if (ultimo < 0 || /R\$/.test(cauda.slice(ultimo))) return m;
             }
-            if (PRECO_DATADO.test(antes)) {
-              datado = true;
-              return novo;
-            }
-            if (DATA.test(semRodape(antes).slice(-60)) || DATA.test(semRodape(depois).slice(0, 40)) || PASSADO.test(antes.slice(-40))) {
-              relatorio.ambiguos.push(`${slug}:${i + 1} ${velho} de ${id} está com data ou no passado (atual ${novo})`);
-              return m;
-            }
+            if (datadoAqui) datado = true;
             return novo;
           });
           if (datado) n = n.replace(new RegExp(`(em )\\d{2}/\\d{2}/\\d{4}(:\\s*${esc(novo)})`, 'g'), `$1${dataBR(hoje)}$2`);
@@ -410,18 +515,85 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
       return l.slice(0, pos) + `"${fmtPreco(atual)}"` + l.slice(pos + velho.length);
     });
 
-    // 4. Diferença em reais numa linha que cita um produto cujo preço mudou bastante.
-    for (const { id, de, para } of mudancas.values()) {
-      const delta = Math.abs(para - de);
-      linhas.forEach((l, i) => {
-        if (!cita(id, l)) return;
-        for (const re of DIFERENCAS) {
-          for (const m of l.matchAll(re)) {
-            const d = valorDe(m[1]);
-            if (delta >= Math.max(50, 0.15 * d)) relatorio.ambiguos.push(`${slug}:${i + 1} diferença de ${fmtPreco(d)} cita ${id}, que foi de ${fmtPreco(de)} para ${fmtPreco(para)}`);
-          }
+    // 3b. Tabela comparativa com um produto por coluna: a linha "Preço" segue a ordem das colunas.
+    let colunas = null;
+    linhas = linhas.map((l, i) => {
+      const c = l.match(/^\s*colunas=\{\[(.*)\]\}/);
+      if (c) colunas = [...c[1].matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((x) => x[1]);
+      const m = l.match(/celulas:\s*\[\s*"Preço[^"]*",(.*)\]/);
+      if (!m || !colunas || DATA.test(l)) return l;
+      const cells = [...m[1].matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((x) => x[1]);
+      if (cells.length !== colunas.length - 1) return l;
+      let pos = l.indexOf(m[1]);
+      let out = l.slice(0, pos);
+      cells.forEach((cell, k) => {
+        const ini = l.indexOf(`"${cell}"`, pos);
+        const coluna = colunas[k + 1];
+        const nomeados = citados.filter((id) => codigosDe(id, cat.get(id)).some((x) => tokens(coluna).has(x)));
+        const id = ind.daLinha(coluna) ?? (nomeados.length === 1 ? nomeados[0] : null);
+        const p = id && cat.get(id);
+        const v = cell.match(/^(?:[Cc]erca de )?R\$ ([\d.]+)$/)?.[1];
+        let nova = cell;
+        if (v && p?.preco > 0 && passa(id) && !atuaisDe(id).has(valorDe(v)) && (!p.anuncio || p.anuncio.status === 'ativo')) {
+          const atual = Math.round(p.preco);
+          if (valoresDe(id).has(valorDe(v)) || Math.abs(valorDe(v) - atual) / atual <= 0.25) {
+            nova = cell.replace(/R\$ [\d.]+/, fmtPreco(atual));
+            relatorio.trocas.push(`${slug}:${i + 1} [${id}] ${fmtPreco(valorDe(v))} -> ${fmtPreco(atual)} (coluna ${coluna})`);
+            anota(id, valorDe(v));
+            mudou = true;
+          } else relatorio.ambiguos.push(`${slug}:${i + 1} ${fmtPreco(valorDe(v))} na coluna de ${id}, que no catálogo custa ${fmtPreco(atual)}`);
         }
+        out += l.slice(pos, ini) + `"${nova}"`;
+        pos = ini + cell.length + 2;
       });
+      return out + l.slice(pos);
+    });
+
+    // 4. Preço colado ao nome que não está no histórico: a troca de cima só conhece os valores
+    // que o catálogo já teve.
+    linhas = linhas.map((l, i) => {
+      if (!/R\$/.test(l) || /^\s*destaques=\{/.test(l)) return l;
+      let out = l;
+      for (const m of [...l.matchAll(PRECO)].reverse()) {
+        const antes = l.slice(0, m.index);
+        const depois = l.slice(m.index + m[0].length);
+        if (FAIXA_DEPOIS.test(depois) || DIFERENCA_DEPOIS.test(depois)) continue;
+        const nome = nomeAntes(l, m.index);
+        if (!nome || !passa(nome.id) || !COLADO.test(l.slice(nome.fim, m.index))) continue;
+        const p = cat.get(nome.id);
+        const v = valorDe(m[1]);
+        if (atuaisDe(nome.id).has(v) || !(p.preco > 0) || (p.anuncio && p.anuncio.status !== 'ativo')) continue;
+        const [fa, fb] = frases(l).find(([a, b]) => m.index >= a && m.index < b) ?? [0, l.length];
+        const frase = semRodape(l.slice(fa, fb));
+        if (DATA.test(frase) || PASSADO.test(antes.slice(-40))) continue;
+        const atual = Math.round(p.preco);
+        if (Math.abs(v - atual) / atual > 0.25 && !valoresDe(nome.id).has(v)) {
+          relatorio.ambiguos.push(`${slug}:${i + 1} ${fmtPreco(v)} logo depois de ${nome.id}, que no catálogo custa ${fmtPreco(atual)}`);
+          continue;
+        }
+        out = out.slice(0, m.index) + fmtPreco(atual) + out.slice(m.index + m[0].length);
+        relatorio.trocas.push(`${slug}:${i + 1} [${nome.id}] ${fmtPreco(v)} -> ${fmtPreco(atual)} (colado ao nome)`);
+        anota(nome.id, v);
+        mudou = true;
+      }
+      return out;
+    });
+
+    linhas = linhas.map((l) => l.replaceAll('\u0001', 'R'));
+
+    // 5. Diferenças e totais de kit, pela conta registrada.
+    if (contas[slug]) {
+      const juntas = linhas.map((l, i) => l + (quebras[i] ?? '')).join('');
+      const c = aplicarContas(juntas, contas[slug], cat, passa, dataBR(hoje));
+      for (const x of c.trocas) {
+        relatorio.trocas.push(`${slug}:${x.linha} conta ${fmtPreco(x.de)} -> ${fmtPreco(x.para)} (${x.conta})`);
+        for (const id of x.ids) anota(id, x.de);
+      }
+      for (const x of c.viradas) relatorio.viradas.push(`${slug}:${x.linha} "${x.frase}" não vale mais: ${x.conta} = ${x.total < 0 ? '-' : ''}${fmtPreco(Math.abs(x.total))}`);
+      if (c.trocas.length) {
+        linhas = c.texto.split(/\r?\n/);
+        mudou = true;
+      }
     }
 
     // Data da consulta ("preços conferidos/consultados no Mercado Livre em DD/MM/AAAA"): passa
@@ -439,12 +611,39 @@ export function sincronizarPrecosTexto({ ids = null, posts = null, aplicar = fal
       }
     }
 
+    // Aviso que um passo seguinte resolveu (o preço já não está na linha) sai da lista.
+    relatorio.ambiguos = relatorio.ambiguos.filter((a) => {
+      const m = a.match(/^(\S+):(\d+) (?:tabela ".*" cita )?(R\$ [\d.]+)/);
+      return !m || m[1] !== slug || new RegExp(`${esc(m[3])}(?![\\d.,]\\d|\\d)`).test(linhas[m[2] - 1] ?? '');
+    });
+
+    // "Qual o melhor violão até R$ 1.000?" respondido com um produto que passou do teto. Quando
+    // a resposta já avisa ("oscila perto do teto"), está resolvido.
+    linhas.forEach((l, i) => {
+      const m = l.match(/question:\s*"Qual [^"]*até R\$ ([\d.]+)[^"]*"/) ?? null;
+      const resposta = m && (l.includes('answer:') ? l.slice(l.indexOf('answer:')) : linhas[i + 1] ?? '');
+      const p = resposta && resposta.match(/R\$ (\d{1,3}(?:\.\d{3})*)(?!\d|[.,]\d)/);
+      if (p && valorDe(p[1]) > valorDe(m[1]) && !/\bteto\b|mas hoje/i.test(resposta)) relatorio.viradas.push(`${slug}:${i + 1} a pergunta diz até R$ ${m[1]} e a resposta indica um produto de ${p[0]}`);
+    });
+
+    // "Abaixo de R$ 3.000, a Hotone (cerca de R$ 3.217)": o produto passou do limite da frase.
+    linhas.forEach((l, i) => {
+      for (const [a, b] of frases(l)) {
+        const s = l.slice(a, b);
+        const m = s.match(/(?<!pouco )\b(?:abaixo|menos) de (?:\*\*|<strong>)?R\$ (\d{1,3}(?:\.\d{3})*)(?!\d|[.,]\d|\s+mil\b)/i);
+        const p = m && s.slice(m.index + m[0].length).match(/(?:cerca de|por) (?:\*\*|<strong>)?R\$ (\d{1,3}(?:\.\d{3})*)(?!\d|[.,]\d|\s+mil\b)/);
+        if (p && valorDe(p[1]) >= valorDe(m[1])) relatorio.viradas.push(`${slug}:${i + 1} a frase diz "${m[0]}" e o produto custa R$ ${p[1]}`);
+      }
+    });
+
     // O texto ainda cita um preço antigo do produto e não cita o atual: revisar à mão
     // (preço arredondado, valor ambíguo, linha sem o nome do produto...).
     const final = linhas.map((l, i) => l + (quebras[i] ?? '')).join('');
+    let semContas = final;
+    for (const [ini, fim] of cobertosPorConta(final, contas[slug])) semContas = semContas.slice(0, ini) + '#'.repeat(fim - ini) + semContas.slice(fim);
     for (const id of alvo) {
       const atual = fmtPreco(cat.get(id).preco);
-      const antigos = [...valoresDe(id)].map(fmtPreco).filter((v) => v !== atual && new RegExp(`${esc(v)}(?![\\d.,]\\d|\\d)`).test(final));
+      const antigos = [...valoresDe(id)].map(fmtPreco).filter((v) => v !== atual && v !== fmtPreco(cat.get(id).anuncio?.cartao ?? 0) && new RegExp(`${esc(v)}(?![\\d.,]\\d|\\d)`).test(semContas));
       if (antigos.length && !final.includes(atual)) relatorio.faltando.push(`${slug} [${id}] texto cita ${antigos.join(', ')} e não ${atual}`);
     }
 
@@ -463,7 +662,10 @@ export function imprimirRelatorio(r, aplicar) {
   for (const x of r.fixos) console.log(`  CTA     ${x}`);
   for (const t of r.trocas) console.log(`  troca   ${t}`);
   for (const d of r.datas) console.log(`  data    ${d}`);
-  const revisar = [...new Set(r.ambiguos), ...r.faltando];
+  for (const v of r.viradas) console.log(`  VIROU   ${v}`);
+  const revisar = [...new Set([...r.ambiguos, ...r.faltando])];
   for (const a of revisar) console.log(`  REVISAR ${a}`);
-  console.log(`\nPreços no texto: ${r.trocas.length} trocas e ${r.fixos.length} preços fixos de CTA removidos em ${r.arquivos.length} posts${aplicar ? '' : ' (simulação, use --aplicar)'}; ${revisar.length} pontos para revisar à mão.`);
+  if (r.viradas.length) console.log('\nVIROU: trocar o número não resolve, a frase deixou de ser verdade. Reescreva sem depender do preço do dia\n("na mesma faixa de preço", "oscila em torno do teto") e, se a conta sumir do texto, tire a linha de src/data/contas-precos.json.');
+  if (revisar.length) console.log('\nREVISAR: a rotina não soube de quem é o preço. Corrija e registre o dono com node scripts/contas-precos.mjs --registrar (id sozinho na conta).');
+  console.log(`\nPreços no texto: ${r.trocas.length} trocas e ${r.fixos.length} preços fixos de CTA removidos em ${r.arquivos.length} posts${aplicar ? '' : ' (simulação, use --aplicar)'}; ${r.viradas.length} contas que viraram e ${revisar.length} pontos para revisar à mão (${r.registros} preços com data ficaram como estão).`);
 }

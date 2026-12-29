@@ -1,0 +1,684 @@
+{
+  "acessorios-para-piano-digital": [
+    { "frase": "<strong>suporte X</strong> de R$ # resolve a altura", "conta": "suporte-de-teclado-x-don-caprini" },
+    { "frase": "YP45** (R$ 515) | Suporte X (R$ #) |", "conta": "suporte-de-teclado-x-don-caprini" },
+    { "frase": "EP200** (R$ 484) | Suporte X (R$ #) |", "conta": "suporte-de-teclado-x-don-caprini" },
+    { "frase": "CDP-S | Suporte X (R$ #) |", "conta": "suporte-de-teclado-x-don-caprini" },
+    { "frase": "Music + fone AKG K52 | **cerca de R$ #** |", "conta": "suporte-de-teclado-x-don-caprini + pedal-sustain-dc-music + akg-k52" },
+    { "frase": "YP45 + Roland DP-10 + fone AKG K52 | **cerca de R$ #** |", "conta": "estante-opus-yp45 + roland-dp-10 + akg-k52" },
+    { "frase": "EP200 + Roland DP-10 + fone AKG K52 | **cerca de R$ #** |", "conta": "estante-opus-ep200 + roland-dp-10 + akg-k52" }
+  ],
+  "alesis-nitro-max-e-boa": [
+    { "frase": "Roland, mas custa R$ # a mais e", "conta": "roland-td-07dmk - alesis-nitro-max" },
+    { "frase": "cerca de **R$ # a mais** e", "conta": "roland-td-07dmk - alesis-nitro-max" },
+    { "frase": "custa cerca de R$ # a menos e", "conta": "roland-td-07dmk - alesis-nitro-max" }
+  ],
+  "amplificador-borne-e-bom": [
+    { "frase": "custa cerca de R$ #, praticamente o", "conta": "borne-vorax-630-studio" }
+  ],
+  "arturia-keylab-essential-61-e-bom": [
+    { "frase": "custa cerca de R$ # a menos. É", "conta": "arturia-keylab-essential-61-mk3 - arturia-keylab-essential-49-mk3" }
+  ],
+  "audio-technica-at2020-e-bom": [
+    { "frase": "custa cerca de R$ # a menos. Se", "conta": "audio-technica-at2020 - behringer-c-1" },
+    { "frase": "custa cerca de R$ # a menos e", "conta": "audio-technica-at2020 - behringer-c-1" }
+  ],
+  "audio-technica-ath-m40x-e-bom": [
+    { "frase": "direta: economiza quase R$ # e entrega um", "conta": "audio-technica-ath-m40x - sony-mdr-7506" }
+  ],
+  "baixo-fender-e-bom": [
+    { "frase": "custa cerca de R$ # a mais que", "conta": "squier-sonic-precision-bass - squier-debut-precision-bass" }
+  ],
+  "baixo-ibanez-e-bom": [
+    { "frase": "do slap. Custa R$ # a mais que", "conta": "ibanez-sr300e - ibanez-gsr200" }
+  ],
+  "baixo-squier-e-bom": [
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "squier-sonic-precision-bass - squier-debut-precision-bass" }
+  ],
+  "baixo-strinberg-e-bom": [
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "strinberg-jbs55 - strinberg-sab500-5-cordas-ativo" }
+  ],
+  "baixo-yamaha-e-bom": [
+    { "frase": "de entrada, uns R$ # acima de um", "conta": "livre" }
+  ],
+  "bateria-eletronica-aroma-e-boa": [
+    { "frase": "custa cerca de R$ # a menos. Para", "conta": "aroma-tdx-25-ii - aroma-tdx-22-ii" },
+    { "frase": "gastando cerca de R$ # a menos, aceitando", "conta": "aroma-tdx-15s - donner-ded-70" },
+    { "frase": "e cerca de R$ # abaixo do preço", "conta": "livre" }
+  ],
+  "bateria-eletronica-roland-vale-a-pena": [
+    { "frase": "por cerca de R$ # a menos que", "conta": "roland-td-07dmk - alesis-nitro-max" },
+    { "frase": "custa cerca de R$ # a menos, tem", "conta": "roland-td-07dmk - alesis-nitro-max" }
+  ],
+  "bateria-voik-e-boa": [
+    { "frase": "BD22:** cerca de R$ # mais barata no", "conta": "voik-bam22-gd - batuc-bd22" },
+    { "frase": "Por cerca de R$ # a mais que", "conta": "voik-bam22-gd - batuc-bd22" },
+    { "frase": "custa cerca de R$ # a mais que", "conta": "voik-bam22-gd - batuc-bd22" }
+  ],
+  "behringer-umc404hd-e-boa": [
+    { "frase": "por cerca de R$ # a mais, o", "conta": "behringer-umc1820 - behringer-umc404hd" }
+  ],
+  "black-friday-2026-instrumentos-desconto-real": [
+    { "frase": "diferença foi de R$ # a mais.", "conta": "livre" }
+  ],
+  "borne-vorax-2200-e-bom": [
+    { "frase": "custa cerca de R$ # a mais.", "conta": "meteoro-nitrous-gs-100 - borne-vorax-2200-studio" }
+  ],
+  "boss-me-90-vale-a-pena": [
+    { "frase": "custa cerca de R$ # a menos e", "conta": "boss-me-90 - valeton-gp-200" }
+  ],
+  "caixa-de-som-datrel-e-boa": [
+    { "frase": "P10\", \"10,9 kg\", \"R$ #\"] },", "conta": "livre" }
+  ],
+  "casio-cdp-s110-e-bom": [
+    { "frase": "por cerca de R$ # a mais.\" }", "conta": "casio-cdp-s160-piano-digital - casio-cdp-s110-piano-digital" },
+    { "frase": "de cerca de R$ # sair mais barata", "conta": "casio-cdp-s160-piano-digital - casio-cdp-s110-piano-digital" }
+  ],
+  "casio-ct-s100-ou-ct-s200": [
+    { "frase": "São cerca de R$ # a mais que", "conta": "casio-ct-s300 - casio-ct-s100" },
+    { "frase": "o deixe uns R$ # abaixo do CT-S200.", "conta": "livre" }
+  ],
+  "casio-ct-s300-e-bom": [
+    { "frase": "R$ 1.083. Os R$ # a mais compram", "conta": "casio-ct-s300 - casio-ct-s100" },
+    { "frase": "por cerca de R$ # a menos. A", "conta": "yamaha-psr-e383 - casio-ct-s300" },
+    { "frase": "custam cerca de R$ #; o **CT-S300**,", "conta": "casio-ct-s100" }
+  ],
+  "casio-ct-x3000-ou-ct-x5000": [
+    { "frase": "custa cerca de R$ # a menos.", "conta": "casio-ct-x5000 - casio-ct-x3000" }
+  ],
+  "casio-ct-x800-e-bom": [
+    { "frase": "por cerca de R$ # a mais, um", "conta": "casio-ct-x3000 - casio-ct-x800" },
+    { "frase": "cerca de **R$ #**. O problema", "conta": "casio-ct-x800" },
+    { "frase": "cerca de **R$ #**, com **nota", "conta": "casio-ct-x800" },
+    { "frase": "por cerca de R$ #. Comparação com", "conta": "casio-ct-x800" }
+  ],
+  "casio-lk-s250-e-bom": [
+    { "frase": "custa cerca de R$ # a menos.", "conta": "casio-lk-s250 - casio-ct-s300" },
+    { "frase": "**os cerca de R$ # a mais são", "conta": "casio-lk-s250 - casio-ct-s300" }
+  ],
+  "casio-privia-px-5s-vale-a-pena": [
+    { "frase": "Economiza cerca de R$ #. A análise", "conta": "casio-privia-px-5s - casio-privia-px-s1100" }
+  ],
+  "casio-privia-px-s1100-e-bom": [
+    { "frase": "P-145:** cerca de R$ # mais barato, com", "conta": "casio-privia-px-s1100 - yamaha-p-145" }
+  ],
+  "cort-cr300-e-boa": [
+    { "frase": "custa cerca de R$ # a mais e", "conta": "epiphone-les-paul-standard-50s - cort-cr300" },
+    { "frase": "e cerca de R$ # de diferença. A", "conta": "epiphone-les-paul-standard-50s - cort-cr300" },
+    { "frase": "custa cerca de R$ # a mais, tem", "conta": "epiphone-les-paul-standard-50s - cort-cr300" }
+  ],
+  "curso-de-guitarra-online": [
+    { "frase": "mesma faixa por R$ # a menos no", "conta": "livre" }
+  ],
+  "diferenca-entre-viola-e-violao": [
+    { "frase": "dois gastando entre R$ # e R$ 1.000.", "conta": "livre" }
+  ],
+  "donner-ded-70-e-boa": [
+    { "frase": "de cerca de R$ # para a Aroma", "conta": "aroma-tdx-15s - donner-ded-70" }
+  ],
+  "edifier-mr4-e-bom": [
+    { "frase": "custa cerca de R$ # a menos. O", "conta": "monitor-yamaha-hs3 - monitor-edifier-mr4" }
+  ],
+  "epiphone-es-335-vale-a-pena": [
+    { "frase": "cerca de **R$ # a mais** que", "conta": "epiphone-es-335-antiga-dot - ibanez-artcore-as73" }
+  ],
+  "fender-frontman-10g-e-bom": [
+    { "frase": "por cerca de R$ # a mais.\",", "conta": "fender-frontman-20g - fender-frontman-10g" },
+    { "frase": "10G\", \"Cerca de R$ # a mais\"]}", "conta": "fender-frontman-20g - fender-frontman-10g" },
+    { "frase": "Por cerca de R$ # a mais, ele", "conta": "fender-frontman-20g - fender-frontman-10g" }
+  ],
+  "fifine-k669b-e-bom": [
+    { "frase": "R$ 375, uns R$ # a mais, e", "conta": "fifine-am8 - fifine-k669b-usb" },
+    { "frase": "e 4,8\", \"R$ # + R$ 500\"]", "conta": "behringer-c-1" },
+    { "frase": "\"R$ 549 + R$ #\"] },", "conta": "behringer-umc22" }
+  ],
+  "focusrite-scarlett-solo-vale-a-pena": [
+    { "frase": "cerca de **R$ #** de diferença.", "conta": "focusrite-scarlett-solo-4-geracao - focusrite-scarlett-solo-3-geracao" }
+  ],
+  "guitarra-cort-e-boa": [
+    { "frase": "custa cerca de R$ # a mais. O", "conta": "epiphone-les-paul-standard-50s - cort-cr300" }
+  ],
+  "guitarra-michael-e-boa": [
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "michael-gml600 - michael-gm730n" }
+  ],
+  "guitarra-sx-e-boa": [
+    { "frase": "custa cerca de R$ # a menos e", "conta": "sx-sst57-plus - tagima-tg-530" },
+    { "frase": "custa cerca de R$ # a menos. Se", "conta": "sx-sst57-plus - strinberg-sts100" },
+    { "frase": "custa cerca de R$ # a mais. Pela", "conta": "squier-debut-stratocaster - sx-sst57-plus" },
+    { "frase": "custa cerca de R$ # a menos, tem", "conta": "sx-stl-telecaster - tagima-t-550" }
+  ],
+  "guitarra-telecaster-guia-completo": [
+    { "frase": "\"Iniciante (nacional)\", \"R$ # (TW-55)\"] },", "conta": "tagima-tw-55-telecaster" },
+    { "frase": "Livre em 18/12/2026: R$ # (TW-55)", "conta": "tagima-tw-55-telecaster" }
+  ],
+  "guitarra-yamaha-guia-completo": [
+    { "frase": "\"Superstrat premium\", \"Avançado\", \"R$ #–8.000\"] },", "conta": "livre" },
+    { "frase": "Pacifica 612VII, de R$ # a R$ 8.000;", "conta": "livre" }
+  ],
+  "ibanez-rg-e-boa": [
+    { "frase": "custa cerca de R$ # a mais.\" },", "conta": "ibanez-grg170dx - ibanez-gio-grg121dx" },
+    { "frase": "acabamento, por cerca de **R$ #** (**nota 4,9", "conta": "ibanez-grg131dx" }
+  ],
+  "instrumento-musical-para-crianca": [
+    { "frase": "**pandeirola** (cerca de R$ #), que ensinam", "conta": "pandeirola-meia-lua-dc-music" }
+  ],
+  "line-6-hx-stomp-vale-a-pena": [
+    { "frase": "custa cerca de R$ # a menos (há", "conta": "line-6-hx-stomp - boss-gt-1000-core" },
+    { "frase": "pedalboard\", \"Cerca de R$ # acima de uma", "conta": "line-6-hx-stomp - valeton-gp-200" }
+  ],
+  "m-vave-cube-baby-e-boa": [
+    { "frase": "por cerca de R$ # a mais.\" }", "conta": "m-vave-blackbox - m-vave-cube-baby" },
+    { "frase": "de cerca de R$ #. Se você", "conta": "m-vave-blackbox - m-vave-cube-baby" }
+  ],
+  "medeli-mz537-e-boa": [
+    { "frase": "custa cerca de R$ # a menos. Perdem", "conta": "medeli-mz537 - alesis-nitro-max" },
+    { "frase": "custa cerca de R$ # a menos, tem", "conta": "medeli-mz537 - alesis-nitro-max" }
+  ],
+  "melhor-amplificador-de-baixo-ate-1000-reais": [
+    { "frase": "W por uns R$ # a mais. E", "conta": "datrel-bs60e-baixo - meteoro-space-junior-35bs" },
+    { "frase": "665**, só uns R$ # a mais que", "conta": "datrel-bs60e-baixo - meteoro-space-junior-35bs" }
+  ],
+  "melhor-amplificador-de-baixo-ate-500-reais": [
+    { "frase": "os cerca de R$ # a mais que", "conta": "meteoro-space-junior-35bs - sheldon-bss150" },
+    { "frase": "Mini-X (cerca de R$ #) pluga direto", "conta": "m-vave-mini-x-baixo" }
+  ],
+  "melhor-amplificador-de-guitarra-ate-500-reais": [
+    { "frase": "volume. Com uns R$ # a mais, entram", "conta": "livre" }
+  ],
+  "melhor-bag-para-guitarra": [
+    { "frase": "por cerca de R$ #.\"", "conta": "bag-guitarra-cargo" },
+    { "frase": "cargo** (cerca de R$ #, nota 5,0", "conta": "bag-guitarra-cargo" }
+  ],
+  "melhor-baixo-5-cordas": [
+    { "frase": "custa cerca de R$ # a mais e", "conta": "tagima-millenium-5 - giannini-gb205a" }
+  ],
+  "melhor-baixo-ate-1000-reais": [
+    { "frase": "**sunburst** (cerca de R$ #), com o", "conta": "giannini-gb100-sunburst" }
+  ],
+  "melhor-baixo-ate-1500-reais": [
+    { "frase": "R$ 1.202, uns R$ # a menos que", "conta": "tagima-millenium-4-ativo - tagima-tbm-4" }
+  ],
+  "melhor-baixo-para-igreja": [
+    { "frase": "**R$ 1.304**, uns R$ # a menos que", "conta": "giannini-gb205a - strinberg-sab500-5-cordas-ativo" },
+    { "frase": "cerca de **R$ #**. Custa praticamente", "conta": "tagima-millenium-5" }
+  ],
+  "melhor-baixolao": [
+    { "frase": "1.360**, cerca de R$ # a menos que", "conta": "baixolao-tagima-new-orleans - baixolao-strinberg-sb250c" }
+  ],
+  "melhor-baqueta-para-bateria": [
+    { "frase": "cerca de **R$ #**. O kit", "conta": "kit-baquetas-liverpool-nirvana" }
+  ],
+  "melhor-bateria-acustica-para-iniciante": [
+    { "frase": "Por cerca de R$ # a mais que", "conta": "konig-bateria-acustica-20 - batuc-bd22" }
+  ],
+  "melhor-bateria-eletronica-ate-5000-reais": [
+    { "frase": "Donner por uns R$ # a menos. Compre", "conta": "donner-ded-200max - nux-dm-210" },
+    { "frase": "custa cerca de R$ # a menos.\" },", "conta": "donner-ded-200max - roland-td-02k" }
+  ],
+  "melhor-bateria-eletronica-para-igreja": [
+    { "frase": "R$ 400 a R$ # a mais para", "conta": "livre" }
+  ],
+  "melhor-bateria-eletronica-profissional": [
+    { "frase": "por cerca de R$ # a menos; para", "conta": "roland-td-07kv - roland-td-07dmk" },
+    { "frase": "custa cerca de R$ # a menos, tem", "conta": "roland-td-07dmk - alesis-nitro-max" }
+  ],
+  "melhor-bateria-infantil": [
+    { "frase": "**R$ 203**, uns R$ # a menos que", "conta": "spring-9-pads-portatil - bateria-eletronica-roll-up-portatil" }
+  ],
+  "melhor-caixa-de-som-ativa-ate-1000-reais": [
+    { "frase": "pouco mais de R$ # de diferença, a", "conta": "datrel-at10-200 - datrel-at8-150" }
+  ],
+  "melhor-caixa-de-som-ativa-ate-3000-reais": [
+    { "frase": "Custa uns R$ # a menos que", "conta": "jbl-max-15 - staner-sr315m" }
+  ],
+  "melhor-cavaquinho-ate-500-reais": [
+    { "frase": "custa cerca de R$ #), um jogo", "conta": "berto-afinador-clip" }
+  ],
+  "melhor-controladora-dj-ate-2000-reais": [
+    { "frase": "que custa uns R$ # a mais.", "conta": "pioneer-dj-ddj-flx4 - pioneer-dj-ddj-flx2" }
+  ],
+  "melhor-controladora-dj-para-iniciante": [
+    { "frase": "**R$ 1.133**, uns R$ # a menos que", "conta": "pioneer-dj-ddj-flx4 - hercules-djcontrol-starlight" },
+    { "frase": "gastando cerca de R$ # a menos que", "conta": "pioneer-dj-ddj-flx4 - pioneer-dj-ddj-flx2" },
+    { "frase": "Custa cerca de R$ # a menos que", "conta": "pioneer-dj-ddj-flx4 - numark-mixtrack-pro-fx" },
+    { "frase": "só cerca de R$ # a mais.", "conta": "pioneer-dj-ddj-flx4 - hercules-djcontrol-inpulse-300-mk2" }
+  ],
+  "melhor-corda-para-violao": [
+    { "frase": "bronze, cerca de R$ #) e a", "conta": "daddario-ez900-010" }
+  ],
+  "melhor-correia-para-guitarra": [
+    { "frase": "verdade, por uns R$ # a mais que", "conta": "correia-basso-vt-sl-52 - correia-basso-cla-13" }
+  ],
+  "melhor-fone-de-retorno": [
+    { "frase": "**R$ 78**. Pelos R$ # a mais, você", "conta": "kz-edx-pro-x - kz-edx-pro" },
+    { "frase": "Pro vale os R$ # a mais.", "conta": "kz-edx-pro - qkz-ak6" }
+  ],
+  "melhor-fone-para-estudio": [
+    { "frase": "Custa cerca de R$ # a mais e", "conta": "akg-k92 - akg-k52" },
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "audio-technica-ath-m40x - sony-mdr-7506" }
+  ],
+  "melhor-gaita-para-iniciante": [
+    { "frase": "Custa cerca de R$ # a menos que", "conta": "gaita-hohner-special-20 - gaita-hohner-big-river" }
+  ],
+  "melhor-guitarra-ate-1500-reais": [
+    { "frase": "R$ 1.000](/blog/melhor-guitarra-ate-1000-reais/)). Com R$ # a mais, três", "conta": "livre" },
+    { "frase": "por cerca de R$ #. **Nota 4,9", "conta": "giannini-sonic-deluxe-les-paul" },
+    { "frase": "Musashi (cerca de R$ #). Para o", "conta": "seizi-katana-musashi" }
+  ],
+  "melhor-guitarra-custo-beneficio": [
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "tagima-tg-530 - giannini-g-101" },
+    { "frase": "custa cerca de R$ # a menos. A", "conta": "squier-debut-stratocaster - tagima-tg-530" }
+  ],
+  "melhor-guitarra-eletrica-infantil": [
+    { "frase": "alavanca, custa uns R$ # a menos. A", "conta": "squier-sonic-stratocaster-ht - squier-debut-stratocaster" }
+  ],
+  "melhor-interface-de-audio-ate-1000-reais": [
+    { "frase": "por cerca de R$ # a menos. A", "conta": "behringer-umc202hd - behringer-umc22" },
+    { "frase": "economiza cerca de R$ # com a UMC22.\"", "conta": "behringer-umc202hd - behringer-umc22" }
+  ],
+  "melhor-mesa-de-som-ate-1000-reais": [
+    { "frase": "AMW compensa os R$ # a mais que", "conta": "amw-l8-v2 - mesa-de-som-voik-vmx-08" }
+  ],
+  "melhor-mesa-de-som-digital": [
+    { "frase": "cerca de **R$ 2.184**, uns R$ # a menos que a Ui24R,", "conta": "mesa-digital-soundcraft-ui24r - mesa-digital-soundcraft-ui16" },
+    { "frase": "cerca de **R$ 2.962**, uns R$ # a menos que a Ui24R.", "conta": "mesa-digital-soundcraft-ui24r - duonn-axios-24" },
+    { "frase": "Custa cerca de **R$ #**, uns R$", "conta": "mesa-digital-soundcraft-ui16" }
+  ],
+  "melhor-microfone-ate-300-reais": [
+    { "frase": "Custa uns R$ # a menos que", "conta": "akg-p5s - akg-p3s" }
+  ],
+  "melhor-microfone-condensador": [
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "rode-nt1-5-geracao - audio-technica-at2020" },
+    { "frase": "custa cerca de R$ # a mais, tem", "conta": "audio-technica-at2020 - behringer-c-1" }
+  ],
+  "melhor-microfone-para-igreja": [
+    { "frase": "R$ 688, uns R$ # a menos que", "conta": "kadosh-k-492m - glsd-tx02" },
+    { "frase": "K-492M e uns R$ # a mais que", "conta": "glsd-tx02 - jwl-u-585" },
+    { "frase": "por cerca de R$ #. Faz sentido", "conta": "shure-beta-58a" }
+  ],
+  "melhor-microfone-para-podcast": [
+    { "frase": "**R$ 375**, uns R$ # a menos que", "conta": "fifine-k688 - fifine-am8" }
+  ],
+  "melhor-pedal-de-bumbo": [
+    { "frase": "custa cerca de R$ # a mais que", "conta": "mapex-p410-pedal-bumbo - mapex-p250-pedal-bumbo" }
+  ],
+  "melhor-pedal-de-overdrive-ate-300-reais": [
+    { "frase": "em cerca de R$ #, um pouco", "conta": "nobels-odr-1-bc" }
+  ],
+  "melhor-pedal-de-volume": [
+    { "frase": "por cerca de R$ #. Para usar", "conta": "boss-fv-50h" }
+  ],
+  "melhor-pedaleira-ate-2000-reais": [
+    { "frase": "MkII\", \"Sim\", \"Fonte inclusa\", \"4,8 (358)\", \"R$ #\"] },", "conta": "nux-mg-300-mkii" },
+    { "frase": "MkII** (cerca de R$ #) é a", "conta": "nux-mg-300-mkii" }
+  ],
+  "melhor-pedaleira-ate-500-reais": [
+    { "frase": "e tem uns R$ # a mais.", "conta": "m-vave-tank-pro - m-vave-blackbox" }
+  ],
+  "melhor-pedaleira-ate-5000-reais": [
+    { "frase": "3.000**, mais de R$ # a menos que", "conta": "line-6-hx-stomp - hotone-ampero-ii-stomp" }
+  ],
+  "melhor-pedaleira-de-guitarra-2026": [
+    { "frase": "de preço, de R$ # às top de", "conta": "nux-mg-101" }
+  ],
+  "melhor-pedaleira-para-igreja": [
+    { "frase": "por cerca de R$ #. E a", "conta": "nux-mg-400" },
+    { "frase": "GP-200** (cerca de R$ #), com **pedal", "conta": "valeton-gp-200" }
+  ],
+  "melhor-pedaleira-profissional": [
+    { "frase": "Para gastar uns R$ # a menos, a", "conta": "line-6-helix-lt - boss-gx-100" },
+    { "frase": "**R$ 6.100**, uns R$ # a menos que", "conta": "line-6-helix-lt - boss-gx-100" },
+    { "frase": "cerca de **R$ #**, uns R$", "conta": "boss-gx-100" },
+    { "frase": "cerca de **R$ #**, a mais", "conta": "neural-dsp-quad-cortex" },
+    { "frase": "palco por uns R$ # a menos; a", "conta": "neural-dsp-quad-cortex - line-6-helix-lt" }
+  ],
+  "melhor-piano-digital": [
+    { "frase": "custa cerca de R$ # a menos. A", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "custa cerca de R$ # a mais que", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "custa cerca de R$ # a menos e", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "P-45 | Pedal e fonte | Suporte X e fone | **R$ #** |", "conta": "yamaha-p-45-piano-digital + suporte-de-teclado-x-don-caprini + akg-k52" },
+    { "frase": "YP45 e fone | **R$ #** |", "conta": "yamaha-p-45-piano-digital + estante-opus-yp45 + akg-k52" },
+    { "frase": "CDP-S110 | Pedal e fonte | Suporte X e fone | **R$ #** |", "conta": "casio-cdp-s110-piano-digital + suporte-de-teclado-x-don-caprini + akg-k52" },
+    { "frase": "Fone | **R$ #** |", "conta": "casio-cdp-s160-piano-digital + akg-k52" },
+    { "frase": "P-145 | Fonte (confira o pedal no anúncio) | Estante Opus EP200 e fone | **R$ #** |", "conta": "yamaha-p-145 + estante-opus-ep200 + akg-k52" },
+    { "frase": "Pedal | Suporte X e fone | **R$ #** |", "conta": "casio-privia-px-s1100 + suporte-de-teclado-x-don-caprini + akg-k52" },
+    { "frase": "P-225 | Fonte (confira o pedal no anúncio) | Estante Opus EP200 e fone | **R$ #** |", "conta": "yamaha-p-225-piano-digital + estante-opus-ep200 + akg-k52" },
+    { "frase": "484 e fone R$ #.", "conta": "akg-k52" }
+  ],
+  "melhor-piano-digital-ate-3000-reais": [
+    { "frase": "Por cerca de R$ # a mais que", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "3.161, cerca de R$ # a mais que", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "cerca de **R$ #**, é uma", "conta": "waldman-primestage-wps-88" },
+    { "frase": "custa cerca de R$ #, cerca de", "conta": "yamaha-p-145" }
+  ],
+  "melhor-piano-digital-ate-4000-reais": [
+    { "frase": "você ganha pelos R$ # a mais que", "conta": "casio-privia-px-s1100 - yamaha-p-45-piano-digital" },
+    { "frase": "Yamaha. Para gastar R$ # a menos com", "conta": "casio-privia-px-s1100 - yamaha-p-45-piano-digital" }
+  ],
+  "melhor-piano-digital-ate-5000-reais": [
+    { "frase": "custa cerca de R$ # a menos.\" },", "conta": "yamaha-p-225-piano-digital - yamaha-p-145" }
+  ],
+  "melhor-saxofone-ate-3000-reais": [
+    { "frase": "anos, compensa os R$ # a mais que", "conta": "michael-wasm30n - harmonics-has-200l" }
+  ],
+  "melhor-saxofone-para-iniciante": [
+    { "frase": "dia compensar os R$ # a mais.", "conta": "vedo-sax-alto - konig-sax-alto" },
+    { "frase": "si só os R$ # a mais sobre", "conta": "halk-sax-alto - konig-sax-alto" }
+  ],
+  "melhor-tamborim": [
+    { "frase": "Sai cerca de R$ # mais barato que", "conta": "tamborim-gope-590alcr - tamborim-contemporanea-206lt" }
+  ],
+  "melhor-tanta-para-pagode": [
+    { "frase": "**R$ 440**, uns R$ # a mais que", "conta": "rebolo-phx-conico - rebolo-izzo-12" }
+  ],
+  "melhor-teclado-arranjador": [
+    { "frase": "saindo cerca de R$ # mais barato (cerca", "conta": "yamaha-psr-sx600 - yamaha-psr-sx620" }
+  ],
+  "melhor-teclado-ate-1000-reais": [
+    { "frase": "por cerca de R$ # a menos. A", "conta": "casio-ct-s300 - casio-ct-s200" }
+  ],
+  "melhor-teclado-ate-3000-reais": [
+    { "frase": "R$ 2.000](/blog/melhor-teclado-ate-2000-reais/)). Com R$ # a mais, o", "conta": "livre" },
+    { "frase": "2.029, cerca de R$ # a menos que", "conta": "casio-ct-x5000 - casio-ct-x3000" },
+    { "frase": "e custa uns R$ # a menos. O", "conta": "roland-e-x50 - yamaha-psr-e483" },
+    { "frase": "por cerca de R$ #, cerca de", "conta": "casio-ct-x3000" }
+  ],
+  "melhor-teclado-ate-500-reais": [
+    { "frase": "puder pagar uns R$ # a mais, o", "conta": "teclado-spring-tc161 - mxt-m-t1280" }
+  ],
+  "melhor-teclado-custo-beneficio": [
+    { "frase": "para pagar uns R$ # a mais, o", "conta": "yamaha-psr-e383 - casio-ct-s300" },
+    { "frase": "Os cerca de R$ # a mais que", "conta": "yamaha-psr-e383 - casio-ct-s300" }
+  ],
+  "melhor-teclado-para-igreja": [
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "yamaha-psr-e583 - yamaha-psr-e483" }
+  ],
+  "melhor-teclado-para-iniciantes": [
+    { "frase": "Por cerca de R$ # a mais, o", "conta": "casio-ct-s300 - casio-ct-s100" },
+    { "frase": "ritmos, por cerca de **R$ #**. Tem **nota", "conta": "casio-ct-s100" },
+    { "frase": "de cerca de R$ # para o CT-S300", "conta": "casio-ct-s300 - casio-ct-s100" }
+  ],
+  "melhor-teclado-profissional": [
+    { "frase": "São uns R$ # a mais que", "conta": "roland-xps-60 - roland-xps-30" }
+  ],
+  "melhor-triangulo": [
+    { "frase": "por cerca de R$ #. E quem", "conta": "triangulo-phx-25cm" },
+    { "frase": "cerca de **R$ #** e soa", "conta": "triangulo-phx-25cm" },
+    { "frase": "(cerca de **R$ #**), tem barra", "conta": "triangulo-phx-25cm" }
+  ],
+  "melhor-ukulele-ate-500-reais": [
+    { "frase": "cerca de **R$ #** e **nota", "conta": "malibu-26s-tenor" },
+    { "frase": "plugado, economiza uns R$ # em relação à", "conta": "malibu-23se-concert-eletrico - malibu-23s-concert" }
+  ],
+  "melhor-viola-caipira": [
+    { "frase": "**R$ 620**, uns R$ # a menos que", "conta": "strinberg-vs25e - giannini-vs-14-eq" }
+  ],
+  "melhor-viola-caipira-ate-1000-reais": [
+    { "frase": "público. Custa uns R$ # a mais que", "conta": "strinberg-vs25e - giannini-vs-14-eq" }
+  ],
+  "melhor-violao-ate-500-reais": [
+    { "frase": "é alto. Por R$ # a mais, a", "conta": "livre" },
+    { "frase": "os cerca de R$ # a mais que", "conta": "giannini-performance-gd-1-eq - giannini-start-s-14" },
+    { "frase": "aço:</strong> Giannini S-14, R$ #.\",", "conta": "giannini-start-s-14" }
+  ],
+  "melhor-violao-ate-5000-reais": [
+    { "frase": "por cerca de **R$ #**. Para quem já", "conta": "takamine-gd30ce-12" }
+  ],
+  "melhor-violao-custo-beneficio": [
+    { "frase": "Por uns R$ # a mais que", "conta": "giannini-nf-14-start-flat-nylon - giannini-n14-natural" },
+    { "frase": "decidiu aprender, os R$ # a mais do", "conta": "giannini-n14-natural - 300" },
+    { "frase": "{ rotulo: \"R$ #\", href: \"#giannini-gsf-1d-ceq-o-aço-de-corpo-pequeno\"", "conta": "livre" }
+  ],
+  "melhor-violao-eletroacustico-ate-2000-reais": [
+    { "frase": "os cerca de R$ # a mais que", "conta": "fender-cd-60sce - strinberg-sd301-galaxy" },
+    { "frase": "cerca de **R$ #**. A combinação", "conta": "michael-galaxy-vm925dtc" }
+  ],
+  "melhor-violao-eletroacustico-ate-3000-reais": [
+    { "frase": "### Crafter HD-250CE, R$ # a menos", "conta": "takamine-gd11mce - crafter-hd-250ce" }
+  ],
+  "melhor-violao-eletroacustico-custo-beneficio": [
+    { "frase": "confortável:</strong> Strinberg SA200C, R$ #, de corpo", "conta": "strinberg-sa200c" }
+  ],
+  "melhor-violino-ate-2000-reais": [
+    { "frase": "VE441** (cerca de R$ #) é o", "conta": "kit-violino-eagle-ve441" },
+    { "frase": "VE441 (cerca de R$ #).\" },", "conta": "kit-violino-eagle-ve441" }
+  ],
+  "melhores-marcas-de-gaita": [
+    { "frase": "São uns R$ # a mais que", "conta": "gaita-suzuki-folkmaster - gaita-hering-easy-blues" }
+  ],
+  "melhores-presentes-para-guitarristas": [
+    { "frase": "em 2027, de R$ # a R$ 2.000,", "conta": "livre" },
+    { "frase": "de preço, de R$ # a R$ 2.000.", "conta": "livre" }
+  ],
+  "microfone-kadosh-e-bom": [
+    { "frase": "custa cerca de R$ # a menos e", "conta": "kadosh-k-492m - glsd-tx02" }
+  ],
+  "nux-dm-210-e-boa": [
+    { "frase": "parte.** Conte uns R$ # a mais.", "conta": "livre" },
+    { "frase": "por cerca de R$ # a mais. A", "conta": "alesis-nitro-max - nux-dm-210" },
+    { "frase": "custa cerca de R$ # a menos e", "conta": "nux-dm-210 - aroma-tdx-15s" }
+  ],
+  "nux-mg-30-e-boa": [
+    { "frase": "Nux, cerca de R$ # acima da MG-400.", "conta": "nux-mg-30-versatile-modeler - nux-mg-400" }
+  ],
+  "nux-mg-300-e-boa": [
+    { "frase": "cerca de **R$ # a menos que", "conta": "nux-mg-400 - nux-mg-300" },
+    { "frase": "por cerca de R$ # a menos.", "conta": "nux-mg-300 - nux-mg-101" }
+  ],
+  "nux-mg-400-e-boa": [
+    { "frase": "MG-300 cerca de R$ # mais barata hoje,", "conta": "nux-mg-400 - nux-mg-300" },
+    { "frase": "de cerca de R$ #.\",", "conta": "nux-mg-400 - nux-mg-300" }
+  ],
+  "piano-digital-tomate-e-bom": [
+    { "frase": "**R$ 2.159**, uns R$ # a mais que", "conta": "yamaha-p-45-piano-digital - tomate-msc-a2-piano-digital" }
+  ],
+  "piano-digital-yamaha-ou-casio": [
+    { "frase": "custa cerca de R$ # a menos. O", "conta": "casio-privia-px-s1100 - yamaha-p-145" },
+    { "frase": "custa cerca de R$ # a menos; o", "conta": "casio-privia-px-s1100 - yamaha-p-145" }
+  ],
+  "pioneer-ddj-flx4-e-boa": [
+    { "frase": "custa cerca de R$ # a menos.\" },", "conta": "pioneer-dj-ddj-flx4 - pioneer-dj-ddj-flx2" }
+  ],
+  "preco-de-ukulele": [
+    { "frase": "cerca de <strong>R$ #</strong> (Malibu 23S", "conta": "malibu-23s-concert" },
+    { "frase": "cerca de <strong>R$ #</strong>, o <strong>Giannini", "conta": "giannini-guk-23" },
+    { "frase": "Por cerca de R$ #, o Giannini", "conta": "giannini-guk-23" }
+  ],
+  "preco-de-violino": [
+    { "frase": "Com <strong>cerca de R$ #</strong> você já", "conta": "michael-vnm40" }
+  ],
+  "presente-de-natal-para-guitarrista": [
+    { "frase": "um acessório de R$ # que a pessoa", "conta": "livre" }
+  ],
+  "presente-de-natal-para-musico": [
+    { "frase": "por cerca de R$ # (12/12/2026). Sozinha, a", "conta": "boss-tu-02-afinador-clip + capa-violao-don-caprini + capotraste-bracadeira" }
+  ],
+  "presente-para-professor-de-musica": [
+    { "frase": "**pandeirolas** (cerca de R$ # cada). Como **presente", "conta": "pandeirola-meia-lua-dc-music" },
+    { "frase": "Music\", \"Musicalização infantil\", \"4,9 (1.936)\", \"R$ #\"] },", "conta": "pandeirola-meia-lua-dc-music" },
+    { "frase": "pandeirolas (cerca de R$ # cada) ou flautas", "conta": "pandeirola-meia-lua-dc-music" }
+  ],
+  "presente-para-quem-toca-cavaquinho": [
+    { "frase": "Ibox (cerca de R$ #), afinador de", "conta": "suporte-ibox-spf-parede" },
+    { "frase": "Bertô (cerca de R$ #) ou kit", "conta": "berto-afinador-clip" }
+  ],
+  "presente-para-quem-toca-violao": [
+    { "frase": "chão** (cerca de R$ #) ou uma", "conta": "suporte-ask-g6" }
+  ],
+  "quanto-custa-uma-guitarra-eletrica": [
+    { "frase": "faixa de **R$ # a R$ 3.500**", "conta": "livre" },
+    { "frase": "(entrada/intermediária) | R$ 1.600 – R$ # |", "conta": "livre" }
+  ],
+  "roland-e-x10-e-bom": [
+    { "frase": "de cerca de R$ # rende mais em", "conta": "roland-e-x50 - roland-e-x10" }
+  ],
+  "roland-e-x20a-e-bom": [
+    { "frase": "Pelos cerca de R$ # a mais que", "conta": "roland-e-x20a - roland-e-x10" },
+    { "frase": "cerca de **R$ #**. O ponto", "conta": "roland-e-x20a" }
+  ],
+  "roland-e-x50-e-bom": [
+    { "frase": "CT-X3000:** cerca de R$ # mais barato, com", "conta": "roland-e-x50 - casio-ct-x3000" },
+    { "frase": "custa cerca de R$ # a menos e", "conta": "roland-e-x50 - yamaha-psr-e483" }
+  ],
+  "roland-td-07kv-vale-a-pena": [
+    { "frase": "uma TD-02K e R$ # a mais que", "conta": "roland-td-07kv - roland-td-07dmk" },
+    { "frase": "cerca de **R$ # a mais**, a", "conta": "roland-td-07kv - roland-td-07dmk" },
+    { "frase": "compacta, cerca de R$ # mais barata.\"", "conta": "roland-td-07kv - roland-td-07dmk" }
+  ],
+  "roland-xps-30-vale-a-pena": [
+    { "frase": "gastar cerca de R$ # a mais. O", "conta": "roland-juno-d6 - roland-xps-30" }
+  ],
+  "scarlett-2i2-4-geracao-vale-a-pena": [
+    { "frase": "por cerca de R$ # a menos que", "conta": "focusrite-scarlett-2i2-4-geracao - focusrite-scarlett-solo-4-geracao" },
+    { "frase": "Custa cerca de R$ # a mais que", "conta": "ssl-2 - focusrite-scarlett-2i2-4-geracao" }
+  ],
+  "shure-sm7b-vale-a-pena": [
+    { "frase": "por cerca de R$ #. A faixa", "conta": "fifine-k688" }
+  ],
+  "shure-sv100-e-bom": [
+    { "frase": "cerca de **R$ #**. O **SV200**", "conta": "shure-sv100" }
+  ],
+  "slide-na-guitarra": [
+    { "frase": "cerca de **R$ #** no Mercado", "conta": "slide-de-vidro-paganini-22mm" }
+  ],
+  "sony-mdr-7506-e-bom": [
+    { "frase": "é de quase R$ #, e a", "conta": "audio-technica-ath-m40x - sony-mdr-7506" }
+  ],
+  "soundcraft-ui24r-ou-behringer-xr18": [
+    { "frase": "cerca de **R$ #**. Para voz,", "conta": "mesa-digital-soundcraft-ui16" },
+    { "frase": "economiza cerca de R$ #.", "conta": "mesa-digital-soundcraft-ui24r - mesa-digital-soundcraft-ui16" }
+  ],
+  "spark-mini-e-bom": [
+    { "frase": "de mais de R$ # em poucas semanas", "conta": "livre" }
+  ],
+  "squier-affinity-vale-a-pena": [
+    { "frase": "madeira nobre\", \"Por R$ # a mais, a", "conta": "squier-classic-vibe-stratocaster - squier-affinity-stratocaster-preta" },
+    { "frase": "descricao=\"Por cerca de R$ # a menos, a", "conta": "squier-affinity-stratocaster-preta - yamaha-pacifica-012" },
+    { "frase": "Katana Mini](/blog/melhor-mini-amplificador-de-guitarra-2026/) (R$ #) e um", "conta": "boss-katana-mini" },
+    { "frase": "perto de **R$ #**. Com uma", "conta": "squier-affinity-stratocaster-preta + boss-katana-mini + cabo-santo-angelo-p10" },
+    { "frase": "em torno de R$ #, e a", "conta": "tagima-tg-510 + boss-katana-mini + cabo-santo-angelo-p10" },
+    { "frase": "a diferença de R$ # paga um ótimo", "conta": "squier-affinity-stratocaster-preta - tagima-tg-510" }
+  ],
+  "squier-debut-e-boa": [
+    { "frase": "gastar cerca de R$ # a mais leva", "conta": "squier-sonic-stratocaster - squier-debut-stratocaster" },
+    { "frase": "cerca de **R$ #**. O corpo", "conta": "squier-debut-stratocaster" },
+    { "frase": "custa cerca de R$ # a mais que", "conta": "squier-sonic-stratocaster - squier-debut-stratocaster" }
+  ],
+  "strinberg-sts100-e-boa": [
+    { "frase": "o timbre\", \"Por R$ # a mais, a", "conta": "tagima-tg-530 - strinberg-sts100" },
+    { "frase": "cerca de **R$ # a mais**, a", "conta": "tagima-tg-530 - strinberg-sts100" },
+    { "frase": "mais conhecida. Por R$ # de diferença, é", "conta": "tagima-tg-530 - strinberg-sts100" },
+    { "frase": "Por cerca de R$ # a mais, a", "conta": "tagima-tg-530 - strinberg-sts100" },
+    { "frase": "vale se os R$ # de diferença pesam", "conta": "tagima-tg-530 - strinberg-sts100" },
+    { "frase": "a diferença de R$ # não pesa, vá", "conta": "tagima-tg-530 - strinberg-sts100" }
+  ],
+  "suporte-para-guitarra": [
+    { "frase": "45**. Vale os R$ # a mais em", "conta": "suporte-ibox-ags-parede - suporte-ibox-spf-parede" }
+  ],
+  "tagima-les-paul-e-boa": [
+    { "frase": "de pagar uns R$ # a mais que", "conta": "giannini-sonic-deluxe-les-paul - strinberg-lps230" }
+  ],
+  "tagima-t-550-e-boa": [
+    { "frase": "custa cerca de R$ # a menos, tem", "conta": "tagima-t-550 - squier-debut-telecaster" },
+    { "frase": "custa cerca de R$ # a menos, com", "conta": "tagima-t-550 - tagima-tw-55-telecaster" },
+    { "frase": "custa cerca de R$ # a menos. A", "conta": "tagima-t-550 - squier-debut-telecaster" }
+  ],
+  "tagima-tg-510-e-boa": [
+    { "frase": "cerca de **R$ #** hoje, escolha", "conta": "tagima-tg-530" },
+    { "frase": "quiser economizar uns R$ # hoje. **Escolha a", "conta": "tagima-tg-510 - tagima-tg-530" }
+  ],
+  "tagima-tg-520-e-boa": [
+    { "frase": "cerca de **R$ #** no Mercado", "conta": "tagima-tg-520" }
+  ],
+  "tagima-tg-530-e-boa": [
+    { "frase": "torno de **R$ #**, sem a", "conta": "tagima-tg-530 + borne-strike-g30 + 40" },
+    { "frase": "por cerca de R$ #, é a", "conta": "squier-debut-stratocaster" }
+  ],
+  "tagima-tw-61-e-boa": [
+    { "frase": "1.883 hoje, quase R$ # a mais pela", "conta": "tagima-tw-61 - tagima-tw-61-party-red" }
+  ],
+  "teclado-yamaha-ou-casio": [
+    { "frase": "por cerca de R$ #:** Casio CT-X800.", "conta": "casio-ct-x800" },
+    { "frase": "o **PSR-E383** (R$ #, **nota 4,9", "conta": "yamaha-psr-e383" }
+  ],
+  "teclado-yamaha-psr-qual-comprar": [
+    { "frase": "cerca de **R$ # a mais** que", "conta": "yamaha-psr-e583 - yamaha-psr-e483" },
+    { "frase": "Custa cerca de R$ # a mais. Para", "conta": "yamaha-psr-e483 - yamaha-psr-e383" }
+  ],
+  "ukulele-makanu-e-bom": [
+    { "frase": "por cerca de R$ # a mais, com", "conta": "shelby-su23m-concert - ukulele-makanu-soprano" },
+    { "frase": "custa cerca de R$ # a mais, é", "conta": "shelby-su23m-concert - ukulele-makanu-soprano" }
+  ],
+  "valeton-gp-200-vale-a-pena": [
+    { "frase": "custa cerca de R$ # a menos, é", "conta": "valeton-gp-200 - nux-mg-400" },
+    { "frase": "quer economizar uns R$ # com uma pedaleira", "conta": "valeton-gp-200 - valeton-gp-200lt" }
+  ],
+  "violao-acustico-ou-eletroacustico": [
+    { "frase": "R$ 300 a R$ # a mais.\",", "conta": "livre" },
+    { "frase": "\"R$ 300 a R$ # a mais\"] },", "conta": "livre" }
+  ],
+  "violao-barato-e-bom": [
+    { "frase": "Por R$ # a mais que", "conta": "giannini-n14-natural - harmonics-gna-111" }
+  ],
+  "violao-memphis-e-bom": [
+    { "frase": "custa cerca de R$ # a mais que", "conta": "memphis-ac-39 - memphis-ad-39" }
+  ],
+  "violao-nylon-ou-aco": [
+    { "frase": "867\", \"Yamaha F310, R$ #\"] },", "conta": "yamaha-f310" }
+  ],
+  "violao-rozini-e-bom": [
+    { "frase": "custa cerca de R$ # a mais que", "conta": "rozini-rx210-studio - rozini-rx201-estudante" }
+  ],
+  "violao-tagima-dallas-e-bom": [
+    { "frase": "sai cerca de R$ # mais cara e", "conta": "tagima-dallas-kit-gran-reserva - tagima-dallas-gran-reserva" }
+  ],
+  "violao-yamaha-e-bom": [
+    { "frase": "por cerca de R$ #. Se a", "conta": "yamaha-f310" }
+  ],
+  "violao-yamaha-f310-e-bom": [
+    { "frase": "custa cerca de R$ # a menos que", "conta": "yamaha-f310-tobacco-brown-sunburst - yamaha-c40mii" }
+  ],
+  "violino-eagle-ve441-e-bom": [
+    { "frase": "cerca de **R$ #** a mais.", "conta": "kit-violino-eagle-ve441 - eagle-ve441" }
+  ],
+  "yamaha-c40-e-bom": [
+    { "frase": "versão fosca está R$ # mais barata. Antes", "conta": "yamaha-c40ii - yamaha-c40mii" }
+  ],
+  "yamaha-mg10xu-e-boa": [
+    { "frase": "custa cerca de R$ # a mais que", "conta": "mesa-digital-soundcraft-ui16 - mesa-de-som-yamaha-mg10xu" }
+  ],
+  "yamaha-mg12xu-ou-mg16xu": [
+    { "frase": "mais que os R$ # de diferença. O", "conta": "yamaha-mg16xu - mesa-de-som-yamaha-mg12xu" }
+  ],
+  "yamaha-p-145-e-bom": [
+    { "frase": "na caixa\", \"R$ # a mais que", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "por cerca de R$ # a menos. Para", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "Custa cerca de R$ # a mais. A", "conta": "casio-privia-px-s1100 - yamaha-p-145" },
+    { "frase": "custa cerca de R$ # a mais.\"", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "economiza cerca de R$ #. Quem estuda", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" }
+  ],
+  "yamaha-p-45-e-bom": [
+    { "frase": "Custa cerca de R$ # a menos que", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" },
+    { "frase": "custa cerca de R$ # a mais.\" },", "conta": "yamaha-p-145 - yamaha-p-45-piano-digital" }
+  ],
+  "yamaha-pacifica-112v-e-boa": [
+    { "frase": "Custa uns **R$ # a menos** que", "conta": "yamaha-pacifica-112v - yamaha-pacifica-112j" }
+  ],
+  "yamaha-psr-e383-e-bom": [
+    { "frase": "custa cerca de R$ # a mais.\" },", "conta": "yamaha-psr-e483 - yamaha-psr-e383" }
+  ],
+  "yamaha-psr-e483-vale-a-pena": [
+    { "frase": "kit\", \"Cerca de R$ # a mais que", "conta": "yamaha-psr-e483 - yamaha-psr-e383" },
+    { "frase": "cerca de **R$ #** a mais", "conta": "yamaha-psr-e483 - yamaha-psr-e383" },
+    { "frase": "48\", \"Cerca de R$ # a menos\"]}", "conta": "yamaha-psr-e483 - yamaha-psr-e383" },
+    { "frase": "custa cerca de R$ # a mais e", "conta": "roland-e-x50 - yamaha-psr-e483" },
+    { "frase": "CT-X3000:** cerca de R$ # a menos, com", "conta": "yamaha-psr-e483 - casio-ct-x3000" },
+    { "frase": "custa cerca de R$ # a mais.\"", "conta": "yamaha-psr-e483 - yamaha-psr-e383" }
+  ],
+  "yamaha-psr-sx600-vale-a-pena": [
+    { "frase": "custa cerca de R$ # a mais. É", "conta": "yamaha-psr-sx720 - yamaha-psr-sx600" }
+  ],
+  "yamaha-revstar-e-boa": [
+    { "frase": "que custa uns R$ # a menos.", "conta": "yamaha-revstar-rss02t - yamaha-revstar-rss20" }
+  ]
+}

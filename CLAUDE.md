@@ -20,3 +20,13 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Preços no texto dos posts
+
+A Action `precos-ml.yml` (3x por dia) e a rotina de links pedida no chat já trocam os preços escritos no texto, pelo catálogo `src/data/produtos/`. Para o post novo entrar nisso sem conserto depois:
+
+- Preço de um produto: escreva o nome dele perto do número ("**Yamaha P-45** (cerca de R$ 2.159)"). Use o preço do catálogo, não o que está na aba do anúncio.
+- Diferença ("R$ 940 a menos") ou soma de kit: registre a conta. `node scripts/contas-precos.mjs <slug>` lista o que falta com os ids do post; `--registrar <arquivo>` grava em `src/data/contas-precos.json`. O lint barra diferença sem conta.
+- Se a frase só vale com o preço de hoje ("quase o mesmo preço", "abaixo de R$ 1.000"), prefira uma que continue verdadeira ("na mesma faixa", "oscila em torno do teto").
+- Linhas `VIROU` e `REVISAR` no relatório de preços: resolva na hora, reescrevendo a frase ou registrando o dono do preço.
+- Mexeu em `scripts/lib/precos-texto.mjs` ou `contas-preco.mjs`? Rode `node scripts/teste-precos.mjs` e a simulação `node scripts/sincronizar-precos-texto.mjs` antes de usar `--aplicar`.

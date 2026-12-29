@@ -16,6 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { coletarNotas, divergencias } from './lib/notas-redacao.mjs';
+import { lerContas, problemasDoRegistro, semConta } from './lib/contas-preco.mjs';
 
 const erros = [];
 const err = (onde, msg) => erros.push(`${onde}: ${msg}`);
@@ -156,6 +157,19 @@ for (const f of fs.readdirSync('src/data/bandas').filter((f) => /\.mdx?$/.test(f
 // Uma nota do Sonar por produto em todo o site.
 for (const d of divergencias(coletarNotas())) {
   err(`src/data/blog/${d.slug}.mdx:${d.linha}`, `nota do Sonar ${d.nota} para ${d.id}, que no site tem ${d.canonica} (rode node scripts/normalizar-notas.mjs --aplicar)`);
+}
+
+// "R$ X a mais/a menos" no texto precisa da conta registrada em src/data/contas-precos.json:
+// é ela que mantém o número certo quando os preços mudam (lib/contas-preco.mjs). Aqui só se
+// confere o registro, nunca o valor: preço que mexe é trabalho da rotina.
+const contas = lerContas();
+const lerPost = (slug) => (fs.existsSync(`src/data/blog/${slug}.mdx`) ? ler(`src/data/blog/${slug}.mdx`).replace(/\r\n/g, '\n') : null);
+for (const p of problemasDoRegistro(contas, catalogo, lerPost)) err('src/data/contas-precos.json', p);
+for (const f of fs.readdirSync('src/data/blog').filter((x) => x.endsWith('.mdx'))) {
+  const slug = f.slice(0, -4);
+  for (const x of semConta(lerPost(slug), contas[slug])) {
+    err(`src/data/blog/${f}:${x.linha}`, `diferença de R$ ${x.valor} sem conta registrada (rode node scripts/contas-precos.mjs ${slug})`);
+  }
 }
 
 // Capas com foto do Commons precisam de crédito: a URL de origem da foto tem de estar
