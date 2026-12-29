@@ -1,7 +1,7 @@
 {
   "nome": "Giannini Start CS-14 EP (natural)",
   "meli": "https://meli.la/1mohE9g",
-  "preco": 359,
+  "preco": 390,
   "precoEm": "2026-12-29",
   "categoria": "cavaquinho",
   "historico": [
@@ -124,6 +124,10 @@
     {
       "data": "2026-12-28",
       "preco": 359
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 390
     }
   ],
   "imagem": "/images/produtos/giannini-start-cs-14-eq.webp",
@@ -132,8 +136,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 900,
-    "off": 60,
-    "pix": true,
+    "off": 56,
+    "parcelas": "12x R$ 38,15",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-giannini-eletroacustico-start-cs-14-ep-natural/p/MLB24633559"
   },

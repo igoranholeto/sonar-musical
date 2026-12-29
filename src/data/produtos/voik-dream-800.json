@@ -2,7 +2,7 @@
   "nome": "Bateria eletrônica Voik DREAM-800",
   "meli": "https://meli.la/2wNzBWC",
   "preco": 3699,
-  "precoEm": "2026-12-26",
+  "precoEm": "2026-12-29",
   "categoria": "bateria",
   "historico": [
     {
@@ -85,8 +85,12 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-27",
+    "status": "ativo",
+    "desde": "2026-12-29",
+    "antes": 6690,
+    "off": 44,
+    "parcelas": "12x R$ 355,63",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-voik-dream-800-nitro-core-midi-bluetooth-8-pecas-pad-mesh-caixa-e-toms-dual-zone-kick-pad-crash-e-ride-com-choke-50-kits-profissional-e-drums-series-cor-preto-bivolt-110v220v/p/MLB56233061"
   }
 }

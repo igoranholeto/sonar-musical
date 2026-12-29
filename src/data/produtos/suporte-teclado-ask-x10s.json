@@ -1,7 +1,7 @@
 {
   "nome": "Suporte para teclado ASK X10S (em X)",
   "meli": "https://meli.la/31CcF9A",
-  "preco": 62,
+  "preco": 68,
   "precoEm": "2026-12-29",
   "categoria": "acessorio",
   "historico": [
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-19",
       "preco": 62
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 68
     }
   ],
   "nota": 4.7,
@@ -69,6 +73,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
+    "antes": 117,
+    "off": 41,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/suporte-x-para-teclado-ask-x10s-preto-de-aco-dobravel-com-memoria-de-posicao-universal/p/MLB36495299"
   },

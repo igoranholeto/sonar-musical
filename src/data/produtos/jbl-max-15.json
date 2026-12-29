@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa JBL Max 15",
   "meli": "https://meli.la/2xRnP25",
-  "preco": 2789,
+  "preco": 3599,
   "categoria": "estudio",
   "nota": 4.9,
   "avaliacoes": 1258,
@@ -50,9 +50,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 3599,
-    "off": 22,
-    "parcelas": "12x R$ 268,16",
+    "parcelas": "12x R$ 345,92",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-jbl-ativa-max15-350w-rms-15-bluetoothusb-cor-preto/p/MLB20998312"
   },
@@ -61,6 +59,10 @@
     {
       "data": "2026-12-27",
       "preco": 2789
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 3599
     }
   ],
   "imagem": "/images/produtos/jbl-max-15.webp",

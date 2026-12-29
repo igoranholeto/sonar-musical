@@ -2,7 +2,7 @@
   "nome": "Repique de mão Zaidan's 10\" x 30 cm (madeira)",
   "meli": "https://meli.la/1Z9aQSf",
   "preco": 226,
-  "precoEm": "2026-12-27",
+  "precoEm": "2026-12-29",
   "categoria": "percussao",
   "historico": [
     {
@@ -55,8 +55,12 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-27",
+    "status": "ativo",
+    "desde": "2026-12-29",
+    "antes": 250,
+    "off": 9,
+    "parcelas": "12x R$ 22,33",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-zaidans-profissional-10-para-samba-e-pagode-em-madeira-vernizada/p/MLB64641988"
   },
   "imagemAlt": "Repique de mão Zaidan's 10\" x 30 cm (madeira)",

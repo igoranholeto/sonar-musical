@@ -1,7 +1,7 @@
 {
   "nome": "Boss CE-5 Chorus Ensemble",
   "meli": "https://meli.la/1sTYmgw",
-  "preco": 1046,
+  "preco": 940,
   "precoEm": "2026-12-29",
   "categoria": "pedal",
   "historico": [
@@ -39,7 +39,7 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 1046
+      "preco": 940
     }
   ],
   "imagem": "/images/produtos/boss-ce-5-chorus-ensemble.webp",
@@ -47,7 +47,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 104,69 sem juros",
+    "antes": 990,
+    "off": 5,
+    "parcelas": "10x R$ 94 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-chorus-ensemble-ce-5-azul-celeste/p/MLB18030880"
   },

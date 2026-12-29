@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa JBL Max 12",
   "meli": "https://meli.la/2hi1iPZ",
-  "preco": 2350,
+  "preco": 2550,
   "categoria": "estudio",
   "nota": 5,
   "avaliacoes": 111,
@@ -46,7 +46,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "12x R$ 225,87",
+    "antes": 3100,
+    "off": 17,
+    "parcelas": "12x R$ 245,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-ativa-jbl-max-12-bluetoothusb-350watts-rm-cor-preto-110v-127v/p/MLB28832873"
   },
@@ -62,7 +64,7 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 2350
+      "preco": 2550
     }
   ],
   "imagem": "/images/produtos/jbl-max-12.webp",

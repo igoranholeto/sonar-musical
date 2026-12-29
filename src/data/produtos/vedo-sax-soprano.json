@@ -1,7 +1,7 @@
 {
   "nome": "Saxofone Soprano Vedo VDSZG02H (reto, Si bemol)",
   "meli": "https://meli.la/2k9sZf1",
-  "preco": 828,
+  "preco": 872,
   "precoEm": "2026-12-29",
   "categoria": "sopro",
   "historico": [
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-28",
       "preco": 828
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 872
     }
   ],
   "nota": 4.5,
@@ -80,8 +84,8 @@
     "status": "ativo",
     "desde": "2026-12-09",
     "antes": 1799,
-    "off": 53,
-    "pix": true,
+    "off": 51,
+    "parcelas": "12x R$ 84,32",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-soprano-vedo-si-bemol-com-estojo-e-boquilha/up/MLBU5297178124"
   }

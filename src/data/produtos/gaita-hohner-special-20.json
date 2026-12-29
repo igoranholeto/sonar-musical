@@ -1,7 +1,7 @@
 {
   "nome": "Gaita Hohner Special 20 (Dó)",
   "meli": "https://meli.la/2T5qoou",
-  "preco": 516,
+  "preco": 480,
   "precoEm": "2026-12-29",
   "categoria": "sopro",
   "historico": [
@@ -88,13 +88,19 @@
     {
       "data": "2026-12-28",
       "preco": 516
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 480
     }
   ],
   "imagemAlt": "Gaita Hohner Special 20 (Dó)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "parcelas": "12x R$ 49,89",
+    "antes": 516,
+    "off": 6,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/gaita-hohner-special-20-harmonica-diatonica-10-furos-afinacao-c-do/p/MLB28232494"
   },

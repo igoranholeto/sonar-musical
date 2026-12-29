@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha PSR-EW320 (76 teclas)",
   "meli": "https://meli.la/252sHXD",
-  "preco": 2299,
+  "preco": 2889,
   "precoEm": "2026-12-29",
   "categoria": "teclado",
   "historico": [
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-28",
       "preco": 2299
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 2889
     }
   ],
   "nota": 4.8,
@@ -150,9 +154,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "antes": 2700,
-    "off": 14,
-    "parcelas": "12x R$ 221,07",
+    "parcelas": "10x R$ 288,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-yamaha-psr-ew320-c76-teclas-sensitivas-preto-bivolt/p/MLB39456986"
   },

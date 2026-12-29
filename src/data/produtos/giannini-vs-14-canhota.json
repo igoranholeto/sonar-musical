@@ -1,7 +1,7 @@
 {
   "nome": "Kit viola caipira Giannini VS-14 canhota",
   "meli": "https://meli.la/1pTV8AJ",
-  "preco": 550,
+  "preco": 544,
   "categoria": "viola",
   "nota": 4.6,
   "avaliacoes": 7,
@@ -35,8 +35,8 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 669,
-    "off": 17,
-    "parcelas": "12x R$ 53,18",
+    "off": 18,
+    "parcelas": "12x R$ 52,60",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-viola-caipira-giannini-canhota-acustica-vs14-acessorios/up/MLBU3828440469"
   },
@@ -45,6 +45,10 @@
     {
       "data": "2026-12-27",
       "preco": 550
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 544
     }
   ],
   "imagem": "/images/produtos/giannini-vs-14-canhota.webp",

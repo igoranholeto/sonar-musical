@@ -1,7 +1,7 @@
 {
   "nome": "D-Tech Nexus",
   "meli": "https://meli.la/2dd8xXx",
-  "preco": 2803,
+  "preco": 2350,
   "precoEm": "2026-12-29",
   "categoria": "bateria",
   "historico": [
@@ -123,14 +123,16 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 2803
+      "preco": 2350
     }
   ],
   "imagemAlt": "D-Tech Nexus",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 269,44",
+    "antes": 3399,
+    "off": 30,
+    "parcelas": "10x R$ 235 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-d-tech-nexus-caixa-e-tons-mesh-dual-zone-cor-preto/p/MLB53361024"
   },
