@@ -35,7 +35,7 @@ const origem = `sonar-${bloco}`.slice(0, 60);
           <p class="cl__meta"><span class="cl__estrela" aria-hidden="true">★</span> {notaBR(p.nota)} <span>({p.avaliacoes.toLocaleString('pt-BR')} avaliações) · {p.tipo === 'curso' ? 'Curso' : 'E-book'} · {p.nivel} · {p.produtor}</span></p>
           <p class="cl__resumo">{p.resumo}</p>
           <div class="cl__compra">
-            <a class="cl__btn" href={comOrigem(p.link, origem)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={bloco}>Ver na Hotmart</a>
+            <a class="cl__btn" href={comOrigem(p.link, origem)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={bloco}>{p.tipo === 'curso' ? 'Ver curso' : 'Ver e-book'}</a>
             <a class="cl__ficha" href={urlInfoproduto(p)}>Nossa análise</a>
             <span class="cl__preco">{reais(p.preco)} à vista</span>
           </div>

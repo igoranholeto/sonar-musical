@@ -177,7 +177,7 @@ const schema = [
                 {urlInfoproduto(p) && <p class="ip__analise"><a href={urlInfoproduto(p)}>{p.nome} vale a pena? Ver a análise</a></p>}
                 <div class="ip__compra">
                   <span class="ip__preco">{reais(p.preco)} à vista</span>
-                  <a class="ip__btn" href={comSrc(p.link)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={curso ? 'cursos' : 'ebooks'}>Ver {curso ? 'o curso' : 'o e-book'} na Hotmart</a>
+                  <a class="ip__btn" href={comSrc(p.link)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={curso ? 'cursos' : 'ebooks'}>{curso ? 'Ver curso' : 'Ver e-book'}</a>
                 </div>
               </div>
             </article>

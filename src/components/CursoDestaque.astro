@@ -36,7 +36,7 @@ const origem = `sonar-${bloco}`.slice(0, 60);
         <p class="cd__nome"><a href={urlInfoproduto(principal)}>{principal.nome}</a></p>
         <p class="cd__meta"><span class="cd__estrela" aria-hidden="true">★</span> {notaBR(principal.nota)} <span>({principal.avaliacoes.toLocaleString('pt-BR')} avaliações) · {principal.nivel} · {principal.produtor}</span></p>
         <div class="cd__compra">
-          <a class="cd__btn" href={comOrigem(principal.link, origem)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo="curso" data-produto={principal.nome} data-bloco={bloco}>Ver o curso na Hotmart</a>
+          <a class="cd__btn" href={comOrigem(principal.link, origem)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo="curso" data-produto={principal.nome} data-bloco={bloco}>Ver curso</a>
           <span class="cd__preco">{reais(principal.preco)} à vista · garantia de 7 dias</span>
         </div>
       </div>

@@ -108,7 +108,7 @@ const schema = [
           <p class="ci__nota">Nota {nota(principal.nota)} <span>em {principal.avaliacoes.toLocaleString('pt-BR')} avaliações · {principal.nivel}</span></p>
           <div class="ci__compra">
             <span class="ci__preco">{reais(principal.preco)} à vista</span>
-            <a class="ci__btn" href={comSrc(principal)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={principal.tipo} data-produto={principal.nome} data-bloco={`cursos-${c.slug}-topo`}>Ver o {tipoNome(principal)} na Hotmart</a>
+            <a class="ci__btn" href={comSrc(principal)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={principal.tipo} data-produto={principal.nome} data-bloco={`cursos-${c.slug}-topo`}>Ver {tipoNome(principal)}</a>
           </div>
         </div>
       </article>

@@ -101,7 +101,7 @@ const css = cards
             <p class="qc__meta"><span aria-hidden="true">★</span> {notaBR(c.r.p.nota)} <small>({c.r.p.avaliacoes.toLocaleString('pt-BR')} avaliações) · {c.r.p.nivel} · {c.r.p.produtor}</small></p>
             <p class="qc__motivo">{c.r.motivo}</p>
             <div class="qc__acoes">
-              <a class="qc__btn" href={comOrigem(c.r.p.link, `sonar-${bloco}`.slice(0, 60))} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo="curso" data-produto={c.r.p.nome} data-bloco={bloco}>Ver o curso na Hotmart</a>
+              <a class="qc__btn" href={comOrigem(c.r.p.link, `sonar-${bloco}`.slice(0, 60))} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo="curso" data-produto={c.r.p.nome} data-bloco={bloco}>Ver curso</a>
               <a class="qc__link" href={urlInfoproduto(c.r.p)}>Vale a pena? Ver a análise</a>
             </div>
           </div>

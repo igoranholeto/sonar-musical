@@ -143,7 +143,7 @@ const schema = [
           {vitalicio && <div><dt>Acesso</dt><dd>Vitalício</dd></div>}
         </dl>
         <div class="it__compra">
-          <a class="it__btn" href={link} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco="item-topo">Ver o {nomeTipo} na Hotmart</a>
+          <a class="it__btn" href={link} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco="item-topo">Ver {nomeTipo}</a>
           <span class="it__garantia">Garantia de pelo menos 7 dias pela Hotmart</span>
         </div>
       </div>
@@ -219,7 +219,7 @@ const schema = [
         <p class="it__fim-nome">{p.nome}</p>
         <p class="it__fim-meta">★ {notaBR(p.nota)} · {aval} avaliações · {reais(p.preco)}</p>
       </div>
-      <a class="it__btn" href={link} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco="item-fim">Ver o {nomeTipo} na Hotmart</a>
+      <a class="it__btn" href={link} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco="item-fim">Ver {nomeTipo}</a>
     </section>
 
     <p class="it__nota">
