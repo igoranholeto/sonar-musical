@@ -1,7 +1,7 @@
 {
   "nome": "Borne Go Bass GB100 (20 W)",
   "meli": "https://meli.la/1eMDoNW",
-  "preco": 690,
+  "preco": 604,
   "precoEm": "2026-12-29",
   "categoria": "amplificador",
   "historico": [
@@ -79,7 +79,7 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 690
+      "preco": 604
     }
   ],
   "nota": 4.6,
@@ -123,7 +123,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-03",
-    "parcelas": "10x R$ 69 sem juros",
+    "antes": 698,
+    "off": 13,
+    "parcelas": "10x R$ 60,38 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-de-baixo-borne-go-bass-20w-estudo-cubo-gb100-cor-preto-110v220v/p/MLB20963400"
   }

@@ -1,7 +1,7 @@
 {
   "nome": "Flauta doce Yamaha YRS-24B",
   "meli": "https://meli.la/1S3xoNM",
-  "preco": 45,
+  "preco": 40,
   "precoEm": "2026-12-29",
   "categoria": "sopro",
   "historico": [
@@ -119,13 +119,15 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 45
+      "preco": 40
     }
   ],
   "imagemAlt": "Flauta doce Yamaha YRS-24B",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
+    "antes": 43,
+    "off": 7,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-doce-yamaha-yrs-24b-barroca/p/MLB27978526"
   },

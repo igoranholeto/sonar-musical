@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa JBL Max 10",
   "meli": "https://meli.la/1BEuw4P",
-  "preco": 2299,
+  "preco": 2159,
   "categoria": "estudio",
   "nota": 4.8,
   "avaliacoes": 698,
@@ -46,7 +46,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "12x R$ 221,04",
+    "antes": 3059,
+    "off": 29,
+    "parcelas": "12x R$ 207,61",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-profissional-ativa-jbl-max-10-250w-rms-bivolt-preto/p/MLB42046589"
   },
@@ -58,7 +60,7 @@
     },
     {
       "data": "2026-12-29",
-      "preco": 2299
+      "preco": 2159
     }
   ],
   "imagem": "/images/produtos/jbl-max-10.webp",

@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha CG-TA TransAcoustic",
   "meli": "https://meli.la/2e8UAmj",
-  "preco": 3481,
+  "preco": 3999,
   "precoEm": "2026-12-29",
   "categoria": "violao",
   "historico": [
@@ -164,15 +164,19 @@
     {
       "data": "2026-12-28",
       "preco": 3481
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 3999
     }
   ],
   "imagemAlt": "Yamaha CG-TA TransAcoustic",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 4689,
-    "off": 25,
-    "parcelas": "12x R$ 334,58",
+    "antes": 4699,
+    "off": 14,
+    "parcelas": "12x R$ 384,37",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-yamaha-transacoustic-cg-ta-para-destros-natural/p/MLB16041600"
   },

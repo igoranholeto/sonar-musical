@@ -1,7 +1,7 @@
 {
   "nome": "Kit de pratos Premium 14/16/20 (latão)",
   "meli": "https://meli.la/23Zr3hr",
-  "preco": 226,
+  "preco": 255,
   "precoEm": "2026-12-29",
   "categoria": "acessorio",
   "historico": [
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-28",
       "preco": 226
+    },
+    {
+      "data": "2026-12-29",
+      "preco": 255
     }
   ],
   "nota": 4.7,
@@ -109,9 +113,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "antes": 390,
-    "off": 42,
-    "parcelas": "12x R$ 22,37",
+    "parcelas": "12x R$ 24,95",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-de-pratos-premium-141620/p/MLB26892935"
   },

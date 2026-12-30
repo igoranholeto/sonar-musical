@@ -139,9 +139,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1099,
-    "off": 8,
+    "antes": 1249,
+    "off": 19,
     "pix": true,
+    "cartao": 1099,
+    "parcelas": "10x R$ 109,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-tw-55-serie-tw-destra-preta-com-braco-de-bordo/p/MLB29609687"
   },
