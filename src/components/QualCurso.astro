@@ -42,13 +42,13 @@ const resultado = (n: number, o: number): Resultado | undefined => {
     const p = cabe[0];
     const partes = [
       n === 0 ? 'começa do básico' : / ao /.test(p.nivel) ? `vai até o ${p.nivel.split(' ao ').pop()!.toLowerCase()}` : `é feito para ${minusc(p.nivel)}`,
-      orc.max < Infinity ? `cabe em ${minusc(orc.rotulo)} (${reais(p.preco)} de tabela)` : `é o mais bem avaliado entre os que servem para o seu nível`,
+      orc.max < Infinity ? `cabe em ${minusc(orc.rotulo)} (${reais(p.preco)} à vista)` : `é o mais bem avaliado entre os que servem para o seu nível`,
       `nota ${notaBR(p.nota)} em ${p.avaliacoes.toLocaleString('pt-BR')} avaliações`,
     ];
     return { p, motivo: `Combina porque ${partes.join(', ')}.` };
   }
   const barato = [...base].sort((a, b) => a.preco - b.preco)[0];
-  return barato && { p: barato, motivo: `Nenhum curso ${hub!.de} desta lista sai por ${minusc(orc.rotulo)}. O mais em conta é este, por ${reais(barato.preco)} de tabela; a página de venda costuma parcelar.` };
+  return barato && { p: barato, motivo: `Nenhum curso ${hub!.de} desta lista sai por ${minusc(orc.rotulo)}. O mais em conta é este, por ${reais(barato.preco)} à vista; a página de venda costuma parcelar.` };
 };
 
 // Combinações → card. Padrão: do zero, até R$ 400.
@@ -76,7 +76,7 @@ const css = cards
   <section class="qc" id={uid} aria-labelledby={`${uid}-t`} data-pagefind-ignore>
     <p class="qc__sobre">Seletor de curso {hub.de}</p>
     <h2 class="qc__titulo" id={`${uid}-t`}>Qual curso {hub.de} é para você?</h2>
-    <p class="qc__sub">Marque duas respostas. A indicação usa a nota dos alunos na Hotmart, o nível de cada curso e o preço de tabela.</p>
+    <p class="qc__sub">Marque duas respostas. A indicação usa a nota dos alunos na Hotmart, o nível de cada curso e o preço à vista.</p>
     <div class="qc__perguntas">
       <fieldset>
         <legend>Onde você está?</legend>

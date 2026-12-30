@@ -31,8 +31,8 @@ const descricao = curso
   ? `${itens.length} cursos de música online com nota 4,5 ou mais na Hotmart: violão, guitarra, piano, canto, cavaquinho, pandeiro e produção musical, com preço e para quem é cada um.`
   : `${itens.length} e-books de música bem avaliados na Hotmart: cifras simplificadas de cavaquinho e gospel, método de bateria e improvisação, com preço e para quem é cada um.`;
 const intro = curso
-  ? `Separamos ${itens.length} cursos de música online com nota 4,5 ou mais e avaliações de alunos na Hotmart, uma das maiores plataformas de cursos digitais do Brasil. Para cada um, dizemos para quem serve, o que a página do curso promete e o preço de tabela. Não fizemos os cursos: a seleção vem da nota e do volume de avaliações dos alunos, da experiência do professor e do que cada curso entrega.`
-  : `Separamos ${itens.length} e-books e apostilas de música com nota 4,5 ou mais e avaliações de compradores na Hotmart. Para cada um, dizemos para quem serve, o que vem no material e o preço de tabela. Não lemos todos os materiais: a seleção vem da nota e do volume de avaliações e do que cada página de venda descreve.`;
+  ? `Separamos ${itens.length} cursos de música online com nota 4,5 ou mais e avaliações de alunos na Hotmart, uma das maiores plataformas de cursos digitais do Brasil. Para cada um, dizemos para quem serve, o que a página do curso promete e o preço à vista. Não fizemos os cursos: a seleção vem da nota e do volume de avaliações dos alunos, da experiência do professor e do que cada curso entrega.`
+  : `Separamos ${itens.length} e-books e apostilas de música com nota 4,5 ou mais e avaliações de compradores na Hotmart. Para cada um, dizemos para quem serve, o que vem no material e o preço à vista. Não lemos todos os materiais: a seleção vem da nota e do volume de avaliações e do que cada página de venda descreve.`;
 
 const top = itens[0];
 const maisBarato = [...itens].sort((a, b) => a.preco - b.preco)[0];
@@ -49,7 +49,7 @@ const faq = [
   },
   {
     question: `Qual ${curso ? 'curso' : 'e-book'} de música mais barato desta lista?`,
-    answer: `${maisBarato.nome}, de ${maisBarato.produtor}, com preço de tabela de ${reais(maisBarato.preco)} na Hotmart em ${data}. ${maisBarato.resumo}`,
+    answer: `${maisBarato.nome}, de ${maisBarato.produtor}, por ${reais(maisBarato.preco)} à vista, preço conferido em ${data}. ${maisBarato.resumo}`,
   },
   {
     question: 'Dá para pedir reembolso na Hotmart?',
@@ -133,7 +133,7 @@ const schema = [
       <div class="ip__tabela-wrap">
         <table class="ip__tabela">
           <thead>
-            <tr><th scope="col">{curso ? 'Curso' : 'E-book'}</th><th scope="col">Para quem</th><th scope="col">Nota dos {curso ? 'alunos' : 'compradores'}</th><th scope="col">Preço de tabela</th></tr>
+            <tr><th scope="col">{curso ? 'Curso' : 'E-book'}</th><th scope="col">Para quem</th><th scope="col">Nota dos {curso ? 'alunos' : 'compradores'}</th><th scope="col">Preço à vista</th></tr>
           </thead>
           <tbody>
             {itens.map((p) => (
@@ -176,7 +176,7 @@ const schema = [
                 </ul>
                 {urlInfoproduto(p) && <p class="ip__analise"><a href={urlInfoproduto(p)}>{p.nome} vale a pena? Ver a análise</a></p>}
                 <div class="ip__compra">
-                  <span class="ip__preco">até {reais(p.preco)}</span>
+                  <span class="ip__preco">{reais(p.preco)} à vista</span>
                   <a class="ip__btn" href={comSrc(p.link)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={p.tipo} data-produto={p.nome} data-bloco={curso ? 'cursos' : 'ebooks'}>Ver {curso ? 'o curso' : 'o e-book'} na Hotmart</a>
                 </div>
               </div>
@@ -199,7 +199,7 @@ const schema = [
 
     <p class="ip__nota">
       Os botões levam à Hotmart por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão, sem custo extra
-      para você. O preço mostrado é o de tabela do produto na Hotmart; a página de venda pode ter desconto, parcelamento ou
+      para você. O preço mostrado é o à vista na página de venda, na data acima; ela pode ter desconto, parcelamento ou
       outras ofertas, e o que vale é o que aparece lá.
     </p>
 

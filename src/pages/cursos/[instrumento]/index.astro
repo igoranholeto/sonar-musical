@@ -107,7 +107,7 @@ const schema = [
           <p class="ci__autor">por {principal.produtor}</p>
           <p class="ci__nota">Nota {nota(principal.nota)} <span>em {principal.avaliacoes.toLocaleString('pt-BR')} avaliações · {principal.nivel}</span></p>
           <div class="ci__compra">
-            <span class="ci__preco">até {reais(principal.preco)}</span>
+            <span class="ci__preco">{reais(principal.preco)} à vista</span>
             <a class="ci__btn" href={comSrc(principal)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={principal.tipo} data-produto={principal.nome} data-bloco={`cursos-${c.slug}-topo`}>Ver o {tipoNome(principal)} na Hotmart</a>
           </div>
         </div>
@@ -138,7 +138,7 @@ const schema = [
                     <img src={`/images/cursos/${curso.id}.webp`} alt={`Capa de ${curso.nome}`} width="96" height="96" loading="lazy" decoding="async" />
                     <span class="trilha__tipo">{curso.tipo === 'curso' ? 'Curso' : 'E-book'}</span>
                     <a href={comSrc(curso)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={curso.tipo} data-produto={curso.nome} data-bloco={`cursos-${c.slug}-trilha`}>{curso.nome}</a>
-                    <span class="trilha__meta">nota {nota(curso.nota)} · até {reais(curso.preco)}</span>
+                    <span class="trilha__meta">nota {nota(curso.nota)} · {reais(curso.preco)} à vista</span>
                   </li>
                 )}
                 {l && (
@@ -258,7 +258,7 @@ const schema = [
 
     <p class="ci__aviso">
       Os botões de curso e e-book levam à Hotmart por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão,
-      sem custo extra para você. O preço mostrado é o de tabela na Hotmart em {data}; a página de venda pode ter desconto ou
+      sem custo extra para você. O preço mostrado é o à vista em {data}; a página de venda pode ter desconto ou
       parcelamento, e o que vale é o que aparece lá.
     </p>
 

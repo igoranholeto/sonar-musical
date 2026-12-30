@@ -1,0 +1,155 @@
+---
+title: "Partitura de Bateria: Como Ler, com Legenda e 5 Levadas"
+description: "Partitura de bateria do zero: onde fica cada peça na pauta, com desenho, como contar o tempo e 5 levadas de rock, pop, samba e baião para tocar."
+pubDate: 2026-12-30T12:06:00-03:00
+category: "Dicas para Iniciantes"
+image: "/images/blog/partitura-de-bateria.jpg"
+imageAlt: "Baterista concentrado tocando com baquetas, em preto e branco"
+tags: ["partitura de bateria", "partitura bateria", "como ler partitura de bateria", "partitura de bateria para iniciantes", "legenda de bateria", "tablatura de bateria", "notação de bateria"]
+featured: false
+author: "Igor Silva Anholeto"
+---
+
+import FAQ from '../../components/FAQ.astro';
+import QuickAnswer from '../../components/QuickAnswer.astro';
+import ComparativoProdutos from '../../components/ComparativoProdutos.astro';
+import CursosLista from '../../components/CursosLista.astro';
+import AfiliadoCTA from '../../components/AfiliadoCTA.astro';
+import PautaBateria from '../../components/PautaBateria.astro';
+import GradeRitmo from '../../components/GradeRitmo.astro';
+
+Partitura de bateria é mais fácil de ler que a de piano. **Cada linha ou espaço é uma peça do kit, e não uma nota.** São dez lugares para aprender, e com três deles (bumbo, caixa e chimbal) você já lê a maior parte das levadas de rock e pop.
+
+Primeiro vem a legenda. Depois, cinco levadas para tocar hoje, mesmo sem bateria, batendo na perna.
+
+<QuickAnswer pergunta="Como ler partitura de bateria?">
+**A altura diz qual peça tocar; a figura diz quando.** Bolinha é tambor: bumbo embaixo, surdo, caixa no meio e tons em cima. **"X" é prato:** chimbal logo acima da pauta e condução na linha de cima. **Notas na mesma vertical são tocadas juntas.** Conte "1 e 2 e 3 e 4 e" em voz alta e toque da esquerda para a direita.
+</QuickAnswer>
+
+## Legenda: onde fica cada peça
+
+Conte as linhas e os espaços **de baixo para cima**:
+
+<PautaBateria modo="legenda" />
+
+É a disposição mais usada nos métodos, mas **não é lei**: alguns livros trocam os tons de lugar ou põem a condução em outra linha. Por isso, todo material sério traz uma legenda na primeira página. Leia antes de tocar.
+
+No começo da pauta, em vez da clave de sol, aparecem **duas barras verticais**: é a clave de percussão. Ela avisa que ali não há Dó nem Ré.
+
+## O tempo: três figuras resolvem
+
+<ComparativoProdutos
+  colunas={["Figura", "Quantas por tempo", "Como contar"]}
+  linhas={[
+    { celulas: ["Semínima", "1", "1, 2, 3, 4"] },
+    { celulas: ["Colcheia", "2", "1 e 2 e 3 e 4 e"], destaque: true, badge: "A do chimbal" },
+    { celulas: ["Semicolcheia", "4", "1 e & a, 2 e & a..."] },
+  ]}
+/>
+
+A colcheia é a figura das levadas básicas. As duas aparecem ligadas por uma barra em cima. Pausas, ligaduras e pontos entram depois, e estão explicados em [como ler partitura](/blog/como-ler-partitura/).
+
+## Levada 1: rock básico
+
+<PautaBateria modo="levada" nome="Rock básico" uso="4/4, comece a 60 BPM" caixa="..o...o." bumbo="o...o..." />
+
+- **Chimbal (x):** todas as colcheias, sem parar.
+- **Bumbo:** tempos 1 e 3.
+- **Caixa:** tempos 2 e 4.
+
+Toque nesta ordem: só chimbal por um minuto, depois chimbal com caixa, e só então o bumbo. Se embolar, volte um passo. A caixa no 2 e no 4 é a espinha do rock, do pop e do louvor moderno.
+
+## Levada 2: pop com bumbo dobrado
+
+<PautaBateria modo="levada" nome="Pop" uso="4/4, a 70 BPM" caixa="..o...o." bumbo="o...oo.." />
+
+Só mudou uma nota: o bumbo ganhou uma batida no "e" depois do 3. Fale "**1**, 2, **3 e**, 4" enquanto toca.
+
+## Levada 3: disco, com bumbo reto
+
+<PautaBateria modo="levada" nome="Disco" uso="4/4, a 100 BPM" caixa="..o...o." bumbo="o.o.o.o." />
+
+O bumbo marca os quatro tempos, e a caixa continua no 2 e no 4. Serve para dance, sertanejo animado e muito pop.
+
+## Levada 4: samba
+
+No samba, a contagem muda para **dois tempos**, com quatro divisões em cada um. Em grade fica mais claro:
+
+<GradeRitmo
+  nome="Samba nos pés"
+  uso="2/4, devagar, a 60 BPM"
+  contagem="1 e & a 2 e & a"
+  linhas={[
+    { nome: "Bumbo", passos: "o..oo..o" },
+    { nome: "Chimbal com o pé", passos: "..o...o." },
+  ]}
+/>
+
+O bumbo faz "tum, tu-tum, tu-tum", com a nota curta grudada na seguinte. O pé esquerdo fecha o chimbal no "&". Só depois que os dois pés andarem sozinhos coloque as mãos.
+
+## Levada 5: baião
+
+<GradeRitmo
+  nome="Baião, bumbo em 3, 3, 2"
+  uso="2/4"
+  contagem="1 e & a 2 e & a"
+  linhas={[
+    { nome: "Chimbal", passos: "o.o.o.o." },
+    { nome: "Bumbo", passos: "o..o..o." },
+  ]}
+/>
+
+O segredo é contar em grupos: **1-2-3, 1-2-3, 1-2**. O bumbo cai no primeiro de cada grupo. É uma versão simplificada: a levada completa imita a zabumba e o triângulo.
+
+## Tablatura de bateria é a mesma coisa?
+
+É outra forma de escrever. Cada linha é uma peça, com letras: **HH** é chimbal (*hi-hat*), **SD** é caixa (*snare*) e **BD** é bumbo (*bass drum*). O rock básico fica assim:
+
+```
+HH|x-x-x-x-x-x-x-x-|
+SD|----o-------o---|
+BD|o-------o-------|
+   1 e & a 2 e & a 3 e & a 4 e & a
+```
+
+É boa para anotar rápido e fácil de achar na internet. A partitura ganha em precisão, e é ela que aparece em prova, escola e banda.
+
+## Onde achar partitura de bateria grátis
+
+- **Sites de professores.** O <a href="https://www.drumav.com/" rel="noopener" target="_blank">DrumAV</a>, do Armando Viana, tem aulas e partituras gratuitas.
+- **MuseScore.** O programa é gratuito, abre, toca e imprime partitura, e serve para escrever as suas.
+- **Escreva você mesmo.** Pegue uma música simples, ouça só o bumbo e marque numa grade de oito colunas. Ensina mais que baixar vinte PDFs.
+
+## Um método em ordem
+
+Partitura solta não ensina sequência. O **Manual do Batera**, em PDF, tem mais de 200 exercícios de leitura, coordenação e viradas por R$ 40. Já o **Partitura Fácil** é para quem toca samba e pagode e quer ler surdo, tantã, tamborim e pandeiro:
+
+<CursosLista
+  ids={["ebook-manual-do-batera", "partitura-facil-percussao"]}
+  bloco="post-partitura-de-bateria"
+  selos={{ "ebook-manual-do-batera": "Para bateria", "partitura-facil-percussao": "Para percussão" }}
+/>
+
+O Sonar Musical não fez esses materiais: a descrição vem de cada produtor, e a nota é dos alunos na Hotmart. Para comparar com outros caminhos, veja [curso de bateria online](/blog/curso-de-bateria-online/) e a lista de [cursos de percussão](/cursos/percussao/).
+
+## Dá para treinar sem bateria
+
+Dá, e é o melhor jeito de aprender a ler. Um pad de borracha, um par de baquetas e o [metrônomo](/metronomo/) bastam:
+
+<AfiliadoCTA
+  id="pad-de-estudo-zaidans-12"
+  descricao="Pad de estudo de 12 polegadas para ler e treinar as mãos sem barulho"
+  badge="Para estudar em casa"
+  destaques={["Nota 4,7 com 519 avaliações", "12 polegadas, MDF e EVA", "Cerca de R$ 58"]}
+/>
+
+As baquetas certas para começar estão em [melhor baqueta para bateria](/blog/melhor-baqueta-para-bateria/). Quando for comprar o kit, compare [bateria acústica para iniciante](/blog/melhor-bateria-acustica-para-iniciante/) e [eletrônica até R$ 2.000](/blog/melhor-bateria-eletronica-ate-2000-reais/).
+
+<FAQ items={[
+  { question: "Como é uma partitura de bateria?", answer: "É uma pauta de cinco linhas em que cada linha ou espaço representa uma peça. Tambores são escritos com bolinha e pratos com x. No lugar da clave de sol, há a clave de percussão, com duas barras verticais." },
+  { question: "Como se chama a partitura de bateria?", answer: "Partitura de bateria mesmo, ou notação de percussão. Muita gente chama de tablatura, mas a tablatura é a versão em letras e traços, sem a pauta." },
+  { question: "Onde encontrar partituras de bateria grátis?", answer: "Em sites de professores, como o DrumAV, e no MuseScore, que também serve para escrever e ouvir as suas. Confira sempre a legenda, porque a posição dos tons varia." },
+  { question: "O que significa o x na partitura de bateria?", answer: "Prato. Acima da pauta é o chimbal, na linha de cima é a condução e, na linha extra, o prato de ataque. Um círculo em cima do x indica chimbal aberto." },
+  { question: "Preciso saber ler partitura para tocar bateria?", answer: "Não para tocar com amigos. Ler ajuda a estudar mais rápido, a guardar levadas e a tocar em escola, banda marcial, orquestra e prova de música." },
+  { question: "Quanto tempo leva para ler partitura de bateria?", answer: "A legenda de bumbo, caixa e chimbal se aprende em um dia. Ler levadas simples sem parar costuma levar algumas semanas de treino curto e diário." },
+]} />

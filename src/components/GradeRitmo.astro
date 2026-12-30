@@ -1,0 +1,40 @@
+---
+// Ritmo em grade: uma linha por peça ou dedo, uma coluna por semicolcheia. HTML estático.
+// Uso: <GradeRitmo nome="Samba" contagem="1 . . . 2 . . ." linhas={[{ nome: "Bumbo", passos: "o..oo..o" }]} />
+interface Props {
+  nome: string;
+  uso?: string;
+  contagem: string;
+  linhas: { nome: string; passos: string }[];
+}
+const { nome, uso, contagem, linhas } = Astro.props;
+const cs = contagem.trim().split(/\s+/);
+for (const l of linhas) if (l.passos.length !== cs.length) throw new Error(`GradeRitmo "${nome}": ${l.nome} tem ${l.passos.length} posições e a contagem tem ${cs.length}`);
+const alt = `${nome}, ${cs.length} divisões: ${linhas.map((l) => `${l.nome} em ${[...l.passos].flatMap((c, i) => (c === '.' ? [] : [i + 1])).join(', ')}`).join('; ')}`;
+---
+
+<figure class="gr">
+  <figcaption><strong>{nome}</strong>{uso && <span>{uso}</span>}</figcaption>
+  <div class="gr__g" style={`--n:${cs.length}`} role="img" aria-label={alt}>
+    <span></span>{cs.map((c) => <span class={/\d/.test(c) ? 'cab num' : 'cab'}>{c === '.' ? '·' : c}</span>)}
+    {linhas.map((l) => (
+      <>
+        <span class="nm">{l.nome}</span>
+        {[...l.passos].map((c, i) => <span class:list={['cel', { on: c !== '.', tempo: /\d/.test(cs[i]) }]}></span>)}
+      </>
+    ))}
+  </div>
+</figure>
+
+<style>
+  .gr { margin: 1.25rem 0 1.5rem; }
+  figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 10px; font-size: 0.88rem; color: var(--color-muted); }
+  figcaption strong { font-size: 1.02rem; color: var(--color-foreground); }
+  .gr__g { display: grid; grid-template-columns: minmax(72px, max-content) repeat(var(--n), minmax(0, 40px)); gap: 5px; align-items: center; }
+  .cab { text-align: center; font-size: 0.85rem; color: var(--color-subtle); }
+  .num { font-weight: 800; color: var(--color-foreground); }
+  .nm { font-size: 0.85rem; line-height: 1.2; padding-right: 6px; color: var(--color-muted); }
+  .cel { height: 26px; border-radius: 5px; background: var(--color-elevated); }
+  .cel.tempo { background: var(--color-border); }
+  .cel.on { background: var(--color-brand-fill); }
+</style>

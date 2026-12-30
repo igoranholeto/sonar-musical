@@ -1,0 +1,60 @@
+---
+// Batida de violão em setas: uma coluna por divisão do compasso. SVG estático, sem JavaScript.
+// Passos: D = para baixo, U = para cima, P = polegar no bordão, A = acorde puxado com os dedos,
+// "." = a mão passa sem tocar. "!" depois do passo marca o acento.
+// Uso: <GradeBatida nome="Pop" passos="D . D U . U D U" contagem="1 e 2 e 3 e 4 e" />
+interface Props {
+  nome: string;
+  passos: string;
+  contagem: string;
+  /** Texto curto ao lado do nome (compasso, onde usar). */
+  uso?: string;
+}
+const { nome, passos, contagem, uso } = Astro.props;
+const ps = passos.trim().split(/\s+/);
+const cs = contagem.trim().split(/\s+/);
+if (ps.length !== cs.length) throw new Error(`GradeBatida "${nome}": ${ps.length} passos e ${cs.length} contagens`);
+const FALA: Record<string, string> = { D: 'para baixo', U: 'para cima', P: 'polegar', A: 'acorde com os dedos', '.': 'sem tocar' };
+const W = 42, H = 96;
+const itens = ps.map((p, i) => {
+  const t = p[0], forte = p.endsWith('!');
+  if (!FALA[t]) throw new Error(`GradeBatida "${nome}": passo desconhecido ${p}`);
+  return { t, forte, x: i * W + W / 2, c: cs[i], num: /\d/.test(cs[i]) };
+});
+const alt = `Batida ${nome}: ${itens.map((s) => `${s.c}, ${FALA[s.t]}${s.forte ? ' com acento' : ''}`).join('; ')}`;
+---
+
+<figure class="gb">
+  <figcaption><strong>{nome}</strong>{uso && <span>{uso}</span>}</figcaption>
+  <svg viewBox={`0 0 ${W * ps.length} ${H}`} style={`max-width:${W * ps.length * 1.25}px`} role="img" aria-label={alt}>
+    {itens.map((s) => (
+      <>
+        {s.num && <rect class="tempo" x={s.x - W / 2 + 1} y="0" width={W - 2} height={H} rx="6" />}
+        {s.t === 'D' && <path class={s.forte ? 'seta forte' : 'seta'} d={`M${s.x} 14V56M${s.x - 9} 46L${s.x} 57L${s.x + 9} 46`} />}
+        {s.t === 'U' && <path class={s.forte ? 'seta forte' : 'seta'} d={`M${s.x} 58V16M${s.x - 9} 26L${s.x} 15L${s.x + 9} 26`} />}
+        {s.t === 'P' && <><circle class="polegar" cx={s.x} cy="36" r="15" /><text class="pt" x={s.x} y="41.5" text-anchor="middle">P</text></>}
+        {s.t === 'A' && <><rect class={s.forte ? 'acorde af' : 'acorde'} x={s.x - 14} y="21" width="28" height="30" rx="5" /><text class="at" x={s.x} y="41.5" text-anchor="middle">A</text></>}
+        {s.t === '.' && <circle class="vazio" cx={s.x} cy="36" r="3" />}
+        <text class={s.num ? 'cont num' : 'cont'} x={s.x} y="84" text-anchor="middle">{s.c}</text>
+      </>
+    ))}
+  </svg>
+</figure>
+
+<style>
+  .gb { margin: 1.25rem 0 1.5rem; }
+  figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 8px; font-size: 0.88rem; color: var(--color-muted); }
+  figcaption strong { font-size: 1.02rem; color: var(--color-foreground); }
+  svg { display: block; width: 100%; height: auto; }
+  .tempo { fill: var(--color-elevated); }
+  .seta { fill: none; stroke: var(--color-foreground); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  .forte { stroke: var(--color-brand); stroke-width: 6.5; }
+  .polegar { fill: var(--color-brand-fill); }
+  .pt { font-size: 16px; font-weight: 800; fill: #fff; }
+  .acorde { fill: none; stroke: var(--color-foreground); stroke-width: 2.5; }
+  .acorde.af { stroke: var(--color-brand); stroke-width: 4.5; }
+  .at { font-size: 16px; font-weight: 800; fill: var(--color-foreground); }
+  .vazio { fill: var(--color-subtle); }
+  .cont { font-size: 15px; font-weight: 500; fill: var(--color-subtle); }
+  .num { font-weight: 800; fill: var(--color-foreground); }
+</style>

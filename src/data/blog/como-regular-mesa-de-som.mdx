@@ -1,0 +1,162 @@
+---
+title: "Como Regular a Mesa de Som: Passo a Passo do Zero"
+description: "Como regular a mesa de som em 8 passos: ganho, corte de graves, equalização de voz, retorno, efeito e o que fazer com microfonia, chiado e som abafado."
+pubDate: 2026-12-30T12:38:00-03:00
+category: "Dicas para Iniciantes"
+image: "/images/blog/como-regular-mesa-de-som.jpg"
+imageAlt: "Mãos ajustando os controles de uma mesa de som grande"
+tags: ["como regular mesa de som", "como equalizar mesa de som", "regulagem de mesa de som", "mesa de som para voz", "como usar mesa de som", "ganho mesa de som", "microfonia", "mesa de som igreja"]
+featured: false
+author: "Igor Silva Anholeto"
+---
+
+import FAQ from '../../components/FAQ.astro';
+import QuickAnswer from '../../components/QuickAnswer.astro';
+import ComparativoProdutos from '../../components/ComparativoProdutos.astro';
+import CursosLista from '../../components/CursosLista.astro';
+import AfiliadoCTA from '../../components/AfiliadoCTA.astro';
+import CanalMesa from '../../components/CanalMesa.astro';
+
+Mesa de som assusta pela quantidade de botões. Mas olhe de novo: **é o mesmo canal repetido oito, doze ou dezesseis vezes**. Aprendeu um, aprendeu todos.
+
+E a ordem resolve quase tudo. A maior parte dos problemas de som ruim nasce no **primeiro botão**, o ganho, e as pessoas tentam consertar no último, o volume.
+
+<QuickAnswer pergunta="Como regular uma mesa de som?">
+**1.** Zere a mesa e ligue as caixas por último. **2.** Com a pessoa cantando no volume real, suba o **ganho** até o sinal ficar forte, sem acender o vermelho. **3.** Ligue o **corte de graves** nos microfones de voz. **4.** Deixe o equalizador no meio e **corte** o que incomoda. **5.** Suba o fader do canal até perto do zero. **6.** Ajuste o retorno pelo auxiliar. **7.** Dê um toque de efeito. **8.** Use o master para o volume geral.
+</QuickAnswer>
+
+## O caminho do som em um canal
+
+De cima para baixo, na ordem em que aparecem na maioria das mesas analógicas:
+
+<CanalMesa />
+
+Na mesa digital, os mesmos controles ficam na tela. Muda o lugar, e não a ordem.
+
+## Antes de ligar
+
+1. **Tudo no mínimo:** ganhos, auxiliares, faders e master. Equalizadores no meio.
+2. **Cabos com a mesa muda.** Conecte tudo com o canal em *mute*.
+3. **Ordem para ligar:** instrumentos e mesa primeiro, **caixas por último**. Para desligar, o contrário: caixas primeiro. Isso evita o estouro que queima o alto-falante.
+4. **Phantom power (48 V)** só para microfone **condensador** e alguns *direct boxes* ativos. Ligue com o canal mudo.
+
+## Passo 1: o ganho, um canal por vez
+
+É o passo que mais importa. Peça para a pessoa cantar ou tocar **no volume do show**, e não no "alô, som".
+
+- Aperte **PFL** (ou *solo*) no canal, se houver. O medidor passa a mostrar só ele.
+- Suba o ganho até o sinal ficar perto do **zero**, com picos um pouco acima. Na mesa digital, mire em torno de -18 dB.
+- Acendeu o vermelho (*clip* ou *peak*)? Volte um pouco.
+
+**Ganho baixo demais** traz chiado, porque você compensa depois no volume. **Alto demais** distorce e chama microfonia. Depois de acertar, não mexa mais: volume se ajusta no fader.
+
+## Passo 2: corte de graves
+
+É a chave com um desenho de rampa, ou escrita "75 Hz", "80 Hz" ou "100 Hz". Ligue em **todos os microfones de voz**, violão e metais. Ela tira ronco de vento, de mão e de palco.
+
+Deixe desligada no baixo, no bumbo e no teclado.
+
+## Passo 3: equalizador, primeiro cortando
+
+O instinto é aumentar o que falta. O jeito que funciona é **tirar o que sobra**:
+
+<ComparativoProdutos
+  colunas={["O que você ouve", "Onde mexer", "O que fazer"]}
+  linhas={[
+    { celulas: ["Voz abafada, \"dentro da caixa\"", "Médio-grave, 200 a 400 Hz", "Corte 3 dB"], destaque: true, badge: "O mais comum" },
+    { celulas: ["Voz anasalada", "Médio, perto de 1 kHz", "Corte 2 a 3 dB"] },
+    { celulas: ["Voz que fere o ouvido", "Médio-agudo, 2 a 4 kHz", "Corte 2 dB"] },
+    { celulas: ["\"S\" assobiando", "Agudo, 5 a 8 kHz", "Corte 2 dB e afaste a boca"] },
+    { celulas: ["Não se entende a letra", "Grave e médio-grave", "Corte antes de subir o agudo"] },
+  ]}
+/>
+
+São pontos de partida, porque cada voz, microfone e sala muda a conta. Se a mesa só tem grave, médio e agudo fixos, use o botão mais próximo e gire pouco: de 12 para 10 ou 11 horas.
+
+**Teste honesto:** ligue e desligue o que você fez. Se não melhorou, volte ao meio.
+
+## Passo 4: fader e mistura
+
+Suba o **master** até a marca de zero. Depois suba os faders na ordem de importância:
+
+1. **Voz principal.** Ela manda.
+2. **Baixo e bumbo**, a base.
+3. **Teclado, violão e guitarra**, até onde a voz continua clara.
+4. **Vozes de apoio**, um pouco abaixo da principal.
+
+A voz sumiu? **Abaixe os outros** antes de aumentar a voz. Assim o volume total não vira uma escada.
+
+## Passo 5: retorno de palco
+
+O auxiliar manda uma mistura separada para o músico se ouvir. Ele deve ser **pré-fader** (chave *pre*), para o retorno não mudar quando você mexe no volume do público.
+
+Comece só com a voz de quem canta. Retorno com tudo dentro fica alto, vaza no microfone e apita. Para tirar as caixas do palco, veja [fone de retorno](/blog/melhor-fone-de-retorno/).
+
+## Passo 6: efeito
+
+O auxiliar de efeito é **pós-fader**. Suba o reverb até perceber que ele existe e **volte um pouco**. Em sala que já ecoa, como muita igreja, use quase nada. E mute o efeito na hora da fala: aviso com reverb ninguém entende.
+
+## Apitou! O que fazer com a microfonia
+
+**Na hora:** abaixe o fader do microfone que apita, e não o master. **Depois, a causa:**
+
+- **Posição.** As caixas do público ficam **à frente** dos microfones, nunca atrás.
+- **Retorno no ponto cego.** O microfone cardioide rejeita melhor o som que vem de trás. O supercardioide rejeita dos lados de trás, a uns 120 graus.
+- **Mão na cápsula.** Quem segura a grade do microfone provoca o apito.
+- **Distância.** Boca a dois ou três dedos da cápsula permite usar menos ganho.
+- **Microfone aberto sem uso.** Mude. Cada um a mais aproxima o apito.
+- **Frequência.** Ainda apita? Corte no equalizador a região: apito grave, 200 a 500 Hz; agudo, 2 a 4 kHz.
+
+## Tabela de socorro
+
+<ComparativoProdutos
+  colunas={["Problema", "Causa provável", "Conserto"]}
+  linhas={[
+    { celulas: ["Não sai som de um canal", "Mudo, cabo ou ganho no mínimo", "Troque o cabo primeiro"] },
+    { celulas: ["Não sai som de nada", "Master baixo ou caixa desligada", "Siga o caminho até a caixa"] },
+    { celulas: ["Chiado constante", "Ganho baixo e volume alto", "Refaça o passo 1"] },
+    { celulas: ["Som rachando", "Ganho alto, luz vermelha", "Baixe o ganho"] },
+    { celulas: ["Zumbido grave", "Aterramento ou cabo perto da energia", "Mesma tomada para tudo, cabo balanceado"] },
+    { celulas: ["Condensador mudo", "Phantom desligado", "Ligue o 48 V"] },
+  ]}
+/>
+
+**Nunca corte o pino terra da tomada** para tirar zumbido. Dá choque em quem encosta no microfone.
+
+## Acertou? Guarde
+
+Na mesa digital, **salve a cena**. Na analógica, tire uma **foto** e cole fita com o nome de cada canal. Na semana seguinte, o ajuste leva cinco minutos em vez de quarenta.
+
+## Para quem opera toda semana
+
+Se o som é responsabilidade sua, aprender em ordem economiza muita tentativa. Os dois materiais que acompanhamos são voltados para igreja, mas ganho, retorno e mistura são os mesmos em qualquer evento pequeno:
+
+<CursosLista
+  ids={["curso-audio-para-igrejas", "ebook-apostila-audio-para-igrejas"]}
+  bloco="post-como-regular-mesa-de-som"
+  selos={{ "curso-audio-para-igrejas": "Curso em vídeo", "ebook-apostila-audio-para-igrejas": "Para consultar na mesa" }}
+/>
+
+O Sonar Musical não fez esses materiais: a descrição vem de cada produtor, e a nota é dos alunos na Hotmart. O roteiro grátis de quatro cultos está em [curso de áudio para igreja](/blog/curso-de-audio-para-igreja/), e os outros cursos, em [produção musical e áudio](/cursos/producao-musical/).
+
+## Mesa simples para aprender
+
+Para voz, violão e teclado, oito canais bastam. A **Soundcraft Mi-8** (cerca de R$ 940) já traz efeitos e USB:
+
+<AfiliadoCTA
+  id="mesa-de-som-soundcraft-mi-8"
+  descricao="Mesa de 8 canais da Soundcraft com efeitos, USB-C e Bluetooth"
+  badge="Para começar"
+  destaques={["Nota 4,9 com 195 avaliações", "Efeitos, USB-C e Bluetooth", "Cerca de R$ 940"]}
+/>
+
+Para outras necessidades: [mesa de som pequena](/blog/melhor-mesa-de-som-pequena/), [mesa para igreja](/blog/mesa-de-som-para-igreja/) e [mesa digital](/blog/melhor-mesa-de-som-digital/).
+
+<FAQ items={[
+  { question: "Como equalizar a mesa de som para voz?", answer: "Ligue o corte de graves, deixe agudo, médio e grave no meio e corte cerca de 3 dB entre 200 e 400 Hz se a voz soar abafada. Só depois pense em aumentar o agudo, e pouco." },
+  { question: "O que é o ganho na mesa de som?", answer: "É o controle da força do sinal que entra no canal. Ele vem antes de tudo e deve ser ajustado com a pessoa cantando no volume real, sem acender a luz vermelha." },
+  { question: "Qual a diferença entre ganho e volume?", answer: "O ganho ajusta a entrada, e o fader, a saída. Ganho errado traz chiado ou distorção, que o volume não conserta." },
+  { question: "Como tirar a microfonia da mesa de som?", answer: "Abaixe o canal que apita, ponha as caixas à frente dos microfones, reduza o ganho com a boca mais perto da cápsula e corte a frequência do apito no equalizador." },
+  { question: "O que significa PFL na mesa de som?", answer: "É a escuta antes do fader. Ao apertar, o canal aparece sozinho no fone e no medidor, sem mudar o que o público ouve. Serve para ajustar o ganho." },
+  { question: "Quais controles ficam no meio ao começar?", answer: "Os do equalizador e o pan. Ganho, auxiliares, efeito, faders e master começam no mínimo." },
+]} />

@@ -1,0 +1,46 @@
+---
+// Extensão típica de cada tipo de voz, em barras sobre as notas de Mi 2 a Dó 6 (Dó 4 = Dó central).
+// Valores de referência do canto clássico. SVG estático, sem JavaScript.
+const SEMI: Record<string, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+const PT: Record<string, string> = { C: 'Dó', D: 'Ré', E: 'Mi', F: 'Fá', G: 'Sol', A: 'Lá', B: 'Si' };
+const alt = (n: string) => SEMI[n[0]] + 12 * Number(n[1]);
+const nome = (n: string) => `${PT[n[0]]} ${n[1]}`;
+const VOZES = [
+  { nome: 'Soprano', de: 'C4', ate: 'C6', f: true },
+  { nome: 'Mezzo-soprano', de: 'A3', ate: 'A5', f: true },
+  { nome: 'Contralto', de: 'F3', ate: 'F5', f: true },
+  { nome: 'Contratenor', de: 'E3', ate: 'E5', f: false },
+  { nome: 'Tenor', de: 'C3', ate: 'C5', f: false },
+  { nome: 'Barítono', de: 'A2', ate: 'A4', f: false },
+  { nome: 'Baixo', de: 'E2', ate: 'E4', f: false },
+];
+const MIN = alt('E2') - 1, MAX = alt('C6') + 1, L = 360, LIN = 44;
+const x = (n: string) => ((alt(n) - MIN) / (MAX - MIN)) * L;
+const H = VOZES.length * LIN + 26;
+---
+
+<figure class="ev">
+  <svg viewBox={`0 0 ${L} ${H}`} role="img" aria-label={VOZES.map((v) => `${v.nome}: de ${nome(v.de)} a ${nome(v.ate)}`).join('; ')}>
+    {['C3', 'C4', 'C5', 'C6'].map((n) => <><line class={n === 'C4' ? 'gr c4' : 'gr'} x1={x(n)} x2={x(n)} y1="0" y2={H - 22} /><text class="eixo" x={Math.min(x(n), L - 16)} y={H - 6} text-anchor="middle">{nome(n)}</text></>)}
+    {VOZES.map((v, i) => (
+      <>
+        <rect class={v.f ? 'bar f' : 'bar'} x={x(v.de)} y={i * LIN + 20} width={x(v.ate) - x(v.de)} height="14" rx="7" />
+        <text class="nm" x={x(v.de)} y={i * LIN + 14}>{v.nome}<tspan class="fx" dx="7">{nome(v.de)} a {nome(v.ate)}</tspan></text>
+      </>
+    ))}
+  </svg>
+  <figcaption>Extensão típica de cada voz no canto clássico. O Dó 4 é o Dó central do piano. Em vermelho, as vozes femininas.</figcaption>
+</figure>
+
+<style>
+  .ev { margin: 1.5rem 0 1.75rem; max-width: 640px; }
+  svg { display: block; width: 100%; height: auto; }
+  .gr { stroke: var(--color-border); stroke-width: 1; }
+  .c4 { stroke: var(--color-subtle); stroke-dasharray: 3 3; }
+  .eixo { font-size: 11px; fill: var(--color-muted); }
+  .bar { fill: var(--color-foreground); }
+  .bar.f { fill: var(--color-brand-fill); }
+  .nm { font-size: 13px; font-weight: 800; fill: var(--color-foreground); }
+  .fx { font-size: 11.5px; font-weight: 500; fill: var(--color-muted); }
+  figcaption { margin-top: 10px; font-size: 0.88rem; line-height: 1.5; color: var(--color-muted); }
+</style>

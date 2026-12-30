@@ -1,0 +1,99 @@
+---
+// Bateria na pauta, com a disposição mais comum nos métodos. SVG estático, sem JavaScript.
+// modo="legenda": uma pauta pequena para cada peça, com o nome e o lugar.
+// modo="levada": 8 colcheias em 4/4; cada peça recebe um texto de 8 posições ("o" toca, "." não toca).
+// Uso: <PautaBateria modo="levada" nome="Rock" chimbal="oooooooo" caixa="..o...o." bumbo="o...o..." />
+interface Props {
+  modo: 'legenda' | 'levada';
+  nome?: string;
+  uso?: string;
+  chimbal?: string;
+  caixa?: string;
+  bumbo?: string;
+}
+const { modo, nome, uso, chimbal = 'oooooooo', caixa = '........', bumbo = '........' } = Astro.props;
+// E = espaço entre linhas. y conta a partir da 5ª linha (a de cima).
+const E = 13;
+const PECAS = [
+  { nome: 'Bumbo', lugar: '1º espaço, o de baixo', y: E * 3.5, x: false },
+  { nome: 'Surdo', lugar: '2º espaço', y: E * 2.5, x: false },
+  { nome: 'Caixa', lugar: '3º espaço', y: E * 1.5, x: false },
+  { nome: 'Tom 2', lugar: '4ª linha', y: E * 1, x: false },
+  { nome: 'Tom 1', lugar: '4º espaço', y: E * 0.5, x: false },
+  { nome: 'Condução', lugar: '5ª linha, com x', y: 0, x: true },
+  { nome: 'Chimbal fechado', lugar: 'acima da pauta, com x', y: -E * 0.5, x: true },
+  { nome: 'Chimbal aberto', lugar: 'igual, com um círculo em cima', y: -E * 0.5, x: true, aberto: true },
+  { nome: 'Prato de ataque', lugar: 'linha extra em cima, com x', y: -E, x: true, extra: true },
+  { nome: 'Chimbal com o pé', lugar: 'abaixo da pauta, com x', y: E * 4.5, x: true },
+];
+const xis = (cx: number, cy: number) => `M${cx - 5} ${cy - 5}L${cx + 5} ${cy + 5}M${cx + 5} ${cy - 5}L${cx - 5} ${cy + 5}`;
+const Y = 46;
+const PASSO = 40, X0 = 46;
+const vozes = [
+  { p: chimbal, y: -E * 0.5, x: true, nome: 'chimbal' },
+  { p: caixa, y: E * 1.5, x: false, nome: 'caixa' },
+  { p: bumbo, y: E * 3.5, x: false, nome: 'bumbo' },
+];
+if (modo === 'levada') for (const v of vozes) if (!/^[o.]{8}$/.test(v.p)) throw new Error(`PautaBateria "${nome}": ${v.nome} precisa de 8 posições com "o" ou "."`);
+if (modo === 'levada' && chimbal !== 'oooooooo') throw new Error('PautaBateria: a levada desenha o chimbal em todas as colcheias');
+const CONT = ['1', 'e', '2', 'e', '3', 'e', '4', 'e'];
+const hastes = CONT.map((_, i) => {
+  const ys = vozes.filter((v) => v.p[i] === 'o').map((v) => v.y);
+  return { x: X0 + i * PASSO + 6.5, de: Math.max(...ys) };
+});
+const alt = modo === 'levada' ? `Levada ${nome} em 4/4: ${vozes.map((v) => `${v.nome} em ${[...v.p].flatMap((c, i) => (c === 'o' ? [CONT[i] === 'e' ? `e do ${CONT[i - 1]}` : CONT[i]] : [])).join(', ')}`).join('; ')}` : '';
+---
+
+{modo === 'legenda' ? (
+  <ul class="pb-leg">
+    {PECAS.map((p) => (
+      <li>
+        <svg viewBox="0 0 96 112" role="img" aria-label={`${p.nome}: ${p.lugar}`}>
+          {[0, 1, 2, 3, 4].map((l) => <line class="pauta" x1="4" x2="92" y1={30 + l * E} y2={30 + l * E} />)}
+          {p.extra && <line class="pauta" x1="36" x2="60" y1={30 + p.y} y2={30 + p.y} />}
+          {p.x ? <path class="x" d={xis(48, 30 + p.y)} /> : <ellipse class="o" cx="48" cy={30 + p.y} rx="7.6" ry="5.6" transform={`rotate(-18 48 ${30 + p.y})`} />}
+          {p.aberto && <circle class="ab" cx="48" cy={30 + p.y - 14} r="3.6" />}
+        </svg>
+        <p><strong>{p.nome}</strong><span>{p.lugar}</span></p>
+      </li>
+    ))}
+  </ul>
+) : (
+  <figure class="pb">
+    <figcaption><strong>{nome}</strong>{uso && <span>{uso}</span>}</figcaption>
+    <svg viewBox={`0 0 ${X0 + PASSO * 8} 144`} style="max-width:460px" role="img" aria-label={alt}>
+      {[0, 1, 2, 3, 4].map((l) => <line class="pauta" x1="2" x2={X0 + PASSO * 8 - 8} y1={Y + l * E} y2={Y + l * E} />)}
+      <rect class="clave" x="10" y={Y + E} width="4" height={E * 2} /><rect class="clave" x="18" y={Y + E} width="4" height={E * 2} />
+      <line class="pauta" x1={X0 + PASSO * 8 - 8} x2={X0 + PASSO * 8 - 8} y1={Y} y2={Y + E * 4} />
+      {hastes.map((h) => <line class="haste" x1={h.x} x2={h.x} y1={Y + h.de} y2={Y - 32} />)}
+      {[0, 2, 4, 6].map((i) => <rect class="barra" x={hastes[i].x - 0.8} y={Y - 34} width={PASSO + 1.6} height="5" />)}
+      {vozes.map((v) => [...v.p].map((c, i) => c === 'o' && (v.x
+        ? <path class="x" d={xis(X0 + i * PASSO + 1, Y + v.y)} />
+        : <ellipse class={v.nome === 'bumbo' ? 'o bumbo' : 'o'} cx={X0 + i * PASSO} cy={Y + v.y} rx="7.6" ry="5.6" transform={`rotate(-18 ${X0 + i * PASSO} ${Y + v.y})`} />)))}
+      {CONT.map((c, i) => <text class={c === 'e' ? 'cont' : 'cont num'} x={X0 + i * PASSO} y="134" text-anchor="middle">{c}</text>)}
+    </svg>
+  </figure>
+)}
+
+<style>
+  .pb-leg { list-style: none; margin: 1.25rem 0 1.75rem; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 16px; }
+  ul.pb-leg > li { margin: 0 !important; padding: 0 !important; min-width: 0; }
+  ul.pb-leg > li::before { content: none !important; }
+  .pb-leg p { margin: 2px 0 0 !important; font-size: 0.82rem; line-height: 1.35; color: var(--color-muted); }
+  .pb-leg strong { display: block; font-size: 0.95rem; color: var(--color-foreground); }
+  .pb { margin: 1.25rem 0 1.5rem; }
+  figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 8px; font-size: 0.88rem; color: var(--color-muted); }
+  figcaption strong { font-size: 1.02rem; color: var(--color-foreground); }
+  svg { display: block; width: 100%; height: auto; }
+  .pb-leg svg { max-width: 132px; }
+  .pauta { stroke: var(--color-subtle); stroke-width: 1.1; }
+  .haste { stroke: var(--color-foreground); stroke-width: 1.6; }
+  .barra, .clave { fill: var(--color-foreground); }
+  .o { fill: var(--color-brand-fill); }
+  .o.bumbo { fill: var(--color-foreground); }
+  .pb-leg .o { fill: var(--color-brand-fill); }
+  .x { fill: none; stroke: var(--color-foreground); stroke-width: 2.4; stroke-linecap: round; }
+  .ab { fill: none; stroke: var(--color-foreground); stroke-width: 1.8; }
+  .cont { font-size: 14px; font-weight: 500; fill: var(--color-subtle); }
+  .num { font-weight: 800; fill: var(--color-foreground); }
+</style>

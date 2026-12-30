@@ -209,6 +209,13 @@
   status = 301
   force = true
 
+# Curso com a afiliação encerrada na Hotmart (30/12/2026): o hub mostra os outros de guitarra.
+[[redirects]]
+  from = "/cursos/guitarra/curso-de-guitarra-completa/"
+  to = "/cursos/guitarra/"
+  status = 301
+  force = true
+
 # Pedaço da vitrine que o navegador busca depois (black-friday/mais.astro): não é página.
 [[headers]]
   for = "/black-friday/mais/*"

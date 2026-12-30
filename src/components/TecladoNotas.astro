@@ -1,0 +1,58 @@
+---
+// Teclado desenhado com o nome das notas em cada tecla, de Dó a Dó. SVG estático, sem JavaScript.
+// Uso: <TecladoNotas rotulos="ambos" pretas legenda="..." /> ou, com dedos: dedos={["1","2","3","4","5"]}
+interface Props {
+  /** O que escrever nas teclas brancas. */
+  rotulos?: 'notas' | 'cifras' | 'ambos';
+  /** Escreve os dois nomes das teclas pretas. */
+  pretas?: boolean;
+  /** Teclas brancas em destaque, pelo nome: ["Dó", "Mi"]. */
+  marcar?: string[];
+  /** Dedo de cada tecla branca, da esquerda para a direita (vazio = sem dedo). */
+  dedos?: string[];
+  legenda: string;
+}
+const { rotulos = 'ambos', pretas = false, marcar = [], dedos = [], legenda } = Astro.props;
+const NOMES = ['Dó', 'Ré', 'Mi', 'Fá', 'Sol', 'Lá', 'Si', 'Dó'];
+const CIFRAS = ['C', 'D', 'E', 'F', 'G', 'A', 'B', 'C'];
+const PRETAS = [
+  { apos: 0, sus: 'Dó#', bem: 'Réb' }, { apos: 1, sus: 'Ré#', bem: 'Mib' },
+  { apos: 3, sus: 'Fá#', bem: 'Solb' }, { apos: 4, sus: 'Sol#', bem: 'Láb' }, { apos: 5, sus: 'Lá#', bem: 'Sib' },
+];
+const L = 46, A = 178, PL = 32, PA = 104;
+const alt = `Teclado de Dó a Dó. Teclas brancas: ${NOMES.map((n, i) => (rotulos === 'notas' ? n : `${n} (${CIFRAS[i]})`)).join(', ')}.${pretas ? ' Teclas pretas: ' + PRETAS.map((p) => `${p.sus} ou ${p.bem}`).join(', ') + '.' : ''}${dedos.length ? ' Dedos: ' + dedos.map((d, i) => (d ? `${NOMES[i]} com o ${d}` : '')).filter(Boolean).join(', ') + '.' : ''}`;
+---
+
+<figure class="tn">
+  <svg viewBox={`-1 -1 ${L * 8 + 2} ${A + 2}`} role="img" aria-label={alt}>
+    {NOMES.map((n, i) => (
+      <>
+        <rect class={marcar.includes(n) || dedos[i] ? 'b on' : 'b'} x={i * L} y="0" width={L} height={A} rx="4" />
+        {dedos[i] && <><circle class="dedo" cx={i * L + L / 2} cy={A - 58} r="12" /><text class="dn" x={i * L + L / 2} y={A - 53} text-anchor="middle">{dedos[i]}</text></>}
+        {rotulos !== 'cifras' && <text class="n" x={i * L + L / 2} y={A - (rotulos === 'ambos' ? 28 : 16)} text-anchor="middle">{n}</text>}
+        {rotulos !== 'notas' && <text class={rotulos === 'ambos' ? 'c' : 'n'} x={i * L + L / 2} y={A - 10} text-anchor="middle">{CIFRAS[i]}</text>}
+      </>
+    ))}
+    {PRETAS.map((p) => (
+      <>
+        <rect class="p" x={(p.apos + 1) * L - PL / 2} y="0" width={PL} height={PA} rx="3" />
+        {pretas && <><text class="pn" x={(p.apos + 1) * L} y={PA - 28} text-anchor="middle">{p.sus}</text><text class="pn" x={(p.apos + 1) * L} y={PA - 12} text-anchor="middle">{p.bem}</text></>}
+      </>
+    ))}
+  </svg>
+  <figcaption>{legenda}</figcaption>
+</figure>
+
+<style>
+  .tn { margin: 1.5rem 0 1.75rem; max-width: 560px; }
+  svg { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: 10px; font-size: 0.88rem; line-height: 1.5; color: var(--color-muted); }
+  .b { fill: #f4f4f5; stroke: #71717a; stroke-width: 1; }
+  .b.on { fill: #fbc9cd; }
+  .p { fill: #18181b; stroke: #71717a; stroke-width: 1; }
+  .n { font-size: 15px; font-weight: 800; fill: #18181b; }
+  .c { font-size: 13px; font-weight: 600; fill: #52525b; }
+  .pn { font-size: 11.5px; font-weight: 700; fill: #fafafa; }
+  .dedo { fill: var(--color-brand-fill); }
+  .dn { font-size: 14px; font-weight: 800; fill: #fff; }
+</style>

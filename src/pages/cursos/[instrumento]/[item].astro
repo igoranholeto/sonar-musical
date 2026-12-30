@@ -65,7 +65,7 @@ const quandoOutro = [
 const titulo =
   [`${p.nome} vale a pena? Nota ${notaBR(p.nota)} de ${aval} ${quem}`, `${p.nome} vale a pena? Nota ${notaBR(p.nota)}`, `${p.nome} vale a pena?`].find((t) => t.length <= 60) ??
   `${p.nome}: vale a pena?`;
-const descricao = `${p.nome}, de ${p.produtor}: nota ${notaBR(p.nota)} em ${aval} avaliações na Hotmart, preço de tabela ${reais(p.preco)}, ${nivelMin}. Para quem é, o que inclui e como se compara a outros ${curso ? 'cursos' : 'e-books'} ${hub.de}.`;
+const descricao = `${p.nome}, de ${p.produtor}: nota ${notaBR(p.nota)} em ${aval} avaliações na Hotmart, ${reais(p.preco)} à vista, ${nivelMin}. Para quem é, o que inclui e como se compara a outros ${curso ? 'cursos' : 'e-books'} ${hub.de}.`;
 
 const faq = [
   {
@@ -74,7 +74,7 @@ const faq = [
   },
   {
     question: `Quanto custa o ${p.nome}?`,
-    answer: `O preço de tabela na Hotmart é ${reais(p.preco)}. A página de venda costuma mostrar parcelamento e, às vezes, oferta com desconto; o que vale é o preço que aparece no pagamento.`,
+    answer: `O preço à vista é ${reais(p.preco)}. A página de venda costuma mostrar parcelamento e, às vezes, oferta com desconto; o que vale é o preço que aparece no pagamento.`,
   },
   {
     question: `O ${p.nome} tem garantia?`,
@@ -138,7 +138,7 @@ const schema = [
         <p class="it__autor">por {p.produtor}{p.desde ? ` · na Hotmart desde ${p.desde}` : ''}</p>
         <dl class="it__fatos">
           <div><dt>Nota dos {quem}</dt><dd><span class="it__estrela" aria-hidden="true">★</span> {notaBR(p.nota)} <small>({aval} avaliações)</small></dd></div>
-          <div><dt>Preço de tabela</dt><dd>{reais(p.preco)}</dd></div>
+          <div><dt>Preço à vista</dt><dd>{reais(p.preco)}</dd></div>
           <div><dt>Nível</dt><dd>{p.nivel}</dd></div>
           {vitalicio && <div><dt>Acesso</dt><dd>Vitalício</dd></div>}
         </dl>
@@ -224,7 +224,7 @@ const schema = [
 
     <p class="it__nota">
       O botão leva à Hotmart por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão, sem custo extra
-      para você. O preço mostrado é o de tabela; a página de venda pode ter desconto ou parcelamento, e o que vale é o que aparece lá.
+      para você. O preço mostrado é o à vista na data da conferência; a página de venda pode ter desconto ou parcelamento, e o que vale é o que aparece lá.
     </p>
 
     <FAQ items={faq} />

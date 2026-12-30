@@ -108,9 +108,6 @@
     { "frase": "e cerca de R$ # de diferença. A", "conta": "epiphone-les-paul-standard-50s - cort-cr300" },
     { "frase": "custa cerca de R$ # a mais, tem", "conta": "epiphone-les-paul-standard-50s - cort-cr300" }
   ],
-  "curso-de-guitarra-online": [
-    { "frase": "mesma faixa por R$ # a menos no", "conta": "livre" }
-  ],
   "diferenca-entre-viola-e-violao": [
     { "frase": "dois gastando entre R$ # e R$ 1.000.", "conta": "livre" }
   ],
@@ -139,6 +136,9 @@
   "guitarra-cort-e-boa": [
     { "frase": "custa cerca de R$ # a mais. O", "conta": "epiphone-les-paul-standard-50s - cort-cr300" },
     { "frase": "2.000: custa cerca de **R$ #** e tem", "conta": "cort-x100" }
+  ],
+  "guitarra-gibson-guia-completo": [
+    { "frase": "de cerca de R$ # (Special Tribute) a", "conta": "livre" }
   ],
   "guitarra-michael-e-boa": [
     { "frase": "Custa cerca de R$ # a mais que", "conta": "michael-gml600 - michael-gm730n" }

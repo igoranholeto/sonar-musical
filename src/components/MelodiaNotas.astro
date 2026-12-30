@@ -1,0 +1,42 @@
+---
+// Melodia escrita com o nome das notas, uma linha por frase. ":2" depois da nota = nota longa;
+// "'" depois da nota = na oitava de cima. HTML estático, dá para copiar e imprimir.
+// Uso: <MelodiaNotas linhas={["Mi Mi Fá Sol", "Mi Ré Ré:2"]} acordes={["C", "G"]} />
+interface Props {
+  linhas: string[];
+  /** Acorde da mão esquerda para cada linha (opcional). */
+  acordes?: string[];
+}
+const { linhas, acordes = [] } = Astro.props;
+const VALIDAS = new Set(['Dó', 'Ré', 'Mi', 'Fá', 'Sol', 'Lá', 'Si', 'Fá#', 'Sib']);
+const frases = linhas.map((l, i) => ({
+  acorde: acordes[i],
+  notas: l.trim().split(/\s+/).map((t) => {
+    const [n, d] = t.split(':');
+    const alta = n.endsWith("'");
+    const nome = alta ? n.slice(0, -1) : n;
+    if (!VALIDAS.has(nome)) throw new Error(`MelodiaNotas: nota desconhecida "${t}"`);
+    return { nome, alta, longa: !!d };
+  }),
+}));
+---
+
+<ol class="melodia">
+  {frases.map((f) => (
+    <li>
+      {f.notas.map((n) => <span class:list={['nota', { longa: n.longa, alta: n.alta }]}>{n.nome}{n.alta && <span class="so-leitor"> aguda</span>}</span>)}
+      {f.acorde && <span class="esq">esquerda: <strong>{f.acorde}</strong></span>}
+    </li>
+  ))}
+</ol>
+
+<style>
+  .melodia { list-style: none; margin: 1rem 0 1.5rem; padding: 0 !important; display: grid; gap: 10px; }
+  ol.melodia > li { margin: 0 !important; padding: 0 !important; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  ol.melodia > li::before { content: none !important; }
+  .nota { display: inline-block; border: 1px solid #c4c4cc; min-width: 42px; padding: 7px 8px; border-radius: 6px; background: #f4f4f5; color: #18181b; font-size: 0.92rem; font-weight: 800; line-height: 1.1; text-align: center; }
+  .longa { min-width: 74px; }
+  .alta { background: #fbc9cd; }
+  .esq { margin-left: 4px; font-size: 0.85rem; color: var(--color-muted); }
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>

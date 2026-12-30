@@ -564,6 +564,16 @@ const MAP = {
   'acordes-de-teclado': { kicker: "TECLADO · COM PDF", l1: "ACORDES", l2: "DE TECLADO", q: "File:Piano practice hands.jpg" },
   // Lote 2026-12-30
   'vedo-e-bom': { kicker: "MARCAS · 2027", l1: "VEDO", l2: "É BOM?", q: "File:Soprano saxophone (52689498711).jpg" },
+  'notas-do-teclado': { kicker: "TECLADO · INICIANTES", l1: "NOTAS", l2: "DO TECLADO", q: "File:Fligel Steinway Welte.jpg" },
+  'partitura-de-bateria': { kicker: "BATERIA · INICIANTES", l1: "PARTITURA", l2: "DE BATERIA", q: "File:Jrossy.jpg" },
+  'aquecimento-vocal': { kicker: "CANTO · 10 MINUTOS", l1: "AQUECIMENTO", l2: "VOCAL", q: "File:2016 Department of Defense LGBT Pride Month Event 160608-D-FW736-018.jpg" },
+  'dedilhado-de-violao': { kicker: "VIOLÃO · 6 PADRÕES", l1: "DEDILHADO", l2: "DE VIOLÃO", q: "File:Dynamic microphone.jpg" },
+  'tipos-de-voz': { kicker: "CANTO · TESTE EM CASA", l1: "TIPOS", l2: "DE VOZ", q: "File:\"Suitu sievas\" singing.jpg" },
+  'musicas-faceis-para-teclado': { kicker: "TECLADO · 10 MÚSICAS", l1: "MÚSICAS FÁCEIS", l2: "PARA TECLADO", q: "File:Clavier clavinova.jpg" },
+  'batidas-de-violao': { kicker: "VIOLÃO · 10 RITMOS", l1: "BATIDAS", l2: "DE VIOLÃO", q: "File:Musician playing acoustic guitar indoors during a cozy afternoon session.jpg" },
+  'musicas-faceis-para-cavaquinho': { kicker: "CAVAQUINHO · 12 MÚSICAS", l1: "MÚSICAS FÁCEIS", l2: "NO CAVAQUINHO", q: "File:Emerson Bernardes.jpg", pos: 'north' },
+  'ritmos-gauchos-no-violao': { kicker: "VIOLÃO · DO SUL", l1: "RITMOS", l2: "GAÚCHOS", q: "File:Joca Mate.jpg" },
+  'como-regular-mesa-de-som': { kicker: "ÁUDIO · 8 PASSOS", l1: "COMO REGULAR", l2: "A MESA DE SOM", q: "File:Man-person-technology-music (24030407060).jpg" },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).
@@ -774,7 +784,7 @@ for (const [slug, cfg] of Object.entries(WORK)) {
     }
     const cachePath = path.join(CACHE, slug + '.img');
     fs.writeFileSync(cachePath, buf);
-    const base = await sharp(buf, { failOn: 'none' }).resize(1200, 675, { fit: 'cover', position: 'attention' }).toBuffer();
+    const base = await sharp(buf, { failOn: 'none' }).resize(1200, 675, { fit: 'cover', position: cfg.pos ?? 'attention' }).toBuffer();
     const out = path.join(OUT, slug + '.jpg');
     await sharp(base).composite([{ input: overlay(cfg) }]).jpeg({ quality: 82, mozjpeg: true }).toFile(out);
     try { fs.unlinkSync(path.join(OUT, slug + '.png')); } catch {}

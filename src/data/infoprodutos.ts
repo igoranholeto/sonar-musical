@@ -1,7 +1,7 @@
 // Cursos online e e-books de música vendidos na Hotmart, com link de afiliado do Sonar.
 // Só entram produtos com afiliação aprovada (link go.hotmart.com real), nota 4,5 ou mais
-// e volume de avaliações de alunos na Hotmart. Nota, avaliações e preço de tabela são os da
-// página do produto no mercado de afiliados da Hotmart na data de conferidoEm; o conteúdo
+// e volume de avaliações de alunos na Hotmart. Nota e avaliações são as da página do produto na
+// Hotmart; o preço é o à vista da página para onde o link leva, na data de conferidoEm; o conteúdo
 // de cada curso é o que a página de venda do produtor descreve (o Sonar não fez os cursos).
 // Imagens: capa do próprio produto na Hotmart, em public/images/cursos/<id>.webp.
 
@@ -16,9 +16,9 @@ export interface Infoproduto {
   /** Instrumento ou tema, para agrupar na página. */
   tema: string;
   nivel: string;
-  /** Link de afiliado (hotlink da Hotmart). */
+  /** Link de afiliado (hotlink da Hotmart). Se a página do produtor cair, `?dp=1` leva à página do produto na própria Hotmart, com a mesma comissão. */
   link: string;
-  /** Preço de tabela na Hotmart (o "preço máximo" do produto); a página de venda pode ter outra oferta. */
+  /** Preço à vista na página para onde o link leva, na data de INFOPRODUTOS_CONFERIDOS_EM (não o "preço máximo" do mercado de afiliados). */
   preco: number;
   nota: number;
   avaliacoes: number;
@@ -30,7 +30,7 @@ export interface Infoproduto {
   canais?: { site?: string; youtube?: string; inscritos?: string; instagram?: string };
 }
 
-export const INFOPRODUTOS_CONFERIDOS_EM = new Date('2026-12-16T12:00:00-03:00');
+export const INFOPRODUTOS_CONFERIDOS_EM = new Date('2026-12-30T12:00:00-03:00');
 
 export const TEMAS_ORDEM = ['Violão', 'Guitarra', 'Piano e teclado', 'Canto', 'Cavaquinho', 'Percussão', 'Teoria e leitura', 'Produção musical'];
 
@@ -45,9 +45,9 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Guitarra',
     nivel: 'Do zero ao avançado',
     link: 'https://go.hotmart.com/M108849680C',
-    preco: 597,
+    preco: 397,
     nota: 4.9,
-    avaliacoes: 1528,
+    avaliacoes: 1531,
     resumo: 'O curso de guitarra com mais avaliações de alunos entre os da Hotmart que acompanhamos. Vai do primeiro contato com o instrumento a técnica, solos e conteúdo avançado, em ordem, com acesso vitalício.',
     destaques: ['Acesso vitalício', 'Do absoluto zero ao avançado', 'Professor com mais de 20 anos de palco e ensino, segundo a página do curso'],
     desde: 2016,
@@ -79,7 +79,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Canto',
     nivel: 'Quem já canta e quer técnica profissional',
     link: 'https://go.hotmart.com/I108849689T',
-    preco: 397,
+    preco: 197,
     nota: 4.7,
     avaliacoes: 411,
     resumo: 'Formação de técnica vocal em 12 módulos, da respiração e do apoio vocal à expressão, pensada para cantores e professores de canto, com resposta a dúvidas.',
@@ -96,7 +96,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Piano e teclado',
     nivel: 'Do zero ao avançado',
     link: 'https://go.hotmart.com/O108849703V',
-    preco: 1296,
+    preco: 940,
     nota: 4.9,
     avaliacoes: 37,
     resumo: 'Piano e teclado popular para tocar de ouvido e com harmonia, sem depender só da cifra. Heitor Castro é dono da rede de escolas Mais Que Música e estudou no GIT, em Hollywood.',
@@ -113,30 +113,13 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Guitarra',
     nivel: 'Quem já sabe o básico',
     link: 'https://go.hotmart.com/T108849705R',
-    preco: 597,
+    preco: 497,
     nota: 5.0,
     avaliacoes: 36,
     resumo: 'Para quem já toca e travou: escalas, pentatônicas, velocidade, modos gregos, arpejos, tapping, licks e improvisação, com cronograma de estudo pronto.',
     destaques: ['Foco em solo e técnica', 'Cronograma de estudo', 'Pentatônica, modos e arpejos'],
     desde: 2014,
     canais: { site: 'https://ozielzinho.com.br/', youtube: 'https://www.youtube.com/@ozielzinhofficial', inscritos: '728 mil' },
-  },
-  {
-    id: 'curso-de-guitarra-completa',
-    hotmartId: 231219,
-    tipo: 'curso',
-    nome: 'Curso de Guitarra Completa',
-    produtor: 'Daniel Chermont',
-    tema: 'Guitarra',
-    nivel: 'Do zero ao avançado',
-    link: 'https://go.hotmart.com/J108849695D',
-    preco: 397,
-    nota: 4.8,
-    avaliacoes: 56,
-    resumo: 'Método completo de guitarra de um professor que ensina desde 2002, com formação em guitarra fusion e jazz. Tem uma oferta só com acesso vitalício e outra com suporte do professor por um ano.',
-    destaques: ['Acesso vitalício', 'Opção com suporte do professor', 'Professor desde 2002'],
-    desde: 2016,
-    canais: { youtube: 'https://www.youtube.com/@DanielChermont', inscritos: '45 mil' },
   },
   {
     id: 'curso-basico-de-cavaco',
@@ -181,7 +164,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Teoria e leitura',
     nivel: 'Percussionista que não lê partitura',
     link: 'https://go.hotmart.com/X108849707H',
-    preco: 797,
+    preco: 697,
     nota: 4.7,
     avaliacoes: 34,
     resumo: 'Leitura de partitura para percussionista, tocando ao mesmo tempo: figuras rítmicas, compasso e notação de surdo, tantã, tamborim e pandeiro.',
@@ -198,7 +181,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Teoria e leitura',
     nivel: 'Produtor e compositor autodidata',
     link: 'https://go.hotmart.com/B108849697J',
-    preco: 397,
+    preco: 57,
     nota: 5.0,
     avaliacoes: 39,
     resumo: 'Teoria musical e arranjo aplicados à produção: estrutura, ritmo, harmonia, melodia e como organizar os instrumentos para a música soar mais profissional.',
@@ -231,7 +214,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     produtor: 'Romullo Carvalho',
     tema: 'Produção musical',
     nivel: 'Iniciante',
-    link: 'https://go.hotmart.com/R108849702F',
+    link: 'https://go.hotmart.com/R108849702F?dp=1',
     preco: 99.9,
     nota: 4.9,
     avaliacoes: 38,
@@ -263,7 +246,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     produtor: 'Warley Sudario',
     tema: 'Violão',
     nivel: 'Do zero ao intermediário',
-    link: 'https://go.hotmart.com/Q108969562J',
+    link: 'https://go.hotmart.com/Q108969562J?dp=1',
     preco: 97,
     nota: 4.7,
     avaliacoes: 31,
@@ -280,7 +263,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Guitarra',
     nivel: 'Intermediário',
     link: 'https://go.hotmart.com/G108969591B',
-    preco: 497,
+    preco: 147,
     nota: 4.8,
     avaliacoes: 44,
     resumo: 'Curso focado nas técnicas da guitarra: palhetada alternada, sweep picking, string skipping, legato, arpejos, two hands, bend e vibrato.',
@@ -312,7 +295,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Canto',
     nivel: 'Do zero ao avançado',
     link: 'https://go.hotmart.com/W108969649F',
-    preco: 247,
+    preco: 197,
     nota: 4.5,
     avaliacoes: 41,
     resumo: 'Curso online de canto da vocal coach Iara Negrete, dividido em 7 módulos em vídeo que ensinam passo a passo a técnica para cantar profissionalmente.',
@@ -344,7 +327,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Cavaquinho',
     nivel: 'Do zero ao avançado',
     link: 'https://go.hotmart.com/J109010724G',
-    preco: 497,
+    preco: 197,
     nota: 4.9,
     avaliacoes: 28,
     resumo: 'Portal de cavaquinho com acesso vitalício a todos os treinamentos, do iniciante ao avançado, e aulas de banjo. Inclui uma seção de PDFs com e-book e cifras. O autor se apresenta como professor de cavaquinho desde 1991.',
@@ -360,7 +343,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Produção musical',
     nivel: 'Do zero ao avançado',
     link: 'https://go.hotmart.com/N108969690K',
-    preco: 530,
+    preco: 480,
     nota: 4.8,
     avaliacoes: 181,
     resumo: 'Curso para operar o som da igreja: mixagem em mesas digitais e analógicas, projeto e montagem do sistema de som, com foco na prática e suporte do professor.',
@@ -375,7 +358,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     produtor: 'Curso Áudio para Igrejas',
     tema: 'Produção musical',
     nivel: 'Do básico ao avançado',
-    link: 'https://go.hotmart.com/A108969698K',
+    link: 'https://go.hotmart.com/A108969698K?dp=1',
     preco: 95,
     nota: 4.9,
     avaliacoes: 36,
@@ -393,7 +376,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Cavaquinho',
     nivel: 'Iniciante',
     link: 'https://go.hotmart.com/F108849712R',
-    preco: 297,
+    preco: 197,
     nota: 4.5,
     avaliacoes: 32,
     resumo: '350 cifras simplificadas para quem está começando no cavaquinho, em dois modelos: cifra com letra e desenho dos acordes.',
@@ -410,7 +393,7 @@ export const INFOPRODUTOS: Infoproduto[] = [
     tema: 'Cavaquinho',
     nivel: 'Iniciante',
     link: 'https://go.hotmart.com/O108849711Q',
-    preco: 99,
+    preco: 39,
     nota: 4.5,
     avaliacoes: 33,
     resumo: 'Apostila em PDF com cifras simplificadas em 6 volumes (samba, pagode, MPB, gospel, sertanejo), parte delas com link para vídeo, e dicionário de acordes de brinde.',

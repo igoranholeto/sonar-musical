@@ -14,7 +14,7 @@ const TIPOS = {
   '7M(9)': [[0, 4, 11, 2], [7]], 4: [[0, 5, 7]], sus4: [[0, 5, 7]], '7sus4': [[0, 5, 7, 10]],
   9: [[0, 2, 7], [4]], m9: [[0, 3, 7, 2]],
 };
-const AFINA = { violao: [4, 9, 2, 7, 11, 4], ukulele: [7, 0, 4, 9] };
+const AFINA = { violao: [4, 9, 2, 7, 11, 4], ukulele: [7, 0, 4, 9], cavaquinho: [2, 7, 11, 2] };
 const erros = [];
 let n = 0;
 for (const [inst, lista] of Object.entries(D)) {

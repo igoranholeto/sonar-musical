@@ -1,0 +1,41 @@
+---
+// Um canal de mesa de som analógica, de cima para baixo, com o que cada controle faz e a posição inicial.
+// SVG simples para cada botão; o texto é HTML.
+const ITENS = [
+  { nome: 'Ganho', faz: 'Ajusta a força do sinal que entra. É o primeiro da fila e o mais importante.', ini: 'No mínimo', a: -135 },
+  { nome: 'Corte de graves', faz: 'Chave que tira ronco de vento, de mão no microfone e de palco. Pode vir como 75, 80 ou 100 Hz.', ini: 'Ligado na voz', tipo: 'chave' },
+  { nome: 'Agudo, médio e grave', faz: 'O equalizador do canal. Muda o timbre, não o volume.', ini: 'No meio (12 horas)', a: 0 },
+  { nome: 'Auxiliar de retorno', faz: 'Quanto deste canal vai para a caixa de retorno do palco.', ini: 'No mínimo', a: -135 },
+  { nome: 'Efeito', faz: 'Quanto deste canal vai para o reverb ou o delay.', ini: 'No mínimo', a: -135 },
+  { nome: 'Pan', faz: 'Posição entre a caixa da esquerda e a da direita.', ini: 'No meio', a: 0 },
+  { nome: 'Mudo e PFL', faz: 'O mudo cala o canal. O PFL joga o canal no fone e no medidor, sem ir para a caixa.', ini: 'Mudo ligado', tipo: 'chave' },
+  { nome: 'Fader', faz: 'O volume do canal na mistura.', ini: 'Embaixo', tipo: 'fader' },
+];
+---
+
+<ol class="cm">
+  {ITENS.map((t) => (
+    <li>
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        {t.tipo === 'chave' ? <><rect class="cx" x="10" y="15" width="28" height="18" rx="4" /><rect class="led" x="25" y="18" width="10" height="12" rx="2" /></>
+        : t.tipo === 'fader' ? <><line class="trilho" x1="24" x2="24" y1="4" y2="44" /><rect class="led" x="13" y="32" width="22" height="9" rx="2" /></>
+        : <><circle class="cx" cx="24" cy="24" r="17" /><line class="pont" x1="24" x2="24" y1="21" y2="9" transform={`rotate(${t.a} 24 24)`} /></>}
+      </svg>
+      <div><strong>{t.nome}</strong><p>{t.faz}</p><p class="ini">Para começar: {t.ini.toLowerCase()}</p></div>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .cm { list-style: none; margin: 1.25rem 0 1.75rem; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px 24px; }
+  ol.cm > li { margin: 0 !important; padding: 0 !important; display: grid; grid-template-columns: 48px 1fr; gap: 12px; align-items: start; }
+  ol.cm > li::before { content: none !important; }
+  .cm svg { width: 48px; height: 48px; }
+  .cm strong { color: var(--color-foreground); }
+  .cm p { margin: 2px 0 0 !important; font-size: 0.92rem; line-height: 1.45; color: var(--color-muted); }
+  .cm .ini { color: var(--color-foreground); }
+  .cx { fill: var(--color-elevated); stroke: var(--color-subtle); stroke-width: 1.5; }
+  .pont { stroke: var(--color-brand); stroke-width: 4; stroke-linecap: round; }
+  .led { fill: var(--color-brand-fill); }
+  .trilho { stroke: var(--color-subtle); stroke-width: 3; stroke-linecap: round; }
+</style>
