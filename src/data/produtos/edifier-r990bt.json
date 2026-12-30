@@ -38,6 +38,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
+    "antes": 1000,
+    "off": 32,
     "parcelas": "12x R$ 65,27",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/par-de-caixas-som-monitorares-referencia-ativo-edifier-r990bt-blak/p/MLB42238975"
