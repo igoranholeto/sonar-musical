@@ -13,6 +13,7 @@ import { NOME_VITRINE, emBlackFriday, proximaBlackFriday, temporadaPresentes, ul
 import { PRESENTE_POR_CATEGORIA } from '../../data/presentes-categorias';
 import {
   NOMES_CATEGORIA,
+  CARDS_NO_HTML,
   ORDEM_CATEGORIAS,
   fichaIndexavel,
   fmtData,
@@ -202,7 +203,7 @@ const schema = [
       saiu do ar aparece no fim, marcado, com um produto parecido que está disponível.
     </aside>
 
-    <OfertasVitrine ofertas={ofertas} todas={todas} categoriaFixa={categoria} comPagina={comPagina} />
+    <OfertasVitrine ofertas={ofertas} todas={todas} categoriaFixa={categoria} comPagina={comPagina} noHtml={categoria ? undefined : CARDS_NO_HTML} resto="/black-friday/mais/" />
 
     <p class="bf__afiliado">
       Os botões levam ao Mercado Livre por link de afiliado: se você comprar, o Sonar Musical recebe uma comissão,

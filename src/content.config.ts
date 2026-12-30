@@ -46,6 +46,9 @@ const produtos = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/data/produtos' }),
   schema: z.object({
     nome: z.string(),
+    // Cor ou versão, só quando dois anúncios do catálogo têm o mesmo nome: entra no título, no
+    // H1 e na descrição da ficha, para as duas páginas não saírem iguais.
+    variante: z.string().optional(),
     meli: z.string().url(),
     preco: z.number().positive(),
     // Data em que o preço foi conferido no Mercado Livre.

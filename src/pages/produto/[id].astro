@@ -56,10 +56,20 @@ const mudancas = o.historico
 
 // Título: nome + gancho, só quando cabe nos ~60 caracteres da SERP.
 const ganchos = [': Preço Hoje e Histórico', ': Preço Hoje', ''];
-const titulo = ganchos.map((g) => `${o.nome}${g}`).find((t) => t.length <= 60) ?? o.nome;
+const nomeFicha = o.variante ? `${o.nome} (${o.variante})` : o.nome;
+const titulo = ganchos.map((g) => `${nomeFicha}${g}`).find((t) => t.length <= 60) ?? nomeFicha;
+// Descrição: a versão mais completa que cabe nos ~155 caracteres que o Google mostra.
+const preco = `${nomeFicha} por ${reais(o.preco)} no Mercado Livre em ${fmtData(o.precoEm)}`;
+const off = o.desconto ? `, ${o.desconto.pct}% abaixo do preço riscado` : '';
+const descricoes = [
+  `${preco}${off}. Veja o histórico de preço, a ficha técnica e o que os guias dizem.`,
+  `${preco}${off}. Veja o histórico de preço e o que os guias dizem.`,
+  `${preco}${off}. Veja o histórico de preço.`,
+  `${preco}. Veja o histórico de preço.`,
+];
 const descricao = disponivel
-  ? `${o.nome} por ${reais(o.preco)} no Mercado Livre (conferido em ${fmtData(o.precoEm)})${o.desconto ? `, ${o.desconto.pct}% abaixo do preço riscado` : ''}. Histórico de preço, o que os guias dizem e perguntas frequentes.`
-  : `${o.nome}: o anúncio que acompanhamos ${o.status === 'pausado' ? 'está sem estoque' : 'saiu do ar'}. Último preço ${reais(o.preco)}, histórico e uma alternativa parecida disponível.`;
+  ? (descricoes.find((d) => d.length <= 155) ?? descricoes.at(-1)!)
+  : `${nomeFicha}: o anúncio que acompanhamos ${o.status === 'pausado' ? 'está sem estoque' : 'saiu do ar'}. Último preço ${reais(o.preco)}, histórico e uma alternativa parecida disponível.`;
 
 const post = o.posts[0];
 // Guias que repetem o mesmo texto do CTA viram só um link ("Também aparece em").
@@ -181,7 +191,7 @@ const schema = [
 
       <div class="pr__info">
         <p class="pr__cat">{catNome?.singular ?? 'Equipamento'}{o.marca ? ` · ${o.marca}` : ''}</p>
-        <h1>{o.nome}</h1>
+        <h1>{nomeFicha}</h1>
         {notaFmt && (
           <p class="pr__nota">
             <span aria-hidden="true">★</span> {notaFmt} <span>de 5{o.avaliacoes ? `, ${o.avaliacoes.toLocaleString('pt-BR')} avaliações no Mercado Livre` : ' no Mercado Livre'}</span>

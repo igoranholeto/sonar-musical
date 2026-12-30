@@ -15,6 +15,9 @@ interface Props {
   comPagina: string[];
   /** Opções do filtro de preço ("min-max", em reais). Sem elas, as faixas de instrumento. */
   faixas?: { valor: string; rotulo: string }[];
+  /** Vitrine grande: só os primeiros `noHtml` cards vão no HTML; o navegador busca os outros em `resto`. */
+  noHtml?: number;
+  resto?: string;
 }
 
 const FAIXAS_PADRAO = [
@@ -23,7 +26,7 @@ const FAIXAS_PADRAO = [
   { valor: '1000-3000', rotulo: 'R$ 1.000 a R$ 3.000' },
   { valor: '3000-', rotulo: 'Acima de R$ 3.000' },
 ];
-const { ofertas, todas, categoriaFixa, comPagina, faixas = FAIXAS_PADRAO } = Astro.props;
+const { ofertas, todas, categoriaFixa, comPagina, faixas = FAIXAS_PADRAO, noHtml = Infinity, resto } = Astro.props;
 const contagem = new Map<string, number>();
 for (const o of ofertas) if (o.categoria) contagem.set(o.categoria, (contagem.get(o.categoria) ?? 0) + 1);
 const categorias = ORDEM_CATEGORIAS.filter((c) => contagem.has(c));
@@ -50,7 +53,7 @@ const grupos = agrupados.filter((g) => g.cats.length);
 const totalTodos = categoriaFixa ? todas.size : ofertas.length;
 ---
 
-<section class="vit" data-vitrine aria-label="Ofertas">
+<section class="vit" data-vitrine data-resto={ofertas.length > noHtml ? resto : undefined} data-n={ofertas.length} aria-label="Ofertas">
   <aside class="vit__lado" data-lado>
     <p class="vit__lado-tit" aria-hidden="true">Categorias</p>
     <button type="button" class="vit__seta vit__seta--esq" data-seta="-1" aria-label="Ver categorias anteriores" tabindex="-1" hidden>‹</button>
@@ -121,7 +124,7 @@ const totalTodos = categoriaFixa ? todas.size : ofertas.length;
   </div>
 
   <div class="vit__grade" data-grade>
-    {ofertas.map((o, i) => (
+    {ofertas.slice(0, noHtml).map((o, i) => (
       <OfertaCard oferta={o} alternativa={o.alternativa ? todas.get(o.alternativa) : undefined} prioridade={i < 4} />
     ))}
   </div>
@@ -135,7 +138,7 @@ const totalTodos = categoriaFixa ? todas.size : ofertas.length;
 
   for (const raiz of document.querySelectorAll<HTMLElement>('[data-vitrine]')) {
     const grade = raiz.querySelector<HTMLElement>('[data-grade]')!;
-    const cards = [...grade.querySelectorAll<HTMLElement>('.of')];
+    let cards = [...grade.querySelectorAll<HTMLElement>('.of')];
     const chips = [...raiz.querySelectorAll<HTMLButtonElement>('button[data-cat]')];
     const busca = raiz.querySelector<HTMLInputElement>('[data-busca]')!;
     const faixa = raiz.querySelector<HTMLSelectElement>('[data-faixa]')!;
@@ -198,9 +201,12 @@ const totalTodos = categoriaFixa ? todas.size : ofertas.length;
       const mostrar = new Set(visiveis.slice(0, limite));
       for (const c of cards) c.hidden = !mostrar.has(c);
       grade.append(...visiveis, ...cards.filter((c) => !visiveis.includes(c)));
-      total.textContent = `${visiveis.length} ${visiveis.length === 1 ? 'produto' : 'produtos'}`;
-      vazio.hidden = visiveis.length > 0;
-      const restantes = visiveis.length - mostrar.size;
+      // Enquanto o resto da lista não chega, a contagem sem filtro usa o total da página.
+      const semFiltro = !categoria && !faixa.value && !termo && !soDesconto.checked;
+      const n = raiz.dataset.resto && semFiltro ? Number(raiz.dataset.n) : visiveis.length;
+      total.textContent = `${n} ${n === 1 ? 'produto' : 'produtos'}`;
+      vazio.hidden = visiveis.length > 0 || !!raiz.dataset.resto;
+      const restantes = n - mostrar.size;
       mais.hidden = restantes <= 0;
       mais.textContent = `Mostrar mais ${Math.min(restantes, POR_PAGINA)} de ${restantes}`;
       for (const ch of chips) {
@@ -271,6 +277,27 @@ const totalTodos = categoriaFixa ? todas.size : ofertas.length;
     mais.addEventListener('click', () => { limite += POR_PAGINA; aplicar(); });
     aplicar();
     centralizarAtivo();
+
+    // Resto dos cards: numa página só, o HTML passava dos 2 MB que o Google lê.
+    const resto = raiz.dataset.resto;
+    if (resto) {
+      const buscar = async () => {
+        try {
+          const r = await fetch(resto);
+          if (!r.ok) return;
+          const doc = new DOMParser().parseFromString(await r.text(), 'text/html');
+          const novos = [...doc.querySelectorAll<HTMLElement>('.of')].map((el) => document.importNode(el, true));
+          for (const el of novos) el.hidden = true;
+          cards = [...cards, ...novos];
+          delete raiz.dataset.resto;
+          aplicar();
+        } catch {
+          // Sem rede: a vitrine segue com os primeiros cards.
+        }
+      };
+      if (document.readyState === 'complete') buscar();
+      else addEventListener('load', buscar, { once: true });
+    }
   }
 </script>
 

@@ -94,7 +94,7 @@ const css = cards
     <div class="qc__resultados" aria-live="polite">
       {cards.map((c, i) => (
         <article class="qc__res" data-i={i} data-padrao={c.chaves.includes(padrao) ? '' : undefined}>
-          <img src={`/images/cursos/${c.r.p.id}.webp`} alt="" width="120" height="120" loading="lazy" decoding="async" />
+          <img src={`/images/cursos/${c.r.p.id}.webp`} alt={`Capa do curso ${c.r.p.nome}`} width="120" height="120" loading="lazy" decoding="async" />
           <div class="qc__corpo">
             <p class="qc__rotulo">Indicação para você</p>
             <p class="qc__nome"><a href={urlInfoproduto(c.r.p)}>{c.r.p.nome}</a></p>

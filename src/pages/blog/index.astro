@@ -83,7 +83,7 @@ const categories = ['Todas', ...Array.from(new Set(allPosts.map((p) => p.data.ca
       {posts.map((post, i) => (
         <div
           data-category-item={post.data.category}
-          data-search={normalizeSearch(`${post.data.title} ${post.data.description} ${(post.data.tags ?? []).join(' ')}`)}
+          data-search={normalizeSearch((post.data.tags ?? []).join(' '))}
         >
           <PostCard
             title={post.data.title}
@@ -126,13 +126,24 @@ const categories = ['Todas', ...Array.from(new Set(allPosts.map((p) => p.data.ca
     return text.normalize('NFD').replace(COMBINING_DIACRITICS, '').toLowerCase();
   }
 
+  // O card já traz título e descrição; o data-search guarda só as tags (menos HTML repetido).
+  const textoBusca = new Map<HTMLElement, string>();
+  const textoDe = (item: HTMLElement) => {
+    let t = textoBusca.get(item);
+    if (t === undefined) {
+      t = normalizeSearch(`${item.querySelector('h2')?.textContent ?? ''} ${item.querySelector('p')?.textContent ?? ''} ${item.dataset.search ?? ''}`);
+      textoBusca.set(item, t);
+    }
+    return t;
+  };
+
   function applyFilters() {
     const query = normalizeSearch(searchInput.value.trim());
     let visible = 0;
 
     items.forEach((item) => {
       const matchesCategory = activeCategory === 'Todas' || item.dataset.categoryItem === activeCategory;
-      const matchesSearch = query === '' || (item.dataset.search ?? '').includes(query);
+      const matchesSearch = query === '' || textoDe(item).includes(query);
       const matches = matchesCategory && matchesSearch;
       item.style.display = matches ? '' : 'none';
       if (matches) visible++;

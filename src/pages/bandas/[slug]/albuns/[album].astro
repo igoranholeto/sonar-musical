@@ -237,7 +237,7 @@ const schema = [albumSchema, breadcrumbSchema];
             data-title={videoTitulo ?? `Análise de ${nome}`}
             aria-label={`Reproduzir vídeo: ${videoTitulo ?? `Análise de ${nome}`}`}
           >
-            <img src={`https://i.ytimg.com/vi/${videoYoutubeId}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />
+            <img src={`https://i.ytimg.com/vi/${videoYoutubeId}/hqdefault.jpg`} alt={`Miniatura do vídeo: ${videoTitulo ?? `Análise de ${nome}`}`} width="480" height="360" loading="lazy" decoding="async" />
             <span class="yt-play" aria-hidden="true">
               <svg width="68" height="48" viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3Z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
             </span>

@@ -47,7 +47,7 @@ const hubs = [
       {lista.map(({ o, papel, porque }) => (
         <li class="kit__item">
           <a class="kit__foto" href={`/produto/${o.id}/`} tabindex="-1" aria-hidden="true">
-            {o.imagem && <img src={o.imagem} alt="" width="96" height="96" loading="lazy" decoding="async" />}
+            {o.imagem && <img src={o.imagem} alt={o.imagemAlt ?? o.nome} width="96" height="96" loading="lazy" decoding="async" />}
           </a>
           <div class="kit__texto">
             <p class="kit__papel">{papel}</p>

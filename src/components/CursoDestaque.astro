@@ -29,7 +29,7 @@ const origem = `sonar-${bloco}`.slice(0, 60);
     <h2 class="cd__titulo" id={`cd-${slug}`}>{titulo ?? `Quer aprender ${hub.nome.toLowerCase()} com método?`}</h2>
     <div class="cd__principal">
       <a class="cd__capa" href={urlInfoproduto(principal)} tabindex="-1" aria-hidden="true">
-        <img src={`/images/cursos/${principal.id}.webp`} alt="" width="160" height="160" loading="lazy" decoding="async" />
+        <img src={`/images/cursos/${principal.id}.webp`} alt={`Capa do curso ${principal.nome}`} width="160" height="160" loading="lazy" decoding="async" />
       </a>
       <div class="cd__corpo">
         <p class="cd__selo">O mais bem avaliado pelos alunos</p>

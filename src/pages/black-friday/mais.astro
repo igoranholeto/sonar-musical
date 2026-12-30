@@ -1,0 +1,14 @@
+---
+// Segunda parte da vitrine de /black-friday/: só os cards que não cabem no HTML da página
+// (o Google lê até 2 MB). A OfertasVitrine busca este arquivo depois de carregar.
+// Não é página: fica fora do sitemap (astro.config.mjs) e com noindex (netlify.toml).
+import OfertaCard from '../../components/ofertas/OfertaCard.astro';
+import { CARDS_NO_HTML, carregarOfertas, ordemPadrao } from '../../utils/ofertas';
+
+export const partial = true;
+
+const todas = await carregarOfertas();
+const resto = [...todas.values()].sort(ordemPadrao).slice(CARDS_NO_HTML);
+---
+
+{resto.map((o) => <OfertaCard oferta={o} alternativa={o.alternativa ? todas.get(o.alternativa) : undefined} />)}

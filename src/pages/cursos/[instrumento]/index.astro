@@ -135,7 +135,7 @@ const schema = [
               <ul class="trilha__itens">
                 {curso && (
                   <li class="trilha__item">
-                    <img src={`/images/cursos/${curso.id}.webp`} alt="" width="96" height="96" loading="lazy" decoding="async" />
+                    <img src={`/images/cursos/${curso.id}.webp`} alt={`Capa de ${curso.nome}`} width="96" height="96" loading="lazy" decoding="async" />
                     <span class="trilha__tipo">{curso.tipo === 'curso' ? 'Curso' : 'E-book'}</span>
                     <a href={comSrc(curso)} target="_blank" rel="noopener noreferrer sponsored nofollow" data-tipo={curso.tipo} data-produto={curso.nome} data-bloco={`cursos-${c.slug}-trilha`}>{curso.nome}</a>
                     <span class="trilha__meta">nota {nota(curso.nota)} · até {reais(curso.preco)}</span>
@@ -143,7 +143,7 @@ const schema = [
                 )}
                 {l && (
                   <li class="trilha__item">
-                    {l.imagem ? <img src={l.imagem} alt="" width="96" height="96" loading="lazy" decoding="async" class="trilha__livro" /> : <span class="trilha__vazio" />}
+                    {l.imagem ? <img src={l.imagem} alt={`Capa do livro ${l.nome}`} width="96" height="96" loading="lazy" decoding="async" class="trilha__livro" /> : <span class="trilha__vazio" />}
                     <span class="trilha__tipo">Livro</span>
                     <a href={`/produto/${l.id}/`} data-bloco={`cursos-${c.slug}-trilha`}>{l.nome}</a>
                     <span class="trilha__meta">{l.status === 'ativo' ? `a partir de ${reais(l.preco)}` : 'ver onde comprar'}</span>

@@ -50,7 +50,8 @@
       "preco": 288
     }
   ],
-  "imagemAlt": "Teyun Q-24",
+  "imagem": "/images/produtos/teyun-q-24.webp",
+  "imagemAlt": "Interface de áudio Teyun Q-24",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
@@ -127,6 +128,5 @@
     ]
   ],
   "nota": 4.8,
-  "avaliacoes": 1030,
-  "imagem": "/images/produtos/teyun-q-24.webp"
+  "avaliacoes": 1030
 }

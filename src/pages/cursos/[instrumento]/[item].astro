@@ -61,7 +61,10 @@ const quandoOutro = [
   ...(maisCaro && !maisAvaliado ? [{ texto: 'Se quiser algo mais completo:', alvo: maisCaro }] : []),
 ];
 
-const titulo = `${p.nome} vale a pena? Nota ${notaBR(p.nota)} de ${aval} ${quem}`;
+// A versão mais completa que cabe nos ~60 caracteres da SERP.
+const titulo =
+  [`${p.nome} vale a pena? Nota ${notaBR(p.nota)} de ${aval} ${quem}`, `${p.nome} vale a pena? Nota ${notaBR(p.nota)}`, `${p.nome} vale a pena?`].find((t) => t.length <= 60) ??
+  `${p.nome}: vale a pena?`;
 const descricao = `${p.nome}, de ${p.produtor}: nota ${notaBR(p.nota)} em ${aval} avaliações na Hotmart, preço de tabela ${reais(p.preco)}, ${nivelMin}. Para quem é, o que inclui e como se compara a outros ${curso ? 'cursos' : 'e-books'} ${hub.de}.`;
 
 const faq = [

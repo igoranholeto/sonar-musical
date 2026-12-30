@@ -171,6 +171,50 @@
   status = 301
   force = true
 
+# Fichas repetidas (29/12/2026): o mesmo produto estava cadastrado duas vezes, com título e
+# descrição iguais. Ficou uma ficha de cada; a outra leva para ela.
+[[redirects]]
+  from = "/produto/fender-frontman-10g-2/"
+  to = "/produto/fender-frontman-10g/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/produto/yamaha-pacifica-012-branca/"
+  to = "/produto/yamaha-pacifica-012/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/produto/boss-katana-mini-7w/"
+  to = "/produto/boss-katana-mini/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/produto/taylor-academy-10/"
+  to = "/produto/taylor-academy-10e/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/produto/interface-de-audio-de-entrada/"
+  to = "/produto/teyun-q-24/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/produto/squier-bullet-stratocaster-2/"
+  to = "/produto/squier-bullet-stratocaster/"
+  status = 301
+  force = true
+
+# Pedaço da vitrine que o navegador busca depois (black-friday/mais.astro): não é página.
+[[headers]]
+  for = "/black-friday/mais/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # Headers de segurança em todas as páginas.
 # A CSP do site fica numa <meta> no BaseLayout (sem 'unsafe-eval' e sem unpkg). Aqui ela
 # não pode ir no "/*": a Netlify soma as regras que casam com o caminho, e duas CSPs

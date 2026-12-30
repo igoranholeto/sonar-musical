@@ -31,7 +31,7 @@ export default defineConfig({
     // com ficha curta, ver fichaIndexavel) também fica fora: no sitemap ela virava
     // "Excluída pela tag noindex" no GSC. O filtro roda no build:done, com o dist pronto.
     filter: (page) =>
-      !page.includes('/busca/') && !page.includes('/contato-enviado/') && !page.includes('/newsletter/') && !page.includes('/alerta') &&
+      !page.includes('/busca/') && !page.includes('/black-friday/mais/') && !page.includes('/contato-enviado/') && !page.includes('/newsletter/') && !page.includes('/alerta') &&
       !paginaNoindex(page),
   })],
   compressHTML: true,

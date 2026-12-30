@@ -36,6 +36,8 @@ export interface Variacao {
 export interface Oferta {
   id: string;
   nome: string;
+  /** Cor ou versão, quando outra ficha tem o mesmo nome. */
+  variante?: string;
   marca: string | null;
   categoria?: string;
   categoriaNome: string;
@@ -102,6 +104,9 @@ export const NOMES_CATEGORIA: Record<string, { singular: string; plural: string 
   acessorio: { singular: 'Acessório', plural: 'Acessórios' },
   livro: { singular: 'Livro de música', plural: 'Livros de música' },
 };
+
+/** Cards da vitrine geral que vão no HTML; os outros vêm de /black-friday/mais/. */
+export const CARDS_NO_HTML = 400;
 
 export const ORDEM_CATEGORIAS = Object.keys(NOMES_CATEGORIA);
 
@@ -235,6 +240,7 @@ function montarOferta(p: CollectionEntry<'produtos'>, posts: PostQueRecomenda[])
   return {
     id: p.id,
     nome: d.nome,
+    variante: d.variante,
     marca: categoria === 'livro' ? null : detectMarca(d.nome),
     categoria,
     categoriaNome: categoria ? NOMES_CATEGORIA[categoria]?.singular ?? categoria : 'Equipamento',
