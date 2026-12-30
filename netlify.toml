@@ -259,8 +259,9 @@
   to = "/afinador/"
   status = 301
 
+# Com * o Netlify ignora a regra (ela casaria com o próprio /acordes/); :resto exige algo depois.
 [[redirects]]
-  from = "/acordes/*"
+  from = "/acordes/:resto"
   to = "/acordes/"
   status = 301
 
