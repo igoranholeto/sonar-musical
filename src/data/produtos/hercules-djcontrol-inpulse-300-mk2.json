@@ -1,8 +1,8 @@
 {
   "nome": "Hercules DJControl Inpulse 300 MK2",
   "meli": "https://meli.la/2XHvwUP",
-  "preco": 2977,
-  "precoEm": "2026-12-29",
+  "preco": 2957,
+  "precoEm": "2026-12-30",
   "categoria": "controlador",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2026-12-29",
       "preco": 2977
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 2957
     }
   ],
   "nota": 4.9,
@@ -87,7 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "parcelas": "10x R$ 297,70 sem juros",
+    "parcelas": "10x R$ 295,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controladora-dj-hercules-dj-control-inpulse-300-mk2-p/p/MLB28127179"
   }

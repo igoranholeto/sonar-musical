@@ -1,8 +1,8 @@
 {
   "nome": "Interface de áudio Focusrite Scarlett 4i4 (4ª geração)",
   "meli": "https://meli.la/1GGx9bu",
-  "preco": 2575,
-  "precoEm": "2026-12-29",
+  "preco": 2539,
+  "precoEm": "2026-12-30",
   "categoria": "interface",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-29",
       "preco": 2575
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 2539
     }
   ],
   "nota": 5,
@@ -115,7 +119,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 247,51",
+    "parcelas": "12x R$ 244,07",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-focusrite-scarlett-4i4-4th-gen/p/MLB38047218"
   }

@@ -72,7 +72,7 @@ integrantes:
           nome: Epiphone Les Paul Standard
           preco: ~R$ 7.991
           obs: Timbre encorpado de humbucker por menos.
-          urlAfiliado: https://meli.la/2WHyAFA
+          urlAfiliado: https://meli.la/2LBjsZc
       - tipo: Pedais
         original:
           nome: Boss CE-2 Chorus (vintage)
@@ -118,7 +118,7 @@ integrantes:
           nome: Pearl Roadshow
           preco: ~R$ 5.469
           obs: Kit de entrada com boa projeção para ensaio.
-          urlAfiliado: https://meli.la/11MM4fN
+          urlAfiliado: https://meli.la/1iopEhp
     foto: /images/marcelo-bonfa-integrante-sonar.webp
     fotoAlt: "Marcelo Bonfá tocando bateria ao vivo, de camisa branca"
 albuns:

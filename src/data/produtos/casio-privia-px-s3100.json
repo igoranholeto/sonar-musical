@@ -1,8 +1,8 @@
 {
   "nome": "Casio Privia PX-S3100 (piano digital)",
-  "meli": "https://meli.la/2biLtXj",
-  "preco": 5690,
-  "precoEm": "2026-12-29",
+  "meli": "https://meli.la/1D9GE26",
+  "preco": 6028,
+  "precoEm": "2026-12-30",
   "categoria": "piano",
   "historico": [
     {
@@ -80,13 +80,21 @@
     {
       "data": "2026-12-13",
       "preco": 5690
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 6028
     }
   ],
   "imagemAlt": "Casio Privia PX-S3100 (piano digital)",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-29",
-    "catalogo": "https://www.mercadolivre.com.br/piano-digital-casio-px-s3100-88-teclas-bluetooth-pxs3100-110v220v/p/MLB27732949"
+    "status": "ativo",
+    "desde": "2026-12-30",
+    "antes": 6552,
+    "off": 7,
+    "parcelas": "10x R$ 602,80 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/piano-digital-casio-privia-px-s3100-de-88-teclas-com-pedal/p/MLB23982084"
   },
   "ficha": [
     [
@@ -174,7 +182,7 @@
       "11,4 kg"
     ]
   ],
-  "nota": 4.9,
-  "avaliacoes": 30,
+  "nota": 5,
+  "avaliacoes": 12,
   "imagem": "/images/produtos/casio-privia-px-s3100.webp"
 }

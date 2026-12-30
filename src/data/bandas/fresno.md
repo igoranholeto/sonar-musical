@@ -71,7 +71,7 @@ integrantes:
     original:
       nome: Bateria acústica de cinco peças
       similar: Pearl Roadshow 22
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
     low:
       nome: König Bateria 20
       obs: Kit de entrada.

@@ -562,6 +562,8 @@ const MAP = {
   'melhores-marcas-de-baixo': { kicker: "BAIXO · 2027", l1: "MARCAS DE", l2: "BAIXO", q: "File:Messer Chups - Le Confort Moderne, Poitiers (2011-11-19 00.02.00 by Xi WEG).jpg" },
   'melhores-marcas-de-pandeiro': { kicker: "PERCUSSÃO · 2027", l1: "MARCAS DE", l2: "PANDEIRO", q: "File:Capoeira Angola instruments.jpg" },
   'acordes-de-teclado': { kicker: "TECLADO · COM PDF", l1: "ACORDES", l2: "DE TECLADO", q: "File:Piano practice hands.jpg" },
+  // Lote 2026-12-30
+  'vedo-e-bom': { kicker: "MARCAS · 2027", l1: "VEDO", l2: "É BOM?", q: "File:Soprano saxophone (52689498711).jpg" },
 };
 
 // Posts com MOTIVO de guitarra (texto vem do POSTS de gen-covers; aqui só a query da foto CC).

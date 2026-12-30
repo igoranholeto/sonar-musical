@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha CK61",
   "meli": "https://meli.la/12Sw2E6",
-  "preco": 8690,
-  "precoEm": "2026-12-29",
+  "preco": 9063,
+  "precoEm": "2026-12-30",
   "categoria": "teclado",
   "historico": [
     {
@@ -72,13 +72,17 @@
     {
       "data": "2026-12-29",
       "preco": 8690
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 9063
     }
   ],
   "imagemAlt": "Yamaha CK61",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "12x R$ 835,25",
+    "parcelas": "10x R$ 906,31 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-yamaha-ck61-61-teclas-stage-keyboard-bluetooth/p/MLB28959370"
   },

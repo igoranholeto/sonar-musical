@@ -219,10 +219,10 @@ function importar(arq) {
   const idsDoPainel = new Set(novas.map((v) => v.id));
   const acha = (p) =>
     vendas.find((v) => v.pedido === p.id || v.pedidoPainel === p.id) ??
-    // O painel às vezes mostra outro número para o mesmo pedido: mesma data e mesmo valor.
+    // O painel às vezes mostra outro número para o mesmo pedido: mesma data, mesmo valor e mesmo anúncio.
     (p.data &&
       vendas.find(
-        (v) => !v.pedidoPainel && !idsDoPainel.has(v.pedido) && v.data === p.data && Math.abs(v.venda - p.venda) < 0.01,
+        (v) => !v.pedidoPainel && !idsDoPainel.has(v.pedido) && v.data === p.data && Math.abs(v.venda - p.venda) < 0.01 && (!v.mlb || !p.mlb || v.mlb === p.mlb),
       ));
 
   const log = [];

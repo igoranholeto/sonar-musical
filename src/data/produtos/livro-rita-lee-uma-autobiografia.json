@@ -1,8 +1,8 @@
 {
   "nome": "Livro Rita Lee: Outra Autobiografia",
   "meli": "https://meli.la/1boeUHb",
-  "preco": 53,
-  "precoEm": "2026-12-29",
+  "preco": 52,
+  "precoEm": "2026-12-30",
   "categoria": "livro",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-29",
       "preco": 53
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 52
     }
   ],
   "nota": 4.9,
@@ -127,8 +131,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 75,
-    "off": 29,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/rita-lee-lee-rita-globo-livros-capa-mole/p/MLB24046111"
   },

@@ -4445,4 +4445,11 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by/2.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/16279202",
   },
+  {
+    descricao: "Soprano saxophone (52689498711) (post: vedo-e-bom)",
+    autor: "Auckland Museum Collections from Auckland, Aotearoa New Zealand",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/148568975",
+  },
 ];

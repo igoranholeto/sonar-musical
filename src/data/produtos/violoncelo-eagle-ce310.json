@@ -1,8 +1,8 @@
 {
   "nome": "Violoncelo Eagle CE310 4/4",
   "meli": "https://meli.la/1sfBVA3",
-  "preco": 4299,
-  "precoEm": "2026-12-29",
+  "preco": 4249,
+  "precoEm": "2026-12-30",
   "categoria": "violino",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-29",
       "preco": 4299
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 4249
     }
   ],
   "nota": 5,
@@ -121,9 +125,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "antes": 7382,
-    "off": 41,
-    "parcelas": "10x R$ 430 sem juros",
+    "antes": 6999,
+    "off": 39,
+    "parcelas": "12x R$ 408,49",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-eagle-ce310/p/MLB42480012"
   },

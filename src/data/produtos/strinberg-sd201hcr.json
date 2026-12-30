@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg SD201HCR",
   "meli": "https://meli.la/29xc6sy",
-  "preco": 1162,
-  "precoEm": "2026-12-29",
+  "preco": 1240,
+  "precoEm": "2026-12-30",
   "categoria": "violao",
   "historico": [
     {
@@ -160,6 +160,10 @@
     {
       "data": "2026-12-29",
       "preco": 1162
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 1240
     }
   ],
   "imagem": "/images/produtos/strinberg-sd201hcr.webp",
@@ -167,9 +171,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1630,
-    "off": 28,
-    "parcelas": "12x R$ 112,86",
+    "antes": 1550,
+    "off": 20,
+    "parcelas": "10x R$ 124 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-strinberg-sd201hcr-destro-6-cordas-mahogany-satin/p/MLB19463605"
   },

@@ -1,24 +1,28 @@
 {
   "nome": "Bateria Pearl Roadshow (bumbo de 22\")",
-  "meli": "https://meli.la/11MM4fN",
-  "preco": 5699,
-  "precoEm": "2026-12-29",
+  "meli": "https://meli.la/1iopEhp",
+  "preco": 6299,
+  "precoEm": "2026-12-30",
   "categoria": "bateria",
   "historico": [
     {
       "data": "2026-12-29",
       "preco": 5699
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 6299
     }
   ],
   "imagemAlt": "Bateria Pearl Roadshow (bumbo de 22\")",
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-29",
-    "antes": 5999,
-    "off": 5,
-    "parcelas": "12x R$ 547,77",
+    "desde": "2026-12-30",
+    "parcelas": "10x R$ 629,90 sem juros",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/bateria-pearl-roadshow-bumbo-22-c-ferragens-banco-pedal-cor-royal-blue-metallic/p/MLB35477167"
+    "catalogo": "https://www.mercadolivre.com.br/bateria-pearl-roadshow-bumbo-22-c-ferragens-banco-pedal-cor-pure-white/p/MLB35477212"
   },
-  "imagem": "/images/produtos/pearl-roadshow-22.webp"
+  "imagem": "/images/produtos/pearl-roadshow-22.webp",
+  "nota": 4.8,
+  "avaliacoes": 48
 }

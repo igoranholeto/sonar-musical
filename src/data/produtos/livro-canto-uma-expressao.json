@@ -1,8 +1,8 @@
 {
   "nome": "Livro Canto, uma Expressão, de Mônica Marsola e Tutti Baê",
   "meli": "https://meli.la/21eEN47",
-  "preco": 61,
-  "precoEm": "2026-12-29",
+  "preco": 64,
+  "precoEm": "2026-12-30",
   "categoria": "livro",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-29",
       "preco": 61
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 64
     }
   ],
   "nota": 5,

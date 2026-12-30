@@ -1,8 +1,8 @@
 {
   "nome": "Aroma TDX-25 II",
   "meli": "https://meli.la/2z5gnyT",
-  "preco": 4959,
-  "precoEm": "2026-12-29",
+  "preco": 5119,
+  "precoEm": "2026-12-30",
   "categoria": "bateria",
   "historico": [
     {
@@ -96,15 +96,19 @@
     {
       "data": "2026-12-29",
       "preco": 4959
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 5119
     }
   ],
   "imagemAlt": "Aroma TDX-25 II",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 6199,
-    "off": 20,
-    "parcelas": "10x R$ 495,92 sem juros",
+    "antes": 5451,
+    "off": 6,
+    "parcelas": "10x R$ 511,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-aroma-tdx-25-ii-9-corpos-bluetooth-420-sons/p/MLB49042208"
   },

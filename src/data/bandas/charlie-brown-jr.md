@@ -65,7 +65,7 @@ integrantes:
           nome: Epiphone Les Paul Standard
           preco: ~R$ 7.991
           obs: "Humbucker encorpado para as levadas mais pesadas."
-          urlAfiliado: https://meli.la/2WHyAFA
+          urlAfiliado: https://meli.la/2LBjsZc
   - nome: Thiago Castanho
     foto: /images/bandas/charlie-brown-jr-thiago-castanho.webp
     fotoAlt: "Thiago Castanho cantando e tocando guitarra no palco em 2026"

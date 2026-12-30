@@ -186,8 +186,8 @@ integrantes:
           nome: Ampeg BA-115
           preco: ~R$ 11.676
           obs: Combo compacto com grave definido.
-          similar: "Ampeg Rocket Bass RB-115"
-          urlAfiliado: https://meli.la/2bjY7RU
+          similar: "Ampeg Rocket Bass RB-110"
+          urlAfiliado: https://meli.la/2srbNse
   - nome: Brooks Wackerman
     funcao: Bateria
     foto: /images/brooks-wackerman-sonar.jpg

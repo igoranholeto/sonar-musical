@@ -106,7 +106,7 @@ integrantes:
     low:
       nome: Pearl Roadshow 22
       obs: Vem completo e tem o bumbo grande que esse som pede.
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
 albuns:
 - nome: Alive!
   ano: 1975

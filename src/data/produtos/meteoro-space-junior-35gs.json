@@ -1,8 +1,8 @@
 {
   "nome": "Meteoro Space Junior 35GS",
   "meli": "https://meli.la/2WR4ZqB",
-  "preco": 600,
-  "precoEm": "2026-12-29",
+  "preco": 590,
+  "precoEm": "2026-12-30",
   "categoria": "amplificador",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-28",
       "preco": 600
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 590
     }
   ],
   "imagem": "/images/produtos/meteoro-space-junior-35gs.webp",
@@ -95,7 +99,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-28",
-    "parcelas": "12x R$ 58,02",
+    "antes": 628,
+    "off": 6,
+    "parcelas": "12x R$ 57,05",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-guitarra-meteoro-space-junior-vulcano-35gs-35w/up/MLBU1462632453"
   },

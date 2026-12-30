@@ -1,10 +1,10 @@
 {
   "nome": "Mesa de som Vedo VDA208L (8 canais)",
   "meli": "https://meli.la/1GfBVFe",
-  "preco": 487,
+  "preco": 482,
   "categoria": "estudio",
   "nota": 4.8,
-  "avaliacoes": 486,
+  "avaliacoes": 487,
   "ficha": [
     [
       "Marca",
@@ -43,18 +43,22 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 1080,
-    "off": 54,
+    "off": 55,
     "pix": true,
     "cartao": 524,
     "parcelas": "10x R$ 52,38 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/console-de-mixagem-analogica-vedo-vda208l-8-canais-bluetooth-usb-phantom/p/MLB28570157"
   },
-  "precoEm": "2026-12-29",
+  "precoEm": "2026-12-30",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 487
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 482
     }
   ],
   "imagem": "/images/produtos/vedo-vda208l.webp",

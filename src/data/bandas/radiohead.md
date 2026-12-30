@@ -120,8 +120,8 @@ integrantes:
   - tipo: Amplificador
     original:
       nome: Ampeg e Ashdown
-      similar: Ampeg Rocket Bass RB-115
-      urlAfiliado: https://meli.la/2bjY7RU
+      similar: Ampeg Rocket Bass RB-110
+      urlAfiliado: https://meli.la/2srbNse
     low:
       nome: Fender Rumble 25
       obs: Para estudar em casa.

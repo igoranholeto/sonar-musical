@@ -136,8 +136,8 @@ integrantes:
           nome: Ampeg BA-115
           preco: ~R$ 11.676
           obs: Combo compacto com o tom grave característico Ampeg.
-          similar: "Ampeg Rocket Bass RB-115"
-          urlAfiliado: https://meli.la/2bjY7RU
+          similar: "Ampeg Rocket Bass RB-110"
+          urlAfiliado: https://meli.la/2srbNse
   - foto: /images/lars-ulrich-integrante-sonar.jpg
     fotoAlt: "Lars Ulrich tocando a bateria Tama amarela em estádio lotado com o Metallica"
     pontos:

@@ -1,20 +1,26 @@
 {
   "nome": "Amplificador de baixo Hartke HD75",
   "meli": "https://meli.la/1GXS6eE",
-  "preco": 4556,
-  "precoEm": "2026-12-29",
+  "preco": 4244,
+  "precoEm": "2026-12-30",
   "categoria": "amplificador",
   "historico": [
     {
       "data": "2026-12-29",
       "preco": 4556
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 4244
     }
   ],
   "imagemAlt": "Amplificador de baixo Hartke HD75",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-29",
-    "parcelas": "10x R$ 455,70 sem juros",
+    "antes": 4990,
+    "off": 14,
+    "parcelas": "10x R$ 424,40 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-baixo-hartke-75watts-combo-hd75-cor-preto/p/MLB24059039"
   },

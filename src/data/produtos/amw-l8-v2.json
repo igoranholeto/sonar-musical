@@ -1,7 +1,7 @@
 {
   "nome": "Mesa de som AMW L8 V2 (8 canais)",
   "meli": "https://meli.la/19dG7s8",
-  "preco": 885,
+  "preco": 944,
   "categoria": "estudio",
   "nota": 4.8,
   "avaliacoes": 243,
@@ -50,17 +50,21 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 1059,
-    "off": 16,
-    "pix": true,
+    "antes": 1049,
+    "off": 10,
+    "parcelas": "12x R$ 91,65",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-amw-l8-com-8-canais-de-entrada-xlr-player-reverb-efx-auxiliar-interface-usb-gravador/p/MLB25555230"
   },
-  "precoEm": "2026-12-29",
+  "precoEm": "2026-12-30",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 885
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 944
     }
   ],
   "imagem": "/images/produtos/amw-l8-v2.webp",

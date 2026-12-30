@@ -137,7 +137,8 @@
     { "frase": "cerca de **R$ #** de diferença.", "conta": "focusrite-scarlett-solo-4-geracao - focusrite-scarlett-solo-3-geracao" }
   ],
   "guitarra-cort-e-boa": [
-    { "frase": "custa cerca de R$ # a mais. O", "conta": "epiphone-les-paul-standard-50s - cort-cr300" }
+    { "frase": "custa cerca de R$ # a mais. O", "conta": "epiphone-les-paul-standard-50s - cort-cr300" },
+    { "frase": "2.000: custa cerca de **R$ #** e tem", "conta": "cort-x100" }
   ],
   "guitarra-michael-e-boa": [
     { "frase": "Custa cerca de R$ # a mais que", "conta": "michael-gml600 - michael-gm730n" }
@@ -198,6 +199,9 @@
   ],
   "melhor-baixo-ate-1500-reais": [
     { "frase": "R$ 1.202, uns R$ # a menos que", "conta": "tagima-millenium-4-ativo - tagima-tbm-4" }
+  ],
+  "melhor-baixo-ate-3000-reais": [
+    { "frase": "por cerca de R$ #. O braço", "conta": "ibanez-gsr205" }
   ],
   "melhor-baixo-para-igreja": [
     { "frase": "**R$ 1.304**, uns R$ # a menos que", "conta": "giannini-gb205a - strinberg-sab500-5-cordas-ativo" },
@@ -276,6 +280,14 @@
     { "frase": "por cerca de R$ # a menos. A", "conta": "behringer-umc202hd - behringer-umc22" },
     { "frase": "economiza cerca de R$ # com a UMC22.\"", "conta": "behringer-umc202hd - behringer-umc22" }
   ],
+  "melhor-interface-de-audio-ate-2000-reais": [
+    { "frase": "geração)** (cerca de R$ #), com quase", "conta": "focusrite-scarlett-solo-4-geracao" },
+    { "frase": "geração** (cerca de R$ #) usa USB-C", "conta": "focusrite-scarlett-solo-4-geracao" },
+    { "frase": "geração (cerca de R$ #). Com 4", "conta": "focusrite-scarlett-solo-4-geracao" }
+  ],
+  "melhor-interface-de-audio-para-guitarra-2026": [
+    { "frase": "por cerca de R$ #.\"", "conta": "focusrite-scarlett-solo-4-geracao" }
+  ],
   "melhor-mesa-de-som-ate-1000-reais": [
     { "frase": "AMW compensa os R$ # a mais que", "conta": "amw-l8-v2 - mesa-de-som-voik-vmx-08" }
   ],
@@ -298,6 +310,9 @@
   ],
   "melhor-microfone-para-podcast": [
     { "frase": "**R$ 375**, uns R$ # a menos que", "conta": "fifine-k688 - fifine-am8" }
+  ],
+  "melhor-pandeiro": [
+    { "frase": "**INMETRO**. Custa cerca de **R$ #** e tem", "conta": "pandeiro-buba-meu-primeiro" }
   ],
   "melhor-pedal-de-bumbo": [
     { "frase": "custa cerca de R$ # a mais que", "conta": "mapex-p410-pedal-bumbo - mapex-p250-pedal-bumbo" },
@@ -354,7 +369,8 @@
   ],
   "melhor-piano-digital-ate-4000-reais": [
     { "frase": "você ganha pelos R$ # a mais que", "conta": "casio-privia-px-s1100 - yamaha-p-45-piano-digital" },
-    { "frase": "Yamaha. Para gastar R$ # a menos com", "conta": "casio-privia-px-s1100 - yamaha-p-45-piano-digital" }
+    { "frase": "Yamaha. Para gastar R$ # a menos com", "conta": "casio-privia-px-s1100 - yamaha-p-45-piano-digital" },
+    { "frase": "compacto. **nota 4,9 em 99 avaliações**, por cerca de **R$ #**.", "conta": "yamaha-p-145" }
   ],
   "melhor-piano-digital-ate-5000-reais": [
     { "frase": "custa cerca de R$ # a menos.\" },", "conta": "yamaha-p-225-piano-digital - yamaha-p-145" }
@@ -363,7 +379,6 @@
     { "frase": "anos, compensa os R$ # a mais que", "conta": "michael-wasm30n - harmonics-has-200l" }
   ],
   "melhor-saxofone-para-iniciante": [
-    { "frase": "dia compensar os R$ # a mais.", "conta": "vedo-sax-alto - konig-sax-alto" },
     { "frase": "si só os R$ # a mais sobre", "conta": "halk-sax-alto - konig-sax-alto" }
   ],
   "melhor-tamborim": [
@@ -371,9 +386,6 @@
   ],
   "melhor-tanta-para-pagode": [
     { "frase": "**R$ 440**, uns R$ # a mais que", "conta": "rebolo-phx-conico - rebolo-izzo-12" }
-  ],
-  "melhor-teclado-arranjador": [
-    { "frase": "saindo cerca de R$ # mais barato (cerca", "conta": "yamaha-psr-sx600 - yamaha-psr-sx620" }
   ],
   "melhor-teclado-ate-1000-reais": [
     { "frase": "por cerca de R$ # a menos. A", "conta": "casio-ct-s300 - casio-ct-s200" }
@@ -420,6 +432,9 @@
   "melhor-viola-caipira-ate-1000-reais": [
     { "frase": "público. Custa uns R$ # a mais que", "conta": "strinberg-vs25e - giannini-vs-14-eq" }
   ],
+  "melhor-violao-ate-300-reais": [
+    { "frase": "à casa dos R$ #.\"", "conta": "livre" }
+  ],
   "melhor-violao-ate-500-reais": [
     { "frase": "é alto. Por R$ # a mais, a", "conta": "livre" },
     { "frase": "os cerca de R$ # a mais que", "conta": "giannini-performance-gd-1-eq - giannini-start-s-14" },
@@ -432,6 +447,9 @@
     { "frase": "Por uns R$ # a mais que", "conta": "giannini-nf-14-start-flat-nylon - giannini-n14-natural" },
     { "frase": "decidiu aprender, os R$ # a mais do", "conta": "giannini-n14-natural - 300" },
     { "frase": "{ rotulo: \"R$ #\", href: \"#giannini-gsf-1d-ceq-o-aço-de-corpo-pequeno\"", "conta": "livre" }
+  ],
+  "melhor-violao-eletroacustico-ate-1000-reais": [
+    { "frase": "capa e cabo\", \"4,8 (365)\", \"R$ #\"] },", "conta": "kit-violao-giannini-eletroacustico-aco" }
   ],
   "melhor-violao-eletroacustico-ate-2000-reais": [
     { "frase": "os cerca de R$ # a mais que", "conta": "fender-cd-60sce - strinberg-sd301-galaxy" },
@@ -529,6 +547,9 @@
   "roland-xps-30-vale-a-pena": [
     { "frase": "gastar cerca de R$ # a mais. O", "conta": "roland-juno-d6 - roland-xps-30" }
   ],
+  "saxofone-trompete-ou-flauta-transversal": [
+    { "frase": "1.269 | Vedo, R$ #, ou Eagle", "conta": "vedo-trompete-iniciante" }
+  ],
   "scarlett-2i2-4-geracao-vale-a-pena": [
     { "frase": "por cerca de R$ # a menos que", "conta": "focusrite-scarlett-2i2-4-geracao - focusrite-scarlett-solo-4-geracao" },
     { "frase": "Custa cerca de R$ # a mais que", "conta": "ssl-2 - focusrite-scarlett-2i2-4-geracao" }
@@ -558,7 +579,8 @@
     { "frase": "Katana Mini](/blog/melhor-mini-amplificador-de-guitarra-2026/) (R$ #) e um", "conta": "boss-katana-mini" },
     { "frase": "perto de **R$ #**. Com uma", "conta": "squier-affinity-stratocaster-preta + boss-katana-mini + cabo-santo-angelo-p10" },
     { "frase": "em torno de R$ #, e a", "conta": "tagima-tg-510 + boss-katana-mini + cabo-santo-angelo-p10" },
-    { "frase": "a diferença de R$ # paga um ótimo", "conta": "squier-affinity-stratocaster-preta - tagima-tg-510" }
+    { "frase": "a diferença de R$ # paga um ótimo", "conta": "squier-affinity-stratocaster-preta - tagima-tg-510" },
+    { "frase": "para canhotos\", \"R$ #\"] },", "conta": "squier-affinity-telecaster-lh" }
   ],
   "squier-debut-e-boa": [
     { "frase": "gastar cerca de R$ # a mais leva", "conta": "squier-sonic-stratocaster - squier-debut-stratocaster" },
@@ -597,6 +619,9 @@
   ],
   "tagima-tw-61-e-boa": [
     { "frase": "1.883 hoje, quase R$ # a mais pela", "conta": "tagima-tw-61 - tagima-tw-61-party-red" }
+  ],
+  "tamanho-de-violao-para-crianca": [
+    { "frase": "palheta por **R$ #**. O anúncio", "conta": "giannini-nr-1-2" }
   ],
   "teclado-yamaha-ou-casio": [
     { "frase": "por cerca de R$ #:** Casio CT-X800.", "conta": "casio-ct-x800" },
@@ -640,7 +665,9 @@
     { "frase": "custa cerca de R$ # a menos que", "conta": "yamaha-f310-tobacco-brown-sunburst - yamaha-c40mii" }
   ],
   "violino-eagle-ve441-e-bom": [
-    { "frase": "cerca de **R$ #** a mais.", "conta": "kit-violino-eagle-ve441 - eagle-ve441" }
+    { "frase": "cerca de **R$ #** a mais.", "conta": "kit-violino-eagle-ve441 - eagle-ve441" },
+    { "frase": "cerca de **R$ #** e **nota", "conta": "eagle-ve441" },
+    { "frase": "\"R$ 809\", \"R$ #\"], destaque: true", "conta": "eagle-ve441" }
   ],
   "yamaha-c40-e-bom": [
     { "frase": "versão fosca está R$ # mais barata. Antes", "conta": "yamaha-c40ii - yamaha-c40mii" }

@@ -97,7 +97,7 @@ integrantes:
     original:
       nome: Bateria acústica
       similar: Pearl Roadshow 22
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
     low:
       nome: König Bateria 20
       obs: Suficiente para estudar as levadas.

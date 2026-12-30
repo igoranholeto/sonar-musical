@@ -146,7 +146,7 @@ integrantes:
           nome: Pearl Roadshow
           preco: ~R$ 5.469
           obs: Kit completo de entrada com bom acabamento.
-          urlAfiliado: https://meli.la/11MM4fN
+          urlAfiliado: https://meli.la/1iopEhp
 albuns:
   - nome: Parachutes
     ano: 2000

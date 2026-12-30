@@ -1,8 +1,8 @@
 {
   "nome": "Monitor Yamaha HS5 (par)",
   "meli": "https://meli.la/12eoGqy",
-  "preco": 3352,
-  "precoEm": "2026-12-29",
+  "preco": 3368,
+  "precoEm": "2026-12-30",
   "categoria": "estudio",
   "historico": [
     {
@@ -112,13 +112,19 @@
     {
       "data": "2026-12-29",
       "preco": 3352
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 3368
     }
   ],
   "imagemAlt": "Monitor Yamaha HS5 (par)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "parcelas": "12x R$ 322,18",
+    "antes": 4909,
+    "off": 31,
+    "parcelas": "12x R$ 323,73",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/yamaha-hs-hs5-monitor-de-studio-profissional-70-w-preto/p/MLB22555723"
   },

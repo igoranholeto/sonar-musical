@@ -1,10 +1,10 @@
 {
   "nome": "Caixa ativa JBL Max 15",
-  "meli": "https://meli.la/2xRnP25",
-  "preco": 3599,
+  "meli": "https://meli.la/1jGLQQK",
+  "preco": 2879,
   "categoria": "estudio",
   "nota": 4.9,
-  "avaliacoes": 1258,
+  "avaliacoes": 9,
   "ficha": [
     [
       "Marca",
@@ -49,12 +49,14 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-27",
-    "parcelas": "12x R$ 345,92",
+    "desde": "2026-12-30",
+    "antes": 4300,
+    "off": 33,
+    "parcelas": "12x R$ 276,73",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/caixa-jbl-ativa-max15-350w-rms-15-bluetoothusb-cor-preto/p/MLB20998312"
+    "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-profissional-ativa-jbl-max-15-350w-rms-bivolt/up/MLBU1428663600"
   },
-  "precoEm": "2026-12-29",
+  "precoEm": "2026-12-30",
   "historico": [
     {
       "data": "2026-12-27",
@@ -63,6 +65,10 @@
     {
       "data": "2026-12-29",
       "preco": 3599
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 2879
     }
   ],
   "imagem": "/images/produtos/jbl-max-15.webp",

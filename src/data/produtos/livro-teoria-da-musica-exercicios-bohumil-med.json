@@ -1,8 +1,8 @@
 {
   "nome": "Livro Teoria da Música: Livro de Exercícios, de Bohumil Med",
   "meli": "https://meli.la/1s26dXh",
-  "preco": 100,
-  "precoEm": "2026-12-29",
+  "preco": 110,
+  "precoEm": "2026-12-30",
   "categoria": "livro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-18",
       "preco": 100
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 110
     }
   ],
   "nota": 4.9,
@@ -63,7 +67,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "4x R$ 25 sem juros",
+    "parcelas": "4x R$ 27,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teoria-da-musica-livro-de-exercicios-de-bohumil-med-editora-musimed-irmaos-vitale-capa-mole-em-portugues/p/MLB21165842"
   }

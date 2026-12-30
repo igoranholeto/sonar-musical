@@ -1,8 +1,8 @@
 {
   "nome": "Roland TD-02K",
   "meli": "https://meli.la/1HxzC94",
-  "preco": 3075,
-  "precoEm": "2026-12-29",
+  "preco": 2963,
+  "precoEm": "2026-12-30",
   "categoria": "bateria",
   "historico": [
     {
@@ -124,6 +124,10 @@
     {
       "data": "2026-12-29",
       "preco": 3075
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 2963
     }
   ],
   "nota": 4.9,
@@ -133,7 +137,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-23",
-    "parcelas": "12x R$ 295,63",
+    "antes": 3028,
+    "off": 2,
+    "parcelas": "12x R$ 284,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-compacta-roland-td-02k-td02k/p/MLB27903155"
   },

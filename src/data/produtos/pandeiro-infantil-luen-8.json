@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro infantil Luen 8\"",
   "meli": "https://meli.la/1Z9PGju",
-  "preco": 58,
-  "precoEm": "2026-12-29",
+  "preco": 60,
+  "precoEm": "2026-12-30",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,14 +12,16 @@
     {
       "data": "2026-12-29",
       "preco": 58
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 60
     }
   ],
   "imagemAlt": "Pandeiro infantil Luen 8\"",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "antes": 60,
-    "off": 3,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-infantil-abs-verde-citrico-pele-cristal-8-luen/p/MLB25951632"
   },

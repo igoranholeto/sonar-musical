@@ -1,13 +1,17 @@
 {
   "nome": "Clarinete Vogga VSCL701N em Si bemol (17 chaves)",
   "meli": "https://meli.la/1Rr2tHZ",
-  "preco": 805,
-  "precoEm": "2026-12-29",
+  "preco": 760,
+  "precoEm": "2026-12-30",
   "categoria": "sopro",
   "historico": [
     {
       "data": "2026-12-22",
       "preco": 805
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 760
     }
   ],
   "nota": 4.8,
@@ -46,8 +50,8 @@
     "status": "ativo",
     "desde": "2026-12-22",
     "antes": 1383,
-    "off": 41,
-    "parcelas": "12x R$ 77,89",
+    "off": 45,
+    "parcelas": "12x R$ 73,49",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/clarinete-si-bemol-vogga-vscl701n-boehm-17-chaves-resina-abs/p/MLB53218215"
   },

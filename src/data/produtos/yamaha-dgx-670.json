@@ -1,38 +1,22 @@
 {
   "nome": "Yamaha DGX-670 (piano digital)",
-  "meli": "https://meli.la/1vT2yGy",
-  "preco": 10999,
-  "precoEm": "2026-12-29",
+  "meli": "https://meli.la/1hb73Br",
+  "preco": 6599,
+  "precoEm": "2026-12-30",
   "categoria": "piano",
   "historico": [
     {
-      "data": "2026-11-17",
-      "preco": 8924
-    },
-    {
-      "data": "2026-11-18",
-      "preco": 9779
-    },
-    {
-      "data": "2026-11-21",
-      "preco": 10999
-    },
-    {
-      "data": "2026-12-12",
-      "preco": 10119
-    },
-    {
-      "data": "2026-12-13",
-      "preco": 10999
+      "data": "2026-12-30",
+      "preco": 6599
     }
   ],
   "imagemAlt": "Yamaha DGX-670 (piano digital)",
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-29",
-    "parcelas": "10x R$ 1.099 sem juros",
+    "desde": "2026-12-30",
+    "parcelas": "12x R$ 634,27",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/piano-yamaha-dgx670-com-estante-l300b-dgx-670-e-pedal-lp1b-cor-preto-110v220v/p/MLB27596092"
+    "catalogo": "https://www.mercadolivre.com.br/piano-digital-yamaha-dgx-670-88-teclas-bluetooth-630-sons-bivolt/p/MLB23964388"
   },
   "ficha": [
     [
@@ -40,28 +24,12 @@
       "Yamaha"
     ],
     [
-      "Linha",
-      "Piano Digital"
-    ],
-    [
       "Modelo",
       "DGX-670"
     ],
     [
-      "Tipo de alimentação",
-      "Corrente doméstica"
-    ],
-    [
       "Cor",
-      "Preto"
-    ],
-    [
-      "Acabamento",
-      "Preto/Fosco"
-    ],
-    [
-      "Altura",
-      "15,1 cm"
+      "Preto fosco"
     ],
     [
       "Quantidade de teclas",
@@ -72,41 +40,43 @@
       "Ação de martelo graduada"
     ],
     [
-      "É portátil",
-      "Sim"
+      "Polifonia máxima",
+      "256"
     ],
     [
-      "Com teclas sensíveis",
-      "Sim"
+      "Quantidade de ritmos",
+      "263"
+    ],
+    [
+      "Timbres",
+      "630"
     ],
     [
       "Com Bluetooth",
       "Sim"
     ],
     [
-      "Com display LED",
-      "Sim"
+      "Entradas e saídas",
+      "Microfone, AUX IN, fones, pedal, USB"
     ],
     [
-      "Com pedal",
-      "Sim"
+      "Medidas",
+      "139,7 x 44,5 x 15,1 cm"
     ],
     [
-      "Efeitos",
-      "Reverberação, Coro"
-    ],
-    [
-      "Terminais de entrada/saída",
-      "USB, Fones de ouvido"
-    ],
-    [
-      "Inclui acessórios",
-      "Sim"
+      "Peso",
+      "21,4 kg"
     ],
     [
       "Acessórios incluídos",
-      "Adaptador de energia CA (PA-300C), Cabo de energia, Cadastro no On-line Member, Estante para partitura, Estante para piano L-300B, Manual do proprietário"
+      "Fonte, pedal de sustain e suporte de partitura"
+    ],
+    [
+      "Estante",
+      "Não acompanha (L-300B vendida à parte)"
     ]
   ],
-  "imagem": "/images/produtos/yamaha-dgx-670.webp"
+  "imagem": "/images/produtos/yamaha-dgx-670.webp",
+  "nota": 5,
+  "avaliacoes": 35
 }

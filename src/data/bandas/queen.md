@@ -108,7 +108,7 @@ integrantes:
     low:
       nome: Pearl Roadshow 22
       obs: Bumbo de 22 polegadas para o som aberto.
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
 albuns:
 - nome: A Night at the Opera
   ano: 1975

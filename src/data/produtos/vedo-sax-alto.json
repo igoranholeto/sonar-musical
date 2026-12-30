@@ -1,8 +1,8 @@
 {
   "nome": "Saxofone Alto Vedo (laqueado, com case)",
-  "meli": "https://meli.la/22Vp1W8",
-  "preco": 1563,
-  "precoEm": "2026-12-29",
+  "meli": "https://meli.la/19Exrp4",
+  "preco": 1199,
+  "precoEm": "2026-12-30",
   "categoria": "sopro",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-23",
       "preco": 1563
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 1199
     }
   ],
   "imagemAlt": "Saxofone Alto Vedo (laqueado, com case)",
@@ -58,6 +62,10 @@
       "Curvo"
     ],
     [
+      "Palheta",
+      "Força entre 2,5 e 3"
+    ],
+    [
       "Comprimento",
       "65,5 cm"
     ],
@@ -68,9 +76,13 @@
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-09",
-    "parcelas": "12x R$ 150,23",
+    "desde": "2026-12-30",
+    "antes": 1889,
+    "off": 36,
+    "parcelas": "12x R$ 116,49",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-profissional-vedo-laqueado-sax-com-case-estojo/up/MLBU5836067505"
-  }
+    "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-profissional-vedo-laqueado-sax-com-case-estojo/up/MLBU4257827395"
+  },
+  "nota": 4.7,
+  "avaliacoes": 73
 }

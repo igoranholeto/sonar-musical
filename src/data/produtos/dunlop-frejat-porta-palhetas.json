@@ -1,8 +1,8 @@
 {
   "nome": "Porta-palhetas com 5 palhetas Dunlop Frejat",
   "meli": "https://meli.la/2r1VYZ5",
-  "preco": 29,
-  "precoEm": "2026-12-29",
+  "preco": 27,
+  "precoEm": "2026-12-30",
   "categoria": "acessorio",
   "historico": [
     {
@@ -16,12 +16,18 @@
     {
       "data": "2026-12-29",
       "preco": 29
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 27
     }
   ],
   "imagemAlt": "Porta-palhetas com 5 palhetas Dunlop Frejat",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-17",
+    "antes": 29,
+    "off": 8,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/porta-palheta-dolphin-pedestal-c-5-palhetas-dunlop-frejat/up/MLBU1424455283"
   },

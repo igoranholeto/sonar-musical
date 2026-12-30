@@ -1,8 +1,8 @@
 {
   "nome": "Livro Método de Divisão Musical, de Paschoal Bona",
   "meli": "https://meli.la/2K8ZXLZ",
-  "preco": 30,
-  "precoEm": "2026-12-29",
+  "preco": 31,
+  "precoEm": "2026-12-30",
   "categoria": "livro",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-29",
       "preco": 30
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 31
     }
   ],
   "nota": 5,

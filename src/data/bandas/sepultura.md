@@ -119,7 +119,7 @@ integrantes:
     low:
       nome: Pearl Roadshow 22
       obs: Mesma marca e mesmo diâmetro de bumbo.
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
   - tipo: Percussão
     original:
       nome: Berimbau e tambores de Roots

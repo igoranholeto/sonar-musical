@@ -85,8 +85,8 @@ integrantes:
   - tipo: Amplificador
     original:
       nome: Ampeg
-      similar: Ampeg Rocket Bass RB-115
-      urlAfiliado: https://meli.la/2bjY7RU
+      similar: Ampeg Rocket Bass RB-110
+      urlAfiliado: https://meli.la/2srbNse
     low:
       nome: Vox Pathfinder Bass 10
       obs: Pequeno, para estudar em casa.
@@ -102,7 +102,7 @@ integrantes:
     original:
       nome: Rogers com pratos Paiste 2002
       similar: Pearl Roadshow 22
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
     low:
       nome: König Bateria 20
       obs: Kit simples, do jeito que o punk pede.

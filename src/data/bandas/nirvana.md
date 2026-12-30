@@ -90,7 +90,7 @@ integrantes:
     low:
       nome: Pearl Roadshow 22
       obs: Kit completo com bumbo de 22 polegadas, o tamanho que esse som pede.
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
 albuns:
 - nome: Bleach
   ano: 1989

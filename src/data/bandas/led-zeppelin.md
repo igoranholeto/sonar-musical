@@ -127,7 +127,7 @@ integrantes:
     low:
       nome: Pearl Roadshow 22
       obs: Bumbo de 22 polegadas e poucos tambores, como pede o estilo.
-      urlAfiliado: https://meli.la/11MM4fN
+      urlAfiliado: https://meli.la/1iopEhp
 albuns:
 - nome: Led Zeppelin II
   ano: 1969

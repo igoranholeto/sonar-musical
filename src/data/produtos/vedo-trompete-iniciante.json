@@ -1,8 +1,8 @@
 {
-  "nome": "Trompete Vedo VDXHJSD (Si bemol)",
-  "meli": "https://meli.la/1sRnJdb",
-  "preco": 709,
-  "precoEm": "2026-12-29",
+  "nome": "Trompete Vedo (Si bemol, prateado)",
+  "meli": "https://meli.la/22dbiff",
+  "preco": 674,
+  "precoEm": "2026-12-30",
   "categoria": "sopro",
   "historico": [
     {
@@ -56,45 +56,45 @@
     {
       "data": "2026-12-28",
       "preco": 709
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 674
     }
   ],
-  "nota": 5,
-  "avaliacoes": 5,
+  "nota": 4.9,
+  "avaliacoes": 130,
   "ficha": [
     [
       "Marca",
       "Vedo"
     ],
     [
-      "Modelo",
-      "VDXHJSD"
-    ],
-    [
       "Afinação",
       "Si bemol"
     ],
     [
-      "Acabamento",
-      "Laqueado dourado"
+      "Material",
+      "Latão"
     ],
     [
-      "Campana",
-      "123 mm"
+      "Acabamento",
+      "Laqueado prateado"
     ],
     [
       "Acompanha",
-      "Bocal 7C, estojo rígido, luvas e kit de limpeza (pela descrição)"
+      "Bocal 7C, estojo rígido, luvas, pano e kit de limpeza"
     ]
   ],
   "anuncio": {
     "status": "ativo",
-    "desde": "2026-12-17",
-    "antes": 1099,
-    "off": 35,
-    "parcelas": "12x R$ 68,56",
+    "desde": "2026-12-30",
+    "antes": 1199,
+    "off": 43,
+    "parcelas": "12x R$ 65,18",
     "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/trompete-iniciantes-instrumentos-em-si-bemol-com-bocal/up/MLBU5300490521"
+    "catalogo": "https://www.mercadolivre.com.br/vedo-trompete-iniciantes-instrumentos-em-si-bemol-com-bocal-cor-prateado/p/MLB75760097"
   },
   "imagem": "/images/produtos/vedo-trompete-iniciante.webp",
-  "imagemAlt": "Trompete Vedo VDXHJSD (Si bemol)"
+  "imagemAlt": "Trompete Vedo prateado em Si bemol, com estojo e acessórios"
 }

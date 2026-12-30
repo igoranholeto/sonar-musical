@@ -42,6 +42,7 @@ const CONFERIDAS = new Set([
   'baixo-yamaha-e-bom', 'bateria-voik-e-boa', 'casio-ct-x3000-ou-ct-x5000', 'guitarra-stratocaster-guia-completo',
   'melhor-amplificador-de-guitarra-ate-1000-reais', 'melhor-bateria-eletronica-ate-3000-reais', 'melhor-kit-violao-iniciante',
   'melhores-marcas-de-ukulele', 'violao-barato-e-bom', 'violao-strinberg-e-bom',
+  'vedo-e-bom', // 30/12/2026
 ]);
 const faixa = async (input, position = 'attention') => {
   const { data } = await sharp(input, { failOn: 'none' })

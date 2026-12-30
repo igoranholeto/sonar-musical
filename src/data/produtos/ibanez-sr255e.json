@@ -1,8 +1,8 @@
 {
   "nome": "Ibanez SR255E (5 cordas)",
-  "meli": "https://meli.la/2rTktKS",
-  "preco": 2992,
-  "precoEm": "2026-12-29",
+  "meli": "https://meli.la/2LBpzoo",
+  "preco": 3198,
+  "precoEm": "2026-12-30",
   "categoria": "baixo",
   "historico": [
     {
@@ -52,14 +52,22 @@
     {
       "data": "2026-12-29",
       "preco": 2992
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 3198
     }
   ],
   "imagemAlt": "Ibanez SR255E (5 cordas)",
   "imagem": "/images/produtos/ibanez-sr255e.webp",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-29",
-    "catalogo": "https://www.mercadolivre.com.br/baixo-ibanez-sr255e-tkf-5-cordas-ativo-destro-5/p/MLB79684768"
+    "status": "ativo",
+    "desde": "2026-12-30",
+    "antes": 4504,
+    "off": 29,
+    "parcelas": "10x R$ 319,82 sem juros",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/contrabaixo-ibanez-sr255e-5-cordas-okoume-captadores-dynamix/p/MLB79447872"
   },
   "ficha": [
     [
@@ -71,8 +79,8 @@
       "SR"
     ],
     [
-      "Código do fabricante",
-      "SR255E-TKF"
+      "Modelo",
+      "SR255E"
     ],
     [
       "Tipo de baixo",
@@ -81,10 +89,6 @@
     [
       "Orientação da mão",
       "Destro"
-    ],
-    [
-      "Cor",
-      "Cinza"
     ],
     [
       "Acabamento do corpo",
