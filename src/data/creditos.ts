@@ -4438,4 +4438,11 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/17114225",
   },
+  {
+    descricao: "The Podcave home studio update (post: amplificador-de-fone-de-ouvido)",
+    autor: "Tim Wilson",
+    licenca: "CC BY 2.0",
+    licencaUrl: "https://creativecommons.org/licenses/by/2.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/16279202",
+  },
 ];
