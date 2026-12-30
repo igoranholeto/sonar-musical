@@ -1,7 +1,7 @@
 {
   "nome": "Violino 4/4 modelo Stradivarius, de luthier, verniz a óleo",
   "meli": "https://meli.la/2hgkwkd",
-  "preco": 2490,
+  "preco": 2290,
   "precoEm": "2026-12-30",
   "categoria": "violino",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-28",
       "preco": 2490
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 2290
     }
   ],
   "nota": 5,
@@ -50,7 +54,9 @@
     "status": "ativo",
     "desde": "2026-12-11",
     "antes": 2689,
-    "off": 7,
+    "off": 14,
+    "pix": true,
+    "cartao": 2490,
     "parcelas": "10x R$ 249,01 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-44-stradivarius-luthier-verniz-a-oleo-profissional/up/MLBU4666422799"

@@ -1,13 +1,13 @@
 {
   "nome": "Amplificador de fones Santo Angelo AF8",
   "meli": "https://meli.la/1VgzjCe",
-  "preco": 1015,
+  "preco": 1019,
   "precoEm": "2026-12-30",
   "categoria": "estudio",
   "historico": [
     {
       "data": "2026-12-30",
-      "preco": 1015
+      "preco": 1019
     }
   ],
   "nota": 4.9,
@@ -43,6 +43,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-30",
-    "catalogo": "https://www.mercadolivre.com.br/p/MLB27641759"
+    "antes": 2299,
+    "off": 55,
+    "parcelas": "12x R$ 99,01",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/amplificador-de-fone-8-canais-santo-angelo-af8-com/p/MLB27641759"
   }
 }

@@ -1,13 +1,17 @@
 {
   "nome": "Viola Caipira Rozini Clássica RV155 (acústica)",
   "meli": "https://meli.la/1JDjLpp",
-  "preco": 1418,
+  "preco": 1701,
   "precoEm": "2026-12-30",
   "categoria": "viola",
   "historico": [
     {
       "data": "2026-12-29",
       "preco": 1418
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 1701
     }
   ],
   "imagemAlt": "Detalhe da boca e da roseta da viola Rozini Clássica RV155",
@@ -15,8 +19,8 @@
     "status": "ativo",
     "desde": "2026-12-29",
     "antes": 2026,
-    "off": 30,
-    "parcelas": "10x R$ 141,82 sem juros",
+    "off": 16,
+    "parcelas": "10x R$ 170,18 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/viola-rozini-caipira-classica-acustica-imbuia-fosca/p/MLB39343846"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Tagima TW-55 (Telecaster)",
   "meli": "https://meli.la/1qTMXz2",
-  "preco": 1099,
+  "preco": 1011,
   "precoEm": "2026-12-30",
   "categoria": "guitarra",
   "historico": [
@@ -135,7 +135,7 @@
     },
     {
       "data": "2026-12-30",
-      "preco": 1099
+      "preco": 1011
     }
   ],
   "imagem": "/images/produtos/tagima-tw-55-telecaster.webp",
@@ -144,7 +144,9 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1249,
-    "off": 12,
+    "off": 19,
+    "pix": true,
+    "cartao": 1099,
     "parcelas": "10x R$ 109,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-tw-55-serie-tw-destra-preta-com-braco-de-bordo/p/MLB29609687"
