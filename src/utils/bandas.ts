@@ -54,13 +54,16 @@ export type Integrante = Omit<IntegranteBanda, 'setup'> & {
   discos: Disco[];
 };
 
-/** "dos Titãs", "do Metallica", "de B.B. King". */
-export const comPreposicao = (h: Historia, nome: string) => `${h.preposicao} ${nome}`;
+/** "Os Beatles", não "os The Beatles": no plural o artigo em português toma o lugar do inglês. */
+const semThe = (h: Historia, nome: string) => (h.preposicao === 'dos' ? nome.replace(/^The /, '') : nome);
+
+/** "dos Titãs", "dos Beatles", "do Metallica", "de B.B. King". */
+export const comPreposicao = (h: Historia, nome: string) => `${h.preposicao} ${semThe(h, nome)}`;
 
 /** "os Titãs", "o Metallica", "a Legião Urbana", "B.B. King". */
 export const comArtigo = (h: Historia, nome: string) => {
   const artigo = { de: '', do: 'o ', da: 'a ', dos: 'os ', das: 'as ' }[h.preposicao];
-  return `${artigo}${nome}`;
+  return `${artigo}${semThe(h, nome)}`;
 };
 
 export async function historiaDaBanda(id: string): Promise<Historia> {

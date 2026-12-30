@@ -1,0 +1,175 @@
+preposicao: dos
+tituloSeo: 'Rolling Stones: integrantes, história e linha do tempo'
+descricaoSeo: Quem são os integrantes dos Rolling Stones, de onde veio o nome, o show de Copacabana, os discos,
+  os equipamentos da banda e um quiz para fãs.
+tituloEquipamentos: 'Equipamentos dos Rolling Stones: guitarras, baixo e bateria'
+descricaoEquipamentos: A Telecaster de cinco cordas do Keith Richards, a Gretsch do Charlie Watts e os baixos do
+  Bill Wyman, com opções mais baratas e o preço do dia.
+perguntaIntegrantes: Quais são os integrantes dos Rolling Stones?
+respostaIntegrantes: Os Rolling Stones são Mick Jagger (voz), Keith Richards (guitarra) e Ronnie Wood (guitarra).
+  Charlie Watts, baterista desde 1963, morreu em 2021 e Steve Jordan toca no lugar dele. Bill Wyman, o baixista,
+  saiu em 1993. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+membros:
+- nome: Mick Jagger
+  grupo: atual
+  sobre:
+  - Michael Philip Jagger nasceu em 26 de julho de 1943 em Dartford. Estudava na London School of Economics quando
+    largou tudo pela banda.
+  - Assina com Keith a maior parte das músicas. Toca gaita, guitarra base e teclado. [[Wikipédia|https://en.wikipedia.org/wiki/Mick_Jagger]]
+  som:
+  - Canta falando, com sotaque de blues e ataque forte nas consoantes. A extensão é curta, então dá para cantar
+    quase tudo no tom original. O difícil é a atitude.
+- nome: Keith Richards
+  grupo: atual
+  sobre:
+  - Keith nasceu em 18 de dezembro de 1943, também em Dartford, e foi expulso da escola técnica por faltar às aulas.
+  - O riff de "Satisfaction" veio enquanto dormia. Acordou, gravou e voltou a dormir. [[Wikipédia|https://en.wikipedia.org/wiki/Keith_Richards]]
+  som:
+  - Afinação em sol aberto, cinco cordas (sol, ré, sol, si, ré) e acordes que nunca caem exatamente no tempo. Comece
+    por "Start Me Up" e "Brown Sugar".
+  curiosidades:
+  - Tira a sexta corda da guitarra porque acha que ela atrapalha. [[Wikipédia|https://en.wikipedia.org/wiki/Keith_Richards]]
+- nome: Ronnie Wood
+  grupo: atual
+  sobre:
+  - Ronnie nasceu em 1º de junho de 1947. Tocou com Rod Stewart no Faces e no grupo de Jeff Beck antes de entrar
+    no lugar de Mick Taylor.
+  - Também é pintor, com exposições e retratos de outros músicos. [[Wikipédia|https://en.wikipedia.org/wiki/Ronnie_Wood]]
+  som:
+  - Costura as frases nos buracos que o Keith deixa. Use slide de vidro no dedo mínimo e afinação aberta, e escute
+    mais do que toca.
+- nome: Charlie Watts
+  grupo: ex
+  sobre:
+  - Charlie nasceu em 2 de junho de 1941. Trabalhava como designer em agência de publicidade e tocava jazz à noite.
+  - Morreu em 24 de agosto de 2021, aos 80 anos, depois de 58 na banda. [[Wikipédia|https://en.wikipedia.org/wiki/Charlie_Watts]]
+  som:
+  - Tira a mão do chimbal na hora em que bate a caixa, e isso dá o balanço dos Stones. Kit pequeno, volume médio
+    e nenhuma virada sobrando.
+  curiosidades:
+  - Usou a mesma marca de bateria, Gretsch, a partir de 1968. [[Wikipédia|https://en.wikipedia.org/wiki/Charlie_Watts]]
+- nome: Bill Wyman
+  grupo: ex
+  sobre:
+  - Bill nasceu em 24 de outubro de 1936 e passou no teste para os Stones em dezembro de 1962. A banda gostou do
+    baixo e gostou mais ainda dos amplificadores dele.
+  - Voltou a gravar com o grupo em 2023. [[Wikipédia|https://en.wikipedia.org/wiki/Bill_Wyman]]
+  som:
+  - Baixo de escala curta, seguro quase em pé, com som redondo e discreto. Toque atrás da batida e deixe a guitarra
+    do Keith empurrar.
+exIntegrantes:
+- nome: Brian Jones
+  funcao: Guitarra, gaita e cítara
+  anos: 1962 – 1969
+  nota: Fundador, deu o nome à banda. Morreu em julho de 1969. [[Wikipédia|https://en.wikipedia.org/wiki/Brian_Jones]]
+- nome: Mick Taylor
+  funcao: Guitarra solo
+  anos: 1969 – 1974
+  nota: Está em Sticky Fingers e Exile on Main St. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+apoio:
+- nome: Ian Stewart
+  funcao: Piano
+  anos: 1962 – 1985
+  nota: Fundador que virou pianista de apoio por decisão do empresário. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+- nome: Steve Jordan
+  funcao: Bateria
+  anos: 2021 – hoje
+  nota: Toca nas turnês e discos desde a morte de Charlie. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+linha:
+- ano: 1961
+  titulo: O reencontro na estação
+  texto: Em 17 de outubro, Mick e Keith, amigos de infância, se esbarram na estação de Dartford. Mick levava discos
+    de Chuck Berry e Muddy Waters. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+  foto: Mick Jagger
+- ano: 1962
+  titulo: Primeiro show
+  texto: Em 12 de julho, a banda estreia no Marquee, em Londres. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+- ano: 1965
+  titulo: Satisfaction
+  texto: O riff sonhado por Keith vira o primeiro número 1 mundial. [[Wikipédia|https://en.wikipedia.org/wiki/Keith_Richards]]
+  foto: Keith Richards
+- ano: 1969
+  titulo: Ano de perdas
+  texto: Brian Jones morre em julho. Let It Bleed sai no fim do ano.
+  album: Let It Bleed
+- ano: 1971
+  titulo: A língua e o zíper
+  texto: Sticky Fingers inaugura o selo da banda e o logotipo da boca.
+  album: Sticky Fingers
+- ano: 1972
+  titulo: Exílio
+  texto: Exile on Main St. sai em maio, depois de meses no porão da França.
+  album: Exile on Main St.
+- ano: 1975
+  titulo: Ronnie Wood
+  texto: O guitarrista do Faces entra para ficar. [[Wikipédia|https://en.wikipedia.org/wiki/Ronnie_Wood]]
+  foto: Ronnie Wood
+- ano: 1995
+  titulo: Primeira vez no Brasil
+  texto: A banda toca no Hollywood Rock, no Rio e em São Paulo. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+- ano: 2006
+  titulo: Copacabana
+  texto: Em 18 de fevereiro, um show gratuito lota a praia de Copacabana. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+- ano: 2021
+  titulo: Adeus a Charlie
+  texto: Charlie Watts morre em agosto, e a turnê segue com Steve Jordan. [[Wikipédia|https://en.wikipedia.org/wiki/Charlie_Watts]]
+  foto: Charlie Watts
+- ano: 2023
+  titulo: Hackney Diamonds
+  texto: Primeiro disco de inéditas em dezoito anos, com faixas em que Charlie ainda toca. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+  foto: Charlie Watts
+historia:
+- titulo: Um nome dado por telefone
+  texto:
+  - Brian Jones ligava para uma revista de jazz para anunciar o show quando perguntaram o nome da banda. Ele viu
+    no chão um disco de Muddy Waters, com a faixa "Rollin' Stone", e respondeu. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+- titulo: O porão de Nellcôte
+  texto:
+  - Na casa alugada por Keith, os músicos chegavam a qualquer hora e a formação mudava a cada noite. A bagunça aparece
+    no som do disco, abafado e cheio de gente. [[Wikipédia|https://en.wikipedia.org/wiki/Exile_on_Main_St.]]
+  album: Exile on Main St.
+- titulo: Longe da aposentadoria
+  texto:
+  - Os Stones já passaram de 250 milhões de discos e continuam lançando. Foreign Tongues, de 2026, foi o décimo
+    quinto número 1 no Reino Unido. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+curiosidades:
+- Keith Richards toca muitas músicas com só cinco cordas. [[Wikipédia|https://en.wikipedia.org/wiki/Keith_Richards]]
+- O nome da banda saiu de um disco de Muddy Waters que estava no chão. [[Wikipédia|https://en.wikipedia.org/wiki/The_Rolling_Stones]]
+- Mick Jagger estudou economia em Londres. [[Wikipédia|https://en.wikipedia.org/wiki/Mick_Jagger]]
+- O zíper da capa de Sticky Fingers funcionava de verdade. A ideia foi de Andy Warhol. [[Wikipédia|https://en.wikipedia.org/wiki/Sticky_Fingers]]
+quiz:
+- pergunta: Quem deu o nome aos Rolling Stones?
+  certa: Brian Jones
+  erradas:
+  - Mick Jagger
+  - Keith Richards
+  - Muddy Waters
+  prova: Fundador, deu o nome à banda.
+- pergunta: Quantas cordas Keith Richards usa na Telecaster em sol aberto?
+  certa: '5'
+  erradas:
+  - '4'
+  - '6'
+  - '7'
+  prova: toca muitas músicas com só cinco cordas.
+- pergunta: Onde foi gravada boa parte de Exile on Main St.?
+  certa: No porão de uma casa na França
+  erradas:
+  - Em uma igreja em Londres
+  - Em um navio
+  - Em um castelo na Escócia
+  prova: depois de meses no porão da França.
+- pergunta: Quem criou a ideia da capa com zíper?
+  certa: Andy Warhol
+  erradas:
+  - Keith Richards
+  - Peter Blake
+  - Ronnie Wood
+  prova: A ideia foi de Andy Warhol.
+- pergunta: O que Charlie Watts fazia antes da banda?
+  certa: Era designer
+  erradas:
+  - Era professor
+  - Era taxista
+  - Era engenheiro
+  prova: Trabalhava como designer em agência de publicidade

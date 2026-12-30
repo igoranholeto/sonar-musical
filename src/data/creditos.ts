@@ -267,8 +267,9 @@ export const CREDITOS_FOTOS: CreditoFoto[] = [
     fonteUrl: 'https://commons.wikimedia.org/wiki/File:Miles_Davis_1987.png',
   },
   // Linha do tempo e integrantes das páginas de banda (src/data/fotos-bandas.json).
-  ...Object.values(fotosBandas as Record<string, { banda: string; bandaNome: string; alt: string; autor: string; licenca: string; licencaUrl?: string; fonteUrl: string }>).map((f) => ({
-    descricao: f.alt,
+  ...Object.entries(fotosBandas as Record<string, { banda: string; bandaNome: string; alt: string; autor: string; licenca: string; licencaUrl?: string; fonteUrl: string }>).map(([id, f]) => ({
+    // creditoCapaBanda() acha a foto do topo da página pela marca "foto de capa".
+    descricao: id.endsWith('-capa') ? `${f.alt} (foto de capa)` : f.alt,
     bandaSlug: f.banda,
     bandaNome: f.bandaNome,
     autor: f.autor,

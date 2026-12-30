@@ -11,9 +11,16 @@ import sharp from 'sharp';
 import { getCollection } from 'astro:content';
 import { cardImg } from '../../utils/image';
 
+// Só uma seleção na home: com todas as bandas a folha ficaria longa demais. Entram as que
+// têm foto; o link do topo leva ao índice completo.
+const NA_HOME = [
+  'metallica', 'queen', 'charlie-brown-jr', 'ac-dc', 'legiao-urbana', 'guns-n-roses', 'coldplay', 'the-beatles',
+  'chitaozinho-e-xororo', 'red-hot-chili-peppers', 'paralamas-do-sucesso', 'foo-fighters', 'angra', 'bruno-mars', 'skank', 'miles-davis',
+];
+const todas = await getCollection('bandas');
 const bandas = await Promise.all(
-  (await getCollection('bandas'))
-    .filter((b) => b.data.fotoCapa)
+  todas
+    .filter((b) => b.data.fotoCapa && NA_HOME.includes(b.id))
     .sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'))
     .map(async (b) => {
       const src = cardImg(b.data.fotoCapa)!;
@@ -38,7 +45,7 @@ const exemplo = ['metallica', 'chitaozinho-e-xororo'].every((s) => bandas.some((
       <p class="bandas__frase">
         A guitarra, o amplificador e os pedais de cada integrante{exemplo ? ', de Metallica a Chitãozinho & Xororó' : ''}.
         Quando existe um modelo mais barato que chega perto do som, a gente mostra.
-        <a href="/bandas/">Ver as {bandas.length} bandas</a>
+        <a href="/bandas/">Ver as {todas.length} bandas</a>
       </p>
     </div>
     <ul class="folha-bandas" role="list" data-folha-bandas>
@@ -61,7 +68,7 @@ const exemplo = ['metallica', 'chitaozinho-e-xororo'].every((s) => bandas.some((
       ))}
     </ul>
     <p class="bandas__credito">
-      Fotos do Wikimedia Commons sob licenças Creative Commons. Autores e licenças em
+      Fotos do Wikimedia Commons, em domínio público ou com licença Creative Commons. Autores e licenças em
       <a href="/creditos/">créditos de imagem</a>.
     </p>
   </div>

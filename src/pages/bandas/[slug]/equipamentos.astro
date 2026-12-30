@@ -8,6 +8,7 @@ import SobreIntegrante from '../../../components/bandas/SobreIntegrante.astro';
 import { generoAccent, generoGradient } from '../../../utils/generos';
 import { WEBSITE_ID, ORG_ID } from '../../../utils/schema';
 import { srcsetLocal } from '../../../utils/imagens';
+import { veuDaCapa } from '../../../utils/veu-capa';
 import { fmtDataAno } from '../../../utils/ofertas';
 import {
   comArtigo,
@@ -46,6 +47,7 @@ const quiz = await quizDoSetup(h, [...comSetup, ...semSetup]);
 
 // Foto do banner (LCP): medidas reais, variante de ~900 px para o celular e preload.
 const heroFoto = srcsetLocal(fotoCapa);
+const veu = await veuDaCapa(fotoCapa, fotoCapaPosition, 'rgba(10,10,10,.35),rgba(10,10,10,.85) 76%');
 const heroPreload = fotoCapa ? { href: fotoCapa, srcset: heroFoto.srcset, sizes: heroFoto.srcset ? '100vw' : undefined } : undefined;
 
 const accent = generoAccent(genero);
@@ -148,7 +150,7 @@ const colecaoSchema = {
         decoding="async"
       />
     )}
-    <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,10,10,.35),rgba(10,10,10,.85) 76%,#0a0a0a)"></div>
+    <div class="absolute inset-0" style={`background:${veu}`}></div>
     <div class="relative max-w-6xl mx-auto px-4 pt-7 pb-8">
       <nav aria-label="Navegação em breadcrumb" class="flex items-center gap-2 text-[13px] font-semibold text-white/85 flex-wrap">
         <a href="/" class="hover:text-white transition-colors">Início</a>
@@ -157,7 +159,7 @@ const colecaoSchema = {
         <span aria-hidden="true" class="text-white/40">/</span>
         <a href={`/bandas/${banda.id}/`} class="hover:text-white transition-colors">{nome}</a>
         <span aria-hidden="true" class="text-white/40">/</span>
-        <span class="text-white/60" aria-current="page">Equipamentos</span>
+        <span class="text-white/75" aria-current="page">Equipamentos</span>
       </nav>
       <div class="mt-20">
         <h1 class="font-black tracking-tight leading-[0.98] max-w-3xl" style="font-size:clamp(34px,5.6vw,60px)">Equipamentos {daBanda}</h1>

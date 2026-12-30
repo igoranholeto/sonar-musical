@@ -24,6 +24,7 @@ import MusicasPassoAPasso from '../../../components/MusicasPassoAPasso.astro';
 import { GUIAS_MUSICA, hrefGuia } from '../../../data/guias-musica.ts';
 import { breadcrumb } from '../../../utils/schema';
 import { creditoCapaBanda, imageObjectCapa, srcsetLocal } from '../../../utils/imagens';
+import { veuDaCapa } from '../../../utils/veu-capa';
 
 export async function getStaticPaths() {
   const bandas = await getCollection('bandas');
@@ -34,7 +35,7 @@ export async function getStaticPaths() {
 }
 
 const { banda } = Astro.props;
-const { nome, genero, origem, ano, blurb, kit, kitTitulo, fotoCapa, fotoCapaAlt, fotoCapaPosition, integrantes, albuns } = banda.data;
+const { nome, genero, origem, ano, blurb, kit, kitTitulo, fotoCapa, fotoCapaAlt, fotoCapaPosition, fotoCapaFocoX, integrantes, albuns } = banda.data;
 
 const accent = generoAccent(genero);
 const gradient = generoGradient(genero);
@@ -87,6 +88,7 @@ const musicas = GUIAS_MUSICA.filter((g) => g.banda === banda.id);
 const bandaUrl = `https://sonarmusical.com.br/bandas/${banda.id}/`;
 // Foto do banner (LCP): medidas reais, variante de ~900 px para o celular e preload.
 const heroFoto = srcsetLocal(fotoCapa);
+const veu = await veuDaCapa(fotoCapa, fotoCapaPosition);
 const heroPreload = fotoCapa ? { href: fotoCapa, srcset: heroFoto.srcset, sizes: heroFoto.srcset ? '100vw' : undefined } : undefined;
 
 
@@ -173,20 +175,20 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
         width={heroFoto.width ?? 1200}
         height={heroFoto.height ?? 400}
         class="absolute inset-0 w-full h-full object-cover"
-        style={`object-position:center ${fotoCapaPosition ?? 20}%`}
+        style={`object-position:${fotoCapaFocoX ?? 50}% ${fotoCapaPosition ?? 20}%`}
         loading="eager"
         fetchpriority="high"
         decoding="async"
       />
     )}
-    <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,10,10,.3),rgba(10,10,10,.82) 74%,#0a0a0a)"></div>
+    <div class="absolute inset-0" style={`background:${veu}`}></div>
     <div class="relative max-w-6xl mx-auto px-4 pt-7 pb-10">
       <nav aria-label="Navegação em breadcrumb" class="flex items-center gap-2 text-[13px] font-semibold text-white/85">
         <a href="/" class="hover:text-white transition-colors">Início</a>
         <span aria-hidden="true" class="text-white/40">/</span>
         <a href="/bandas/" class="hover:text-white transition-colors">Bandas</a>
         <span aria-hidden="true" class="text-white/40">/</span>
-        <span class="text-white/60" aria-current="page">{nome}</span>
+        <span class="text-white/75" aria-current="page">{nome}</span>
       </nav>
       <div class="flex items-end gap-6 mt-32 flex-wrap">
         <div class="flex-1 min-w-64">
@@ -481,7 +483,7 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
   .historia h3 { font-size: 23px; font-weight: 800; letter-spacing: -0.018em; line-height: 1.25; }
   .historia__texto p { max-width: 70ch; margin-top: 13px; font-size: 17px; line-height: 1.7; color: #d6d6d6; }
   .historia__disco img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
-  .historia__disco span { display: block; margin-top: 9px; font-size: 14.5px; font-weight: 600; color: #d0d0d0; }
+  .historia__disco span { display: block; min-width: 0; overflow-wrap: anywhere; margin-top: 9px; font-size: 14.5px; font-weight: 600; color: #d0d0d0; }
   .historia__disco:hover span { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 
   .curiosidades { columns: 2; column-gap: 48px; margin-top: 22px; padding: 0; list-style: none; }
@@ -518,6 +520,7 @@ const schema = [musicGroupSchema, breadcrumbSchema, ...(albunsSchema ? [albunsSc
     overflow-y: hidden;
     scrollbar-width: thin;
     scroll-snap-type: x proximity;
+    scroll-padding-inline: 16px;
   }
   .disco-shelf__track {
     display: flex;

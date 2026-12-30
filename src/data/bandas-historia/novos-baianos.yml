@@ -1,0 +1,163 @@
+preposicao: dos
+tituloSeo: 'Novos Baianos: integrantes, história e linha do tempo'
+descricaoSeo: Quem são os integrantes dos Novos Baianos, a vida no sítio, a visita de João Gilberto, os discos,
+  os instrumentos e um quiz para fãs.
+tituloEquipamentos: 'Instrumentos dos Novos Baianos: violão, cavaquinho e guitarra'
+descricaoEquipamentos: O violão de Moraes Moreira, a guitarra de Pepeu Gomes, o baixo de Dadi e a percussão de Baby,
+  com opções baratas para tocar em roda.
+perguntaIntegrantes: Quais são os integrantes dos Novos Baianos?
+respostaIntegrantes: Os Novos Baianos são Baby do Brasil, Pepeu Gomes, Paulinho Boca de Cantor, Moraes Moreira e
+  o letrista Luiz Galvão. Dadi, Jorginho Gomes, Baixinho e Bola completavam o som. Moraes morreu em 2020 e Galvão,
+  em 2022. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+membros:
+- nome: Moraes Moreira
+  grupo: ex
+  sobre:
+  - Moraes nasceu em Ituaçu, na Bahia, em 8 de julho de 1947. Começou na sanfona, tocando em festas de São João,
+    e aprendeu violão quando estudava em Caculé. [[Wikipédia|https://pt.wikipedia.org/wiki/Moraes_Moreira]]
+  - Saiu para a carreira solo e virou a voz do carnaval nos trios elétricos. Morreu em 13 de abril de 2020.
+  som:
+  - Batida de samba com o polegar marcando o grave e os dedos puxando o acorde. Em "Preta Pretinha", são poucos
+    acordes, e o segredo é não correr.
+  curiosidades:
+  - Contou a história do grupo em um livro de cordel. [[Wikipédia|https://pt.wikipedia.org/wiki/Moraes_Moreira]]
+- nome: Pepeu Gomes
+  grupo: atual
+  sobre:
+  - Pepeu nasceu em Salvador em 7 de fevereiro de 1952. Cresceu ouvindo choro e ganhou de Gilberto Gil um disco
+    de Jimi Hendrix. [[Wikipédia|https://pt.wikipedia.org/wiki/Pepeu_Gomes]]
+  - Era o único músico profissional quando o grupo se formou.
+  som:
+  - Frases de choro tocadas na guitarra, com notas rápidas e bem separadas. Use pouca distorção e palhete para baixo
+    e para cima sem parar.
+  curiosidades:
+  - Aos 17 anos fugiu de casa e montou uma banda profissional, Os Minos. [[Wikipédia|https://pt.wikipedia.org/wiki/Pepeu_Gomes]]
+- nome: Baby do Brasil
+  grupo: atual
+  sobre:
+  - Bernadete Dinorah de Carvalho Cidade nasceu em Niterói em 18 de julho de 1952. Aos 17 anos, deixou uma carta
+    para os pais e fugiu para Salvador. [[Wikipédia|https://pt.wikipedia.org/wiki/Baby_do_Brasil]]
+  - É a única do grupo que não nasceu na Bahia entre os cinco fundadores.
+  som:
+  - Voz aguda, solta e bem ritmada, brincando com as sílabas. Pegue um pandeiro ou um triângulo e cante marcando
+    o tempo.
+  curiosidades:
+  - Tirou o nome artístico de uma referência ao filme Meteorango Kid. [[Wikipédia|https://pt.wikipedia.org/wiki/Baby_do_Brasil]]
+- nome: Paulinho Boca de Cantor
+  grupo: atual
+  sobre:
+  - Paulo Roberto Figueiredo de Oliveira nasceu em Santa Inês, na Bahia, em 28 de junho de 1946. [[Wikipédia|https://pt.wikipedia.org/wiki/Paulinho_Boca_de_Cantor]]
+  - Era cantor de baile da Orquestra Avanço, conhecida nas noites de Salvador, antes de encontrar os outros.
+  som:
+  - Voz média e malandra, de sambista. Para fazer dupla com Moraes, cante uma terça acima da melodia.
+- nome: Dadi Carvalho
+  grupo: ex
+  sobre:
+  - Dadi nasceu no Rio de Janeiro em 16 de agosto de 1952 e entrou no grupo aos 18 anos. [[Wikipédia|https://pt.wikipedia.org/wiki/Dadi_Carvalho]]
+  - Depois tocou com Jorge Ben Jor, Barão Vermelho e Tribalistas.
+  som:
+  - 'Baixo de samba com pegada de rock: tônica e quinta bem marcadas, com frases curtas para ligar os acordes.'
+  curiosidades:
+  - Caetano Veloso fez "O Leãozinho" em homenagem a ele. [[Wikipédia|https://pt.wikipedia.org/wiki/Dadi_Carvalho]]
+exIntegrantes:
+- nome: Luiz Galvão
+  funcao: Letras
+  anos: 1969 – 1979
+  nota: Letrista e fundador, morreu em 2022. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+apoio:
+- nome: Jorginho Gomes
+  funcao: Bateria / Cavaquinho
+  anos: 1970 – 1979 · 2015 – hoje
+  nota: Irmão de Pepeu. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+- nome: Baixinho
+  funcao: Percussão
+  anos: 1969 – 1979
+  nota: José Roberto, morreu em 2003. [[Wikipédia|https://en.wikipedia.org/wiki/Novos_Baianos]]
+linha:
+- ano: 1969
+  titulo: O nome sai de um grito
+  texto: Em um festival da Record, o coordenador chama "esses novos baianos" para o palco. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+- ano: 1970
+  titulo: É Ferro na Boneca
+  texto: É Ferro na Boneca é o primeiro disco.
+  album: É Ferro na Boneca
+- ano: 1971
+  titulo: João Gilberto aparece
+  texto: O pai da bossa nova visita o apartamento no Rio e muda o som do grupo. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+- ano: 1972
+  titulo: Acabou Chorare
+  texto: Acabou Chorare junta choro, samba e guitarra.
+  album: Acabou Chorare
+- ano: 1973
+  titulo: Futebol e música
+  texto: Novos Baianos F.C. sai com o nome do time do sítio.
+  album: Novos Baianos F.C.
+- ano: 1979
+  titulo: Fim
+  texto: Baby, Pepeu e os outros seguem com a carreira solo. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+  foto: Baby do Brasil
+- ano: 2016
+  titulo: Reencontro
+  texto: Com Moraes Moreira, a turnê de volta passa por São Paulo, Rio e Minas. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+  foto: Moraes Moreira
+- ano: 2023
+  titulo: Cinquenta anos
+  texto: Baby, Pepeu e Paulinho celebram Acabou Chorare no Coala Festival, em São Paulo. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+  foto: Baby do Brasil
+historia:
+- titulo: O visitante de terno
+  texto:
+  - Certa noite, um homem de terno e gravata tocou a campainha do apartamento em Botafogo. Dadi achou que era a
+    polícia. Era João Gilberto, conterrâneo de Galvão, que passou a visitar a turma e a mostrar sambas antigos.
+    [[Wikipédia|https://en.wikipedia.org/wiki/Acabou_Chorare]]
+- titulo: Uma casa, um time, uma banda
+  texto:
+  - No sítio Cantinho do Vovô, em Jacarepaguá, músicos, filhos e amigos dividiam tudo. No fim da tarde, tinha futebol.
+    O time ganhou nome e virou título de disco. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos_F.C.]]
+  album: Novos Baianos F.C.
+- titulo: De onde veio Acabou Chorare
+  texto:
+  - Bebel Gilberto era criança, levou um tombo e consolou o pai em uma mistura de línguas. João Gilberto contou
+    o caso a Galvão, que transformou a frase em música. [[Wikipédia|https://en.wikipedia.org/wiki/Acabou_Chorare]]
+  album: Acabou Chorare
+curiosidades:
+- Baby é a única fundadora que não nasceu na Bahia. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+- '"O Leãozinho", de Caetano Veloso, foi feita para o baixista Dadi. [[Wikipédia|https://pt.wikipedia.org/wiki/Dadi_Carvalho]]'
+- Baby foi a primeira cantora de trio elétrico. [[Wikipédia|https://pt.wikipedia.org/wiki/Novos_Baianos]]
+- Pepeu ganhou um disco de Hendrix das mãos de Gilberto Gil. [[Wikipédia|https://pt.wikipedia.org/wiki/Pepeu_Gomes]]
+quiz:
+- pergunta: Quem Dadi achou que era a polícia?
+  certa: João Gilberto
+  erradas:
+  - Caetano Veloso
+  - Tom Zé
+  - Raul Seixas
+  prova: Era João Gilberto, conterrâneo de Galvão
+- pergunta: Que esporte a turma jogava no sítio?
+  certa: Futebol
+  erradas:
+  - Vôlei
+  - Capoeira
+  - Peteca
+  prova: No fim da tarde, tinha futebol.
+- pergunta: Quem inspirou o título Acabou Chorare?
+  certa: Bebel Gilberto
+  erradas:
+  - Marisa Monte
+  - Zabelê
+  - Preta Gil
+  prova: Bebel Gilberto era criança, levou um tombo e consolou o pai
+- pergunta: Quem não nasceu na Bahia?
+  certa: Baby do Brasil
+  erradas:
+  - Pepeu Gomes
+  - Moraes Moreira
+  - Paulinho Boca de Cantor
+  prova: Baby é a única fundadora que não nasceu na Bahia.
+- pergunta: Qual música Caetano fez para Dadi?
+  certa: O Leãozinho
+  erradas:
+  - Menino do Rio
+  - Sampa
+  - Tigresa
+  prova: Caetano Veloso fez "O Leãozinho" em homenagem a ele.

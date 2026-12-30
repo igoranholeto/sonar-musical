@@ -71,7 +71,7 @@ const creditosSchema = {
             {banda.fotos.map((foto) => (
               <li class="bg-card border border-border rounded-xl p-4 text-sm leading-relaxed">
                 <div class="font-semibold text-foreground">{foto.descricao}</div>
-                <div class="text-muted mt-1">
+                <div class="text-muted mt-1 break-words">
                   Foto de{' '}
                   {foto.autorUrl ? (
                     <a href={foto.autorUrl} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline underline-offset-2">{foto.autor}</a>
@@ -104,7 +104,7 @@ const creditosSchema = {
         {CREDITOS_CAPAS.map((foto) => (
           <li class="bg-card border border-border rounded-xl p-4 text-sm leading-relaxed">
             <div class="font-semibold text-foreground">{foto.descricao}</div>
-            <div class="text-muted mt-1">
+            <div class="text-muted mt-1 break-words">
               Foto de{' '}
               {foto.autorUrl ? (
                 <a href={foto.autorUrl} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline underline-offset-2">{foto.autor}</a>

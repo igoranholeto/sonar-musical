@@ -1,0 +1,164 @@
+preposicao: dos
+tituloSeo: 'The Beatles: integrantes, história, discos e linha do tempo'
+descricaoSeo: Quem eram os integrantes dos Beatles, como a banda saiu de Liverpool, os discos que mudaram a gravação,
+  os instrumentos de cada um e um quiz para fãs.
+tituloEquipamentos: 'Instrumentos dos Beatles: guitarras, baixo Höfner e bateria'
+descricaoEquipamentos: As guitarras de John e George, o baixo Höfner de Paul e a Ludwig de Ringo, com opções à venda
+  no Brasil e o preço do dia.
+perguntaIntegrantes: Quais eram os integrantes dos Beatles?
+respostaIntegrantes: Os Beatles eram John Lennon, Paul McCartney, George Harrison e Ringo Starr. Antes da fama,
+  o baixista era Stuart Sutcliffe e o baterista era Pete Best. Ringo só entrou em agosto de 1962. [[Wikipédia|https://en.wikipedia.org/wiki/The_Beatles]]
+membros:
+- nome: John Lennon
+  sobre:
+  - John nasceu em 9 de outubro de 1940, em Liverpool. Aos 16 anos montou o Quarrymen, o grupo de skiffle que virou
+    os Beatles.
+  - Dividiu com Paul a parceria de composição de maior sucesso da história. Deixou a banda em 1969, seguiu carreira
+    solo e foi morto em Nova York em 8 de dezembro de 1980. [[Wikipédia|https://en.wikipedia.org/wiki/John_Lennon]]
+  som:
+  - Guitarra base firme, com acordes em tercinas ("All My Loving") e muito espaço para a voz. O produtor Jack Douglas
+    contou que ele deixava a corda Ré um pouco baixa para a tia Mimi reconhecer a guitarra dele no disco.
+  curiosidades:
+  - Aprendeu a tocar com a mãe, primeiro no banjo.
+  - Foi um dos primeiros músicos britânicos a ter um Mellotron, comprado em 1964. O teclado apareceu em "Strawberry
+    Fields Forever". [[Wikipédia|https://en.wikipedia.org/wiki/John_Lennon]]
+- nome: Paul McCartney
+  sobre:
+  - Paul nasceu em 18 de junho de 1942. Entrou no grupo de John aos 15 anos, como guitarrista, e passou para o baixo
+    quando Stuart Sutcliffe saiu.
+  - Toca baixo, piano, guitarra e bateria, quase tudo sem professor. Depois dos Beatles fundou os Wings e segue
+    em turnê. [[Wikipédia|https://en.wikipedia.org/wiki/Paul_McCartney]]
+  som:
+  - O baixo dele conversa com a voz em vez de só marcar a tônica. Aprenda "Something" e "Come Together" devagar,
+    com palheta e a mão direita perto da ponte para abafar um pouco.
+  curiosidades:
+  - Ele usava o Höfner 500/1 no palco e, a partir de 1965, preferia o Rickenbacker 4001S para gravar. [[Wikipédia|https://en.wikipedia.org/wiki/Paul_McCartney]]
+- nome: George Harrison
+  sobre:
+  - George nasceu em 25 de fevereiro de 1943 e era o mais novo dos quatro. Conquistou a vaga tocando "Raunchy" para
+    John no andar de cima de um ônibus de Liverpool. [[Wikipédia|https://pt.wikipedia.org/wiki/The_Beatles]]
+  - Levou a cítara e a música indiana para o rock e assinou "Something" e "Here Comes the Sun". Morreu em 29 de
+    novembro de 2001. [[Wikipédia|https://en.wikipedia.org/wiki/George_Harrison]]
+  som:
+  - Solos curtos, que dá para assobiar. Usava capotraste no violão para ganhar brilho, como em "Here Comes the Sun",
+    tocada com a mão de Ré e o capo na 7ª casa.
+  curiosidades:
+  - A Gretsch Duo Jet que ele comprou usada em 1961 está na capa do disco solo Cloud Nine, de 1987. [[Wikipédia|https://en.wikipedia.org/wiki/George_Harrison]]
+- nome: Ringo Starr
+  sobre:
+  - Richard Starkey nasceu em 7 de julho de 1940. Já era baterista conhecido em Liverpool quando entrou nos Beatles,
+    em agosto de 1962.
+  - Cantava em geral uma música por disco, como "Yellow Submarine" e "With a Little Help from My Friends". [[Wikipédia|https://en.wikipedia.org/wiki/Ringo_Starr]]
+  som:
+  - É canhoto e toca em bateria de destro, por isso as viradas saem em ordem diferente. Ringo dizia que o papel
+    dele era ser a base. Toque os tons com pano por cima para chegar no som abafado de Abbey Road.
+  curiosidades:
+  - O logotipo da Ludwig no bumbo dele fez a marca dominar o mercado americano pelos 20 anos seguintes. [[Wikipédia|https://en.wikipedia.org/wiki/Ringo_Starr]]
+exIntegrantes:
+- nome: Stuart Sutcliffe
+  funcao: Baixo
+  anos: 1960 – 1961
+  nota: Amigo de John da escola de arte. Morreu em 1962. [[Wikipédia|https://en.wikipedia.org/wiki/The_Beatles]]
+- nome: Pete Best
+  funcao: Bateria
+  anos: 1960 – 1962
+  nota: Tocou nas temporadas de Hamburgo.
+apoio:
+- nome: George Martin
+  funcao: Produção
+  anos: 1962 – 1970
+  nota: O produtor que transformou as ideias da banda em gravação.
+- nome: Billy Preston
+  funcao: Teclado
+  anos: '1969'
+  nota: Tocou com a banda nas sessões de Let It Be.
+linha:
+- ano: 1957
+  titulo: John conhece Paul
+  texto: Em julho, John Lennon toca com o Quarrymen numa festa em Liverpool e conhece Paul McCartney, de 15 anos.
+    [[Wikipédia|https://pt.wikipedia.org/wiki/The_Beatles]]
+  foto: John Lennon
+- ano: 1960
+  titulo: O nome Beatles
+  texto: O grupo adota o nome e vai tocar nos clubes de Hamburgo, na Alemanha.
+- ano: 1962
+  titulo: Ringo e o primeiro hit
+  texto: Ringo Starr assume a bateria em agosto. No fim do ano sai "Love Me Do". [[Wikipédia|https://en.wikipedia.org/wiki/The_Beatles]]
+  foto: Ringo Starr
+- ano: 1964
+  titulo: A Beatlemania atravessa o oceano
+  texto: No começo do ano, os quatro já são estrelas nos Estados Unidos. Sai o filme A Hard Day's Night. [[Wikipédia|https://en.wikipedia.org/wiki/The_Beatles]]
+  imagem: the-beatles-capa
+- ano: 1966
+  titulo: Revolver e o fim das turnês
+  texto: A banda lança Revolver e larga os palcos para viver no estúdio.
+  album: Revolver
+- ano: 1967
+  titulo: Sgt. Pepper
+  texto: Sgt. Pepper's Lonely Hearts Club Band leva cerca de cinco meses para ficar pronto e muda o que um álbum
+    podia ser.
+  album: Sgt. Pepper's Lonely Hearts Club Band
+- ano: 1969
+  titulo: Abbey Road
+  texto: Os quatro atravessam a faixa de pedestres na capa de Abbey Road, o último disco que gravam.
+  album: Abbey Road
+- ano: 1970
+  titulo: A separação
+  texto: A banda acaba e Let It Be, gravado antes, vira o disco de despedida.
+historia:
+- titulo: Antes da fama
+  texto:
+  - John montou o Quarrymen em março de 1957 com colegas de escola. Paul entrou no mesmo ano e trouxe George, que
+    John achou novo demais. Mudou de ideia depois de ouvir o garoto tocar em um ônibus. [[Wikipédia|https://pt.wikipedia.org/wiki/The_Beatles]]
+  - As noites longas nos clubes de Hamburgo transformaram um grupo amador em banda de palco. O empresário Brian
+    Epstein cuidou da imagem e o produtor George Martin cuidou do som.
+- titulo: Quando o palco ficou pequeno
+  texto:
+  - Os amplificadores de 1966 não venciam o grito da plateia. A banda parou de excursionar e passou a gravar coisas
+    que nem daria para repetir ao vivo.
+  album: Revolver
+- titulo: Uma discografia curta
+  texto:
+  - Tudo o que os Beatles gravaram como quarteto cabe em cerca de sete anos. Nesse tempo eles passaram do rock de
+    baile para a psicodelia, a música indiana e o rock pesado. [[Wikipédia|https://en.wikipedia.org/wiki/The_Beatles]]
+curiosidades:
+- George Harrison ganhou a vaga na banda tocando "Raunchy" no andar de cima de um ônibus. [[Wikipédia|https://pt.wikipedia.org/wiki/The_Beatles]]
+- Nenhum Beatle toca instrumento em "Eleanor Rigby". O acompanhamento é só de cordas.
+- Ringo é canhoto e toca em bateria montada para destro, o que explica as viradas fora do comum. [[Wikipédia|https://en.wikipedia.org/wiki/Ringo_Starr]]
+- Jimmie Nicol substituiu Ringo em cinco datas da turnê mundial de 1964. [[Wikipédia|https://en.wikipedia.org/wiki/The_Beatles]]
+quiz:
+- pergunta: Quem era o baterista antes de Ringo?
+  certa: Pete Best
+  erradas:
+  - Stuart Sutcliffe
+  - Jimmie Nicol
+  - Billy Preston
+  prova: o baterista era Pete Best.
+- pergunta: Onde George fez o teste para entrar na banda?
+  certa: Em um ônibus
+  erradas:
+  - Em um pub
+  - Na escola
+  - Em um barco
+  prova: tocando "Raunchy" no andar de cima de um ônibus.
+- pergunta: O que os Beatles tocam em "Eleanor Rigby"?
+  certa: Nenhum instrumento
+  erradas:
+  - Só guitarras
+  - Piano e baixo
+  - Bateria e cítara
+  prova: Nenhum Beatle toca instrumento em "Eleanor Rigby".
+- pergunta: Qual foi o último disco que a banda gravou?
+  certa: Abbey Road
+  erradas:
+  - Let It Be
+  - Revolver
+  - Help!
+  prova: na capa de Abbey Road, o último disco que gravam.
+- pergunta: O que o logotipo no bumbo de Ringo provocou?
+  certa: A Ludwig dominou o mercado americano
+  erradas:
+  - A banda foi processada
+  - A marca faliu
+  - A bateria foi roubada
+  prova: fez a marca dominar o mercado americano pelos 20 anos seguintes.
