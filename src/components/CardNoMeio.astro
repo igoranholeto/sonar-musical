@@ -1,0 +1,14 @@
+---
+// Põe um card no meio do texto do post, antes de um subtítulo. Sem lugar bom, o card vai para o fim.
+// Uso: <CardNoMeio slugs={[...]}><Content /><Fragment slot="card">...</Fragment></CardNoMeio>
+import { dividirNoMeio } from '../utils/meio-do-post';
+
+interface Props {
+  /** Ids dos h2 do texto, na ordem. */
+  slugs: string[];
+}
+const html = await Astro.slots.render('default');
+const [antes, depois] = dividirNoMeio(html, Astro.props.slugs) ?? [html, ''];
+---
+
+<Fragment set:html={antes} /><slot name="card" /><Fragment set:html={depois} />

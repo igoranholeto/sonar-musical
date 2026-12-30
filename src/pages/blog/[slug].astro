@@ -8,7 +8,9 @@ import { getAuthorByName } from '../../data/authors';
 import { productId } from '../../utils/schema';
 import { produtoDoReview } from '../../utils/imagens';
 import CursoDestaque from '../../components/CursoDestaque.astro';
+import CardNoMeio from '../../components/CardNoMeio.astro';
 import { hubLinkadoNoTexto } from '../../utils/cursos';
+import { ehPostDeAprendizado } from '../../utils/meio-do-post';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', isPublished);
@@ -22,7 +24,10 @@ const { post } = Astro.props;
 const { Content, headings } = await render(post);
 
 // Posts que linkam um hub /cursos/<slug>/ ganham o card do curso mais avaliado do tema.
+// Nos posts de aprendizado ele vai no meio do texto; nos outros, no fim.
 const cursoHub = hubLinkadoNoTexto(post.body ?? '');
+const cardNoMeio = cursoHub && ehPostDeAprendizado(post.id, post.data.category);
+const slugsH2 = headings.filter((h) => h.depth === 2).map((h) => h.slug);
 
 // Contexto para os componentes MDX (AfiliadoCTA): autor e data da review, e o @id do
 // produto quando o post é review de produto único (o CTA dele não repete a review).
@@ -79,9 +84,14 @@ const related = allPosts
   formato={post.data.formato}
   headings={headings}
 >
-  <Content />
+  {cardNoMeio ? (
+    <CardNoMeio slugs={slugsH2}>
+      <Content />
+      <div slot="card" data-pagefind-ignore><CursoDestaque hub={cursoHub.slug} bloco={`post-meio-${post.id}`} /></div>
+    </CardNoMeio>
+  ) : <Content />}
 
-  {cursoHub && <div data-pagefind-ignore><CursoDestaque hub={cursoHub.slug} bloco={`post-${post.id}`} /></div>}
+  {cursoHub && !cardNoMeio && <div data-pagefind-ignore><CursoDestaque hub={cursoHub.slug} bloco={`post-${post.id}`} /></div>}
 
   {related.length > 0 && (
     <section class="mt-20 pt-12 border-t border-border" data-pagefind-ignore>

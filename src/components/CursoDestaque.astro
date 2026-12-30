@@ -80,6 +80,8 @@ const origem = `sonar-${bloco}`.slice(0, 60);
   .cd .cd__preco { font-size: 12px; color: var(--color-subtle); }
   .cd .cd__alt { display: grid; gap: 6px; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--color-border); list-style: none; }
   .cd .cd__alt li { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 14px; }
+  .cd .cd__alt li { padding-left: 0 !important; }
+  .cd .cd__alt li::before { content: none !important; }
   .cd .cd__alt a { color: var(--color-foreground); font-weight: 700; }
   .cd .cd__alt span { color: var(--color-subtle); font-size: 13px; }
   .cd .cd__rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; margin-top: 12px; font-size: 13px; }
