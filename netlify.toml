@@ -216,6 +216,89 @@
   status = 301
   force = true
 
+# Endereços que nunca existiram, mas receberam visita (GA4 e Netlify, 30/12/2026): links inventados
+# por IA (o título da ficha vira endereço) ou digitados. Sem force: se a página for criada um dia,
+# ela vence o redirect. A regra específica vem antes da que tem *.
+[[redirects]]
+  from = "/yamaha-revstar-rss02t-preco-hoje-e-historico/"
+  to = "/produto/yamaha-revstar-rss02t/"
+  status = 301
+
+[[redirects]]
+  from = "/bateria-eletronica-nux-dm8-all-mesh-head/"
+  to = "/produto/nux-dm-8/"
+  status = 301
+
+[[redirects]]
+  from = "/produto/bateria-eletronica-nux-dm8/"
+  to = "/produto/nux-dm-8/"
+  status = 301
+
+[[redirects]]
+  from = "/cajon-fsa-tom-eletrico/"
+  to = "/produto/cajon-fsa-tom-eletrico/"
+  status = 301
+
+[[redirects]]
+  from = "/produtos/pedal-sonicake-volwah-volume-wah/"
+  to = "/produto/sonicake-volwah/"
+  status = 301
+
+[[redirects]]
+  from = "/produtos/*"
+  to = "/produto/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/afinador-viola-caipira/"
+  to = "/afinador/viola-caipira/"
+  status = 301
+
+[[redirects]]
+  from = "/afinador-online/"
+  to = "/afinador/"
+  status = 301
+
+[[redirects]]
+  from = "/acordes/*"
+  to = "/acordes/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/gibson-guia-completo/"
+  to = "/blog/guitarra-gibson-guia-completo/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/guitarra-o-baixo/"
+  to = "/blog/guitarra-ou-baixo/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/violao-por-onde-comecar/"
+  to = "/blog/violao-ou-guitarra-por-onde-comecar/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nome-das-cordas-de-guitarra/"
+  to = "/blog/nome-das-cordas-da-guitarra/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nome-das-cordas-da-guitarra-ordem-notas-e-afinacao-padrao/"
+  to = "/blog/nome-das-cordas-da-guitarra/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/melhor-baixo-ate-3500-reais/"
+  to = "/blog/melhor-baixo-ate-3000-reais/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/melhor-baixo-ate-4000-reais/"
+  to = "/blog/melhor-baixo-ate-5000-reais/"
+  status = 301
+
 # Pedaço da vitrine que o navegador busca depois (black-friday/mais.astro): não é página.
 [[headers]]
   for = "/black-friday/mais/*"
