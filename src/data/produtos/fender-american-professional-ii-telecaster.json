@@ -1,20 +1,24 @@
 {
   "nome": "Fender American Professional II Telecaster",
   "meli": "https://meli.la/2yM3YVd",
-  "preco": 18374,
+  "preco": 18452,
   "precoEm": "2026-12-30",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-29",
       "preco": 18374
+    },
+    {
+      "data": "2026-12-30",
+      "preco": 18452
     }
   ],
   "imagemAlt": "Fender American Professional II Telecaster",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-29",
-    "parcelas": "10x R$ 1.837 sem juros",
+    "parcelas": "10x R$ 1.845 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-fender-american-professional-ii-telecaster-de-amieiro-black-brilhante-com-diapasao-de-bordo/p/MLB17840889"
   },
