@@ -87,9 +87,9 @@ integrantes:
       similar: Pearl Roadshow 22
       urlAfiliado: https://meli.la/1iopEhp
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit de entrada.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Bruno Dourado
   funcao: Percussão
   anos: 1996 – 2000

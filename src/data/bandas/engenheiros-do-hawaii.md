@@ -76,9 +76,9 @@ integrantes:
       similar: Nagano Garage Fusion
       urlAfiliado: https://meli.la/2PQ3MMS
     low:
-      nome: König Bateria 20
-      obs: Medidas compactas, boa para ensaio em casa.
-      urlAfiliado: https://meli.la/1CZfiiW
+      nome: Bateria Batuc BD22
+      obs: Kit de entrada com chimbal e ataque, bom para ensaio.
+      urlAfiliado: https://meli.la/1QpwUy1
 albuns:
 - nome: A Revolta dos Dândis
   ano: 1987

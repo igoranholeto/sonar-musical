@@ -4522,4 +4522,11 @@ export const CREDITOS_CAPAS: CreditoCapa[] = [
     licencaUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/51440292",
   },
+  {
+    descricao: "DFC 5598 Close-up of a keyboardists hands playing a synthesizer under colorful stage lights during a live performance in Pattaya (post: sonn-e-bom)",
+    autor: "PattayaPatrol",
+    licenca: "CC BY-SA 4.0",
+    licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    fonteUrl: "https://commons.wikimedia.org/wiki/Special:Redirect/page/199935107",
+  },
 ];

@@ -128,9 +128,9 @@ integrantes:
       similar: Tama Starclassic Walnut/Birch
       urlAfiliado: https://meli.la/2VQgGdY
     low:
-      nome: König bumbo 20
+      nome: RMV Flow, bumbo 20
       obs: Bumbo de 20 polegadas, tamanho próximo dos kits compactos da época.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1nyESqF
 albuns:
 - nome: Revolver
   ano: 1966

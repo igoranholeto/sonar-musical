@@ -1,8 +1,8 @@
 {
   "nome": "Amplificador de baixo Meteoro Ultrabass BX200",
-  "meli": "https://meli.la/14N4hvg",
-  "preco": 3735,
-  "precoEm": "2026-12-30",
+  "meli": "https://meli.la/2vzx8K3",
+  "preco": 3553,
+  "precoEm": "2026-12-31",
   "categoria": "amplificador",
   "historico": [
     {
@@ -16,10 +16,14 @@
     {
       "data": "2026-12-29",
       "preco": 3735
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 3553
     }
   ],
   "nota": 5,
-  "avaliacoes": 31,
+  "avaliacoes": 38,
   "imagem": "/images/produtos/meteoro-ultrabass-bx200.webp",
   "imagemAlt": "Amplificador de baixo Meteoro Ultrabass BX200",
   "ficha": [
@@ -81,8 +85,14 @@
     ]
   ],
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-30",
+    "status": "ativo",
+    "desde": "2026-12-31",
+    "antes": 3740,
+    "off": 5,
+    "pix": true,
+    "cartao": 3740,
+    "parcelas": "10x R$ 374 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-meteoro-ultrabass-bx200-transistor-para-baixo-de-250w-cor-preto/p/MLB6074933"
   }
 }

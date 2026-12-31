@@ -80,9 +80,9 @@ integrantes:
       similar: Tama Starclassic Walnut/Birch
       urlAfiliado: https://meli.la/2VQgGdY
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit completo para começar.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
   - tipo: Pad eletrônico
     original:
       nome: Roland SPD-SX

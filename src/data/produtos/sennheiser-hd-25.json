@@ -1,8 +1,8 @@
 {
   "nome": "Sennheiser HD 25",
-  "meli": "https://meli.la/1TLEXqT",
-  "preco": 1104,
-  "precoEm": "2026-12-30",
+  "meli": "https://meli.la/2xDre2a",
+  "preco": 1119,
+  "precoEm": "2026-12-31",
   "categoria": "fone",
   "historico": [
     {
@@ -40,13 +40,21 @@
     {
       "data": "2026-12-24",
       "preco": 1104
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1119
     }
   ],
   "imagemAlt": "Sennheiser HD 25",
   "anuncio": {
-    "status": "pausado",
-    "desde": "2026-12-30",
-    "catalogo": "https://www.mercadolivre.com.br/sennheiser-hd-25-fone-de-ouvido-cor-black/p/MLB6338746"
+    "status": "ativo",
+    "desde": "2026-12-31",
+    "antes": 2049,
+    "off": 45,
+    "parcelas": "12x R$ 108,72",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/sennheiser-hd-25-fone-de-ouvido-cor-black/up/MLBU3426694508"
   },
   "ficha": [
     [
@@ -103,6 +111,6 @@
     ]
   ],
   "nota": 5,
-  "avaliacoes": 43,
+  "avaliacoes": 7,
   "imagem": "/images/produtos/sennheiser-hd-25.webp"
 }

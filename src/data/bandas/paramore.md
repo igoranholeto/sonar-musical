@@ -79,9 +79,9 @@ integrantes:
       similar: Pearl Export EXX
       urlAfiliado: https://meli.la/1iX6FXT
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit completo por menos.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 albuns:
 - nome: Riot!
   ano: 2007

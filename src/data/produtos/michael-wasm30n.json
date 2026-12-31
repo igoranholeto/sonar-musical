@@ -1,7 +1,7 @@
 {
   "nome": "Saxofone alto Michael WASM30N",
   "meli": "https://meli.la/1uJP69Y",
-  "preco": 2716,
+  "preco": 2830,
   "categoria": "sopro",
   "nota": 4.8,
   "avaliacoes": 96,
@@ -38,13 +38,13 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 7990,
-    "off": 66,
-    "parcelas": "10x R$ 271,66 sem juros",
+    "antes": 6000,
+    "off": 52,
+    "parcelas": "12x R$ 272,01",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-michael-wasm30n-com-case-cor-dourado/p/MLB24521976"
   },
-  "precoEm": "2026-12-30",
+  "precoEm": "2026-12-31",
   "historico": [
     {
       "data": "2026-12-27",
@@ -53,6 +53,10 @@
     {
       "data": "2026-12-30",
       "preco": 2716
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 2830
     }
   ],
   "imagem": "/images/produtos/michael-wasm30n.webp",

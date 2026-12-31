@@ -97,9 +97,9 @@ integrantes:
       similar: Pearl Export EXX
       urlAfiliado: https://meli.la/1iX6FXT
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit básico, suficiente para o estilo.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Cliff Williams
   funcao: Baixo
   anos: 1977 – hoje

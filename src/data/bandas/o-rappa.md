@@ -49,9 +49,9 @@ integrantes:
       similar: Pearl Export EXX
       urlAfiliado: https://meli.la/1iX6FXT
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit completo para começar.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
   - tipo: Percussão
     original:
       nome: Agogô

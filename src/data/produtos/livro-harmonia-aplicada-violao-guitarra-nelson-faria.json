@@ -1,8 +1,8 @@
 {
   "nome": "Livro Harmonia Aplicada ao Violão e à Guitarra, de Nelson Faria",
   "meli": "https://meli.la/24gtZL1",
-  "preco": 79,
-  "precoEm": "2026-12-30",
+  "preco": 78,
+  "precoEm": "2026-12-31",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-26",
       "preco": 79
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 78
     }
   ],
   "nota": 4.8,

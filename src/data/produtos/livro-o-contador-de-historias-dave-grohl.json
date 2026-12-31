@@ -1,8 +1,8 @@
 {
   "nome": "Livro O Contador de Histórias, de Dave Grohl",
   "meli": "https://meli.la/2aDSHK6",
-  "preco": 44,
-  "precoEm": "2026-12-30",
+  "preco": 45,
+  "precoEm": "2026-12-31",
   "categoria": "livro",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-23",
       "preco": 44
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 45
     }
   ],
   "nota": 4.9,

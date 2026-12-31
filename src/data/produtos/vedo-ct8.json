@@ -1,7 +1,7 @@
 {
   "nome": "Mesa de som Vedo CT8 (8 canais)",
   "meli": "https://meli.la/2gQTy7n",
-  "preco": 400,
+  "preco": 380,
   "categoria": "estudio",
   "nota": 4.9,
   "avaliacoes": 108,
@@ -43,16 +43,20 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 498,
-    "off": 19,
-    "parcelas": "12x R$ 39,13",
+    "off": 23,
+    "parcelas": "12x R$ 37,17",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-profissional-de-8-canais-vedo-ct8-bluetoothusbtipo-c-console-de-mixagem-combinado-analogico-e-digital24dsp48v-phantom/p/MLB54078266"
   },
-  "precoEm": "2026-12-30",
+  "precoEm": "2026-12-31",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 400
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 380
     }
   ],
   "imagem": "/images/produtos/vedo-ct8.webp",

@@ -1,8 +1,8 @@
 {
   "nome": "Kit de pratos Sahab Hero 14/16/18/20 (aço escovado, com bag)",
   "meli": "https://meli.la/2eVwjQ5",
-  "preco": 436,
-  "precoEm": "2026-12-30",
+  "preco": 431,
+  "precoEm": "2026-12-31",
   "categoria": "acessorio",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-30",
       "preco": 436
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 431
     }
   ],
   "nota": 4.6,
@@ -93,7 +97,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "antes": 459,
+    "antes": 454,
     "off": 5,
     "pix": true,
     "freteGratis": true,

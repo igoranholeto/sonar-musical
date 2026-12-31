@@ -95,9 +95,9 @@ integrantes:
       similar: Roland TD-02K
       urlAfiliado: https://meli.la/1HxzC94
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit acústico de entrada.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 albuns:
 - nome: Calango
   ano: 1994

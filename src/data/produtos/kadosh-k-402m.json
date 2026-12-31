@@ -1,7 +1,7 @@
 {
   "nome": "Kadosh K-402M (2 microfones de mão sem fio)",
   "meli": "https://meli.la/2LTjZWC",
-  "preco": 525,
+  "preco": 535,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 4935,
@@ -43,14 +43,14 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 599,
-    "off": 12,
+    "off": 10,
     "pix": true,
-    "cartao": 559,
-    "parcelas": "10x R$ 55,90 sem juros",
+    "cartao": 569,
+    "parcelas": "10x R$ 56,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sistema-de-microfone-sem-fio-duplo-kadosh-k402m/p/MLB27289889"
   },
-  "precoEm": "2026-12-30",
+  "precoEm": "2026-12-31",
   "historico": [
     {
       "data": "2026-12-27",
@@ -67,6 +67,10 @@
     {
       "data": "2026-12-30",
       "preco": 525
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 535
     }
   ],
   "imagem": "/images/produtos/kadosh-k-402m.webp",

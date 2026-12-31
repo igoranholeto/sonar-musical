@@ -1,8 +1,8 @@
 {
   "nome": "Nux MG-30 Versatile Modeler",
   "meli": "https://meli.la/1KQuW4c",
-  "preco": 2401,
-  "precoEm": "2026-12-30",
+  "preco": 2280,
+  "precoEm": "2026-12-31",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-30",
       "preco": 2401
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 2280
     }
   ],
   "imagem": "/images/produtos/nux-mg-30-versatile-modeler.webp",
@@ -80,8 +84,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 2528,
-    "off": 5,
-    "parcelas": "10x R$ 240,18 sem juros",
+    "off": 9,
+    "parcelas": "10x R$ 228,09 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-nux-versatile-modeler-mg-30-preto/p/MLB18586450"
   },

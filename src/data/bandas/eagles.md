@@ -36,9 +36,9 @@ integrantes:
       similar: Pearl Export EXX
       urlAfiliado: https://meli.la/1iX6FXT
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit de entrada.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Joe Walsh
   funcao: Guitarra / Teclado / Vocal
   anos: 1975 – 1980 · 1994 – 2016 · 2017 – hoje

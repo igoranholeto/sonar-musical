@@ -1,8 +1,8 @@
 {
   "nome": "Livro Princípios Básicos da Música para a Juventude vol. 1, de Maria Luisa Priolli",
   "meli": "https://meli.la/2FZySMB",
-  "preco": 50,
-  "precoEm": "2026-12-30",
+  "preco": 48,
+  "precoEm": "2026-12-31",
   "categoria": "livro",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-30",
       "preco": 50
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 48
     }
   ],
   "nota": 4.9,

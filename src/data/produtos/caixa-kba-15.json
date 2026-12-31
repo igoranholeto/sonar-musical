@@ -1,7 +1,7 @@
 {
   "nome": "Caixa ativa K-audio KB/A 15",
   "meli": "https://meli.la/2E2CHUS",
-  "preco": 1545,
+  "preco": 1596,
   "categoria": "estudio",
   "nota": 4.9,
   "avaliacoes": 53,
@@ -39,12 +39,12 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 1681,
-    "off": 8,
-    "parcelas": "10x R$ 154,60 sem juros",
+    "off": 5,
+    "parcelas": "10x R$ 159,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-350w-rms-15-polegadas-com-bluetooth-usb-mp3-k-audio-kba15/p/MLB21204967"
   },
-  "precoEm": "2026-12-30",
+  "precoEm": "2026-12-31",
   "historico": [
     {
       "data": "2026-12-27",
@@ -57,6 +57,10 @@
     {
       "data": "2026-12-29",
       "preco": 1545
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1596
     }
   ],
   "imagem": "/images/produtos/caixa-kba-15.webp",

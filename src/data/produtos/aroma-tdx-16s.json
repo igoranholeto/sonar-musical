@@ -1,8 +1,8 @@
 {
   "nome": "Bateria eletrônica Aroma TDX-16S (8 pads mesh)",
   "meli": "https://meli.la/2ZsjGSb",
-  "preco": 3087,
-  "precoEm": "2026-12-17",
+  "preco": 2499,
+  "precoEm": "2026-12-31",
   "categoria": "bateria",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-16",
       "preco": 3087
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 2499
     }
   ],
   "nota": 4.8,
@@ -97,8 +101,10 @@
     ]
   ],
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-17",
+    "status": "ativo",
+    "desde": "2026-12-31",
+    "parcelas": "10x R$ 249,90 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-aroma-tdx-16s-compacta-8-pads-mesh-e-144-sons/p/MLB35938041"
   }
 }

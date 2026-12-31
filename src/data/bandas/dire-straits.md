@@ -99,9 +99,9 @@ integrantes:
       similar: Pearl Export EXX
       urlAfiliado: https://meli.la/1iX6FXT
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit para começar.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Alan Clark
   funcao: Teclado
   anos: 1980 – 1988 · 1990 – 1995

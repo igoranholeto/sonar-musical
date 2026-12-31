@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Boss GX-100",
   "meli": "https://meli.la/2q2q2XW",
-  "preco": 5813,
-  "precoEm": "2026-12-30",
+  "preco": 5613,
+  "precoEm": "2026-12-31",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-30",
       "preco": 5813
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 5613
     }
   ],
   "nota": 4.9,
@@ -147,7 +151,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 581,34 sem juros",
+    "parcelas": "10x R$ 561,36 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-guitar-effects-processor-gx-100-preto/p/MLB18987596"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Livro O Som e o Sentido, de José Miguel Wisnik",
   "meli": "https://meli.la/28e56zz",
-  "preco": 102,
-  "precoEm": "2026-12-30",
+  "preco": 89,
+  "precoEm": "2026-12-31",
   "categoria": "livro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-30",
       "preco": 102
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 89
     }
   ],
   "nota": 4.9,

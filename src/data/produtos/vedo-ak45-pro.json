@@ -1,13 +1,17 @@
 {
   "nome": "Amplificador estéreo Vedo AK45 Pro (Bluetooth)",
   "meli": "https://meli.la/2zu6c72",
-  "preco": 175,
-  "precoEm": "2026-12-30",
+  "preco": 185,
+  "precoEm": "2026-12-31",
   "categoria": "estudio",
   "historico": [
     {
       "data": "2026-12-30",
       "preco": 175
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 185
     }
   ],
   "imagemAlt": "Amplificador estéreo Vedo AK45 Pro preto com controle remoto",
@@ -50,9 +54,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-30",
-    "antes": 300,
-    "off": 41,
-    "parcelas": "12x R$ 17,29",
+    "parcelas": "12x R$ 18,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/vedo-ak45pro-amplificador-estereo-bluetooth-rms-50w2-maxima-400w2com-remoto-preto/p/MLB58151405"
   },

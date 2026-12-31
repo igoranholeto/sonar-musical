@@ -1,8 +1,8 @@
 {
   "nome": "Mahalo U-Smile Soprano",
   "meli": "https://meli.la/2koLTZ7",
-  "preco": 263,
-  "precoEm": "2026-12-30",
+  "preco": 292,
+  "precoEm": "2026-12-31",
   "categoria": "ukulele",
   "historico": [
     {
@@ -28,15 +28,17 @@
     {
       "data": "2026-12-30",
       "preco": 263
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 292
     }
   ],
   "imagemAlt": "Ukulele soprano Mahalo U-Smile laranja com desenho de carinha sorridente",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-15",
-    "antes": 292,
-    "off": 9,
-    "parcelas": "12x R$ 25,69",
+    "parcelas": "12x R$ 28,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-soprano-acustico-mahalo-u-smile-laranja-com-capa/p/MLB28214535"
   },

@@ -139,9 +139,9 @@ integrantes:
       similar: DW Design Series
       urlAfiliado: https://meli.la/2pEpHX2
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit de entrada.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 albuns:
 - nome: The Bends
   ano: 1995

@@ -1,8 +1,8 @@
 {
   "nome": "Saxofone alto Jupiter JAS510A",
   "meli": "https://meli.la/155cb75",
-  "preco": 6853,
-  "precoEm": "2026-12-30",
+  "preco": 6929,
+  "precoEm": "2026-12-31",
   "categoria": "sopro",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-30",
       "preco": 6853
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 6929
     }
   ],
   "nota": 4.9,
@@ -115,7 +119,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 685,30 sem juros",
+    "parcelas": "10x R$ 692,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-jupiter-alto-jas510a/p/MLB63237090"
   }

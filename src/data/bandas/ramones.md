@@ -104,9 +104,9 @@ integrantes:
       similar: Pearl Roadshow 22
       urlAfiliado: https://meli.la/1iopEhp
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit simples, do jeito que o punk pede.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 albuns:
 - nome: Ramones
   ano: 1976

@@ -1,13 +1,17 @@
 {
   "nome": "Ukulele Vedo 23 polegadas (com bag)",
-  "meli": "https://meli.la/2GEnoW8",
-  "preco": 149,
-  "precoEm": "2026-12-30",
+  "meli": "https://meli.la/2Pj9uUg",
+  "preco": 135,
+  "precoEm": "2026-12-31",
   "categoria": "ukulele",
   "historico": [
     {
       "data": "2026-12-30",
       "preco": 149
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 135
     }
   ],
   "imagemAlt": "Ukulele Vedo de 23 polegadas em madeira natural",
@@ -26,19 +30,18 @@
     ],
     [
       "Cor",
-      "Natural"
+      "Bege"
     ],
     [
       "Acompanha",
       "Bag, jogo de cordas reserva, alça e pano"
     ]
   ],
-  "nota": 5,
-  "avaliacoes": 4,
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-30",
-    "catalogo": "https://www.mercadolivre.com.br/ukulele-vedo-soprano-concert-acustico-23-polegadas-com-bag/up/MLBU4297093653"
+    "status": "ativo",
+    "desde": "2026-12-31",
+    "freteGratis": true,
+    "catalogo": "https://www.mercadolivre.com.br/vedo-ukulele-23-polegadas-kit-de-instrumentos-ukulele-bege/up/MLBU5080588481"
   },
   "imagem": "/images/produtos/vedo-ukulele-23.webp"
 }

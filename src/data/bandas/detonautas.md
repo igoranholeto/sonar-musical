@@ -92,9 +92,9 @@ integrantes:
       similar: Pearl Roadshow 22
       urlAfiliado: https://meli.la/1iopEhp
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit completo.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Rodrigo Netto
   funcao: Guitarra / Vocal
   anos: 1999 – 2006

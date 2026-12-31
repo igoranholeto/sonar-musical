@@ -115,9 +115,9 @@ integrantes:
       similar: Tama Starclassic Walnut/Birch
       urlAfiliado: https://meli.la/2VQgGdY
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit de entrada.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Ronnie James Dio
   funcao: Vocal
   anos: 1979 – 1982 · 1991 – 1992

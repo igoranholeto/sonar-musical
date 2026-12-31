@@ -107,9 +107,9 @@ integrantes:
       similar: Pearl Export EXX
       urlAfiliado: https://meli.la/1iX6FXT
     low:
-      nome: König Bateria 20
-      obs: Kit compacto, como ele preferia.
-      urlAfiliado: https://meli.la/1CZfiiW
+      nome: Bateria Batuc BD22
+      obs: Kit de entrada com cinco tambores.
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Bill Wyman
   funcao: Baixo
   anos: 1962 – 1993

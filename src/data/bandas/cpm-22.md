@@ -96,9 +96,9 @@ integrantes:
       similar: Pearl Roadshow 22
       urlAfiliado: https://meli.la/1iopEhp
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit de entrada para ensaio.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 - nome: Japinha
   funcao: Bateria
   anos: 1999 – 2020
@@ -112,9 +112,9 @@ integrantes:
       similar: Pearl Export EXX
       urlAfiliado: https://meli.la/1iX6FXT
     low:
-      nome: König Bateria 20
+      nome: Bateria Batuc BD22
       obs: Kit com pratos incluídos.
-      urlAfiliado: https://meli.la/1CZfiiW
+      urlAfiliado: https://meli.la/1QpwUy1
 albuns:
 - nome: CPM 22
   ano: 2001

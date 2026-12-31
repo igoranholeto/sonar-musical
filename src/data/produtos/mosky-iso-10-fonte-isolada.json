@@ -1,8 +1,8 @@
 {
   "nome": "Mosky ISO-10 fonte isolada",
   "meli": "https://meli.la/2fJ4qjf",
-  "preco": 800,
-  "precoEm": "2026-12-30",
+  "preco": 619,
+  "precoEm": "2026-12-31",
   "categoria": "acessorio",
   "historico": [
     {
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-26",
       "preco": 800
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 619
     }
   ],
   "imagem": "/images/produtos/mosky-iso-10-fonte-isolada.webp",
@@ -95,7 +99,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-21",
-    "parcelas": "10x R$ 79,99 sem juros",
+    "parcelas": "10x R$ 61,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fonte-alimentacao-mosky-iso-10-guitarra-pedais-10-saidas-isoladas-2-ajustaveis-em-9v12v18v/p/MLB29425199"
   },

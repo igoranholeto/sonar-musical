@@ -1,8 +1,8 @@
 {
   "nome": "Livro Minha Doce Flauta Doce vol. 1, de Mário Mascarenhas",
   "meli": "https://meli.la/1CuNZqw",
-  "preco": 75,
-  "precoEm": "2026-12-30",
+  "preco": 79,
+  "precoEm": "2026-12-31",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-30",
       "preco": 75
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 79
     }
   ],
   "nota": 5,

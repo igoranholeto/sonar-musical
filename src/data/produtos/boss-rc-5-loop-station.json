@@ -1,8 +1,8 @@
 {
   "nome": "Boss RC-5 Loop Station",
   "meli": "https://meli.la/2JVe6uG",
-  "preco": 1741,
-  "precoEm": "2026-12-30",
+  "preco": 1742,
+  "precoEm": "2026-12-31",
   "categoria": "pedal",
   "historico": [
     {
@@ -128,6 +128,10 @@
     {
       "data": "2026-12-30",
       "preco": 1741
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1742
     }
   ],
   "imagem": "/images/produtos/boss-rc-5-loop-station.webp",
@@ -135,7 +139,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 167,36",
+    "parcelas": "12x R$ 167,50",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-boss-loop-station-rc-5-vermelho/p/MLB17756468"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Aroma TDX-15",
   "meli": "https://meli.la/2vxQpcL",
-  "preco": 1468,
-  "precoEm": "2026-12-27",
+  "preco": 1799,
+  "precoEm": "2026-12-31",
   "categoria": "bateria",
   "historico": [
     {
@@ -24,12 +24,18 @@
     {
       "data": "2026-12-02",
       "preco": 1468
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1799
     }
   ],
   "imagemAlt": "Aroma TDX-15",
   "anuncio": {
-    "status": "encerrado",
-    "desde": "2026-12-28",
+    "status": "ativo",
+    "desde": "2026-12-31",
+    "parcelas": "10x R$ 179,90 sem juros",
+    "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-aroma-tdx-15-de-7-pecas-com-modulo-de-som/p/MLB27680114"
   },
   "ficha": [
