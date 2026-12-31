@@ -1,7 +1,7 @@
 {
   "nome": "Focusrite Scarlett 2i2 (4ª geração)",
   "meli": "https://meli.la/33dt7Tz",
-  "preco": 1960,
+  "preco": 1799,
   "precoEm": "2026-12-31",
   "categoria": "interface",
   "historico": [
@@ -136,15 +136,17 @@
     {
       "data": "2026-12-29",
       "preco": 1960
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1799
     }
   ],
   "imagemAlt": "Focusrite Scarlett 2i2 (4ª geração)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "antes": 2800,
-    "off": 30,
-    "parcelas": "12x R$ 188,39",
+    "parcelas": "12x R$ 173,01",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-focusrite-scarlett-2i2-usb-c-de-4-geracao-cor-vermelha/p/MLB27308270"
   },

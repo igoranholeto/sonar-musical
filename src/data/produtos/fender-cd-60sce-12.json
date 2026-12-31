@@ -1,7 +1,7 @@
 {
   "nome": "Fender CD-60SCE-12",
   "meli": "https://meli.la/1fbMkwW",
-  "preco": 2930,
+  "preco": 2932,
   "precoEm": "2026-12-31",
   "categoria": "violao",
   "historico": [
@@ -100,6 +100,10 @@
     {
       "data": "2026-12-29",
       "preco": 2930
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 2932
     }
   ],
   "nota": 4.9,
@@ -111,7 +115,7 @@
     "desde": "2026-11-11",
     "antes": 3732,
     "off": 21,
-    "parcelas": "12x R$ 281,66",
+    "parcelas": "12x R$ 281,83",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-fender-classic-design-cd-60sce-12-para-destros-natural-nogueira/p/MLB15698797"
   },

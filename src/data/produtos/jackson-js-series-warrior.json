@@ -1,7 +1,7 @@
 {
   "nome": "Jackson JS32 Warrior",
   "meli": "https://meli.la/2ySeZS5",
-  "preco": 3849,
+  "preco": 3714,
   "precoEm": "2026-12-31",
   "categoria": "guitarra",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-30",
       "preco": 3849
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 3714
     }
   ],
   "imagem": "/images/produtos/jackson-js-series-warrior.webp",
@@ -31,7 +35,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "10x R$ 384,90 sem juros",
+    "antes": 4807,
+    "off": 22,
+    "parcelas": "12x R$ 357,06",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-jackson-js-series-js32-warrior-de-choupo-snow-white-brilhante-com-diapasao-de-amaranto/p/MLB17513483"
   },

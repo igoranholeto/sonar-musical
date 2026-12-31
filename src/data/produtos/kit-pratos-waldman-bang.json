@@ -1,7 +1,7 @@
 {
   "nome": "Kit de pratos Waldman Bang 14/16/20",
   "meli": "https://meli.la/2CiztYr",
-  "preco": 386,
+  "preco": 418,
   "precoEm": "2026-12-31",
   "categoria": "acessorio",
   "historico": [
@@ -32,15 +32,17 @@
     {
       "data": "2026-12-23",
       "preco": 386
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 418
     }
   ],
   "imagemAlt": "Kit de pratos Waldman Bang 14/16/20",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "antes": 429,
-    "off": 10,
-    "parcelas": "12x R$ 37,77",
+    "parcelas": "12x R$ 40,42",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-pratos-waldman-bang-hh14-cr16-rd20-liga-brass-cor-dourado/p/MLB53264655"
   },
