@@ -1,7 +1,7 @@
 {
   "nome": "Songbook Tom Jobim vol. 1, de Almir Chediak",
   "meli": "https://meli.la/2JV9XsV",
-  "preco": 92,
+  "preco": 129,
   "precoEm": "2026-12-31",
   "categoria": "livro",
   "historico": [
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-21",
       "preco": 92
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 129
     }
   ],
   "nota": 5,

@@ -1,7 +1,7 @@
 {
   "nome": "Tagima Headless H6S1",
   "meli": "https://meli.la/1dWRxmQ",
-  "preco": 1858,
+  "preco": 1878,
   "precoEm": "2026-12-31",
   "categoria": "guitarra",
   "historico": [
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-24",
       "preco": 1858
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1878
     }
   ],
   "imagemAlt": "Tagima Headless H6S1",
@@ -87,7 +91,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 2567,
-    "off": 27,
+    "off": 26,
     "pix": true,
     "cartao": 1976,
     "parcelas": "10x R$ 197,69 sem juros",

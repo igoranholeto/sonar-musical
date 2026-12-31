@@ -1,13 +1,13 @@
 {
   "nome": "Bateria eletrônica MXT MD200C",
   "meli": "https://meli.la/1UbBWuj",
-  "preco": 1541,
+  "preco": 1507,
   "precoEm": "2026-12-31",
   "categoria": "bateria",
   "historico": [
     {
       "data": "2026-12-31",
-      "preco": 1541
+      "preco": 1507
     }
   ],
   "imagemAlt": "Bateria eletrônica MXT MD200C com 7 pads e dois pedais",
@@ -51,7 +51,7 @@
     "status": "ativo",
     "desde": "2026-12-31",
     "antes": 1675,
-    "off": 8,
+    "off": 9,
     "pix": true,
     "cartao": 1675,
     "parcelas": "10x R$ 167,52 sem juros",

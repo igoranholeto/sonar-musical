@@ -1,7 +1,7 @@
 {
   "nome": "Guitarra Tagima Sixmart SC (single cut, prata)",
   "meli": "https://meli.la/1LUrxsy",
-  "preco": 1396,
+  "preco": 1518,
   "precoEm": "2026-12-31",
   "categoria": "guitarra",
   "historico": [
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-30",
       "preco": 1396
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1518
     }
   ],
   "nota": 5,
@@ -66,8 +70,8 @@
     "status": "ativo",
     "desde": "2026-12-22",
     "antes": 1739,
-    "off": 19,
-    "pix": true,
+    "off": 12,
+    "parcelas": "12x R$ 145,92",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-tagima-sixmart-sc-les-paul-prata-metalico-efeitos-embutidos/p/MLB46447029"
   },

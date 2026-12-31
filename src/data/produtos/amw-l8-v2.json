@@ -1,7 +1,7 @@
 {
   "nome": "Mesa de som AMW L8 V2 (8 canais)",
   "meli": "https://meli.la/19dG7s8",
-  "preco": 892,
+  "preco": 911,
   "categoria": "estudio",
   "nota": 4.8,
   "avaliacoes": 243,
@@ -51,7 +51,7 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 1099,
-    "off": 18,
+    "off": 17,
     "pix": true,
     "cartao": 959,
     "parcelas": "10x R$ 95,94 sem juros",
@@ -67,6 +67,10 @@
     {
       "data": "2026-12-30",
       "preco": 892
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 911
     }
   ],
   "imagem": "/images/produtos/amw-l8-v2.webp",

@@ -1,7 +1,7 @@
 {
   "nome": "Positive Grid Spark 40",
   "meli": "https://meli.la/1mdc1mJ",
-  "preco": 4319,
+  "preco": 4190,
   "precoEm": "2026-12-31",
   "categoria": "amplificador",
   "historico": [
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-30",
       "preco": 4319
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 4190
     }
   ],
   "nota": 5,
@@ -61,9 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-12",
-    "antes": 4799,
-    "off": 10,
-    "parcelas": "10x R$ 431,91 sem juros",
+    "parcelas": "12x R$ 402,73",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/combo-amplificador-positive-grid-spark-40w-pretomarrom-baixo-violao/p/MLB22947997"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Livro Dicionário da História Social do Samba, de Nei Lopes e Luiz Antonio Simas",
   "meli": "https://meli.la/1xNkgEn",
-  "preco": 78,
+  "preco": 76,
   "precoEm": "2026-12-31",
   "categoria": "livro",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-30",
       "preco": 78
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 76
     }
   ],
   "nota": 5,
@@ -95,6 +99,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 90,
+    "off": 14,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/dicionario-da-historia-social-do-samba-de-nei-lopes-e-luiz-antonio-simas-capa-mole-em-portugues-editora-civilizacao-brasileira-2015/p/MLB19277558"
   }

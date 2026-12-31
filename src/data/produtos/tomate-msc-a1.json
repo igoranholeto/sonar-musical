@@ -1,7 +1,7 @@
 {
   "nome": "Tomate MSC-A1 (piano digital 88 teclas)",
   "meli": "https://meli.la/2KmK4w1",
-  "preco": 921,
+  "preco": 1000,
   "categoria": "piano",
   "nota": 4.9,
   "avaliacoes": 164,
@@ -58,9 +58,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-28",
-    "antes": 1000,
-    "off": 7,
-    "parcelas": "12x R$ 89,45",
+    "parcelas": "12x R$ 97,07",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-teclado-eletronico-tomate-msc-a1-88-teclas-semipesadas-sensiveis-ao-toque-madeira-retro-de-mesa-compacto-com-pedal-sustain-bluetooth-midi-usb-bivolt-marrom-estudo/p/MLB62893448"
   },
@@ -69,6 +67,10 @@
     {
       "data": "2026-12-28",
       "preco": 921
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1000
     }
   ],
   "imagem": "/images/produtos/tomate-msc-a1.webp",

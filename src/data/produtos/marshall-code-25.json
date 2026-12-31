@@ -1,7 +1,7 @@
 {
   "nome": "Amplificador de guitarra Marshall Code 25",
   "meli": "https://meli.la/2w8dVgq",
-  "preco": 2290,
+  "preco": 3870,
   "precoEm": "2026-12-31",
   "categoria": "amplificador",
   "historico": [
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-30",
       "preco": 2290
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 3870
     }
   ],
   "nota": 4.9,
@@ -95,7 +99,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-23",
-    "parcelas": "12x R$ 220,11",
+    "parcelas": "10x R$ 387 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-marshall-code-25-transistor-para-guitarra-de-25w-127v/p/MLB17345419"
   }

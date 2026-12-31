@@ -1,7 +1,7 @@
 {
   "nome": "Microfone Kadosh K300 (com fio)",
   "meli": "https://meli.la/2tojYn5",
-  "preco": 86,
+  "preco": 82,
   "precoEm": "2026-12-31",
   "categoria": "microfone",
   "historico": [
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-25",
       "preco": 86
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 82
     }
   ],
   "nota": 5,
@@ -105,6 +109,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-02",
+    "antes": 86,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-com-fio-kadosh-k300-profissional-cor-preto/p/MLB52677184"
   },

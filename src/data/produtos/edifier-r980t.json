@@ -1,7 +1,7 @@
 {
   "nome": "Monitor Edifier R980T (par)",
   "meli": "https://meli.la/2tjNyrd",
-  "preco": 597,
+  "preco": 649,
   "categoria": "estudio",
   "nota": 4.8,
   "avaliacoes": 498,
@@ -43,9 +43,7 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 689,
-    "off": 13,
-    "pix": true,
-    "cartao": 649,
+    "off": 5,
     "parcelas": "10x R$ 64,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/monitores-de-audio-ativo-edifier-r980t-24w-rms-home-studio-rca-cor-preto/p/MLB49791942"
@@ -63,6 +61,10 @@
     {
       "data": "2026-12-30",
       "preco": 597
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 649
     }
   ],
   "imagem": "/images/produtos/edifier-r980t.webp",
