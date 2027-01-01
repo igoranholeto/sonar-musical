@@ -1,7 +1,7 @@
 {
   "nome": "Tagima Dallas Gran Reserva",
   "meli": "https://meli.la/1tMZC9n",
-  "preco": 940,
+  "preco": 990,
   "precoEm": "2027-01-01",
   "categoria": "violao",
   "historico": [
@@ -107,7 +107,7 @@
     },
     {
       "data": "2027-01-01",
-      "preco": 940
+      "preco": 990
     }
   ],
   "imagem": "/images/produtos/tagima-dallas-gran-reserva.webp",
@@ -115,9 +115,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 990,
-    "off": 5,
-    "pix": true,
+    "parcelas": "12x R$ 96,08",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-tagima-dallas-gran-reserva-mogno-6-cordas-eletroacustico/p/MLB53421511"
   },

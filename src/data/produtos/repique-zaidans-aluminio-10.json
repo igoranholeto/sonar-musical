@@ -1,7 +1,7 @@
 {
   "nome": "Repique de mão Zaidan's 10\" x 30 cm (alumínio)",
   "meli": "https://meli.la/2uj8YBN",
-  "preco": 330,
+  "preco": 313,
   "categoria": "percussao",
   "nota": 5,
   "avaliacoes": 3,
@@ -38,7 +38,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-29",
-    "parcelas": "12x R$ 32,27",
+    "antes": 330,
+    "off": 5,
+    "parcelas": "12x R$ 30,66",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/repique-de-mao-profissional-zaidans-em-aluminio-30-cm-ferragens-cromadas-pele-de-nylon-cristal-e-chave-de-afinacao-inclusa-para-samba-e-pagode/p/MLB83658298"
   },
@@ -51,6 +53,10 @@
     {
       "data": "2026-12-31",
       "preco": 330
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 313
     }
   ],
   "imagem": "/images/produtos/repique-zaidans-aluminio-10.webp",

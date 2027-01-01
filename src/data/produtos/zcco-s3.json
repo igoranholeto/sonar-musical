@@ -1,7 +1,7 @@
 {
   "nome": "Microfone de lapela Zcco S3 (2 sem fio)",
   "meli": "https://meli.la/1fLz6x3",
-  "preco": 195,
+  "preco": 190,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 10,
@@ -39,8 +39,8 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 355,
-    "off": 45,
-    "parcelas": "6x R$ 32,50 sem juros",
+    "off": 46,
+    "parcelas": "12x R$ 18,81",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-magnetica-duplo-zcco-s3-type-c-e-lightning-cor-branco/p/MLB74049425"
   },
@@ -53,6 +53,10 @@
     {
       "data": "2026-12-31",
       "preco": 195
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 190
     }
   ],
   "imagem": "/images/produtos/zcco-s3.webp",

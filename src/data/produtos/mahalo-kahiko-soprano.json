@@ -1,7 +1,7 @@
 {
   "nome": "Mahalo Kahiko Soprano",
   "meli": "https://meli.la/1TmZrbr",
-  "preco": 165,
+  "preco": 169,
   "precoEm": "2027-01-01",
   "categoria": "ukulele",
   "historico": [
@@ -91,15 +91,14 @@
     },
     {
       "data": "2027-01-01",
-      "preco": 165
+      "preco": 169
     }
   ],
   "imagemAlt": "Mahalo Kahiko Soprano",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 169,
-    "off": 2,
+    "parcelas": "5x R$ 33,74 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/ukulele-soprano-mahalo-serie-kahiko-marrom-natural-com-capa/p/MLB28110825"
   },

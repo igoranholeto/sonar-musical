@@ -1,7 +1,7 @@
 {
   "nome": "Pandeiro Gope 631PEC 10\" de madeira (pele cristal)",
   "meli": "https://meli.la/2P7K2Cr",
-  "preco": 219,
+  "preco": 193,
   "precoEm": "2027-01-01",
   "categoria": "percussao",
   "historico": [
@@ -39,7 +39,7 @@
     },
     {
       "data": "2027-01-01",
-      "preco": 219
+      "preco": 193
     }
   ],
   "nota": 4.8,
@@ -79,7 +79,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "parcelas": "12x R$ 21,72",
+    "antes": 239,
+    "off": 19,
+    "parcelas": "12x R$ 19,11",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-gope-de-10-com-pele-cristal-e-corpo-em-madeira-natural/p/MLB63646014"
   }

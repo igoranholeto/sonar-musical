@@ -1,7 +1,7 @@
 {
   "nome": "Pedal Mosky Mini Muff (fuzz)",
   "meli": "https://meli.la/1LK2D5G",
-  "preco": 250,
+  "preco": 225,
   "precoEm": "2027-01-01",
   "categoria": "pedal",
   "historico": [
@@ -19,7 +19,7 @@
     },
     {
       "data": "2027-01-01",
-      "preco": 250
+      "preco": 225
     }
   ],
   "nota": 4.7,
@@ -49,7 +49,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "parcelas": "12x R$ 24,74",
+    "antes": 250,
+    "off": 10,
+    "parcelas": "12x R$ 22,26",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-fuzz-guitarra-mosky-mini-muff-distortion-true-bypass/p/MLB21345344"
   },
