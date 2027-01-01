@@ -1,13 +1,17 @@
 {
   "nome": "Microfone sem fio DJI Mic Mini 2 (1 transmissor e 1 receptor)",
   "meli": "https://meli.la/2bzURMa",
-  "preco": 532,
-  "precoEm": "2026-12-31",
+  "preco": 549,
+  "precoEm": "2027-01-01",
   "categoria": "microfone",
   "historico": [
     {
       "data": "2026-12-30",
       "preco": 532
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 549
     }
   ],
   "nota": 5,
@@ -47,8 +51,8 @@
     "status": "ativo",
     "desde": "2026-12-30",
     "antes": 759,
-    "off": 29,
-    "parcelas": "12x R$ 51,49",
+    "off": 27,
+    "parcelas": "12x R$ 53,09",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/dji-mic-mini-2-1-tx-1-rx-padrao-microfone-sem-fio/up/MLBU5489361717"
   },

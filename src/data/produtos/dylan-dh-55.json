@@ -1,8 +1,8 @@
 {
   "nome": "Microfone headset Dylan DH-55",
   "meli": "https://meli.la/21TaZvb",
-  "preco": 416,
-  "precoEm": "2026-12-31",
+  "preco": 489,
+  "precoEm": "2027-01-01",
   "categoria": "microfone",
   "nota": 4.7,
   "avaliacoes": 89,
@@ -37,9 +37,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-17",
-    "antes": 489,
-    "off": 15,
-    "parcelas": "12x R$ 40,19",
+    "parcelas": "12x R$ 47,29",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-headset-condensador-cardioide-dylan-dh-55-3-plugs/p/MLB31052214"
   },
@@ -55,6 +53,10 @@
     {
       "data": "2026-12-19",
       "preco": 416
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 489
     }
   ]
 }

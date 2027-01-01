@@ -1,8 +1,8 @@
 {
   "nome": "Correia Ibox CM504 (couro sintético)",
   "meli": "https://meli.la/2PoGNhg",
-  "preco": 43,
-  "precoEm": "2026-12-31",
+  "preco": 53,
+  "precoEm": "2027-01-01",
   "categoria": "acessorio",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-31",
       "preco": 43
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 53
     }
   ],
   "nota": 4.9,
@@ -69,10 +73,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 53,
-    "off": 19,
-    "freteGratis": true,
-    "catalogo": "https://www.mercadolivre.com.br/correia-para-violaoguitarrabaixo-em-couro-duplo-cm504/p/MLB24347481"
+    "freteGratis": false,
+    "catalogo": "https://produto.mercadolivre.com.br/MLB-5203189480-correia-para-viologuitarrabaixo-em-couro-duplo-cm504-vermelho-_JM"
   },
   "imagem": "/images/produtos/correia-couro-duplo-cm504.webp",
   "imagemAlt": "Correia Ibox CM504 (couro sintético)"

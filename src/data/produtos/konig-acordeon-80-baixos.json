@@ -1,7 +1,7 @@
 {
   "nome": "Acordeon Konig 80 baixos",
   "meli": "https://meli.la/29F1RF8",
-  "preco": 4533,
+  "preco": 4673,
   "categoria": "teclado",
   "nota": 4.7,
   "avaliacoes": 15,
@@ -47,16 +47,20 @@
     "status": "ativo",
     "desde": "2026-12-29",
     "antes": 6458,
-    "off": 29,
-    "parcelas": "12x R$ 435,75",
+    "off": 27,
+    "parcelas": "12x R$ 449,23",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-4139021715-acordeon-sanfona-konig-80-baixos-7-registros-profissional-_JM"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-29",
       "preco": 4533
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 4673
     }
   ],
   "imagem": "/images/produtos/konig-acordeon-80-baixos.webp",

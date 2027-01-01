@@ -1,8 +1,8 @@
 {
   "nome": "GHS Boomers 9–42",
   "meli": "https://meli.la/2JMpTKw",
-  "preco": 56,
-  "precoEm": "2026-12-31",
+  "preco": 57,
+  "precoEm": "2027-01-01",
   "categoria": "cordas",
   "imagem": "/images/produtos/ghs-boomers-9-42.webp",
   "imagemAlt": "GHS Boomers 9–42",
@@ -22,13 +22,15 @@
     {
       "data": "2026-12-31",
       "preco": 56
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 57
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 79,
-    "off": 28,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-para-guitarra-eletrica-44-ghs-gbxl/p/MLB21618652"
   },

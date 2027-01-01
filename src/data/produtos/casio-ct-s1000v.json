@@ -1,8 +1,8 @@
 {
   "nome": "Teclado Casio Casiotone CT-S1000V",
   "meli": "https://meli.la/2W3bxu9",
-  "preco": 2555,
-  "precoEm": "2026-12-31",
+  "preco": 2528,
+  "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-30",
       "preco": 2555
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 2528
     }
   ],
   "nota": 4.9,
@@ -92,8 +96,8 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 2690,
-    "off": 5,
-    "parcelas": "10x R$ 255,55 sem juros",
+    "off": 6,
+    "parcelas": "10x R$ 252,86 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-digital-casiotone-casio-ct-s1000v-243-ritmos-cor-preto/p/MLB21298853"
   }

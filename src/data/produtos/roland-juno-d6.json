@@ -1,8 +1,8 @@
 {
   "nome": "Roland Juno-D6 (61 teclas)",
   "meli": "https://meli.la/1Bi5ZBx",
-  "preco": 7919,
-  "precoEm": "2026-12-31",
+  "preco": 8174,
+  "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
     {
@@ -108,6 +108,10 @@
     {
       "data": "2026-12-31",
       "preco": 7919
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 8174
     }
   ],
   "nota": 5,
@@ -145,9 +149,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 12499,
-    "off": 36,
-    "parcelas": "10x R$ 791,90 sem juros",
+    "parcelas": "10x R$ 817,41 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sintetizador-roland-juno-d6-de-61-teclas/p/MLB50641310"
   },

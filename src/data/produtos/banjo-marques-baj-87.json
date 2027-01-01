@@ -1,8 +1,8 @@
 {
   "nome": "Banjo Marquês BAJ-87CTSAC (acústico, fosco)",
   "meli": "https://meli.la/24ozL6y",
-  "preco": 1083,
-  "precoEm": "2026-12-31",
+  "preco": 1073,
+  "precoEm": "2027-01-01",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-31",
       "preco": 1083
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1073
     }
   ],
   "nota": 5,
@@ -141,9 +145,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-29",
-    "antes": 1329,
-    "off": 18,
-    "parcelas": "10x R$ 108,40 sem juros",
+    "antes": 1130,
+    "off": 5,
+    "pix": true,
+    "cartao": 1130,
+    "parcelas": "10x R$ 113 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banjo-marques-acustico-baj-87ctsac-castanho-fosco/p/MLB38944133"
   },

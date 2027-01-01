@@ -1,7 +1,7 @@
 {
   "nome": "Microfone AKG P3S",
   "meli": "https://meli.la/1JDpwYv",
-  "preco": 189,
+  "preco": 300,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 3596,
@@ -38,17 +38,19 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 300,
-    "off": 36,
-    "parcelas": "6x R$ 31,52 sem juros",
+    "parcelas": "6x R$ 50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/akg-p3-s-perception-live-microfone-dinamico-cardioide-preto/p/MLB7567463"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 189
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 300
     }
   ],
   "imagem": "/images/produtos/akg-p3s.webp",

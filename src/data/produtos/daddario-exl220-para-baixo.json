@@ -1,8 +1,8 @@
 {
   "nome": "D'Addario EXL220 para baixo",
   "meli": "https://meli.la/2DZUgH6",
-  "preco": 141,
-  "precoEm": "2026-12-31",
+  "preco": 170,
+  "precoEm": "2027-01-01",
   "categoria": "cordas",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-11-19",
       "preco": 141
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 170
     }
   ],
   "imagem": "/images/produtos/daddario-exl220-para-baixo.webp",
@@ -23,8 +27,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 170,
-    "off": 16,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/encordoamento-daddario-exl220-nickel-wound-para-baixo-de-4-cordas-40-95/p/MLB43253641"
   },

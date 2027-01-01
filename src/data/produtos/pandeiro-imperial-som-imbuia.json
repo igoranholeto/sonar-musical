@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Imperial Som de Imbuia 10\" (pele de couro)",
   "meli": "https://meli.la/23dGCAk",
-  "preco": 182,
-  "precoEm": "2026-12-31",
+  "preco": 220,
+  "precoEm": "2027-01-01",
   "categoria": "percussao",
   "historico": [
     {
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-10",
       "preco": 182
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 220
     }
   ],
   "nota": 4.8,
@@ -55,9 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-21",
-    "antes": 220,
-    "off": 17,
-    "parcelas": "6x R$ 30,32 sem juros",
+    "parcelas": "6x R$ 36,66 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-madeira-imbuia-10-polegadas-pele-couro-animal/up/MLBU4423780551"
   }

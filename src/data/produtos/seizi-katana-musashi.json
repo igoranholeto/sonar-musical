@@ -1,8 +1,8 @@
 {
   "nome": "Seizi Katana Musashi Fun HSS",
   "meli": "https://meli.la/25FAFT1",
-  "preco": 1098,
-  "precoEm": "2026-12-31",
+  "preco": 1145,
+  "precoEm": "2027-01-01",
   "categoria": "guitarra",
   "historico": [
     {
@@ -84,15 +84,19 @@
     {
       "data": "2026-12-29",
       "preco": 1098
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1145
     }
   ],
   "imagemAlt": "Seizi Katana Musashi Fun HSS",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-29",
-    "antes": 1510,
+    "antes": 1590,
     "off": 27,
-    "parcelas": "12x R$ 106,64",
+    "parcelas": "10x R$ 114,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-seizi-katana-musashi-fun-hss-cor-desert-gold-sparkle-orientacao-da-mao-destro/p/MLB47115972"
   },

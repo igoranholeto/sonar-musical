@@ -1,13 +1,17 @@
 {
   "nome": "Surdo Luen 20632 20\" x 60 cm (madeira, pele leitosa)",
   "meli": "https://meli.la/1LkjUQ7",
-  "preco": 680,
-  "precoEm": "2026-12-31",
+  "preco": 690,
+  "precoEm": "2027-01-01",
   "categoria": "percussao",
   "historico": [
     {
       "data": "2026-11-30",
       "preco": 680
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 690
     }
   ],
   "nota": 5,
@@ -41,7 +45,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "parcelas": "12x R$ 65,71",
+    "parcelas": "12x R$ 66,71",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/surdo-60x20-luen-madeira-pele-leitosa-chapa-preto-20632/up/MLBU3862444561"
   },

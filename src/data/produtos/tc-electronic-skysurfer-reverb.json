@@ -1,8 +1,8 @@
 {
   "nome": "TC Electronic Skysurfer Reverb",
   "meli": "https://meli.la/2oEPbjR",
-  "preco": 458,
-  "precoEm": "2026-12-31",
+  "preco": 459,
+  "precoEm": "2027-01-01",
   "categoria": "pedal",
   "historico": [
     {
@@ -152,6 +152,10 @@
     {
       "data": "2026-12-31",
       "preco": 458
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 459
     }
   ],
   "imagem": "/images/produtos/tc-electronic-skysurfer-reverb.webp",
@@ -159,7 +163,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "9x R$ 50,89 sem juros",
+    "parcelas": "9x R$ 51 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-reverb-tc-electronic-skysurfer-azul-celeste-para-guitarra/p/MLB17771192"
   },

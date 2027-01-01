@@ -1,8 +1,8 @@
 {
   "nome": "Pandeiro Gope G3 647G3BB 12\" (9 afinadores)",
   "meli": "https://meli.la/24cEc3U",
-  "preco": 629,
-  "precoEm": "2026-12-31",
+  "preco": 699,
+  "precoEm": "2027-01-01",
   "categoria": "percussao",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-30",
       "preco": 629
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 699
     }
   ],
   "nota": 5,
@@ -59,9 +63,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-04",
-    "antes": 699,
-    "off": 10,
-    "parcelas": "10x R$ 62,91 sem juros",
+    "parcelas": "10x R$ 69,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pandeiro-gope-647g3bb-g3-12-9-afinadores-pele-nylon/p/MLB77879280"
   }

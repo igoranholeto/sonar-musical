@@ -1,8 +1,8 @@
 {
   "nome": "Livro Dicionário de Acordes Cifrados, de Almir Chediak",
   "meli": "https://meli.la/1JFTmGU",
-  "preco": 112,
-  "precoEm": "2026-12-31",
+  "preco": 129,
+  "precoEm": "2027-01-01",
   "categoria": "livro",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-31",
       "preco": 112
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 129
     }
   ],
   "nota": 4.8,

@@ -1,7 +1,7 @@
 {
   "nome": "Teclado dobrável Vedo 61 teclas (com pedal e bolsa)",
   "meli": "https://meli.la/339wpKs",
-  "preco": 440,
+  "preco": 479,
   "categoria": "teclado",
   "nota": 4.5,
   "avaliacoes": 24,
@@ -43,16 +43,20 @@
     "status": "ativo",
     "desde": "2026-12-26",
     "antes": 760,
-    "off": 42,
-    "parcelas": "12x R$ 42,55",
+    "off": 37,
+    "parcelas": "12x R$ 46,30",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/vedo-piano-digital-portatil-dobravel-de-61-teclas-com-pedais/up/MLBU3928078086"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-26",
       "preco": 440
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 479
     }
   ],
   "imagem": "/images/produtos/teclado-dobravel-vedo-61.webp",

@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra canhota Jackson JS22 Dinky LH",
   "meli": "https://meli.la/1RhiqiX",
-  "preco": 2031,
-  "precoEm": "2026-12-31",
+  "preco": 2390,
+  "precoEm": "2027-01-01",
   "categoria": "guitarra",
   "imagem": "/images/produtos/jackson-js22-dinky-lh.webp",
   "imagemAlt": "Guitarra canhota Jackson JS22 Dinky LH",
@@ -53,9 +53,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-20",
-    "antes": 2390,
-    "off": 15,
-    "parcelas": "12x R$ 195,26",
+    "parcelas": "12x R$ 229,72",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-para-canhoto-jackson-js-series-js22-dinky-de-choupo-2018-black-brilhante-com-diapasao-de-amaranto/p/MLB17829411"
   },
@@ -63,6 +61,10 @@
     {
       "data": "2026-12-20",
       "preco": 2031
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 2390
     }
   ]
 }

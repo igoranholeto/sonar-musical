@@ -1,8 +1,8 @@
 {
   "nome": "Violoncelo Di Pietro Professionale SCM130 4/4",
   "meli": "https://meli.la/1DimU4t",
-  "preco": 4519,
-  "precoEm": "2026-12-31",
+  "preco": 4939,
+  "precoEm": "2027-01-01",
   "categoria": "violino",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-10",
       "preco": 4519
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 4939
     }
   ],
   "nota": 5,
@@ -50,8 +54,8 @@
     "status": "ativo",
     "desde": "2026-11-29",
     "antes": 6174,
-    "off": 26,
-    "parcelas": "10x R$ 452 sem juros",
+    "off": 20,
+    "parcelas": "10x R$ 493,99 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violoncelo-di-pietro-professionale-scm130-44/up/MLBU1986530353"
   },

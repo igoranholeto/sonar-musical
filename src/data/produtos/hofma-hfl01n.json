@@ -1,8 +1,8 @@
 {
   "nome": "Flauta transversal Hofma HFL01N (niquelada)",
   "meli": "https://meli.la/27wWcFR",
-  "preco": 900,
-  "precoEm": "2026-12-31",
+  "preco": 847,
+  "precoEm": "2027-01-01",
   "categoria": "sopro",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-31",
       "preco": 900
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 847
     }
   ],
   "nota": 4.9,
@@ -78,8 +82,8 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 1199,
-    "off": 25,
-    "parcelas": "10x R$ 89,99 sem juros",
+    "off": 29,
+    "parcelas": "10x R$ 84,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/flauta-transversal-niquelada-em-c-do-hofma-hfl01n-com-case/p/MLB54537910"
   },

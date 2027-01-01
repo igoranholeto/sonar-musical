@@ -1,8 +1,8 @@
 {
   "nome": "Meteoro RX100 (amplificador para teclado, 100 W)",
   "meli": "https://meli.la/2EDXeuz",
-  "preco": 3690,
-  "precoEm": "2026-12-31",
+  "preco": 4100,
+  "precoEm": "2027-01-01",
   "categoria": "amplificador",
   "historico": [
     {
@@ -92,6 +92,10 @@
     {
       "data": "2026-12-29",
       "preco": 3690
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 4100
     }
   ],
   "nota": 4.9,
@@ -154,9 +158,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-24",
-    "antes": 4100,
-    "off": 10,
-    "parcelas": "10x R$ 369 sem juros",
+    "parcelas": "10x R$ 410 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-combo-meteoro-rx100-100w-para-teclado-com-falante-de-12/p/MLB20756064"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Cort CR300 (Les Paul)",
   "meli": "https://meli.la/2o4V23Y",
-  "preco": 4489,
-  "precoEm": "2026-12-31",
+  "preco": 5099,
+  "precoEm": "2027-01-01",
   "categoria": "guitarra",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-28",
       "preco": 4489
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 5099
     }
   ],
   "nota": 5,
@@ -107,9 +111,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-23",
-    "antes": 5599,
-    "off": 19,
-    "parcelas": "10x R$ 449 sem juros",
+    "parcelas": "12x R$ 490,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-cort-cr300-mogno-humbucker-emg-sunburst-6-cordas/p/MLB17496741"
   }

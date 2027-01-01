@@ -1,8 +1,8 @@
 {
   "nome": "Amplificador de guitarra Marshall Code 50",
   "meli": "https://meli.la/1LJ71dP",
-  "preco": 3990,
-  "precoEm": "2026-12-31",
+  "preco": 3528,
+  "precoEm": "2027-01-01",
   "categoria": "amplificador",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-21",
       "preco": 3990
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 3528
     }
   ],
   "nota": 4.9,
@@ -79,7 +83,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 383,59",
+    "parcelas": "12x R$ 339,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-marshall-code-50-combo-50w-preto-cor-preto-voltagem/p/MLB24197964"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Monitor PreSonus Eris E3.5 BT (par)",
   "meli": "https://meli.la/2T4j3yb",
-  "preco": 1865,
-  "precoEm": "2026-12-31",
+  "preco": 1345,
+  "precoEm": "2027-01-01",
   "categoria": "estudio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-20",
       "preco": 1865
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1345
     }
   ],
   "nota": 5,
@@ -61,7 +65,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 186,56 sem juros",
+    "parcelas": "12x R$ 130,57",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/par-de-monitores-estudio-presonus-eris-e35bt-50w-bluetooth-bivolt/p/MLB23828971"
   },

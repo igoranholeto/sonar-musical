@@ -1,8 +1,8 @@
 {
   "nome": "Xilofone Liverpool infantil 8 notas colorido",
   "meli": "https://meli.la/22J3Ncq",
-  "preco": 30,
-  "precoEm": "2026-12-31",
+  "preco": 33,
+  "precoEm": "2027-01-01",
   "categoria": "percussao",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-13",
       "preco": 30
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 33
     }
   ],
   "nota": 4.6,
@@ -43,8 +47,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "antes": 33,
-    "off": 8,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/xilofone-liverpool-infantil-c-8-notas-colorido-al-ond/p/MLB25722545"
   }

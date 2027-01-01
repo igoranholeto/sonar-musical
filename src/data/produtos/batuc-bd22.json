@@ -1,8 +1,8 @@
 {
   "nome": "Bateria Acústica Batuc BD22",
   "meli": "https://meli.la/1QpwUy1",
-  "preco": 1975,
-  "precoEm": "2026-12-31",
+  "preco": 2461,
+  "precoEm": "2027-01-01",
   "categoria": "bateria",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-25",
       "preco": 1975
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 2461
     }
   ],
   "imagemAlt": "Bateria Acústica Batuc BD22",
@@ -71,8 +75,8 @@
     "status": "ativo",
     "desde": "2026-12-25",
     "antes": 3799,
-    "off": 48,
-    "parcelas": "12x R$ 189,92",
+    "off": 35,
+    "parcelas": "12x R$ 236,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-acustica-completa-batuc-bd22-iniciante-5-pecas-pratos-banco-pedal-bumbo-22-preto/p/MLB67190352"
   },

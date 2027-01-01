@@ -1,8 +1,8 @@
 {
   "nome": "Violino elétrico Orquezz Scroll Z-010E 4/4",
   "meli": "https://meli.la/1yvxBrs",
-  "preco": 937,
-  "precoEm": "2026-12-31",
+  "preco": 1010,
+  "precoEm": "2027-01-01",
   "categoria": "violino",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-10",
       "preco": 937
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1010
     }
   ],
   "nota": 4.6,
@@ -77,9 +81,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "antes": 1010,
-    "off": 7,
-    "parcelas": "10x R$ 93,70 sem juros",
+    "parcelas": "10x R$ 101 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-intermediario-eletrico-orquezz-scroll-44-preto/up/MLBU1163082613"
   },

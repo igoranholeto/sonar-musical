@@ -38,10 +38,12 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
+    "antes": 170,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-ulanzi-a100-lapela-sem-fio-sony-canon-iphone-15-cor-preto/p/MLB40286859"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",

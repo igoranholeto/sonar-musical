@@ -1,13 +1,17 @@
 {
   "nome": "Kit teclado Sonn SN-TC4800 com capa e suporte",
   "meli": "https://meli.la/1ToCTtQ",
-  "preco": 733,
-  "precoEm": "2026-12-31",
+  "preco": 1350,
+  "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
     {
       "data": "2026-12-31",
       "preco": 733
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1350
     }
   ],
   "imagemAlt": "Teclado Sonn SN-TC4800 de 61 teclas com capa e suporte",
@@ -50,9 +54,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-31",
-    "antes": 1350,
-    "off": 45,
-    "parcelas": "10x R$ 73,32 sem juros",
+    "parcelas": "10x R$ 135 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-teclado-musical-sonn-midi-sustain-capa-suporte-metal/up/MLBU6049213782"
   },

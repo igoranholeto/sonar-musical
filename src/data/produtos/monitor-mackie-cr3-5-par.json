@@ -1,8 +1,8 @@
 {
   "nome": "Monitor Mackie CR3.5 (par)",
   "meli": "https://meli.la/2VT2AJX",
-  "preco": 1098,
-  "precoEm": "2026-12-31",
+  "preco": 1043,
+  "precoEm": "2027-01-01",
   "categoria": "estudio",
   "historico": [
     {
@@ -128,15 +128,19 @@
     {
       "data": "2026-12-30",
       "preco": 1098
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1043
     }
   ],
   "imagemAlt": "Monitor Mackie CR3.5 (par)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1220,
+    "antes": 1159,
     "off": 10,
-    "parcelas": "10x R$ 109,80 sem juros",
+    "parcelas": "12x R$ 101,26",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/monitor-de-audio-cr35-par-mackie/p/MLB46187367"
   },

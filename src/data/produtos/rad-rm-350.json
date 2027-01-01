@@ -1,7 +1,7 @@
 {
   "nome": "Monitor RAD RM 350 (par)",
   "meli": "https://meli.la/2DcajWp",
-  "preco": 849,
+  "preco": 999,
   "categoria": "estudio",
   "nota": 4.7,
   "avaliacoes": 37,
@@ -38,17 +38,21 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 999,
-    "off": 15,
-    "parcelas": "10x R$ 84,90 sem juros",
+    "antes": 1019,
+    "off": 1,
+    "parcelas": "10x R$ 99,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/monitor-referencia-estudio-rad-rm-350-50wrms-par-bivolt/p/MLB23418059"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 849
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 999
     }
   ],
   "imagem": "/images/produtos/rad-rm-350.webp",

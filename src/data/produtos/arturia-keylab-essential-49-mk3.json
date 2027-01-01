@@ -1,8 +1,8 @@
 {
   "nome": "Controlador MIDI Arturia KeyLab Essential 49 MK3",
   "meli": "https://meli.la/138NFZn",
-  "preco": 1939,
-  "precoEm": "2026-12-31",
+  "preco": 2249,
+  "precoEm": "2027-01-01",
   "categoria": "controlador",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-29",
       "preco": 1939
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 2249
     }
   ],
   "nota": 4.9,
@@ -87,9 +91,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 2519,
-    "off": 22,
-    "parcelas": "12x R$ 186,47",
+    "parcelas": "10x R$ 224,97 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-controlador-midi-arturia-keylab-essential-49-mk3-com-49-teclas/p/MLB37902096"
   }

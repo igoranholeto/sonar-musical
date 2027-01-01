@@ -1,7 +1,7 @@
 {
   "nome": "Microfone Behringer Ultravoice XM8500",
   "meli": "https://meli.la/1tbeAkQ",
-  "preco": 190,
+  "preco": 184,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 2779,
@@ -42,13 +42,13 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 263,
-    "off": 27,
-    "parcelas": "12x R$ 18,78",
+    "antes": 208,
+    "off": 11,
+    "parcelas": "12x R$ 18,22",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-behringer-ultravoice-xm8500-dinamico-cardioide-cor-preto/p/MLB15144868"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",
@@ -65,6 +65,10 @@
     {
       "data": "2026-12-30",
       "preco": 190
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 184
     }
   ],
   "imagem": "/images/produtos/behringer-xm8500.webp",

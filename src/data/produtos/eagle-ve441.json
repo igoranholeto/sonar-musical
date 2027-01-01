@@ -1,8 +1,8 @@
 {
   "nome": "Eagle VE441",
   "meli": "https://meli.la/2gvvKc8",
-  "preco": 901,
-  "precoEm": "2026-12-31",
+  "preco": 903,
+  "precoEm": "2027-01-01",
   "categoria": "violino",
   "historico": [
     {
@@ -168,6 +168,10 @@
     {
       "data": "2026-12-31",
       "preco": 901
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 903
     }
   ],
   "nota": 4.9,
@@ -177,7 +181,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 87,44",
+    "parcelas": "12x R$ 87,66",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violino-eagle-44-ve441-case-breu-e-arco-cor-marrom-claro/p/MLB28051694"
   },

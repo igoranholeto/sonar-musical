@@ -1,8 +1,8 @@
 {
   "nome": "Rozini Studio RC12",
   "meli": "https://meli.la/2TVn4FD",
-  "preco": 1044,
-  "precoEm": "2026-12-31",
+  "preco": 1100,
+  "precoEm": "2027-01-01",
   "categoria": "cavaquinho",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-29",
       "preco": 1044
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1100
     }
   ],
   "imagem": "/images/produtos/rozini-studio-rc12.webp",
@@ -63,9 +67,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1451,
-    "off": 28,
-    "parcelas": "10x R$ 104,48 sem juros",
+    "antes": 1461,
+    "off": 24,
+    "parcelas": "12x R$ 106,87",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cavaquinho-rozini-studio-acustico-verniz-fosco-louro-preto-caixa-baixa-4-cordas-em-aco-braco-cedro-escala-purple-heart/p/MLB26729870"
   },

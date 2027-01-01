@@ -1,8 +1,8 @@
 {
   "nome": "Baixolão Strinberg SB240C (4 cordas, eletroacústico)",
   "meli": "https://meli.la/2mR7n6p",
-  "preco": 1192,
-  "precoEm": "2026-12-31",
+  "preco": 1258,
+  "precoEm": "2027-01-01",
   "categoria": "baixo",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-30",
       "preco": 1192
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1258
     }
   ],
   "nota": 4.7,
@@ -93,7 +97,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-18",
-    "parcelas": "12x R$ 115,71",
+    "antes": 1325,
+    "off": 5,
+    "pix": true,
+    "cartao": 1325,
+    "parcelas": "10x R$ 132,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixolao-eletroacustico-strinberg-sb240c-4-cordas-fosco/p/MLB26525963"
   },

@@ -1,13 +1,17 @@
 {
   "nome": "Teclado sintetizador Roland XPS-10X",
   "meli": "https://meli.la/1g9ceKB",
-  "preco": 4220,
-  "precoEm": "2026-12-31",
+  "preco": 4689,
+  "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 4220
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 4689
     }
   ],
   "nota": 4.9,
@@ -55,9 +59,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 4689,
-    "off": 10,
-    "parcelas": "12x R$ 405,61",
+    "parcelas": "12x R$ 450,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-roland-sintetizador-xps-10x-preto/up/MLBU3412325766"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Meteoro Nitrous Drive 15",
   "meli": "https://meli.la/2yvCmDd",
-  "preco": 1120,
-  "precoEm": "2026-12-31",
+  "preco": 1117,
+  "precoEm": "2027-01-01",
   "categoria": "amplificador",
   "historico": [
     {
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-29",
       "preco": 1120
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1117
     }
   ],
   "imagem": "/images/produtos/meteoro-nitrous-drive-15.webp",
@@ -75,9 +79,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1179,
-    "off": 5,
-    "parcelas": "10x R$ 112 sem juros",
+    "parcelas": "10x R$ 111,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-meteoro-nitrous-drive-15-transistor-para-guitarra-de-15w-cor-preto/p/MLB15142860"
   },

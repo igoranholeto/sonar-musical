@@ -1,8 +1,8 @@
 {
   "nome": "Pedaleira Hotone Ampero II Stomp (MP-300)",
   "meli": "https://meli.la/1V2QBQM",
-  "preco": 2887,
-  "precoEm": "2026-12-31",
+  "preco": 3000,
+  "precoEm": "2027-01-01",
   "categoria": "pedaleira",
   "historico": [
     {
@@ -84,6 +84,10 @@
     {
       "data": "2026-12-31",
       "preco": 2887
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 3000
     }
   ],
   "nota": 4.9,
@@ -159,7 +163,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 277,49",
+    "parcelas": "12x R$ 288,35",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-hotone-ampero-ii-stomp-mp-300-branco-multi-efeitos-460-para-guitarra-e-baixo/p/MLB18915911"
   }

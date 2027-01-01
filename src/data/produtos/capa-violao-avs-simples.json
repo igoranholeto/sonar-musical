@@ -1,8 +1,8 @@
 {
   "nome": "Capa para violão AVS (simples)",
   "meli": "https://meli.la/2B2TfDA",
-  "preco": 48,
-  "precoEm": "2026-12-31",
+  "preco": 52,
+  "precoEm": "2027-01-01",
   "categoria": "acessorio",
   "historico": [
     {
@@ -20,6 +20,10 @@
     {
       "data": "2026-12-11",
       "preco": 48
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 52
     }
   ],
   "nota": 4.7,
@@ -30,7 +34,7 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 55,
-    "off": 12,
+    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/capa-bag-para-violao-case-classico-folk-alca-dupla-brinde/up/MLBU1753858706"
   },

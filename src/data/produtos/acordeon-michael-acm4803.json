@@ -1,8 +1,8 @@
 {
   "nome": "Acordeon Michael ACM4803 (48 baixos)",
   "meli": "https://meli.la/1RSmfAM",
-  "preco": 5301,
-  "precoEm": "2026-12-31",
+  "preco": 5309,
+  "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
     {
@@ -104,6 +104,10 @@
     {
       "data": "2026-12-31",
       "preco": 5301
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 5309
     }
   ],
   "nota": 5,
@@ -137,9 +141,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-28",
-    "antes": 6659,
-    "off": 20,
-    "parcelas": "10x R$ 530,10 sem juros",
+    "antes": 6326,
+    "off": 16,
+    "parcelas": "12x R$ 510,32",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/acordeon-48-baixos-michael-acm4803-prd-vermelho-ccase-cor-preto-solido/p/MLB27542458"
   },

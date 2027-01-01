@@ -1,7 +1,7 @@
 {
   "nome": "Sax alto Konig KAS-01 prata com chaves douradas",
   "meli": "https://meli.la/212j22B",
-  "preco": 1502,
+  "preco": 1690,
   "categoria": "sopro",
   "nota": 4.9,
   "avaliacoes": 119,
@@ -39,16 +39,20 @@
     "status": "ativo",
     "desde": "2026-12-29",
     "antes": 2570,
-    "off": 41,
-    "parcelas": "12x R$ 144,42",
+    "off": 34,
+    "parcelas": "12x R$ 162,44",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sax-alto-konig-eb-prata-c-dourado-completo-estojo-boquilha/up/MLBU2344898459"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-29",
       "preco": 1502
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1690
     }
   ],
   "imagem": "/images/produtos/konig-sax-alto-prata.webp",

@@ -1,7 +1,7 @@
 {
   "nome": "Fonte isolada Mosky MPT-10 (10 saídas)",
   "meli": "https://meli.la/2pR2aX6",
-  "preco": 224,
+  "preco": 256,
   "categoria": "acessorio",
   "nota": 4.9,
   "avaliacoes": 49,
@@ -34,17 +34,19 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-26",
-    "antes": 256,
-    "off": 12,
-    "parcelas": "6x R$ 37,32 sem juros",
+    "parcelas": "6x R$ 42,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fonte-isolada-10-pedais-power-supply-mosky-mpt-10-usb/up/MLBU3255092516"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-26",
       "preco": 224
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 256
     }
   ],
   "imagem": "/images/produtos/fonte-mosky-mpt-10.webp",

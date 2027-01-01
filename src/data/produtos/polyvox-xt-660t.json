@@ -1,7 +1,7 @@
 {
   "nome": "Caixa amplificada Polyvox XT-660T (com bateria)",
   "meli": "https://meli.la/2tqKvdv",
-  "preco": 891,
+  "preco": 900,
   "categoria": "estudio",
   "nota": 4.7,
   "avaliacoes": 512,
@@ -46,11 +46,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "12x R$ 86,15",
+    "parcelas": "12x R$ 87,02",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-polyvox-amplificada-800w-xt-660t/p/MLB23162869"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",
@@ -67,6 +67,10 @@
     {
       "data": "2026-12-31",
       "preco": 891
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 900
     }
   ],
   "imagem": "/images/produtos/polyvox-xt-660t.webp",

@@ -1,7 +1,7 @@
 {
   "nome": "Amplificador para voz e violão Aroma AG-26A (com bateria)",
   "meli": "https://meli.la/2yZTb7x",
-  "preco": 1232,
+  "preco": 1177,
   "categoria": "amplificador",
   "nota": 4.7,
   "avaliacoes": 19,
@@ -46,13 +46,13 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-28",
-    "antes": 1549,
-    "off": 20,
-    "parcelas": "10x R$ 123,21 sem juros",
+    "antes": 1499,
+    "off": 21,
+    "parcelas": "12x R$ 114,27",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-cubo-violao-voz-aroma-ag26a-bluetooth-bateria/up/MLBU3471893227"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-28",
@@ -69,6 +69,10 @@
     {
       "data": "2026-12-31",
       "preco": 1232
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1177
     }
   ],
   "imagem": "/images/produtos/aroma-ag26a.webp",

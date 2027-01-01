@@ -1,8 +1,8 @@
 {
   "nome": "Boss ME-90",
   "meli": "https://meli.la/2tKSt9M",
-  "preco": 3229,
-  "precoEm": "2026-12-31",
+  "preco": 3254,
+  "precoEm": "2027-01-01",
   "categoria": "pedaleira",
   "imagem": "/images/produtos/boss-me-90.webp",
   "imagemAlt": "Pedaleira Boss ME-90",
@@ -138,12 +138,16 @@
     {
       "data": "2026-12-31",
       "preco": 3229
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 3254
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 310,36",
+    "parcelas": "12x R$ 312,81",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-guitarra-multiefeitos-boss-me-90/p/MLB42948583"
   },

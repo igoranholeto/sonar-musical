@@ -1,8 +1,8 @@
 {
   "nome": "Pioneer DJ DDJ-FLX2",
   "meli": "https://meli.la/2TEYMGC",
-  "preco": 1969,
-  "precoEm": "2026-12-31",
+  "preco": 2099,
+  "precoEm": "2027-01-01",
   "categoria": "controlador",
   "historico": [
     {
@@ -124,6 +124,10 @@
     {
       "data": "2026-12-31",
       "preco": 1969
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 2099
     }
   ],
   "nota": 4.8,
@@ -175,9 +179,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 2249,
-    "off": 12,
-    "parcelas": "12x R$ 189,25",
+    "parcelas": "12x R$ 201,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/controlador-dj-alpha-theta-pioneer-ddj-flx2-de-2-canais/p/MLB45075155"
   }

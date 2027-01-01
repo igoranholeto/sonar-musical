@@ -1,7 +1,7 @@
 {
   "nome": "Viola caipira Tonante Passaredo VTN1954NE",
   "meli": "https://meli.la/2H11LUS",
-  "preco": 828,
+  "preco": 930,
   "categoria": "viola",
   "nota": 4.3,
   "avaliacoes": 6,
@@ -34,17 +34,19 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 930,
-    "off": 10,
-    "parcelas": "10x R$ 82,80 sem juros",
+    "parcelas": "10x R$ 93 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/viola-caipira-tonante-passaredo-eletroacustica-natural/up/MLBU3833303502"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",
       "preco": 828
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 930
     }
   ],
   "imagem": "/images/produtos/tonante-vtn1954ne.webp",

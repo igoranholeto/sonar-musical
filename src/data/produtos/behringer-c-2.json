@@ -1,8 +1,8 @@
 {
   "nome": "Par de microfones condensadores Behringer C-2",
   "meli": "https://meli.la/2BPvJx9",
-  "preco": 607,
-  "precoEm": "2026-12-31",
+  "preco": 583,
+  "precoEm": "2027-01-01",
   "categoria": "microfone",
   "historico": [
     {
@@ -80,6 +80,10 @@
     {
       "data": "2026-12-31",
       "preco": 607
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 583
     }
   ],
   "nota": 4.8,
@@ -113,9 +117,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-30",
-    "antes": 690,
-    "off": 12,
-    "parcelas": "10x R$ 60,72 sem juros",
+    "parcelas": "12x R$ 56,38",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfones-behringer-c-2-condensador-cardioide-cor-prateado/p/MLB15236775"
   },

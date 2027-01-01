@@ -1,8 +1,8 @@
 {
   "nome": "Datrel BAS 60K (cubo de baixo 60 W, cone de alumínio)",
   "meli": "https://meli.la/1boSRLq",
-  "preco": 1029,
-  "precoEm": "2026-12-31",
+  "preco": 978,
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-16",
@@ -39,6 +39,10 @@
     {
       "data": "2026-12-31",
       "preco": 1029
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 978
     }
   ],
   "categoria": "amplificador",
@@ -47,8 +51,8 @@
     "status": "ativo",
     "desde": "2026-12-16",
     "antes": 1256,
-    "off": 18,
-    "parcelas": "12x R$ 99,97",
+    "off": 22,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-amplificador-para-baixo-datrel-bas-60k-8-60w-cor-preto-127v220v/p/MLB23415672"
   },

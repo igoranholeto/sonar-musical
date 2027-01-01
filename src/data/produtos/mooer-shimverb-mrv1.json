@@ -1,8 +1,8 @@
 {
   "nome": "Mooer Shimverb MRV1 (reverb)",
   "meli": "https://meli.la/27yYDQS",
-  "preco": 484,
-  "precoEm": "2026-12-31",
+  "preco": 543,
+  "precoEm": "2027-01-01",
   "categoria": "pedal",
   "historico": [
     {
@@ -56,6 +56,10 @@
     {
       "data": "2026-12-31",
       "preco": 484
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 543
     }
   ],
   "imagemAlt": "Mooer Shimverb MRV1 (reverb)",
@@ -63,8 +67,8 @@
     "status": "ativo",
     "desde": "2026-12-10",
     "antes": 580,
-    "off": 16,
-    "parcelas": "9x R$ 53,78 sem juros",
+    "off": 6,
+    "parcelas": "10x R$ 54,25 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-reverb-mooer-shimverb-mrv1-3-tipos-guitarra-eletrica-compacto/p/MLB38165785"
   },

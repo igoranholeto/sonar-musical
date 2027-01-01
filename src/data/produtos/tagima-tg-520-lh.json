@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra canhota Tagima TG-520 LH",
   "meli": "https://meli.la/2Qdjt77",
-  "preco": 1205,
-  "precoEm": "2026-12-31",
+  "preco": 1339,
+  "precoEm": "2027-01-01",
   "categoria": "guitarra",
   "imagem": "/images/produtos/tagima-tg-520-lh.webp",
   "imagemAlt": "Guitarra canhota Tagima TG-520 LH",
@@ -51,9 +51,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-20",
-    "antes": 1339,
-    "off": 10,
-    "parcelas": "12x R$ 116,98",
+    "parcelas": "12x R$ 129,98",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-tagima-escala-escura-2s-1h-tg-520-lh-bk-canhoto-preto-techwood/p/MLB83506679"
   },
@@ -61,6 +59,10 @@
     {
       "data": "2026-12-20",
       "preco": 1205
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1339
     }
   ]
 }

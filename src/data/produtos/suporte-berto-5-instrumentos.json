@@ -1,8 +1,8 @@
 {
   "nome": "Suporte Bertô 5 Instrumentos",
   "meli": "https://meli.la/2FhqEWq",
-  "preco": 300,
-  "precoEm": "2026-12-31",
+  "preco": 226,
+  "precoEm": "2027-01-01",
   "categoria": "acessorio",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-24",
       "preco": 300
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 226
     }
   ],
   "nota": 4.8,
@@ -49,7 +53,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 29,30",
+    "antes": 300,
+    "off": 24,
+    "parcelas": "12x R$ 22,34",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/suporte-chao-berto-para-5-instrumentos-violao-guitarra-baixo-preto/p/MLB39368526"
   },

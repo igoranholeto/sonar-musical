@@ -1,8 +1,8 @@
 {
   "nome": "Cajon FSA Tom+ elétrico",
   "meli": "https://meli.la/2raJBzQ",
-  "preco": 295,
-  "precoEm": "2026-12-31",
+  "preco": 310,
+  "precoEm": "2027-01-01",
   "categoria": "percussao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-27",
       "preco": 295
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 310
     }
   ],
   "imagemAlt": "Cajon FSA Tom+ elétrico",
@@ -55,8 +59,8 @@
     "status": "ativo",
     "desde": "2026-12-15",
     "antes": 378,
-    "off": 22,
-    "parcelas": "12x R$ 28,84",
+    "off": 18,
+    "parcelas": "12x R$ 30,32",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cajon-fsa-tom-eletrico-com-acessorios-profissional-bknt/p/MLB47180794"
   },

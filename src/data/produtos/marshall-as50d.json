@@ -1,13 +1,17 @@
 {
   "nome": "Amplificador de violão Marshall AS50D",
   "meli": "https://meli.la/1nAHVMA",
-  "preco": 5989,
-  "precoEm": "2026-12-31",
+  "preco": 6390,
+  "precoEm": "2027-01-01",
   "categoria": "amplificador",
   "historico": [
     {
       "data": "2026-12-08",
       "preco": 5989
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 6390
     }
   ],
   "nota": 5,
@@ -83,7 +87,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 598,97 sem juros",
+    "parcelas": "10x R$ 639 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-marshall-acoustic-as50d-transistor-para-guitarra-de-50w-cor-marrom/p/MLB15031424"
   }

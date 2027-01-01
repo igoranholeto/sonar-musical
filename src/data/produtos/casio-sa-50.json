@@ -1,8 +1,8 @@
 {
   "nome": "Casio Casiotone SA-50 (32 mini teclas)",
   "meli": "https://meli.la/1o3dMZK",
-  "preco": 502,
-  "precoEm": "2026-12-31",
+  "preco": 515,
+  "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
     {
@@ -176,6 +176,10 @@
     {
       "data": "2026-12-31",
       "preco": 502
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 515
     }
   ],
   "nota": 4.8,
@@ -185,7 +189,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 50,16 sem juros",
+    "antes": 651,
+    "off": 20,
+    "parcelas": "12x R$ 49,79",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-infantil-casio-32-mini-teclas-portatil-sa-50/p/MLB23450870"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Saxofone soprano Eagle SP502",
   "meli": "https://meli.la/15br2JD",
-  "preco": 3499,
-  "precoEm": "2026-12-31",
+  "preco": 5190,
+  "precoEm": "2027-01-01",
   "categoria": "sopro",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-22",
       "preco": 3499
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 5190
     }
   ],
   "nota": 4.9,
@@ -107,9 +111,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 6907,
-    "off": 49,
-    "parcelas": "12x R$ 336,41",
+    "parcelas": "10x R$ 519,10 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-eagle-sp502-soprano-afinacao-bb-laqueado/p/MLB35464192"
   }

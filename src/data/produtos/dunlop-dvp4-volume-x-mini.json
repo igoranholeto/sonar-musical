@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de volume Dunlop DVP4 Volume (X) Mini",
   "meli": "https://meli.la/2w1k1BA",
-  "preco": 1260,
-  "precoEm": "2026-12-31",
+  "preco": 1425,
+  "precoEm": "2027-01-01",
   "categoria": "pedal",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-12",
       "preco": 1260
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1425
     }
   ],
   "nota": 5,
@@ -61,9 +65,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 1599,
-    "off": 21,
-    "parcelas": "10x R$ 126 sem juros",
+    "antes": 1899,
+    "off": 24,
+    "parcelas": "10x R$ 142,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/dunlop-dvp4-volume-x-mini-guitar-effects-pedal/p/MLB19783153"
   },

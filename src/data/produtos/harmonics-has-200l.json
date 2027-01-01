@@ -1,7 +1,7 @@
 {
   "nome": "Saxofone alto Harmonics HAS-200L",
   "meli": "https://meli.la/1qSV2rr",
-  "preco": 2204,
+  "preco": 2271,
   "categoria": "sopro",
   "nota": 4.8,
   "avaliacoes": 203,
@@ -34,13 +34,13 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 3999,
-    "off": 44,
-    "parcelas": "12x R$ 211,84",
+    "antes": 3889,
+    "off": 41,
+    "parcelas": "12x R$ 218,28",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-alto-eb-harmonics-has-200l-laqueado-soft-case-cor-dourado/p/MLB26400274"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",
@@ -49,6 +49,10 @@
     {
       "data": "2026-12-29",
       "preco": 2204
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 2271
     }
   ],
   "imagem": "/images/produtos/harmonics-has-200l.webp",

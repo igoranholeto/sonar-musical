@@ -1,8 +1,8 @@
 {
   "nome": "Microfone de lapela sem fio Hollyland Lark M2 Combo",
   "meli": "https://meli.la/2AcCEn7",
-  "preco": 637,
-  "precoEm": "2026-12-31",
+  "preco": 749,
+  "precoEm": "2027-01-01",
   "categoria": "microfone",
   "historico": [
     {
@@ -72,6 +72,10 @@
     {
       "data": "2026-12-31",
       "preco": 637
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 749
     }
   ],
   "nota": 4.9,
@@ -102,9 +106,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-07",
-    "antes": 800,
-    "off": 20,
-    "pix": true,
+    "parcelas": "12x R$ 72,43",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-hollyland-lark-m2-combo-usb-c-lightning-e-camera-preto/p/MLB34016199"
   },

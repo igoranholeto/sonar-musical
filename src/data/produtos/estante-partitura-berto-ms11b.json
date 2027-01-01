@@ -1,8 +1,8 @@
 {
   "nome": "Estante de partitura Bertô MS-11B (com bolsa)",
   "meli": "https://meli.la/32DxkqY",
-  "preco": 40,
-  "precoEm": "2026-12-31",
+  "preco": 43,
+  "precoEm": "2027-01-01",
   "categoria": "acessorio",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2026-12-20",
       "preco": 40
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 43
     }
   ],
   "nota": 4.9,
@@ -119,8 +123,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-22",
-    "antes": 94,
-    "off": 57,
+    "antes": 79,
+    "off": 45,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/estante-porta-partitura-berto-preto-ajustavel-75cm-13m-dobravel-com-bolsa/p/MLB29547739"
   }

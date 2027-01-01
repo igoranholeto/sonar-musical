@@ -1,8 +1,8 @@
 {
   "nome": "Correia Ernie Ball Jacquard Purple Pleasant Pheasant",
   "meli": "https://meli.la/26mmzuA",
-  "preco": 153,
-  "precoEm": "2026-12-31",
+  "preco": 180,
+  "precoEm": "2027-01-01",
   "categoria": "acessorio",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-22",
       "preco": 153
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 180
     }
   ],
   "nota": 5,
@@ -65,8 +69,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-22",
-    "antes": 180,
-    "off": 15,
+    "parcelas": "12x R$ 17,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/correia-guitarra-purple-pleasant-pheasant-ernie-ball/p/MLB48505653"
   },

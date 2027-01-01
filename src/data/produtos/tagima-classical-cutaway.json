@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Classical Cutaway",
   "meli": "https://meli.la/2Jas4Je",
-  "preco": 999,
-  "precoEm": "2026-12-31",
+  "preco": 899,
+  "precoEm": "2027-01-01",
   "categoria": "violao",
   "historico": [
     {
@@ -108,6 +108,10 @@
     {
       "data": "2026-12-31",
       "preco": 999
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 899
     }
   ],
   "imagemAlt": "Tagima Classical Cutaway",
@@ -115,8 +119,8 @@
     "status": "ativo",
     "desde": "2026-11-13",
     "antes": 1234,
-    "off": 19,
-    "parcelas": "12x R$ 96,98",
+    "off": 27,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustico-tagima-classical-cutaway-spruce-nylon-prata/p/MLB37941546"
   },

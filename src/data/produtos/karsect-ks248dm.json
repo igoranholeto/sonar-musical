@@ -1,7 +1,7 @@
 {
   "nome": "Karsect KS248DM (2 microfones de mão sem fio)",
   "meli": "https://meli.la/1yoDHsN",
-  "preco": 348,
+  "preco": 394,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 190,
@@ -42,13 +42,13 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 650,
-    "off": 46,
-    "parcelas": "12x R$ 34,04",
+    "antes": 548,
+    "off": 28,
+    "parcelas": "12x R$ 38,58",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-sem-fio-karsect-ks248dm-duplo-mao-uhf-96/p/MLB46023002"
   },
-  "precoEm": "2026-12-31",
+  "precoEm": "2027-01-01",
   "historico": [
     {
       "data": "2026-12-27",
@@ -65,6 +65,10 @@
     {
       "data": "2026-12-30",
       "preco": 348
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 394
     }
   ],
   "imagem": "/images/produtos/karsect-ks248dm.webp",

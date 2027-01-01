@@ -1,8 +1,8 @@
 {
   "nome": "Novation Launchkey 49 MK4",
   "meli": "https://meli.la/2qyei4L",
-  "preco": 2749,
-  "precoEm": "2026-12-31",
+  "preco": 2977,
+  "precoEm": "2027-01-01",
   "categoria": "controlador",
   "historico": [
     {
@@ -144,13 +144,17 @@
     {
       "data": "2026-12-29",
       "preco": 2749
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 2977
     }
   ],
   "imagemAlt": "Novation Launchkey 49 MK4",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-13",
-    "parcelas": "12x R$ 264,22",
+    "parcelas": "10x R$ 297,70 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-controlador-novation-launchkey-mk4-49-teclas-branco/p/MLB53223570"
   },

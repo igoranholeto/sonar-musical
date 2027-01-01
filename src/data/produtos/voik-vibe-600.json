@@ -1,8 +1,8 @@
 {
   "nome": "Bateria eletrônica Voik VIBE-600",
   "meli": "https://meli.la/1rwbP26",
-  "preco": 2699,
-  "precoEm": "2026-12-31",
+  "preco": 3516,
+  "precoEm": "2027-01-01",
   "categoria": "bateria",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-21",
       "preco": 2699
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 3516
     }
   ],
   "nota": 4.8,
@@ -91,9 +95,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-11",
-    "antes": 3793,
-    "off": 28,
-    "parcelas": "10x R$ 269,90 sem juros",
+    "parcelas": "12x R$ 338,02",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-voik-vibe-600-nitro-core-7-pecas-midi-usb-com-peles-mesh-20-kits-e-acessorios-preta/p/MLB79200883"
   }

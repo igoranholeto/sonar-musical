@@ -1,8 +1,8 @@
 {
   "nome": "Saxofone tenor Eagle ST-503",
   "meli": "https://meli.la/2MzXC3K",
-  "preco": 6502,
-  "precoEm": "2026-12-31",
+  "preco": 6899,
+  "precoEm": "2027-01-01",
   "categoria": "sopro",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-13",
       "preco": 6502
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 6899
     }
   ],
   "nota": 4.9,
@@ -60,8 +64,8 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 11637,
-    "off": 44,
-    "parcelas": "10x R$ 650,20 sem juros",
+    "off": 40,
+    "parcelas": "10x R$ 689,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/saxofone-tenor-eagle-st-503-l-lqueado/p/MLB27884868"
   }

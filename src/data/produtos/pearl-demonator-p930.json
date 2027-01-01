@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de Bumbo Pearl Demonator P-930",
   "meli": "https://meli.la/2xg5hic",
-  "preco": 1198,
-  "precoEm": "2026-12-31",
+  "preco": 1138,
+  "precoEm": "2027-01-01",
   "categoria": "acessorio",
   "historico": [
     {
@@ -104,6 +104,10 @@
     {
       "data": "2026-12-28",
       "preco": 1198
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1138
     }
   ],
   "imagem": "/images/produtos/pearl-demonator-p930.webp",
@@ -135,7 +139,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
-    "parcelas": "12x R$ 116,30",
+    "antes": 1198,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-pearl-demonator-single-p-930/p/MLB29575474"
   }

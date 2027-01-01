@@ -1,8 +1,8 @@
 {
   "nome": "Bateria infantil Brincamundo com LED (6 tambores)",
   "meli": "https://meli.la/26EEE6Q",
-  "preco": 500,
-  "precoEm": "2026-12-31",
+  "preco": 600,
+  "precoEm": "2027-01-01",
   "categoria": "bateria",
   "historico": [
     {
@@ -40,6 +40,10 @@
     {
       "data": "2026-12-31",
       "preco": 500
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 600
     }
   ],
   "nota": 5,
@@ -74,8 +78,8 @@
     "status": "ativo",
     "desde": "2026-11-27",
     "antes": 1000,
-    "off": 50,
-    "parcelas": "9x R$ 55,55 sem juros",
+    "off": 40,
+    "parcelas": "10x R$ 60 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/brincamundo-bateria-musical-infantil-6-tambores-com-luzes-led-banquinho-2-pratos-pedal-e-baquetas-brinquedo-instrumento-musical-educativo-verde/p/MLB68451937"
   },

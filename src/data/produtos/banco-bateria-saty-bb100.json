@@ -1,8 +1,8 @@
 {
   "nome": "Banco de bateria Saty BB100",
   "meli": "https://meli.la/2JNfK3K",
-  "preco": 219,
-  "precoEm": "2026-12-31",
+  "preco": 238,
+  "precoEm": "2027-01-01",
   "categoria": "acessorio",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-24",
       "preco": 219
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 238
     }
   ],
   "nota": 4.8,
@@ -81,9 +85,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-27",
-    "antes": 238,
-    "off": 7,
-    "pix": true,
+    "parcelas": "12x R$ 23,55",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/banco-bateria-assento-regulavel-redondo-saty-bb100/p/MLB25546503"
   },

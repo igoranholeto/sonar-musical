@@ -1,8 +1,8 @@
 {
   "nome": "Baixo Tagima TBM-4 ativo (4 cordas)",
   "meli": "https://meli.la/2mv2j7d",
-  "preco": 1202,
-  "precoEm": "2026-12-31",
+  "preco": 1229,
+  "precoEm": "2027-01-01",
   "categoria": "baixo",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-10",
       "preco": 1202
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1229
     }
   ],
   "nota": 4.7,
@@ -66,8 +70,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 1336,
-    "off": 10,
-    "parcelas": "12x R$ 116,72",
+    "off": 8,
+    "parcelas": "12x R$ 119,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-tagima-special-tbm-4-ativo-de-4-cordas-preto-para-destros/p/MLB24089382"
   },

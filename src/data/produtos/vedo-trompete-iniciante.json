@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Vedo (Si bemol, prateado)",
   "meli": "https://meli.la/22dbiff",
-  "preco": 674,
-  "precoEm": "2026-12-31",
+  "preco": 1099,
+  "precoEm": "2027-01-01",
   "categoria": "sopro",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2026-12-31",
       "preco": 674
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1099
     }
   ],
   "nota": 4.9,
@@ -93,9 +97,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-30",
-    "antes": 1199,
-    "off": 43,
-    "parcelas": "12x R$ 65,18",
+    "parcelas": "12x R$ 106,69",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/vedo-trompete-iniciantes-instrumentos-em-si-bemol-com-bocal-cor-prateado/p/MLB75760097"
   },

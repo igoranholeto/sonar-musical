@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra Jackson JS32L Dinky",
   "meli": "https://meli.la/2Rnz8yM",
-  "preco": 3295,
-  "precoEm": "2026-12-31",
+  "preco": 3844,
+  "precoEm": "2027-01-01",
   "categoria": "guitarra",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2026-12-19",
       "preco": 3295
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 3844
     }
   ],
   "nota": 4.8,
@@ -107,9 +111,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 4710,
-    "off": 30,
-    "parcelas": "12x R$ 316,71",
+    "parcelas": "12x R$ 369,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-jackson-js-series-js32l-dka-dinky-de-choupo-satin-black-acetinado-com-diapasao-de-amaranto/p/MLB17743386"
   }

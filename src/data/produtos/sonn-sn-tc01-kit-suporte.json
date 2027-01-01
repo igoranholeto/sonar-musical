@@ -1,13 +1,17 @@
 {
   "nome": "Kit teclado Sonn SN-TC01 com suporte X",
   "meli": "https://meli.la/2SoKAse",
-  "preco": 389,
-  "precoEm": "2026-12-31",
+  "preco": 549,
+  "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
     {
       "data": "2026-12-31",
       "preco": 389
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 549
     }
   ],
   "imagemAlt": "Teclado Sonn SN-TC01 preto de 61 teclas com suporte em X",
@@ -54,9 +58,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-31",
-    "antes": 549,
-    "off": 29,
-    "parcelas": "7x R$ 55,57 sem juros",
+    "parcelas": "10x R$ 54,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-sonn-61-teclas-funcao-sustain-suporte-metal/up/MLBU6039427138"
   },

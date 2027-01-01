@@ -1,8 +1,8 @@
 {
   "nome": "Guitarra canhota Strinberg LPS230 (Les Paul)",
   "meli": "https://meli.la/149aQyp",
-  "preco": 1350,
-  "precoEm": "2026-12-31",
+  "preco": 1282,
+  "precoEm": "2027-01-01",
   "categoria": "guitarra",
   "imagem": "/images/produtos/strinberg-lps230-lh.webp",
   "imagemAlt": "Guitarra canhota Strinberg LPS230 (Les Paul)",
@@ -57,7 +57,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-23",
-    "parcelas": "12x R$ 131,05",
+    "antes": 1350,
+    "off": 5,
+    "pix": true,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-strinberg-lps230-les-paul-canhoto-sunburst-brilhante/p/MLB17474527"
   },
@@ -69,6 +71,10 @@
     {
       "data": "2026-12-23",
       "preco": 1350
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 1282
     }
   ]
 }
