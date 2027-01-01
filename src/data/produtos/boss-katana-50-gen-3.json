@@ -1,7 +1,7 @@
 {
   "nome": "Boss Katana 50 Gen 3",
   "meli": "https://meli.la/27izYNA",
-  "preco": 3451,
+  "preco": 3633,
   "precoEm": "2026-12-31",
   "categoria": "amplificador",
   "imagem": "/images/produtos/boss-katana-50-gen-3.webp",
@@ -38,15 +38,15 @@
     {
       "data": "2026-12-30",
       "preco": 3451
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 3633
     }
   ],
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-26",
-    "antes": 3633,
-    "off": 5,
-    "pix": true,
-    "cartao": 3633,
     "parcelas": "10x R$ 363,30 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/amplificador-guitarra-boss-katana-ktn50-3/up/MLBU4357382263"

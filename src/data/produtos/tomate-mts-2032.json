@@ -1,7 +1,7 @@
 {
   "nome": "Monitor Tomate MTS-2032 (par)",
   "meli": "https://meli.la/1Dd4tH5",
-  "preco": 865,
+  "preco": 910,
   "categoria": "estudio",
   "nota": 4.8,
   "avaliacoes": 286,
@@ -38,9 +38,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 910,
-    "off": 5,
-    "pix": true,
+    "parcelas": "12x R$ 88,34",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-monitor-tomate-mts-2032-190w-bluetooth-hdmi-arc-woofer-65/p/MLB43873636"
   },
@@ -53,6 +51,10 @@
     {
       "data": "2026-12-30",
       "preco": 865
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 910
     }
   ],
   "imagem": "/images/produtos/tomate-mts-2032.webp",

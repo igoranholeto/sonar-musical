@@ -1,13 +1,13 @@
 {
   "nome": "Guitarra Sonn ST Classic",
   "meli": "https://meli.la/2KcWJrT",
-  "preco": 594,
+  "preco": 629,
   "precoEm": "2026-12-31",
   "categoria": "guitarra",
   "historico": [
     {
       "data": "2026-12-31",
-      "preco": 594
+      "preco": 629
     }
   ],
   "imagemAlt": "Guitarra Sonn ST Classic preta metálica com três captadores simples",
@@ -51,10 +51,8 @@
     "status": "ativo",
     "desde": "2026-12-31",
     "antes": 1100,
-    "off": 45,
-    "pix": true,
-    "cartao": 625,
-    "parcelas": "10x R$ 62,53 sem juros",
+    "off": 42,
+    "parcelas": "10x R$ 62,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-sonn-st-classica-cabo-p10-25m/up/MLBU5797108268"
   },

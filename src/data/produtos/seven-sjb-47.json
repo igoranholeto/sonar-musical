@@ -1,7 +1,7 @@
 {
   "nome": "Seven SJB-47 (Jazz Bass)",
   "meli": "https://meli.la/2uKTdSz",
-  "preco": 1034,
+  "preco": 1089,
   "precoEm": "2026-12-31",
   "categoria": "baixo",
   "historico": [
@@ -12,6 +12,10 @@
     {
       "data": "2026-12-28",
       "preco": 1034
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 1089
     }
   ],
   "nota": 4.6,
@@ -55,10 +59,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-18",
-    "antes": 1089,
-    "off": 5,
-    "pix": true,
-    "cartao": 1089,
     "parcelas": "10x R$ 108,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contrabaixo-jbass-seven-sjb-47-nt-natural-4c-com-bag/up/MLBU3352778682"

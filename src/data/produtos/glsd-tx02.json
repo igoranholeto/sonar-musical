@@ -1,7 +1,7 @@
 {
   "nome": "GLSD TX02 (2 microfones de mão sem fio)",
   "meli": "https://meli.la/1ET9TBL",
-  "preco": 688,
+  "preco": 654,
   "precoEm": "2026-12-31",
   "categoria": "microfone",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-27",
       "preco": 688
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 654
     }
   ],
   "nota": 4.6,
@@ -68,8 +72,8 @@
     "status": "ativo",
     "desde": "2026-11-21",
     "antes": 867,
-    "off": 20,
-    "parcelas": "10x R$ 68,80 sem juros",
+    "off": 24,
+    "parcelas": "10x R$ 65,36 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-duplo-sem-fio-glsd-tx02-dinamico-cardioide/up/MLBU3834798136"
   }

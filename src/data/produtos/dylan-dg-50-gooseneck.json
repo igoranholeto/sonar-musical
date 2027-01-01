@@ -1,7 +1,7 @@
 {
   "nome": "Microfone Dylan DG-50 Gooseneck (púlpito)",
   "meli": "https://meli.la/1sq1ZJZ",
-  "preco": 228,
+  "preco": 240,
   "precoEm": "2026-12-31",
   "categoria": "microfone",
   "historico": [
@@ -100,6 +100,10 @@
     {
       "data": "2026-12-30",
       "preco": 228
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 240
     }
   ],
   "imagem": "/images/produtos/dylan-dg-50-gooseneck.webp",
@@ -108,8 +112,8 @@
     "status": "ativo",
     "desde": "2026-11-25",
     "antes": 399,
-    "off": 42,
-    "pix": true,
+    "off": 39,
+    "parcelas": "12x R$ 23,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-dylan-dg-50-gooseneck-condensador-com-base-xlr-preto/p/MLB37155211"
   },

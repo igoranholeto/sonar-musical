@@ -1,7 +1,7 @@
 {
   "nome": "Taramps T0202",
   "meli": "https://meli.la/2eM4NUb",
-  "preco": 134,
+  "preco": 131,
   "precoEm": "2026-12-31",
   "categoria": "interface",
   "historico": [
@@ -48,6 +48,10 @@
     {
       "data": "2026-12-28",
       "preco": 134
+    },
+    {
+      "data": "2026-12-31",
+      "preco": 131
     }
   ],
   "nota": 4.7,
@@ -86,10 +90,10 @@
     "status": "ativo",
     "desde": "2026-12-28",
     "antes": 199,
-    "off": 32,
+    "off": 34,
     "pix": true,
-    "cartao": 149,
-    "parcelas": "4x R$ 37,20 sem juros",
+    "cartao": 146,
+    "parcelas": "4x R$ 36,46 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-de-som-taramps-t0202-usb-preta-para-streaming-e-live-gamer-com-led-rgb/p/MLB49101159"
   },

@@ -1,7 +1,7 @@
 {
   "nome": "Giannini Start N-14 Canhoto",
   "meli": "https://meli.la/1mv86gj",
-  "preco": 551,
+  "preco": 599,
   "precoEm": "2026-12-31",
   "categoria": "violao",
   "historico": [
@@ -27,7 +27,7 @@
     },
     {
       "data": "2026-12-31",
-      "preco": 551
+      "preco": 599
     }
   ],
   "nota": 4.9,
@@ -38,8 +38,8 @@
     "status": "ativo",
     "desde": "2026-12-24",
     "antes": 630,
-    "off": 12,
-    "pix": true,
+    "off": 5,
+    "parcelas": "12x R$ 57,87",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-5403411060-violo-eletrico-giannini-canhoto-n14-lh-capa-e-acessorios-_JM"
   },

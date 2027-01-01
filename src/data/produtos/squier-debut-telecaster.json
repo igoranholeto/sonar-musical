@@ -1,7 +1,7 @@
 {
   "nome": "Squier Debut Telecaster",
   "meli": "https://meli.la/261q4tB",
-  "preco": 1377,
+  "preco": 1450,
   "precoEm": "2026-12-31",
   "categoria": "guitarra",
   "historico": [
@@ -55,7 +55,7 @@
     },
     {
       "data": "2026-12-31",
-      "preco": 1377
+      "preco": 1450
     }
   ],
   "imagemAlt": "Squier Debut Telecaster",
@@ -63,8 +63,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 1832,
-    "off": 24,
-    "pix": true,
+    "off": 20,
+    "parcelas": "12x R$ 140,76",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-squier-by-fender-telecaster-debut-collection-para-destros-sunburst/p/MLB37923631"
   },
