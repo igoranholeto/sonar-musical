@@ -1,7 +1,7 @@
 {
   "nome": "Yamaha PSR-E483",
   "meli": "https://meli.la/2LDMT6M",
-  "preco": 2581,
+  "preco": 2389,
   "precoEm": "2027-01-01",
   "categoria": "teclado",
   "historico": [
@@ -163,16 +163,18 @@
     },
     {
       "data": "2027-01-01",
-      "preco": 2581
+      "preco": 2389
     }
   ],
   "imagemAlt": "Yamaha PSR-E483",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3499,
-    "off": 26,
-    "parcelas": "12x R$ 248,09",
+    "antes": 2569,
+    "off": 7,
+    "pix": true,
+    "cartao": 2569,
+    "parcelas": "10x R$ 256,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-yamaha-psr-e483-arranjador-61-teclas-usb-preto/p/MLB64993691"
   },

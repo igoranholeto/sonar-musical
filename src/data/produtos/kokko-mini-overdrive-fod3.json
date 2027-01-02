@@ -1,7 +1,7 @@
 {
   "nome": "Kokko Mini Overdrive FOD3",
   "meli": "https://meli.la/2p3YVqe",
-  "preco": 209,
+  "preco": 216,
   "precoEm": "2027-01-01",
   "categoria": "pedal",
   "historico": [
@@ -68,6 +68,10 @@
     {
       "data": "2026-12-22",
       "preco": 209
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 216
     }
   ],
   "imagem": "/images/produtos/kokko-mini-overdrive-fod3.webp",
@@ -76,8 +80,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 240,
-    "off": 12,
-    "parcelas": "12x R$ 20,73",
+    "off": 10,
+    "parcelas": "12x R$ 21,37",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-efeito-overdrive-analogo-kokko-fod3-multicolor-para-guitarra/p/MLB37968144"
   },

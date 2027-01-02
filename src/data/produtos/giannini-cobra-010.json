@@ -1,7 +1,7 @@
 {
   "nome": "Giannini Cobra .010",
   "meli": "https://meli.la/2yLHcWG",
-  "preco": 38,
+  "preco": 39,
   "precoEm": "2027-01-01",
   "categoria": "cordas",
   "historico": [
@@ -88,6 +88,10 @@
     {
       "data": "2026-12-31",
       "preco": 38
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 39
     }
   ],
   "imagem": "/images/produtos/giannini-cobra-010.webp",

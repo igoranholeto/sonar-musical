@@ -1,7 +1,7 @@
 {
   "nome": "Livro O Contador de Histórias, de Dave Grohl",
   "meli": "https://meli.la/2aDSHK6",
-  "preco": 45,
+  "preco": 65,
   "precoEm": "2027-01-01",
   "categoria": "livro",
   "historico": [
@@ -24,6 +24,10 @@
     {
       "data": "2026-12-31",
       "preco": 45
+    },
+    {
+      "data": "2027-01-01",
+      "preco": 65
     }
   ],
   "nota": 4.9,
@@ -79,8 +83,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 80,
-    "off": 44,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/o-contador-de-historias-grohl-dave-intrinseca-capa-mole/p/MLB19278205"
   }
