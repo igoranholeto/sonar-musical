@@ -1,8 +1,8 @@
 {
   "nome": "Atabaque Tanoaria Paulinho ATQ45 45 cm (presilhas)",
   "meli": "https://meli.la/2WJNWu5",
-  "preco": 609,
-  "precoEm": "2027-01-01",
+  "preco": 576,
+  "precoEm": "2027-01-02",
   "categoria": "percussao",
   "historico": [
     {
@@ -40,13 +40,19 @@
     {
       "data": "2026-12-29",
       "preco": 609
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 576
     }
   ],
   "imagemAlt": "Atabaque Tanoaria Paulinho ATQ45 45 cm (presilhas)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "parcelas": "12x R$ 58,88",
+    "antes": 609,
+    "off": 5,
+    "parcelas": "12x R$ 55,69",
     "freteGratis": false,
     "catalogo": "https://www.mercadolivre.com.br/atabaque-45-cm-afinacao-em-presilhas-listrado-atq45/up/MLBU1729070960"
   },

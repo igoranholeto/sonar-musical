@@ -1,20 +1,24 @@
 {
   "nome": "Amplificador valvulado Fender '65 Twin Reverb",
   "meli": "https://meli.la/29P4vMf",
-  "preco": 26900,
-  "precoEm": "2027-01-01",
+  "preco": 27499,
+  "precoEm": "2027-01-02",
   "categoria": "amplificador",
   "historico": [
     {
       "data": "2026-12-29",
       "preco": 26900
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 27499
     }
   ],
   "imagemAlt": "Amplificador valvulado Fender '65 Twin Reverb",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-29",
-    "parcelas": "10x R$ 2.690 sem juros",
+    "parcelas": "10x R$ 2.749 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/cubo-fender-vintage-series-65-twin-reverb-valvulado-110v-pretoprata/p/MLB24039716"
   },

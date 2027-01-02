@@ -1,8 +1,8 @@
 {
   "nome": "Berimbau infantil Olodum de 1 metro (completo)",
   "meli": "https://meli.la/25o2E7a",
-  "preco": 170,
-  "precoEm": "2027-01-01",
+  "preco": 212,
+  "precoEm": "2027-01-02",
   "categoria": "percussao",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2026-12-27",
       "preco": 170
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 212
     }
   ],
   "nota": 4.7,
@@ -43,8 +47,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-06",
-    "antes": 212,
-    "off": 20,
+    "parcelas": "12x R$ 20,99",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/berimbau-olodum-1-metro-presente-dias-das-criancas-completo/p/MLB2089483111"
   }

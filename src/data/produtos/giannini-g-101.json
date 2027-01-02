@@ -1,8 +1,8 @@
 {
   "nome": "Giannini G-101",
   "meli": "https://meli.la/2LSkG4A",
-  "preco": 700,
-  "precoEm": "2027-01-01",
+  "preco": 725,
+  "precoEm": "2027-01-02",
   "categoria": "guitarra",
   "historico": [
     {
@@ -188,6 +188,10 @@
     {
       "data": "2027-01-01",
       "preco": 700
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 725
     }
   ],
   "imagem": "/images/produtos/giannini-g-101.webp",
@@ -195,7 +199,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 67,69",
+    "parcelas": "12x R$ 70,10",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-giannini-g-101-standard-stratocaster-captadores-1h-2s/p/MLB29815601"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Audio-Technica ATH-M20x",
   "meli": "https://meli.la/1SyJY7C",
-  "preco": 447,
-  "precoEm": "2027-01-01",
+  "preco": 486,
+  "precoEm": "2027-01-02",
   "categoria": "fone",
   "historico": [
     {
@@ -40,15 +40,17 @@
     {
       "data": "2027-01-01",
       "preco": 447
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 486
     }
   ],
   "imagemAlt": "Audio-Technica ATH-M20x",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 710,
-    "off": 37,
-    "parcelas": "8x R$ 55,87 sem juros",
+    "parcelas": "9x R$ 54 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/fone-de-ouvido-audio-technica-ath-m20x-profissional-over-ear-preto/p/MLB6343490"
   },

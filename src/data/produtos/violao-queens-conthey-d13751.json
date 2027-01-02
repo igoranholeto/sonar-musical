@@ -1,8 +1,8 @@
 {
   "nome": "Violão Queen's Conthey D13751 (cordas de aço)",
   "meli": "https://meli.la/2cQcmLJ",
-  "preco": 280,
-  "precoEm": "2027-01-01",
+  "preco": 275,
+  "precoEm": "2027-01-02",
   "categoria": "violao",
   "historico": [
     {
@@ -108,6 +108,10 @@
     {
       "data": "2027-01-01",
       "preco": 280
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 275
     }
   ],
   "nota": 4.6,
@@ -180,8 +184,8 @@
     "status": "ativo",
     "desde": "2026-11-23",
     "antes": 455,
-    "off": 38,
-    "parcelas": "12x R$ 27,39",
+    "off": 39,
+    "parcelas": "12x R$ 26,90",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-classico-queens-conthey-d13751-6-cordas-aco-preto-verniz/p/MLB17798223"
   }

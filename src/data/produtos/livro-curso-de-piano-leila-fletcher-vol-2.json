@@ -1,8 +1,8 @@
 {
   "nome": "Livro Curso de Piano vol. 2, de Leila Fletcher",
   "meli": "https://meli.la/2khgfFm",
-  "preco": 70,
-  "precoEm": "2027-01-01",
+  "preco": 64,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2027-01-01",
       "preco": 70
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 64
     }
   ],
   "nota": 4.9,
@@ -71,6 +75,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 71,
+    "off": 10,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/leila-fletcher-curso-de-piano-vol2/p/MLB19911353"
   }

@@ -1,8 +1,8 @@
 {
   "nome": "Livro Bona Clave de Fá, de Paschoal Bona",
   "meli": "https://meli.la/28x3VPK",
-  "preco": 36,
-  "precoEm": "2027-01-01",
+  "preco": 35,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -16,6 +16,10 @@
     {
       "data": "2027-01-01",
       "preco": 36
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 35
     }
   ],
   "nota": 4.9,
@@ -75,6 +79,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 37,
+    "off": 6,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bona-clave-de-fa/p/MLB20641961"
   }

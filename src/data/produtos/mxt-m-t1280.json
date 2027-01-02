@@ -1,8 +1,8 @@
 {
   "nome": "MXT M-T1280",
   "meli": "https://meli.la/1TFyWWp",
-  "preco": 436,
-  "precoEm": "2027-01-01",
+  "preco": 450,
+  "precoEm": "2027-01-02",
   "categoria": "teclado",
   "historico": [
     {
@@ -96,15 +96,19 @@
     {
       "data": "2027-01-01",
       "preco": 436
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 450
     }
   ],
   "imagemAlt": "MXT M-T1280",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 449,
+    "antes": 462,
     "off": 2,
-    "parcelas": "12x R$ 42,16",
+    "parcelas": "9x R$ 50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-musical-mxt-m-t1280-61-teclas-com-300-ritmos-e-metronomo/p/MLB22517218"
   },

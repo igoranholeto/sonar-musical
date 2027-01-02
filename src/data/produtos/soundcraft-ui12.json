@@ -1,8 +1,8 @@
 {
   "nome": "Mesa de som digital Soundcraft Ui12",
   "meli": "https://meli.la/1eB9U9v",
-  "preco": 1849,
-  "precoEm": "2027-01-01",
+  "preco": 2099,
+  "precoEm": "2027-01-02",
   "categoria": "estudio",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-30",
       "preco": 1849
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 2099
     }
   ],
   "nota": 4.9,
@@ -119,9 +123,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 2499,
-    "off": 26,
-    "parcelas": "12x R$ 177,74",
+    "antes": 3419,
+    "off": 38,
+    "parcelas": "12x R$ 201,75",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/mesa-digital-profissional-ui12-soundcraft/p/MLB28090587"
   }

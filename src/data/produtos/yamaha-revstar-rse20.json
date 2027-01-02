@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha Revstar RSE20",
   "meli": "https://meli.la/1h7ptcv",
-  "preco": 4044,
-  "precoEm": "2027-01-01",
+  "preco": 3890,
+  "precoEm": "2027-01-02",
   "categoria": "guitarra",
   "historico": [
     {
@@ -128,13 +128,19 @@
     {
       "data": "2027-01-01",
       "preco": 4044
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 3890
     }
   ],
   "imagemAlt": "Yamaha Revstar RSE20",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 404,40 sem juros",
+    "antes": 4489,
+    "off": 13,
+    "parcelas": "10x R$ 389 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-revstar-yamaha-rse20-vw-6c-branco-mogno-chambered-cor-vintage-white-orientacao-da-mao-destro/p/MLB20695289"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Caline CP-504 M-Fuzz",
   "meli": "https://meli.la/2nb6Pd1",
-  "preco": 330,
-  "precoEm": "2027-01-01",
+  "preco": 297,
+  "precoEm": "2027-01-02",
   "categoria": "pedal",
   "historico": [
     {
@@ -20,13 +20,19 @@
     {
       "data": "2027-01-01",
       "preco": 330
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 297
     }
   ],
   "imagemAlt": "Caline CP-504 M-Fuzz",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-10",
-    "parcelas": "12x R$ 32,27",
+    "antes": 330,
+    "off": 10,
+    "parcelas": "12x R$ 29,05",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-guitarra-caline-cp-504-m-fuzz-classic-fuzz-vermelho-9v-dc/p/MLB29599560"
   },

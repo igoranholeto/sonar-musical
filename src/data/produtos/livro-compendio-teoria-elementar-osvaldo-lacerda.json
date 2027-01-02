@@ -1,8 +1,8 @@
 {
   "nome": "Livro Compêndio de Teoria Elementar da Música, de Osvaldo Lacerda",
   "meli": "https://meli.la/1uAZSWR",
-  "preco": 60,
-  "precoEm": "2027-01-01",
+  "preco": 57,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -76,6 +76,10 @@
     {
       "data": "2026-12-31",
       "preco": 60
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 57
     }
   ],
   "nota": 4.8,

@@ -1,7 +1,7 @@
 {
   "nome": "JBL PartyBox Wireless Mic (2 microfones sem fio)",
   "meli": "https://meli.la/22zmAtD",
-  "preco": 720,
+  "preco": 750,
   "categoria": "microfone",
   "nota": 4.9,
   "avaliacoes": 6901,
@@ -50,11 +50,11 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-28",
-    "parcelas": "12x R$ 69,62",
+    "parcelas": "10x R$ 74,99 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-sfio-jbl-pbwirelessmicblk-c2/p/MLB37288559"
   },
-  "precoEm": "2027-01-01",
+  "precoEm": "2027-01-02",
   "historico": [
     {
       "data": "2026-12-28",
@@ -75,6 +75,10 @@
     {
       "data": "2027-01-01",
       "preco": 720
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 750
     }
   ],
   "imagem": "/images/produtos/jbl-partybox-wireless-mic.webp",

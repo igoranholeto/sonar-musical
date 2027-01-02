@@ -1,8 +1,8 @@
 {
   "nome": "Violão Takamine GN11MCE",
   "meli": "https://meli.la/2n4AU9J",
-  "preco": 2700,
-  "precoEm": "2027-01-01",
+  "preco": 2737,
+  "precoEm": "2027-01-02",
   "categoria": "violao",
   "historico": [
     {
@@ -52,6 +52,10 @@
     {
       "data": "2027-01-01",
       "preco": 2700
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 2737
     }
   ],
   "nota": 4.8,
@@ -123,7 +127,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-30",
-    "parcelas": "10x R$ 270 sem juros",
+    "parcelas": "10x R$ 273,73 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-takamine-gn11mce-mg-gn11mce-mg-para-destros-natural-laurel/p/MLB17819147"
   }

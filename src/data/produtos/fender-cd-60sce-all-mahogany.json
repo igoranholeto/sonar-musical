@@ -1,7 +1,7 @@
 {
   "nome": "Fender CD-60SCE All-Mahogany",
   "meli": "https://meli.la/1KzAAAt",
-  "preco": 3027,
+  "preco": 2732,
   "categoria": "violao",
   "nota": 4.8,
   "avaliacoes": 1083,
@@ -54,11 +54,13 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-29",
-    "parcelas": "10x R$ 302,79 sem juros",
+    "antes": 3489,
+    "off": 21,
+    "parcelas": "12x R$ 262,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-eletroacustica-fender-classic-design-cd-60sce-all-mahogany-para-destros-nogueira/p/MLB15096973"
   },
-  "precoEm": "2027-01-01",
+  "precoEm": "2027-01-02",
   "historico": [
     {
       "data": "2026-12-29",
@@ -71,6 +73,10 @@
     {
       "data": "2027-01-01",
       "preco": 3027
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 2732
     }
   ],
   "imagem": "/images/produtos/fender-cd-60sce-all-mahogany.webp",

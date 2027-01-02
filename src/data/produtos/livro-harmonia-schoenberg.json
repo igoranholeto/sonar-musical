@@ -1,8 +1,8 @@
 {
   "nome": "Livro Harmonia, de Arnold Schoenberg",
   "meli": "https://meli.la/1xXhNbC",
-  "preco": 120,
-  "precoEm": "2027-01-01",
+  "preco": 114,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2027-01-01",
       "preco": 120
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 114
     }
   ],
   "nota": 4.9,
@@ -87,6 +91,8 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 134,
+    "off": 15,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/harmonia-2-edicao-schoenberg-arnold-editora-unesp-capa-dura/p/MLB22639678"
   }

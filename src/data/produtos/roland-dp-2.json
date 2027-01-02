@@ -1,8 +1,8 @@
 {
   "nome": "Pedal de sustain Roland DP-2",
   "meli": "https://meli.la/2kVYPsz",
-  "preco": 175,
-  "precoEm": "2027-01-01",
+  "preco": 167,
+  "precoEm": "2027-01-02",
   "categoria": "acessorio",
   "historico": [
     {
@@ -32,6 +32,10 @@
     {
       "data": "2027-01-01",
       "preco": 175
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 167
     }
   ],
   "nota": 5,
@@ -61,7 +65,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-31",
-    "parcelas": "12x R$ 17,29",
+    "antes": 195,
+    "off": 14,
+    "parcelas": "5x R$ 33,47 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-de-sustentacao-roland-dp-2-dp2-com/p/MLB28269827"
   },

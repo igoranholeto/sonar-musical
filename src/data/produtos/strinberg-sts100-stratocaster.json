@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg STS100 (Stratocaster)",
   "meli": "https://meli.la/1bpU2h9",
-  "preco": 736,
-  "precoEm": "2027-01-01",
+  "preco": 747,
+  "precoEm": "2027-01-02",
   "categoria": "guitarra",
   "historico": [
     {
@@ -160,6 +160,10 @@
     {
       "data": "2027-01-01",
       "preco": 736
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 747
     }
   ],
   "imagem": "/images/produtos/strinberg-sts100-stratocaster.webp",
@@ -168,8 +172,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 797,
-    "off": 7,
-    "parcelas": "12x R$ 71,18",
+    "off": 6,
+    "parcelas": "12x R$ 72,19",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-eletrica-strinberg-sts100-stratocaster-tilia-branca-brilhante/p/MLB23405932"
   },

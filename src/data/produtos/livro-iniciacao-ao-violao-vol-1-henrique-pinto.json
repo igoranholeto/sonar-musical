@@ -1,8 +1,8 @@
 {
   "nome": "Livro Iniciação ao Violão vol. 1, de Henrique Pinto",
   "meli": "https://meli.la/276zZfN",
-  "preco": 60,
-  "precoEm": "2027-01-01",
+  "preco": 54,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -36,6 +36,10 @@
     {
       "data": "2026-12-31",
       "preco": 60
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 54
     }
   ],
   "nota": 4.8,
@@ -83,7 +87,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "2x R$ 29,95 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/iniciacao-ao-violao-vol-1-henrique-pinto-rb-0150/p/MLB26080672"
   }

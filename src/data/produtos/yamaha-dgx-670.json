@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha DGX-670 (piano digital)",
   "meli": "https://meli.la/1hb73Br",
-  "preco": 7575,
-  "precoEm": "2027-01-01",
+  "preco": 7573,
+  "precoEm": "2027-01-02",
   "categoria": "piano",
   "historico": [
     {
@@ -16,13 +16,17 @@
     {
       "data": "2027-01-01",
       "preco": 7575
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 7573
     }
   ],
   "imagemAlt": "Yamaha DGX-670 (piano digital)",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-30",
-    "parcelas": "10x R$ 757,55 sem juros",
+    "parcelas": "10x R$ 757,34 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/piano-digital-yamaha-dgx-670-88-teclas-bluetooth-630-sons-bivolt/p/MLB23964388"
   },

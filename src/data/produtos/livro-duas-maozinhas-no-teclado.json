@@ -1,8 +1,8 @@
 {
   "nome": "Livro Duas Mãozinhas no Teclado, de Mário Mascarenhas",
   "meli": "https://meli.la/1DaGftV",
-  "preco": 67,
-  "precoEm": "2027-01-01",
+  "preco": 66,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2026-12-31",
       "preco": 67
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 66
     }
   ],
   "nota": 4.9,
@@ -111,8 +115,6 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 81,
-    "off": 17,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/duas-maozinhas-no-teclado-mascarenhas-mario-irmaos-vitale-capa-mole/p/MLB19404857"
   },

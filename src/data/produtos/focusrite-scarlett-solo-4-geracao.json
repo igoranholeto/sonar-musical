@@ -1,8 +1,8 @@
 {
   "nome": "Focusrite Scarlett Solo (4ª geração)",
   "meli": "https://meli.la/2a1v6AC",
-  "preco": 1640,
-  "precoEm": "2027-01-01",
+  "preco": 1468,
+  "precoEm": "2027-01-02",
   "categoria": "interface",
   "historico": [
     {
@@ -112,6 +112,10 @@
     {
       "data": "2027-01-01",
       "preco": 1640
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 1468
     }
   ],
   "imagem": "/images/produtos/focusrite-scarlett-solo-4-geracao.webp",
@@ -183,9 +187,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-16",
-    "antes": 2097,
-    "off": 21,
-    "parcelas": "10x R$ 164,05 sem juros",
+    "antes": 1569,
+    "off": 6,
+    "parcelas": "12x R$ 142,51",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/interface-de-audio-focusrite-scarlett-solo-4-gen-garantia-3-anos-procedencia-oficial/p/MLB27088462"
   }

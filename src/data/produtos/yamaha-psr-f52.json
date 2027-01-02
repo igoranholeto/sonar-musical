@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha PSR-F52 (kit com suporte)",
   "meli": "https://meli.la/239ivk3",
-  "preco": 1175,
-  "precoEm": "2027-01-01",
+  "preco": 1105,
+  "precoEm": "2027-01-02",
   "categoria": "teclado",
   "historico": [
     {
@@ -96,6 +96,10 @@
     {
       "data": "2027-01-01",
       "preco": 1175
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 1105
     }
   ],
   "nota": 4.8,
@@ -105,7 +109,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "10x R$ 117,53 sem juros",
+    "parcelas": "10x R$ 110,55 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-teclado-61-teclas-psr-f52-yamaha-com-suporte-em-x-cor-preto/p/MLB33419060"
   },

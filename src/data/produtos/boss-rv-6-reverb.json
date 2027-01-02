@@ -1,8 +1,8 @@
 {
   "nome": "Boss RV-6 Reverb",
   "meli": "https://meli.la/2TDj5kN",
-  "preco": 1489,
-  "precoEm": "2027-01-01",
+  "preco": 1414,
+  "precoEm": "2027-01-02",
   "categoria": "pedal",
   "historico": [
     {
@@ -124,6 +124,10 @@
     {
       "data": "2026-12-31",
       "preco": 1489
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 1414
     }
   ],
   "imagem": "/images/produtos/boss-rv-6-reverb.webp",
@@ -131,7 +135,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "12x R$ 144,54",
+    "parcelas": "10x R$ 141,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/pedal-boss-guitarra-digital-reverb-rv6-preto/p/MLB42170098"
   },

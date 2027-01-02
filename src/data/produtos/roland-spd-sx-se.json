@@ -1,8 +1,8 @@
 {
   "nome": "Sampler de percussão Roland SPD-SX SE",
   "meli": "https://meli.la/2qy4ifW",
-  "preco": 5599,
-  "precoEm": "2027-01-01",
+  "preco": 5449,
+  "precoEm": "2027-01-02",
   "categoria": "bateria",
   "historico": [
     {
@@ -60,6 +60,10 @@
     {
       "data": "2027-01-01",
       "preco": 5599
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 5449
     }
   ],
   "nota": 5,
@@ -135,7 +139,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "12x R$ 538,16",
+    "parcelas": "12x R$ 523,83",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-roland-spd-sx-se-multi-pad-sampler/p/MLB26997143"
   }

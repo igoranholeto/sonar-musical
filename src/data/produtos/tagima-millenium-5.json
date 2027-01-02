@@ -1,8 +1,8 @@
 {
   "nome": "Tagima Millenium 5",
   "meli": "https://meli.la/1uBUo3Q",
-  "preco": 1805,
-  "precoEm": "2027-01-01",
+  "preco": 1824,
+  "precoEm": "2027-01-02",
   "categoria": "baixo",
   "historico": [
     {
@@ -112,6 +112,10 @@
     {
       "data": "2027-01-01",
       "preco": 1805
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 1824
     }
   ],
   "nota": 4.8,
@@ -122,8 +126,8 @@
     "status": "ativo",
     "desde": "2026-11-11",
     "antes": 2330,
-    "off": 22,
-    "parcelas": "12x R$ 173,53",
+    "off": 21,
+    "parcelas": "12x R$ 175,32",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-eletrico-tagima-millenium-5-cordas-preto-soap-bar-hh-maple/p/MLB24099753"
   },

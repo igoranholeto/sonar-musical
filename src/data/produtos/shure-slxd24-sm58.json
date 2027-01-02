@@ -1,8 +1,8 @@
 {
   "nome": "Microfone sem fio Shure SLXD24 com SM58",
   "meli": "https://meli.la/1j1Ddff",
-  "preco": 9273,
-  "precoEm": "2027-01-01",
+  "preco": 7450,
+  "precoEm": "2027-01-02",
   "categoria": "microfone",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2026-12-28",
       "preco": 9273
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 7450
     }
   ],
   "nota": 5,
@@ -115,9 +119,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 10080,
-    "off": 7,
-    "parcelas": "10x R$ 927,40 sem juros",
+    "parcelas": "10x R$ 745 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/sistema-sem-fio-shure-slxd24sm58g58-cor-preto/p/MLB23828382"
   }

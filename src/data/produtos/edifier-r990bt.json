@@ -1,7 +1,7 @@
 {
   "nome": "Monitor Edifier R990BT (par, com Bluetooth)",
   "meli": "https://meli.la/1whLM33",
-  "preco": 749,
+  "preco": 675,
   "categoria": "estudio",
   "nota": 4.9,
   "avaliacoes": 419,
@@ -38,11 +38,13 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "parcelas": "12x R$ 72,43",
+    "antes": 1000,
+    "off": 32,
+    "parcelas": "12x R$ 65,27",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/par-de-caixas-som-monitorares-referencia-ativo-edifier-r990bt-blak/p/MLB42238975"
   },
-  "precoEm": "2027-01-01",
+  "precoEm": "2027-01-02",
   "historico": [
     {
       "data": "2026-12-27",
@@ -55,6 +57,10 @@
     {
       "data": "2026-12-31",
       "preco": 749
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 675
     }
   ],
   "imagem": "/images/produtos/edifier-r990bt.webp",

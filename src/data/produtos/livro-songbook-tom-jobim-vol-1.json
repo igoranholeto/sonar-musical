@@ -1,8 +1,8 @@
 {
   "nome": "Songbook Tom Jobim vol. 1, de Almir Chediak",
   "meli": "https://meli.la/2JV9XsV",
-  "preco": 127,
-  "precoEm": "2027-01-01",
+  "preco": 118,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2027-01-01",
       "preco": 127
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 118
     }
   ],
   "nota": 5,
@@ -96,7 +100,7 @@
     "status": "ativo",
     "desde": "2026-12-08",
     "antes": 131,
-    "off": 3,
+    "off": 9,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/songbook-tom-jobim-volume-1-chediak-almir-irmaos-vitale-capa-mole/p/MLB20993325"
   }

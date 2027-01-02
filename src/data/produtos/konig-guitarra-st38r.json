@@ -1,7 +1,7 @@
 {
   "nome": "Guitarra Konig ST-38R",
   "meli": "https://meli.la/1L5Gh5f",
-  "preco": 478,
+  "preco": 520,
   "categoria": "guitarra",
   "nota": 4.8,
   "avaliacoes": 4363,
@@ -51,12 +51,12 @@
     "status": "ativo",
     "desde": "2026-12-29",
     "antes": 616,
-    "off": 22,
-    "pix": true,
+    "off": 15,
+    "parcelas": "12x R$ 50,27",
     "freteGratis": true,
     "catalogo": "https://produto.mercadolivre.com.br/MLB-4363170880-guitarra-eletrica-konig-st-stratocaster-brilhante-6c-_JM"
   },
-  "precoEm": "2027-01-01",
+  "precoEm": "2027-01-02",
   "historico": [
     {
       "data": "2026-12-29",
@@ -73,6 +73,10 @@
     {
       "data": "2027-01-01",
       "preco": 478
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 520
     }
   ],
   "imagem": "/images/produtos/konig-guitarra-st38r.webp",

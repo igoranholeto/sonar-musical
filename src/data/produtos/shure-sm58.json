@@ -1,8 +1,8 @@
 {
   "nome": "Shure SM58",
   "meli": "https://meli.la/32KzXVT",
-  "preco": 1135,
-  "precoEm": "2027-01-01",
+  "preco": 960,
+  "precoEm": "2027-01-02",
   "categoria": "microfone",
   "historico": [
     {
@@ -40,13 +40,19 @@
     {
       "data": "2027-01-01",
       "preco": 1135
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 960
     }
   ],
   "imagemAlt": "Shure SM58",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-23",
-    "parcelas": "10x R$ 113,56 sem juros",
+    "antes": 1135,
+    "off": 15,
+    "parcelas": "10x R$ 96 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-shure-sm58-lc-dinamico-cardioide/p/MLB29777768"
   },

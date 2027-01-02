@@ -1,8 +1,8 @@
 {
   "nome": "Trompete Yamaha YTR-2330",
   "meli": "https://meli.la/2WiXCQr",
-  "preco": 4730,
-  "precoEm": "2027-01-01",
+  "preco": 5149,
+  "precoEm": "2027-01-02",
   "categoria": "sopro",
   "historico": [
     {
@@ -28,6 +28,10 @@
     {
       "data": "2027-01-01",
       "preco": 4730
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 5149
     }
   ],
   "nota": 4.9,
@@ -71,9 +75,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "antes": 5699,
-    "off": 17,
-    "parcelas": "12x R$ 454,65",
+    "parcelas": "10x R$ 514,90 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/trompete-yamaha-ytr-2330-cn-laqueado-dourado-com-case/p/MLB28334605"
   }

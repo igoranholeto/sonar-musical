@@ -1,8 +1,8 @@
 {
   "nome": "Fender Dave Murray Stratocaster",
   "meli": "https://meli.la/2kQrkFQ",
-  "preco": 19857,
-  "precoEm": "2027-01-01",
+  "preco": 17466,
+  "precoEm": "2027-01-02",
   "categoria": "guitarra",
   "historico": [
     {
@@ -12,13 +12,19 @@
     {
       "data": "2027-01-01",
       "preco": 19857
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 17466
     }
   ],
   "imagemAlt": "Fender Dave Murray Stratocaster",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-29",
-    "parcelas": "12x R$ 1.908",
+    "antes": 19857,
+    "off": 12,
+    "parcelas": "12x R$ 1.678",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/guitarra-fender-limited-edition-50th-anniversary-dave-murray/up/MLBU4188860848"
   },

@@ -1,8 +1,8 @@
 {
   "nome": "Takamine GD11MCE",
   "meli": "https://meli.la/2SPmQqw",
-  "preco": 2680,
-  "precoEm": "2027-01-01",
+  "preco": 2730,
+  "precoEm": "2027-01-02",
   "categoria": "violao",
   "historico": [
     {
@@ -192,6 +192,10 @@
     {
       "data": "2026-12-31",
       "preco": 2680
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 2730
     }
   ],
   "nota": 4.9,
@@ -201,9 +205,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 3350,
-    "off": 20,
-    "parcelas": "10x R$ 268 sem juros",
+    "parcelas": "12x R$ 262,45",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-takamine-gd11mce-mgs-tp-4t-g-series-folk-eletroacustico-mahogany-satin-fosco/p/MLB14037749"
   },

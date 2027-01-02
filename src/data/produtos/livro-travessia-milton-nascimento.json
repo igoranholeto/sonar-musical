@@ -1,8 +1,8 @@
 {
   "nome": "Livro Travessia: A Vida de Milton Nascimento, de Maria Dolores",
   "meli": "https://meli.la/1ptNFwK",
-  "preco": 73,
-  "precoEm": "2027-01-01",
+  "preco": 72,
+  "precoEm": "2027-01-02",
   "categoria": "livro",
   "historico": [
     {
@@ -64,6 +64,10 @@
     {
       "data": "2027-01-01",
       "preco": 73
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 72
     }
   ],
   "nota": 4.9,

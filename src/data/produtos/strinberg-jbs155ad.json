@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg JBS155AD 5 cordas",
   "meli": "https://meli.la/2FF1pmj",
-  "preco": 2165,
-  "precoEm": "2027-01-01",
+  "preco": 2229,
+  "precoEm": "2027-01-02",
   "categoria": "baixo",
   "historico": [
     {
@@ -100,6 +100,10 @@
     {
       "data": "2027-01-01",
       "preco": 2165
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 2229
     }
   ],
   "nota": 4.8,
@@ -109,7 +113,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 208,09",
+    "antes": 2472,
+    "off": 9,
+    "parcelas": "12x R$ 214,31",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/baixo-strinberg-jbs155ad-5-cordas-acabamento-do-corpo-brilhante-cor-preto-orientacao-da-mao-destro/p/MLB46664087"
   },

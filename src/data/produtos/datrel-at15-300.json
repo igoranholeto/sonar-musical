@@ -1,8 +1,8 @@
 {
   "nome": "Datrel AT15-300 (caixa ativa 15\", 300 W)",
   "meli": "https://meli.la/1nT5WrS",
-  "preco": 1679,
-  "precoEm": "2027-01-01",
+  "preco": 1758,
+  "precoEm": "2027-01-02",
   "historico": [
     {
       "data": "2026-12-16",
@@ -31,6 +31,10 @@
     {
       "data": "2026-12-31",
       "preco": 1679
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 1758
     }
   ],
   "categoria": "estudio",
@@ -38,7 +42,9 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-16",
-    "parcelas": "12x R$ 161,38",
+    "antes": 2045,
+    "off": 14,
+    "parcelas": "10x R$ 175,87 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/caixa-de-som-ativa-bluetooth-datrel-at15-300-300w/p/MLB23163484"
   },

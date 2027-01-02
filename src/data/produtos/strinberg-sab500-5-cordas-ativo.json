@@ -1,8 +1,8 @@
 {
   "nome": "Strinberg SAB500 5 cordas ativo",
   "meli": "https://meli.la/2WG3HkY",
-  "preco": 1560,
-  "precoEm": "2027-01-01",
+  "preco": 1559,
+  "precoEm": "2027-01-02",
   "categoria": "baixo",
   "historico": [
     {
@@ -44,6 +44,10 @@
     {
       "data": "2027-01-01",
       "preco": 1560
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 1559
     }
   ],
   "imagem": "/images/produtos/strinberg-sab500-5-cordas-ativo.webp",
@@ -53,9 +57,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "antes": 1980,
-    "off": 21,
-    "parcelas": "10x R$ 156 sem juros",
+    "parcelas": "12x R$ 149,85",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/contra-baixo-5-cordas-strinberg-sab500-twr-ativo/p/MLB22907991"
   },

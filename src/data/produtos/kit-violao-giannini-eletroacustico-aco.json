@@ -1,8 +1,8 @@
 {
   "nome": "Kit Violão Giannini Eletroacústico (aço)",
   "meli": "https://meli.la/1BCM5tC",
-  "preco": 724,
-  "precoEm": "2027-01-01",
+  "preco": 713,
+  "precoEm": "2027-01-02",
   "categoria": "violao",
   "historico": [
     {
@@ -48,6 +48,10 @@
     {
       "data": "2027-01-01",
       "preco": 724
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 713
     }
   ],
   "imagem": "/images/produtos/kit-violao-giannini-eletroacustico-aco.webp",
@@ -56,8 +60,8 @@
     "status": "ativo",
     "desde": "2026-12-25",
     "antes": 799,
-    "off": 9,
-    "parcelas": "12x R$ 70,01",
+    "off": 10,
+    "parcelas": "12x R$ 68,95",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/kit-violao-eletroacustico-giannini-sf-14-ceq-aco-flat-com-capa-e-acessorios/p/MLB27821874"
   },

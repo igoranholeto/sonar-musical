@@ -1,8 +1,8 @@
 {
   "nome": "Violão silent Yamaha SLG200S (aço)",
   "meli": "https://meli.la/1bLyZ37",
-  "preco": 5843,
-  "precoEm": "2027-01-01",
+  "preco": 5221,
+  "precoEm": "2027-01-02",
   "categoria": "violao",
   "historico": [
     {
@@ -100,6 +100,10 @@
     {
       "data": "2027-01-01",
       "preco": 5843
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 5221
     }
   ],
   "nota": 4.7,
@@ -175,7 +179,7 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
-    "parcelas": "10x R$ 584,39 sem juros",
+    "parcelas": "10x R$ 522,20 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/violao-acustico-yamaha-slg200s-natural/p/MLB14238342"
   }

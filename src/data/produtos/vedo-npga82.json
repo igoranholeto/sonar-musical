@@ -1,7 +1,7 @@
 {
   "nome": "Mesa de som amplificada Vedo PGA82 (8 canais)",
   "meli": "https://meli.la/12pZbyK",
-  "preco": 795,
+  "preco": 716,
   "categoria": "estudio",
   "nota": 4.8,
   "avaliacoes": 117,
@@ -43,12 +43,14 @@
     "status": "ativo",
     "desde": "2026-12-27",
     "antes": 1500,
-    "off": 47,
+    "off": 52,
+    "pix": true,
+    "cartao": 795,
     "parcelas": "10x R$ 79,50 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/profissional-mesa-de-som-8-canais-com-amplificador-150w-2-8console-vedo-pga82mixer-bluetoothusbpcmp3-para-apresentacoes-karaoke/p/MLB47337342"
   },
-  "precoEm": "2027-01-01",
+  "precoEm": "2027-01-02",
   "historico": [
     {
       "data": "2026-12-27",
@@ -57,6 +59,10 @@
     {
       "data": "2027-01-01",
       "preco": 795
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 716
     }
   ],
   "imagem": "/images/produtos/vedo-npga82.webp",

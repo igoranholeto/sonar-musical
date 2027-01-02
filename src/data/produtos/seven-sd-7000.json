@@ -1,8 +1,8 @@
 {
   "nome": "Bateria eletrônica Seven SD-7000 (8 peças)",
   "meli": "https://meli.la/1m3sLgn",
-  "preco": 2601,
-  "precoEm": "2027-01-01",
+  "preco": 2470,
+  "precoEm": "2027-01-02",
   "categoria": "bateria",
   "historico": [
     {
@@ -12,6 +12,10 @@
     {
       "data": "2027-01-01",
       "preco": 2601
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 2470
     }
   ],
   "nota": 4.9,
@@ -83,6 +87,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-08",
+    "antes": 2601,
+    "off": 5,
+    "pix": true,
+    "cartao": 2601,
     "parcelas": "10x R$ 260,10 sem juros",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/bateria-eletronica-seven-sd-7000-8pcs/up/MLBU2351068346"

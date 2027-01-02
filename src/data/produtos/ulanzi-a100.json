@@ -1,7 +1,7 @@
 {
   "nome": "Microfone de lapela Ulanzi A100 (2 sem fio)",
   "meli": "https://meli.la/1ya5X16",
-  "preco": 160,
+  "preco": 170,
   "categoria": "microfone",
   "nota": 4.8,
   "avaliacoes": 846,
@@ -38,12 +38,10 @@
   "anuncio": {
     "status": "ativo",
     "desde": "2026-12-27",
-    "antes": 170,
-    "off": 5,
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/microfone-ulanzi-a100-lapela-sem-fio-sony-canon-iphone-15-cor-preto/p/MLB40286859"
   },
-  "precoEm": "2027-01-01",
+  "precoEm": "2027-01-02",
   "historico": [
     {
       "data": "2026-12-27",
@@ -64,6 +62,10 @@
     {
       "data": "2026-12-31",
       "preco": 160
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 170
     }
   ],
   "imagem": "/images/produtos/ulanzi-a100.webp",

@@ -1,8 +1,8 @@
 {
   "nome": "Yamaha MX61",
   "meli": "https://meli.la/2SiqXJm",
-  "preco": 4399,
-  "precoEm": "2027-01-01",
+  "preco": 4199,
+  "precoEm": "2027-01-02",
   "categoria": "teclado",
   "historico": [
     {
@@ -160,13 +160,17 @@
     {
       "data": "2027-01-01",
       "preco": 4399
+    },
+    {
+      "data": "2027-01-02",
+      "preco": 4199
     }
   ],
   "imagemAlt": "Yamaha MX61",
   "anuncio": {
     "status": "ativo",
     "desde": "2026-11-11",
-    "parcelas": "12x R$ 422,82",
+    "parcelas": "12x R$ 403,59",
     "freteGratis": true,
     "catalogo": "https://www.mercadolivre.com.br/teclado-61-teclas-yamaha-sintetizador-mx61-cor-preto/p/MLB46405111"
   },
